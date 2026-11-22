@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-11-21T13:12:05.144Z",
+  "preparato": "2026-11-22T12:59:13.551Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -212,6 +212,39 @@
       "impronta": "Ti presento i Fotter|209|John Hamburg"
     },
     {
+      "id": "tmdb-891621",
+      "tmdbId": 891621,
+      "imdbId": "tt15799564",
+      "origine": "trailer",
+      "titolo": "Wild Horse Nine",
+      "titoloOriginale": "Wild Horse Nine",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-05",
+      "regia": "Martin McDonagh",
+      "generi": [
+        "Commedia",
+        "Crime",
+        "Thriller"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 117,
+      "tagline": null,
+      "cast": [
+        "John Malkovich (Chris)",
+        "Sam Rockwell (Lee)",
+        "Steve Buscemi (MJ)",
+        "Mariana di Girolamo (Monica)",
+        "Ailín Salas (Alicia)",
+        "Parker Posey (Marge)"
+      ],
+      "tramaTmdb": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+      "motivi": [],
+      "impronta": "Wild Horse Nine|206|Martin McDonagh"
+    },
+    {
       "id": "tmdb-1538497",
       "tmdbId": 1538497,
       "imdbId": "tt38077943",
@@ -269,7 +302,7 @@
         "David Harbour (Santa Claus)",
         "Kristen Bell (Mrs. Claus)",
         "Daniela Melchior",
-        "Jared Harris",
+        "Jared Harris (Mason)",
         "Joe Pantoliano",
         "Maxwell Jacob Friedman"
       ],
@@ -289,7 +322,8 @@
       "regia": "Ti West",
       "generi": [
         "Fantasy",
-        "Commedia"
+        "Dramma",
+        "Horror"
       ],
       "paesi": [
         "USA",
@@ -308,39 +342,6 @@
       "tramaTmdb": null,
       "motivi": [],
       "impronta": "Scrooge e gli spiriti del Natale|0|Ti West"
-    },
-    {
-      "id": "tmdb-891621",
-      "tmdbId": 891621,
-      "imdbId": "tt15799564",
-      "origine": "trailer",
-      "titolo": "Wild Horse Nine",
-      "titoloOriginale": "Wild Horse Nine",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-05",
-      "regia": "Martin McDonagh",
-      "generi": [
-        "Commedia",
-        "Crime",
-        "Thriller"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 117,
-      "tagline": null,
-      "cast": [
-        "John Malkovich (Chris)",
-        "Sam Rockwell (Lee)",
-        "Steve Buscemi (MJ)",
-        "Mariana di Girolamo (Monica)",
-        "Ailín Salas (Alicia)",
-        "Parker Posey (Marge)"
-      ],
-      "tramaTmdb": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-      "motivi": [],
-      "impronta": "Wild Horse Nine|206|Martin McDonagh"
     },
     {
       "id": "tmdb-1461490",
