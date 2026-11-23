@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-11-22T12:59:13.551Z",
+  "preparato": "2026-11-23T15:36:16.069Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -62,7 +62,7 @@
       "Barbie (2023), Greta Gerwig",
       "The Whale (2023), Darren Aronofsky",
       "The Menu (2022), Mark Mylod",
-      "Super Mario Bros. Il Film (2023), Aaron Horvath",
+      "Super Mario Bros. Il Film (2023), Michael Jelenic",
       "La sirenetta (2023), Rob Marshall",
       "C'è ancora domani (2023), Paola Cortellesi",
       "Wonka (2023), Paul King",
@@ -78,39 +78,6 @@
     ]
   },
   "film": [
-    {
-      "id": "tmdb-1452168",
-      "tmdbId": 1452168,
-      "imdbId": "tt36415529",
-      "origine": "trailer",
-      "titolo": "Behemoth! - Una vita. Da ricomporre.",
-      "titoloOriginale": "Behemoth!",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-03",
-      "regia": "Tony Gilroy",
-      "generi": [
-        "Musica",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 127,
-      "tagline": null,
-      "cast": [
-        "Pedro Pascal (Alex Serian)",
-        "Olivia Wilde (Carol Spedding)",
-        "Eva Victor (Nadia Hynes)",
-        "Will Arnett (Andy Serian)",
-        "Hank Azaria (Peter Serian)",
-        "Alexa Swinton (Viviana Glenn)"
-      ],
-      "tramaTmdb": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
-      "motivi": [
-        "dramma, il tuo terreno"
-      ],
-      "impronta": "Behemoth! - Una vita. Da ricomporre.|276|Tony Gilroy"
-    },
     {
       "id": "tmdb-1003596",
       "tmdbId": 1003596,
@@ -181,6 +148,107 @@
       "impronta": "Buddy|260|Casper Kelly"
     },
     {
+      "id": "tmdb-1452168",
+      "tmdbId": 1452168,
+      "imdbId": "tt36415529",
+      "origine": "trailer",
+      "titolo": "Behemoth! - Una vita. Da ricomporre.",
+      "titoloOriginale": "Behemoth!",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-03",
+      "regia": "Tony Gilroy",
+      "generi": [
+        "Musica",
+        "Dramma"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 127,
+      "tagline": null,
+      "cast": [
+        "Pedro Pascal (Alex Serian)",
+        "Olivia Wilde (Carol Spedding)",
+        "Eva Victor (Nadia Hynes)",
+        "Will Arnett (Andy Serian)",
+        "Hank Azaria (Peter Serian)",
+        "Alexa Swinton (Viviana Glenn)"
+      ],
+      "tramaTmdb": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+      "motivi": [
+        "dramma, il tuo terreno"
+      ],
+      "impronta": "Behemoth! - Una vita. Da ricomporre.|276|Tony Gilroy"
+    },
+    {
+      "id": "tmdb-1286656",
+      "tmdbId": 1286656,
+      "imdbId": "tt11995650",
+      "origine": "trailer",
+      "titolo": "Rocky sono io",
+      "titoloOriginale": "I Play Rocky",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-31",
+      "regia": "Peter Farrelly",
+      "generi": [
+        "Dramma",
+        "Storia"
+      ],
+      "paesi": [
+        "USA",
+        "Australia"
+      ],
+      "durata": 128,
+      "tagline": "Nessuno ci credeva. Tranne lui",
+      "cast": [
+        "Anthony Ippolito (Sylvester Stallone)",
+        "AnnaSophia Robb (Sasha Czack)",
+        "P.J. Byrne (Irwin Winkler)",
+        "Toby Kebbell (Robert Chartoff)",
+        "Jay Duplass (John Avildsen)",
+        "Tracy Letts (Sandy Maddox)"
+      ],
+      "tramaTmdb": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+      "motivi": [
+        "dramma, il tuo terreno"
+      ],
+      "impronta": "Rocky sono io|316|Peter Farrelly"
+    },
+    {
+      "id": "tmdb-1457866",
+      "tmdbId": 1457866,
+      "imdbId": "tt36408401",
+      "origine": "trailer",
+      "titolo": "Le nuove disavventure di Cliff Booth",
+      "titoloOriginale": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-26",
+      "regia": "David Fincher",
+      "generi": [
+        "Commedia",
+        "Dramma",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 141,
+      "tagline": null,
+      "cast": [
+        "Brad Pitt (Cliff Booth)",
+        "Elizabeth Debicki (Karen Crosby)",
+        "Scott Caan (Charlie Peters)",
+        "Yahya Abdul-Mateen II (Roderick 'Hot Rod' Harrison)",
+        "Carla Gugino (Toni Peters)",
+        "Peter Weller (Gus Booth)"
+      ],
+      "tramaTmdb": "Otto anni dopo gli eventi di C'era una volta a... Hollywood, Cliff Booth torna in una Los Angeles in trasformazione. Ora lavora come risolutore di problemi nell'ombra del sistema degli studi di Hollywood e si ritrova invischiato in una pericolosa rete di segreti, crimini e tradimenti che metterà alla prova tutto ciò che sa sulla lealtà e sulla sopravvivenza.",
+      "motivi": [
+        "dramma e thriller: il tuo terreno"
+      ],
+      "impronta": "Le nuove disavventure di Cliff Booth|360|David Fincher"
+    },
+    {
       "id": "tmdb-1400336",
       "tmdbId": 1400336,
       "imdbId": "tt34966140",
@@ -210,39 +278,6 @@
       "tramaTmdb": "Un giovane di nome Henry, figlio di Greg e Pam Focker, si ritrova ad affrontare il caos familiare quando decide di sposare una donna volitiva che sembra essere completamente diversa dalla sua fidanzata ideale.",
       "motivi": [],
       "impronta": "Ti presento i Fotter|209|John Hamburg"
-    },
-    {
-      "id": "tmdb-891621",
-      "tmdbId": 891621,
-      "imdbId": "tt15799564",
-      "origine": "trailer",
-      "titolo": "Wild Horse Nine",
-      "titoloOriginale": "Wild Horse Nine",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-05",
-      "regia": "Martin McDonagh",
-      "generi": [
-        "Commedia",
-        "Crime",
-        "Thriller"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 117,
-      "tagline": null,
-      "cast": [
-        "John Malkovich (Chris)",
-        "Sam Rockwell (Lee)",
-        "Steve Buscemi (MJ)",
-        "Mariana di Girolamo (Monica)",
-        "Ailín Salas (Alicia)",
-        "Parker Posey (Marge)"
-      ],
-      "tramaTmdb": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
-      "motivi": [],
-      "impronta": "Wild Horse Nine|206|Martin McDonagh"
     },
     {
       "id": "tmdb-1538497",
@@ -279,6 +314,72 @@
       "impronta": "Hexe - Il regno delle streghe|236|Jason Hand"
     },
     {
+      "id": "tmdb-656908",
+      "tmdbId": 656908,
+      "imdbId": "tt27988879",
+      "origine": "trailer",
+      "titolo": "Ramayana - La nascita di una leggenda",
+      "titoloOriginale": "रामायणम्",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-19",
+      "regia": "Nitesh Tiwari",
+      "generi": [
+        "Fantasy",
+        "Azione",
+        "Avventura"
+      ],
+      "paesi": [
+        "India",
+        "Regno Unito"
+      ],
+      "durata": 195,
+      "tagline": "La più grande storia dell'umanità arriva sul grande schermo",
+      "cast": [
+        "Ranbir Kapoor (Prince Rama / Parashurama)",
+        "Yash (Dashanan 'Ravana')",
+        "Sai Pallavi (Sita)",
+        "Ravi Dubey (Lakshmana)",
+        "अरुण गोविल (King Dashrath)",
+        "Shobana (Kaikesi)"
+      ],
+      "tramaTmdb": "In un’epoca di dèi e re, il destino di interi mondi è in bilico. Rama, principe votato al dovere, al sacrificio e alla rettitudine, deve affrontare Ravana, sovrano immortale accecato dall’orgoglio e dalla sete di vendetta, tanto potente da poter frantumare il cosmo.",
+      "motivi": [],
+      "impronta": "Ramayana - La nascita di una leggenda|266|Nitesh Tiwari"
+    },
+    {
+      "id": "tmdb-891621",
+      "tmdbId": 891621,
+      "imdbId": "tt15799564",
+      "origine": "trailer",
+      "titolo": "Wild Horse Nine",
+      "titoloOriginale": "Wild Horse Nine",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-05",
+      "regia": "Martin McDonagh",
+      "generi": [
+        "Commedia",
+        "Crime",
+        "Thriller"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 117,
+      "tagline": null,
+      "cast": [
+        "John Malkovich (Chris)",
+        "Sam Rockwell (Lee)",
+        "Steve Buscemi (MJ)",
+        "Mariana di Girolamo (Monica)",
+        "Ailín Salas (Alicia)",
+        "Parker Posey (Marge)"
+      ],
+      "tramaTmdb": "Cile, 1973. Chris e Lee sono due agenti della CIA distaccati in Sud America, costretti ad affrontare un complicato viaggio da Santiago all'Isola di Pasqua che metterà a dura prova la loro fiducia reciproca.",
+      "motivi": [],
+      "impronta": "Wild Horse Nine|206|Martin McDonagh"
+    },
+    {
       "id": "tmdb-1078446",
       "tmdbId": 1078446,
       "imdbId": "tt32432428",
@@ -311,102 +412,40 @@
       "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
-      "id": "tmdb-1567605",
-      "tmdbId": 1567605,
-      "imdbId": "tt38773219",
-      "origine": "trailer",
-      "titolo": "Scrooge e gli spiriti del Natale",
-      "titoloOriginale": "Ebenezer",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-12",
-      "regia": "Ti West",
+      "id": "tmdb-10515",
+      "tmdbId": 10515,
+      "imdbId": "tt0092067",
+      "origine": "scoperta",
+      "titolo": "Il castello nel cielo",
+      "titoloOriginale": "天空の城ラピュタ",
+      "anno": "2012",
+      "uscitaItalia": "2012-04-25",
+      "regia": "Hayao Miyazaki",
       "generi": [
+        "Avventura",
         "Fantasy",
-        "Dramma",
-        "Horror"
-      ],
-      "paesi": [
-        "USA",
-        "Regno Unito"
-      ],
-      "durata": 115,
-      "tagline": "Pensi di sapere cosa significa essere ghostati? Chiedilo a Scrooge.",
-      "cast": [
-        "Johnny Depp (Ebenezer Scrooge)",
-        "Rupert Grint (Bob Cratchit)",
-        "Daisy Ridley (Clara)",
-        "Ian McKellen (Jacob Marley)",
-        "Andrea Riseborough (Ghost of Christmas Past)",
-        "Sam Claflin (Fred)"
-      ],
-      "tramaTmdb": null,
-      "motivi": [],
-      "impronta": "Scrooge e gli spiriti del Natale|0|Ti West"
-    },
-    {
-      "id": "tmdb-1461490",
-      "tmdbId": 1461490,
-      "imdbId": "tt17055444",
-      "origine": "trailer",
-      "titolo": "Hershey",
-      "titoloOriginale": "Hershey",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-25",
-      "regia": "Mark Waters",
-      "generi": [
-        "Dramma",
-        "Storia",
-        "Romance"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 110,
-      "tagline": null,
-      "cast": [
-        "Finn Wittrock (Milton Hershey)",
-        "Alexandra Daddario (Kitty Hershey)",
-        "Alan Ruck (Henry Hershey)",
-        "Richard Kind (Joseph Royer)",
-        "David Costabile (Tobias Thornhill)",
-        "Heléne Yorke (Margaret)"
-      ],
-      "tramaTmdb": null,
-      "motivi": [],
-      "impronta": "Hershey|0|Mark Waters"
-    },
-    {
-      "id": "tmdb-822653",
-      "tmdbId": 822653,
-      "imdbId": "tt14523706",
-      "origine": "trailer",
-      "titolo": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis",
-      "titoloOriginale": "劇場版 魔法少女まどか☆マギカ〈ワルプルギスの廻天〉",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-10",
-      "regia": "宮本幸裕",
-      "generi": [
         "Animazione",
-        "Dramma",
-        "Mistero",
-        "Fantasy"
+        "Azione",
+        "Famiglia"
       ],
       "paesi": [
         "Giappone"
       ],
-      "durata": 120,
-      "tagline": "Il mondo non potrà perdonarla.",
+      "durata": 124,
+      "tagline": null,
       "cast": [
-        "Aoi Yuuki (Madoka Kaname (voice))",
-        "Chiwa Saitō (Homura Akemi (voice))",
-        "Eri Kitamura (Sayaka Miki (voice))",
-        "Ai Nonaka (Kyoko Sakura (voice))",
-        "Kaori Mizuhashi (Mami Tomoe (voice))",
-        "Kana Asumi (Nagisa Momoe (voice))"
+        "よこざわけい子 (Sheeta (voice))",
+        "Mayumi Tanaka (Pazu (voice))",
+        "寺田農 (Muska (voice))",
+        "初井言榮 (Dola (voice))",
+        "常田富士男 (Uncle Pomme (voice))",
+        "Ichirō Nagai (Shogun Mouro (voice))"
       ],
-      "tramaTmdb": "Ultimamente, una certa voce ha iniziato a circolare — sussurrata piano tra le ragazze di Mitakihara. Il “Telefono Lucertola” esaudisce i desideri — in cambio si deve combattere le maledizioni che affliggono questo mondo. Nel frattempo, una serie di anomalie aveva iniziato a manifestarsi: una “ragazza senza Soul Gem” stava dando la caccia ai Wraith. Homura osservava la scena con serena compostezza; regnando come un Demone di questo mondo, deteneva il dominio assoluto su ogni cosa. — O almeno, così avrebbe dovuto essere…",
-      "motivi": [],
-      "impronta": "Puella Magi Madoka Magica the Movie - Il risveglio di Walpurgis|524|宮本幸裕"
+      "tramaTmdb": "Per sfuggire ai pirati dell'aria la giovane Sheeta cade da un aereo, ma si salva levitando nell'aria e atterrando dolcemente tra le braccia di Pazu, un giovane minatore che decide di prendersi cura di lei. Mentre si susseguono i tentativi di catturare Sheeta e la misteriosa pietra che la ragazza porta al collo, cresce la consapevolezza che Sheeta nasconda dei segreti che vanno ben oltre quel che l'apparenza sembri indicare, legati a una misteriosa città nel cielo, Laputa, di cui si favoleggia l'esistenza.",
+      "motivi": [
+        "avventura: il tuo terreno"
+      ],
+      "impronta": "Il castello nel cielo|510|Hayao Miyazaki"
     }
   ]
 }

@@ -1,7 +1,92 @@
 {
-  "aggiornato": "2026-11-22T12:59:13.548Z",
-  "giorno": "2026-11-22",
-  "film": [],
+  "aggiornato": "2026-11-23T15:36:16.068Z",
+  "giorno": "2026-11-23",
+  "film": [
+    {
+      "tmdbId": 10515,
+      "imdbId": "tt0092067",
+      "title": "Il castello nel cielo",
+      "originalTitle": "天空の城ラピュタ",
+      "release": "2012-04-25",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
+        "Fantasy",
+        "Animazione",
+        "Azione",
+        "Famiglia"
+      ],
+      "countries": [
+        "Giappone"
+      ],
+      "runtime": 124,
+      "plot": "Per sfuggire ai pirati dell'aria la giovane Sheeta cade da un aereo, ma si salva levitando nell'aria e atterrando dolcemente tra le braccia di Pazu, un giovane minatore che decide di prendersi cura di lei. Mentre si susseguono i tentativi di catturare Sheeta e la misteriosa pietra che la ragazza porta al collo, cresce la consapevolezza che Sheeta nasconda dei segreti che vanno ben oltre quel che l'apparenza sembri indicare, legati a una misteriosa città nel cielo, Laputa, di cui si favoleggia l'esistenza.",
+      "tagline": null,
+      "poster": "/iokTdyOw4THZuX8YK2LHXbRoV0I.jpg",
+      "backdrop": "/3cyjYtLWCBE1uvWINHFsFnE8LUK.jpg",
+      "director": "Hayao Miyazaki",
+      "cast": [
+        "よこざわけい子",
+        "Mayumi Tanaka",
+        "寺田農",
+        "初井言榮",
+        "常田富士男"
+      ],
+      "castDetail": [
+        {
+          "name": "よこざわけい子",
+          "character": "Sheeta (voice)",
+          "profile": "/f2xbRCbjvFcCl4ogeXEcHKBxdIZ.jpg"
+        },
+        {
+          "name": "Mayumi Tanaka",
+          "character": "Pazu (voice)",
+          "profile": "/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+        },
+        {
+          "name": "寺田農",
+          "character": "Muska (voice)",
+          "profile": "/sMgy1Gn24zHOyy82ksabfZHaWcv.jpg"
+        },
+        {
+          "name": "初井言榮",
+          "character": "Dola (voice)",
+          "profile": "/iEyc3TccMTUwoVJL4NvEvrycj2D.jpg"
+        },
+        {
+          "name": "常田富士男",
+          "character": "Uncle Pomme (voice)",
+          "profile": "/2DPIQcwwiv8BtyZIYKAmINUnd5J.jpg"
+        },
+        {
+          "name": "Ichirō Nagai",
+          "character": "Shogun Mouro (voice)",
+          "profile": "/dgQ6OIFvxwln565Pku7rS4y7KWd.jpg"
+        },
+        {
+          "name": "糸博",
+          "character": "Oyakata (voice)",
+          "profile": "/8qSWs02WKjJGXuotm2I0vwUzROv.jpg"
+        },
+        {
+          "name": "鷲尾真知子",
+          "character": "Okami (voice)",
+          "profile": "/qJkhSBhyRt1GRNcEuZB5xPTonEK.jpg"
+        }
+      ],
+      "tmdbRating": 7.971,
+      "tmdbVotes": 4898,
+      "popularity": 17.1292,
+      "trailer": "https://www.youtube.com/watch?v=J357OoT10sM",
+      "fonte": "avventura: il tuo terreno",
+      "categoria": "il tuo genere",
+      "perche": "avventura: il tuo terreno",
+      "motivi": [
+        "avventura: il tuo terreno"
+      ],
+      "proposto": "2026-11-23"
+    }
+  ],
   "storico": {
     "11": "2026-10-03",
     "13": "2026-09-30",
@@ -140,6 +225,7 @@
     "10376": "2026-10-11",
     "10386": "2026-10-04",
     "10494": "2026-09-30",
+    "10515": "2026-11-23",
     "10681": "2026-09-12",
     "10775": "2026-09-27",
     "11036": "2026-10-02",
