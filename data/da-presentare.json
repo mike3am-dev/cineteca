@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-11-23T15:36:16.069Z",
+  "preparato": "2026-11-24T15:28:17.668Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -62,7 +62,7 @@
       "Barbie (2023), Greta Gerwig",
       "The Whale (2023), Darren Aronofsky",
       "The Menu (2022), Mark Mylod",
-      "Super Mario Bros. Il Film (2023), Michael Jelenic",
+      "Super Mario Bros. Il Film (2023), Aaron Horvath",
       "La sirenetta (2023), Rob Marshall",
       "C'è ancora domani (2023), Paola Cortellesi",
       "Wonka (2023), Paul King",
@@ -78,6 +78,39 @@
     ]
   },
   "film": [
+    {
+      "id": "tmdb-1452168",
+      "tmdbId": 1452168,
+      "imdbId": "tt36415529",
+      "origine": "trailer",
+      "titolo": "Behemoth! - Una vita. Da ricomporre.",
+      "titoloOriginale": "Behemoth!",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-03",
+      "regia": "Tony Gilroy",
+      "generi": [
+        "Musica",
+        "Dramma"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 127,
+      "tagline": null,
+      "cast": [
+        "Pedro Pascal (Alex Serian)",
+        "Olivia Wilde (Carol Spedding)",
+        "Eva Victor (Nadia Hynes)",
+        "Will Arnett (Andy Serian)",
+        "Hank Azaria (Peter Serian)",
+        "Alexa Swinton (Viviana Glenn)"
+      ],
+      "tramaTmdb": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
+      "motivi": [
+        "dramma, il tuo terreno"
+      ],
+      "impronta": "Behemoth! - Una vita. Da ricomporre.|276|Tony Gilroy"
+    },
     {
       "id": "tmdb-1003596",
       "tmdbId": 1003596,
@@ -106,11 +139,11 @@
         "Paul Rudd (Scott Lang / Ant-Man)",
         "Anthony Mackie (Sam Wilson / Captain America)"
       ],
-      "tramaTmdb": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale. Gli amati eroi di tre universi distinti si troveranno su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi altra abbiano mai incontrato.",
+      "tramaTmdb": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
       "motivi": [
         "fantascienza e avventura: il tuo terreno"
       ],
-      "impronta": "Avengers: Doomsday|269|Joe Russo"
+      "impronta": "Avengers: Doomsday|384|Joe Russo"
     },
     {
       "id": "tmdb-1514026",
@@ -148,39 +181,6 @@
       "impronta": "Buddy|260|Casper Kelly"
     },
     {
-      "id": "tmdb-1452168",
-      "tmdbId": 1452168,
-      "imdbId": "tt36415529",
-      "origine": "trailer",
-      "titolo": "Behemoth! - Una vita. Da ricomporre.",
-      "titoloOriginale": "Behemoth!",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-03",
-      "regia": "Tony Gilroy",
-      "generi": [
-        "Musica",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 127,
-      "tagline": null,
-      "cast": [
-        "Pedro Pascal (Alex Serian)",
-        "Olivia Wilde (Carol Spedding)",
-        "Eva Victor (Nadia Hynes)",
-        "Will Arnett (Andy Serian)",
-        "Hank Azaria (Peter Serian)",
-        "Alexa Swinton (Viviana Glenn)"
-      ],
-      "tramaTmdb": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
-      "motivi": [
-        "dramma, il tuo terreno"
-      ],
-      "impronta": "Behemoth! - Una vita. Da ricomporre.|276|Tony Gilroy"
-    },
-    {
       "id": "tmdb-1286656",
       "tmdbId": 1286656,
       "imdbId": "tt11995650",
@@ -213,40 +213,6 @@
         "dramma, il tuo terreno"
       ],
       "impronta": "Rocky sono io|316|Peter Farrelly"
-    },
-    {
-      "id": "tmdb-1457866",
-      "tmdbId": 1457866,
-      "imdbId": "tt36408401",
-      "origine": "trailer",
-      "titolo": "Le nuove disavventure di Cliff Booth",
-      "titoloOriginale": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-26",
-      "regia": "David Fincher",
-      "generi": [
-        "Commedia",
-        "Dramma",
-        "Thriller"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 141,
-      "tagline": null,
-      "cast": [
-        "Brad Pitt (Cliff Booth)",
-        "Elizabeth Debicki (Karen Crosby)",
-        "Scott Caan (Charlie Peters)",
-        "Yahya Abdul-Mateen II (Roderick 'Hot Rod' Harrison)",
-        "Carla Gugino (Toni Peters)",
-        "Peter Weller (Gus Booth)"
-      ],
-      "tramaTmdb": "Otto anni dopo gli eventi di C'era una volta a... Hollywood, Cliff Booth torna in una Los Angeles in trasformazione. Ora lavora come risolutore di problemi nell'ombra del sistema degli studi di Hollywood e si ritrova invischiato in una pericolosa rete di segreti, crimini e tradimenti che metterà alla prova tutto ciò che sa sulla lealtà e sulla sopravvivenza.",
-      "motivi": [
-        "dramma e thriller: il tuo terreno"
-      ],
-      "impronta": "Le nuove disavventure di Cliff Booth|360|David Fincher"
     },
     {
       "id": "tmdb-1400336",
@@ -293,8 +259,7 @@
         "Avventura",
         "Animazione",
         "Famiglia",
-        "Fantasy",
-        "Commedia"
+        "Fantasy"
       ],
       "paesi": [
         "USA"
@@ -335,8 +300,8 @@
       "durata": 195,
       "tagline": "La più grande storia dell'umanità arriva sul grande schermo",
       "cast": [
-        "Ranbir Kapoor (Prince Rama / Parashurama)",
-        "Yash (Dashanan 'Ravana')",
+        "Ranbir Kapoor (Rama / Parashurama)",
+        "Yash (Dashanan Ravana)",
         "Sai Pallavi (Sita)",
         "Ravi Dubey (Lakshmana)",
         "अरुण गोविल (King Dashrath)",
@@ -412,40 +377,104 @@
       "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
-      "id": "tmdb-10515",
-      "tmdbId": 10515,
-      "imdbId": "tt0092067",
-      "origine": "scoperta",
-      "titolo": "Il castello nel cielo",
-      "titoloOriginale": "天空の城ラピュタ",
-      "anno": "2012",
-      "uscitaItalia": "2012-04-25",
-      "regia": "Hayao Miyazaki",
+      "id": "tmdb-1567605",
+      "tmdbId": 1567605,
+      "imdbId": "tt38773219",
+      "origine": "trailer",
+      "titolo": "Scrooge e gli spiriti del Natale",
+      "titoloOriginale": "Ebenezer",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-12",
+      "regia": "Ti West",
       "generi": [
-        "Avventura",
         "Fantasy",
-        "Animazione",
-        "Azione",
-        "Famiglia"
+        "Commedia"
       ],
       "paesi": [
-        "Giappone"
+        "USA",
+        "Regno Unito"
       ],
-      "durata": 124,
+      "durata": 118,
+      "tagline": "Pensi di sapere cosa significa essere ghostati? Chiedilo a Scrooge.",
+      "cast": [
+        "Johnny Depp (Ebenezer Scrooge)",
+        "Rupert Grint (Bob Cratchit)",
+        "Daisy Ridley (Clara)",
+        "Ian McKellen (Jacob Marley)",
+        "Andrea Riseborough (Ghost of Christmas Past)",
+        "Sam Claflin (Fred)"
+      ],
+      "tramaTmdb": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+      "motivi": [],
+      "impronta": "Scrooge e gli spiriti del Natale|279|Ti West"
+    },
+    {
+      "id": "tmdb-27",
+      "tmdbId": 27,
+      "imdbId": "tt0411705",
+      "origine": "scoperta",
+      "titolo": "9 Songs",
+      "titoloOriginale": "9 Songs",
+      "anno": "2004",
+      "uscitaItalia": "2004-07-16",
+      "regia": "Michael Winterbottom",
+      "generi": [
+        "Dramma",
+        "Musica",
+        "Romance"
+      ],
+      "paesi": [
+        "Regno Unito"
+      ],
+      "durata": 71,
       "tagline": null,
       "cast": [
-        "よこざわけい子 (Sheeta (voice))",
-        "Mayumi Tanaka (Pazu (voice))",
-        "寺田農 (Muska (voice))",
-        "初井言榮 (Dola (voice))",
-        "常田富士男 (Uncle Pomme (voice))",
-        "Ichirō Nagai (Shogun Mouro (voice))"
+        "Kieran O'Brien (Matt)",
+        "Margo Stilley (Lisa)",
+        "Courtney Taylor-Taylor (Himself - The Dandy Warhols (uncredited))",
+        "Alex Kapranos (Himself - Franz Ferdinand (uncredited))",
+        "Guy Garvey (Himself - Elbow (uncredited))",
+        "Robert Levon Been (Himself - Black Rebel Motorcycle Club (uncredited))"
       ],
-      "tramaTmdb": "Per sfuggire ai pirati dell'aria la giovane Sheeta cade da un aereo, ma si salva levitando nell'aria e atterrando dolcemente tra le braccia di Pazu, un giovane minatore che decide di prendersi cura di lei. Mentre si susseguono i tentativi di catturare Sheeta e la misteriosa pietra che la ragazza porta al collo, cresce la consapevolezza che Sheeta nasconda dei segreti che vanno ben oltre quel che l'apparenza sembri indicare, legati a una misteriosa città nel cielo, Laputa, di cui si favoleggia l'esistenza.",
+      "tramaTmdb": "Matt, un geologo ricercatore in missione al Polo ricorda una relazione con una donna. Lei è Lisa, studentessa americana a Londra che incontra Matt a un concerto. I due danno così inizio a un rapporto che si basa esclusivamente sul sesso e sulla musica. La partecipazione a concerti (con le nove canzoni che scandiscono le stazioni di questa relazione) è l’unica variante ai loro accoppiamenti.",
       "motivi": [
-        "avventura: il tuo terreno"
+        "se ne parla adesso"
       ],
-      "impronta": "Il castello nel cielo|510|Hayao Miyazaki"
+      "impronta": "9 Songs|393|Michael Winterbottom"
+    },
+    {
+      "id": "tmdb-101299",
+      "tmdbId": 101299,
+      "imdbId": "tt1951264",
+      "origine": "scoperta",
+      "titolo": "Hunger Games: La ragazza di fuoco",
+      "titoloOriginale": "The Hunger Games: Catching Fire",
+      "anno": "2013",
+      "uscitaItalia": "2013-11-27",
+      "regia": "Francis Lawrence",
+      "generi": [
+        "Avventura",
+        "Azione",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 146,
+      "tagline": "Ogni rivoluzione nasce da una scintilla.",
+      "cast": [
+        "Jennifer Lawrence (Katniss Everdeen)",
+        "Josh Hutcherson (Peeta Mellark)",
+        "Liam Hemsworth (Gale Hawthorne)",
+        "Woody Harrelson (Haymitch Abernathy)",
+        "Elizabeth Banks (Effie Abernathy)",
+        "Donald Sutherland (President Coriolanus Snow)"
+      ],
+      "tramaTmdb": "Tornati al loro distretto, Katniss e Peeta si preparano al tour e alla gloria che li attende a ogni stazione. Partita sotto la minaccia del Presidente Snow, Katniss si accorge di aver acceso la speranza nel cuore della gente di Panem. Accolta come un'eroina, Katniss morde il freno ma il ricatto di Snow la costringe a giocare il suo ruolo e a distrarre il popolo dai problemi reali. Temeraria e sfrontata, Katniss cresce tuttavia in fascino e ascendente. Snow Allarmato decide di diffamarla, a ogni costo, con ogni mezzo. L'incarico viene affidato a Plutarch Heavensbee, stratega volontario che ha s",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Hunger Games: La ragazza di fuoco|600|Francis Lawrence"
     }
   ]
 }

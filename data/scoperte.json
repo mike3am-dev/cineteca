@@ -1,90 +1,170 @@
 {
-  "aggiornato": "2026-11-23T15:36:16.068Z",
-  "giorno": "2026-11-23",
+  "aggiornato": "2026-11-24T15:28:17.666Z",
+  "giorno": "2026-11-24",
   "film": [
     {
-      "tmdbId": 10515,
-      "imdbId": "tt0092067",
-      "title": "Il castello nel cielo",
-      "originalTitle": "天空の城ラピュタ",
-      "release": "2012-04-25",
-      "releaseFonte": "IT",
+      "tmdbId": 27,
+      "imdbId": "tt0411705",
+      "title": "9 Songs",
+      "originalTitle": "9 Songs",
+      "release": "2004-07-16",
+      "releaseFonte": "globale",
       "genres": [
-        "Avventura",
-        "Fantasy",
-        "Animazione",
-        "Azione",
-        "Famiglia"
+        "Dramma",
+        "Musica",
+        "Romance"
       ],
       "countries": [
-        "Giappone"
+        "Regno Unito"
       ],
-      "runtime": 124,
-      "plot": "Per sfuggire ai pirati dell'aria la giovane Sheeta cade da un aereo, ma si salva levitando nell'aria e atterrando dolcemente tra le braccia di Pazu, un giovane minatore che decide di prendersi cura di lei. Mentre si susseguono i tentativi di catturare Sheeta e la misteriosa pietra che la ragazza porta al collo, cresce la consapevolezza che Sheeta nasconda dei segreti che vanno ben oltre quel che l'apparenza sembri indicare, legati a una misteriosa città nel cielo, Laputa, di cui si favoleggia l'esistenza.",
+      "runtime": 71,
+      "plot": "Matt, un geologo ricercatore in missione al Polo ricorda una relazione con una donna. Lei è Lisa, studentessa americana a Londra che incontra Matt a un concerto. I due danno così inizio a un rapporto che si basa esclusivamente sul sesso e sulla musica. La partecipazione a concerti (con le nove canzoni che scandiscono le stazioni di questa relazione) è l’unica variante ai loro accoppiamenti.",
       "tagline": null,
-      "poster": "/iokTdyOw4THZuX8YK2LHXbRoV0I.jpg",
-      "backdrop": "/3cyjYtLWCBE1uvWINHFsFnE8LUK.jpg",
-      "director": "Hayao Miyazaki",
+      "poster": "/91O7z0vo7MiNWd5xD2BoivwbQsb.jpg",
+      "backdrop": "/bybAHw5fenKXRFI4phanPhpljlT.jpg",
+      "director": "Michael Winterbottom",
       "cast": [
-        "よこざわけい子",
-        "Mayumi Tanaka",
-        "寺田農",
-        "初井言榮",
-        "常田富士男"
+        "Kieran O'Brien",
+        "Margo Stilley",
+        "Courtney Taylor-Taylor",
+        "Alex Kapranos",
+        "Guy Garvey"
       ],
       "castDetail": [
         {
-          "name": "よこざわけい子",
-          "character": "Sheeta (voice)",
-          "profile": "/f2xbRCbjvFcCl4ogeXEcHKBxdIZ.jpg"
+          "name": "Kieran O'Brien",
+          "character": "Matt",
+          "profile": "/wKYN1MvjYIJTYtXVFtlqWK84SMp.jpg"
         },
         {
-          "name": "Mayumi Tanaka",
-          "character": "Pazu (voice)",
-          "profile": "/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
+          "name": "Margo Stilley",
+          "character": "Lisa",
+          "profile": "/nUuhYYiKp1Ii0S25PqSxQjfYKMk.jpg"
         },
         {
-          "name": "寺田農",
-          "character": "Muska (voice)",
-          "profile": "/sMgy1Gn24zHOyy82ksabfZHaWcv.jpg"
+          "name": "Courtney Taylor-Taylor",
+          "character": "Himself - The Dandy Warhols (uncredited)",
+          "profile": "/m0lsvVWIAWsli6rvrpsFW6zuVTu.jpg"
         },
         {
-          "name": "初井言榮",
-          "character": "Dola (voice)",
-          "profile": "/iEyc3TccMTUwoVJL4NvEvrycj2D.jpg"
+          "name": "Alex Kapranos",
+          "character": "Himself - Franz Ferdinand (uncredited)",
+          "profile": "/kh9k3JQQAXbzTpgZDSY4NigYd4x.jpg"
         },
         {
-          "name": "常田富士男",
-          "character": "Uncle Pomme (voice)",
-          "profile": "/2DPIQcwwiv8BtyZIYKAmINUnd5J.jpg"
+          "name": "Guy Garvey",
+          "character": "Himself - Elbow (uncredited)",
+          "profile": "/wm3XN35TBOf2r9K2MLnhhB3dJNP.jpg"
         },
         {
-          "name": "Ichirō Nagai",
-          "character": "Shogun Mouro (voice)",
-          "profile": "/dgQ6OIFvxwln565Pku7rS4y7KWd.jpg"
+          "name": "Robert Levon Been",
+          "character": "Himself - Black Rebel Motorcycle Club (uncredited)",
+          "profile": "/epsSibtNsv6df4gHkn6YTOBDzSu.jpg"
         },
         {
-          "name": "糸博",
-          "character": "Oyakata (voice)",
-          "profile": "/8qSWs02WKjJGXuotm2I0vwUzROv.jpg"
+          "name": "Peter Hayes",
+          "character": "Himself - Black Rebel Motorcycle Club (uncredited)",
+          "profile": "/ySKpccq7gQFDvHfdENS0Xde45h4.jpg"
         },
         {
-          "name": "鷲尾真知子",
-          "character": "Okami (voice)",
-          "profile": "/qJkhSBhyRt1GRNcEuZB5xPTonEK.jpg"
+          "name": "Gruff Rhys",
+          "character": "Himself - Super Furry Animals (uncredited)",
+          "profile": "/motwjtjxsMfVsuQme2qrUbSuH79.jpg"
         }
       ],
-      "tmdbRating": 7.971,
-      "tmdbVotes": 4898,
-      "popularity": 17.1292,
-      "trailer": "https://www.youtube.com/watch?v=J357OoT10sM",
-      "fonte": "avventura: il tuo terreno",
-      "categoria": "il tuo genere",
-      "perche": "avventura: il tuo terreno",
+      "tmdbRating": 5.5,
+      "tmdbVotes": 615,
+      "popularity": 77.0001,
+      "trailer": "https://www.youtube.com/watch?v=N1HWcofsxJk",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
       "motivi": [
-        "avventura: il tuo terreno"
+        "se ne parla adesso"
       ],
-      "proposto": "2026-11-23"
+      "proposto": "2026-11-24"
+    },
+    {
+      "tmdbId": 101299,
+      "imdbId": "tt1951264",
+      "title": "Hunger Games: La ragazza di fuoco",
+      "originalTitle": "The Hunger Games: Catching Fire",
+      "release": "2013-11-27",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
+        "Azione",
+        "Fantascienza"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 146,
+      "plot": "Tornati al loro distretto, Katniss e Peeta si preparano al tour e alla gloria che li attende a ogni stazione. Partita sotto la minaccia del Presidente Snow, Katniss si accorge di aver acceso la speranza nel cuore della gente di Panem. Accolta come un'eroina, Katniss morde il freno ma il ricatto di Snow la costringe a giocare il suo ruolo e a distrarre il popolo dai problemi reali. Temeraria e sfrontata, Katniss cresce tuttavia in fascino e ascendente. Snow Allarmato decide di diffamarla, a ogni costo, con ogni mezzo. L'incarico viene affidato a Plutarch Heavensbee, stratega volontario che ha s",
+      "tagline": "Ogni rivoluzione nasce da una scintilla.",
+      "poster": "/oFQj7SBn9pGGc6ZuadhmQoSYWaD.jpg",
+      "backdrop": "/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+      "director": "Francis Lawrence",
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks"
+      ],
+      "castDetail": [
+        {
+          "name": "Jennifer Lawrence",
+          "character": "Katniss Everdeen",
+          "profile": "/mDKMsjOMytyBiy7MHNZTa7gp7wj.jpg"
+        },
+        {
+          "name": "Josh Hutcherson",
+          "character": "Peeta Mellark",
+          "profile": "/f0eosZ1Fx0VBUyspq8K2f8sUSBn.jpg"
+        },
+        {
+          "name": "Liam Hemsworth",
+          "character": "Gale Hawthorne",
+          "profile": "/7UIm9RoBnlqS1uLlbElAY8urdWD.jpg"
+        },
+        {
+          "name": "Woody Harrelson",
+          "character": "Haymitch Abernathy",
+          "profile": "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg"
+        },
+        {
+          "name": "Elizabeth Banks",
+          "character": "Effie Abernathy",
+          "profile": "/hQ7IwCQjlpsBPSpnnjjhH3rjwSJ.jpg"
+        },
+        {
+          "name": "Donald Sutherland",
+          "character": "President Coriolanus Snow",
+          "profile": "/t9rN5Vni7GYmqqNi9nANCZbmewx.jpg"
+        },
+        {
+          "name": "Lenny Kravitz",
+          "character": "Cinna",
+          "profile": "/dUlUZgeCcichbLdnPEfFrD4iy5G.jpg"
+        },
+        {
+          "name": "Philip Seymour Hoffman",
+          "character": "Plutarch Heavensbee",
+          "profile": "/50rqDkmvXwjwVhFH7q6ph2Rkw7S.jpg"
+        }
+      ],
+      "tmdbRating": 7.4,
+      "tmdbVotes": 19122,
+      "popularity": 89.969,
+      "trailer": "https://www.youtube.com/watch?v=AK4ypH-GGvo",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-11-24"
     }
   ],
   "storico": {
@@ -93,6 +173,7 @@
     "18": "2026-10-08",
     "19": "2026-09-13",
     "22": "2026-09-15",
+    "27": "2026-11-24",
     "28": "2026-09-21",
     "38": "2026-10-06",
     "62": "2026-09-18",
@@ -273,6 +354,7 @@
     "82696": "2026-09-13",
     "84332": "2026-09-18",
     "100402": "2026-10-01",
+    "101299": "2026-11-24",
     "103663": "2026-09-18",
     "110420": "2026-10-21",
     "118340": "2026-09-14",
