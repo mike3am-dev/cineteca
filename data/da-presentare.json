@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-11-24T15:28:17.668Z",
+  "preparato": "2026-11-25T15:14:13.346Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -181,38 +181,75 @@
       "impronta": "Buddy|260|Casper Kelly"
     },
     {
-      "id": "tmdb-1286656",
-      "tmdbId": 1286656,
-      "imdbId": "tt11995650",
+      "id": "tmdb-1096831",
+      "tmdbId": 1096831,
+      "imdbId": "tt27052307",
       "origine": "trailer",
-      "titolo": "Rocky sono io",
-      "titoloOriginale": "I Play Rocky",
+      "titolo": "Maserati: The Brothers",
+      "titoloOriginale": "Maserati: The Brothers",
       "anno": "2026",
-      "uscitaItalia": "2026-12-31",
-      "regia": "Peter Farrelly",
+      "uscitaItalia": "2026-12-04",
+      "regia": "Bobby Moresco",
       "generi": [
         "Dramma",
         "Storia"
       ],
       "paesi": [
-        "USA",
-        "Australia"
+        "Italia",
+        "Regno Unito",
+        "USA"
       ],
-      "durata": 128,
-      "tagline": "Nessuno ci credeva. Tranne lui",
+      "durata": null,
+      "tagline": null,
       "cast": [
-        "Anthony Ippolito (Sylvester Stallone)",
-        "AnnaSophia Robb (Sasha Czack)",
-        "P.J. Byrne (Irwin Winkler)",
-        "Toby Kebbell (Robert Chartoff)",
-        "Jay Duplass (John Avildsen)",
-        "Tracy Letts (Sandy Maddox)"
+        "Michele Morrone (Alfieri Il Maserati)",
+        "Salvatore Esposito (Bindo Maserati)",
+        "Leonardo Ferrari (Ernesto Maserati)",
+        "Matteo Bassi (Ettore Maserati)",
+        "Damiano Pacchiani (Mario Maserati)",
+        "Al Pacino (Vincenzo Vaccaro)"
       ],
-      "tramaTmdb": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
+      "tramaTmdb": "Si intitolerà Maserati: A Racing Life e ripercorrerà la storia del celebre marchio automobilistico attraverso la vita dei suoi fondatori, Alfieri, Ettore ed Ernesto.",
       "motivi": [
         "dramma, il tuo terreno"
       ],
-      "impronta": "Rocky sono io|316|Peter Farrelly"
+      "impronta": "Maserati: The Brothers|165|Bobby Moresco"
+    },
+    {
+      "id": "tmdb-1181107",
+      "tmdbId": 1181107,
+      "imdbId": "tt7967302",
+      "origine": "trailer",
+      "titolo": "Il re dei re - La più grande storia mai raccontata",
+      "titoloOriginale": "The King of Kings",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-03",
+      "regia": "장성호",
+      "generi": [
+        "Avventura",
+        "Animazione",
+        "Famiglia",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Corea del Sud",
+        "USA"
+      ],
+      "durata": 102,
+      "tagline": null,
+      "cast": [
+        "Oscar Isaac (Jesus Christ (voice))",
+        "Kenneth Branagh (Charles Dickens (voice))",
+        "Uma Thurman (Catherine Dickens (voice))",
+        "Pierce Brosnan (Pontius Pilate (voice))",
+        "Roman Griffin Davis (Walter Dickens (voice))",
+        "Forest Whitaker (Peter (voice))"
+      ],
+      "tramaTmdb": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
+      "motivi": [
+        "c'è Oscar Isaac, che hai visto 2 volte"
+      ],
+      "impronta": "Il re dei re - La più grande storia mai raccontata|500|장성호"
     },
     {
       "id": "tmdb-1400336",
@@ -259,7 +296,8 @@
         "Avventura",
         "Animazione",
         "Famiglia",
-        "Fantasy"
+        "Fantasy",
+        "Commedia"
       ],
       "paesi": [
         "USA"
@@ -271,12 +309,44 @@
         "Rashida Jones (Alice Doe (voice))",
         "Jodie Foster (Queen Celeste (voice))",
         "Walton Goggins (Beef Roger Crummchuk (voice))",
-        "Tracey Ullman (Ms. Quill (voice))",
-        "Stephen Fry (Elias Quire (voice))"
+        "Henry Winkler (Nigel (voice))",
+        "Dan Stevens (Hieronymous / Crystal Ball Greeter (voice))"
       ],
       "tramaTmdb": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
       "motivi": [],
       "impronta": "Hexe - Il regno delle streghe|236|Jason Hand"
+    },
+    {
+      "id": "tmdb-1567605",
+      "tmdbId": 1567605,
+      "imdbId": "tt38773219",
+      "origine": "trailer",
+      "titolo": "Scrooge e gli spiriti del Natale",
+      "titoloOriginale": "Ebenezer",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-12",
+      "regia": "Ti West",
+      "generi": [
+        "Fantasy",
+        "Commedia"
+      ],
+      "paesi": [
+        "USA",
+        "Regno Unito"
+      ],
+      "durata": 118,
+      "tagline": "Pensi di sapere cosa significa essere ghostati? Chiedilo a Scrooge.",
+      "cast": [
+        "Johnny Depp (Ebenezer Scrooge)",
+        "Rupert Grint (Bob Cratchit)",
+        "Daisy Ridley (Clara)",
+        "Ian McKellen (Jacob Marley)",
+        "Andrea Riseborough (Ghost of Christmas Past)",
+        "Sam Claflin (Fred)"
+      ],
+      "tramaTmdb": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+      "motivi": [],
+      "impronta": "Scrooge e gli spiriti del Natale|279|Ti West"
     },
     {
       "id": "tmdb-656908",
@@ -345,136 +415,74 @@
       "impronta": "Wild Horse Nine|206|Martin McDonagh"
     },
     {
-      "id": "tmdb-1078446",
-      "tmdbId": 1078446,
-      "imdbId": "tt32432428",
-      "origine": "trailer",
-      "titolo": "Un'altra notte violenta e silenziosa",
-      "titoloOriginale": "Violent Night 2",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-03",
-      "regia": "Tommy Wirkola",
+      "id": "tmdb-916224",
+      "tmdbId": 916224,
+      "imdbId": "tt16428256",
+      "origine": "scoperta",
+      "titolo": "Suzume",
+      "titoloOriginale": "すずめの戸締まり",
+      "anno": "2023",
+      "uscitaItalia": "2023-04-27",
+      "regia": "新海誠",
       "generi": [
-        "Azione",
-        "Commedia",
+        "Animazione",
+        "Dramma",
+        "Avventura",
         "Fantasy"
       ],
       "paesi": [
-        "USA"
+        "Giappone"
       ],
-      "durata": 110,
-      "tagline": "Babbo Natale è tornato",
-      "cast": [
-        "David Harbour (Santa Claus)",
-        "Kristen Bell (Mrs. Claus)",
-        "Daniela Melchior",
-        "Jared Harris (Mason)",
-        "Joe Pantoliano",
-        "Maxwell Jacob Friedman"
-      ],
-      "tramaTmdb": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell",
-      "motivi": [],
-      "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
-    },
-    {
-      "id": "tmdb-1567605",
-      "tmdbId": 1567605,
-      "imdbId": "tt38773219",
-      "origine": "trailer",
-      "titolo": "Scrooge e gli spiriti del Natale",
-      "titoloOriginale": "Ebenezer",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-12",
-      "regia": "Ti West",
-      "generi": [
-        "Fantasy",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA",
-        "Regno Unito"
-      ],
-      "durata": 118,
-      "tagline": "Pensi di sapere cosa significa essere ghostati? Chiedilo a Scrooge.",
-      "cast": [
-        "Johnny Depp (Ebenezer Scrooge)",
-        "Rupert Grint (Bob Cratchit)",
-        "Daisy Ridley (Clara)",
-        "Ian McKellen (Jacob Marley)",
-        "Andrea Riseborough (Ghost of Christmas Past)",
-        "Sam Claflin (Fred)"
-      ],
-      "tramaTmdb": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
-      "motivi": [],
-      "impronta": "Scrooge e gli spiriti del Natale|279|Ti West"
-    },
-    {
-      "id": "tmdb-27",
-      "tmdbId": 27,
-      "imdbId": "tt0411705",
-      "origine": "scoperta",
-      "titolo": "9 Songs",
-      "titoloOriginale": "9 Songs",
-      "anno": "2004",
-      "uscitaItalia": "2004-07-16",
-      "regia": "Michael Winterbottom",
-      "generi": [
-        "Dramma",
-        "Musica",
-        "Romance"
-      ],
-      "paesi": [
-        "Regno Unito"
-      ],
-      "durata": 71,
+      "durata": 121,
       "tagline": null,
       "cast": [
-        "Kieran O'Brien (Matt)",
-        "Margo Stilley (Lisa)",
-        "Courtney Taylor-Taylor (Himself - The Dandy Warhols (uncredited))",
-        "Alex Kapranos (Himself - Franz Ferdinand (uncredited))",
-        "Guy Garvey (Himself - Elbow (uncredited))",
-        "Robert Levon Been (Himself - Black Rebel Motorcycle Club (uncredited))"
+        "原菜乃華 (Suzume Iwato (voice))",
+        "松村北斗 (Souta Munakata (voice))",
+        "深津絵里 (Tamaki Iwato (voice))",
+        "Shōta Sometani (Minoru Okabe (voice))",
+        "伊藤沙莉 (Rumi Ninomiya (voice))",
+        "花瀬琴音 (Chika Amabe (voice))"
       ],
-      "tramaTmdb": "Matt, un geologo ricercatore in missione al Polo ricorda una relazione con una donna. Lei è Lisa, studentessa americana a Londra che incontra Matt a un concerto. I due danno così inizio a un rapporto che si basa esclusivamente sul sesso e sulla musica. La partecipazione a concerti (con le nove canzoni che scandiscono le stazioni di questa relazione) è l’unica variante ai loro accoppiamenti.",
+      "tramaTmdb": "La storia ha come protagonista una ragazza di 17 anni, Suzume, che vive in una tranquilla cittadina del Kyushu. Un giorno incontra un giovane viaggiatore che sta cercando una misteriosa \"porta\" e decide di seguirlo. Proprio la ragazza scopre l'esistenza di un vecchio portale tra le rovine delle montagne. La leggenda narra l'esistenza di diverse porte collegate tra loro in tutto il Giappone e che la chiusura di una di esse porti terribili sciagure.",
       "motivi": [
-        "se ne parla adesso"
+        "avventura: il tuo terreno"
       ],
-      "impronta": "9 Songs|393|Michael Winterbottom"
+      "impronta": "Suzume|451|新海誠"
     },
     {
-      "id": "tmdb-101299",
-      "tmdbId": 101299,
-      "imdbId": "tt1951264",
+      "id": "tmdb-665",
+      "tmdbId": 665,
+      "imdbId": "tt0052618",
       "origine": "scoperta",
-      "titolo": "Hunger Games: La ragazza di fuoco",
-      "titoloOriginale": "The Hunger Games: Catching Fire",
-      "anno": "2013",
-      "uscitaItalia": "2013-11-27",
-      "regia": "Francis Lawrence",
+      "titolo": "Ben-Hur",
+      "titoloOriginale": "Ben-Hur",
+      "anno": "1960",
+      "uscitaItalia": "1960-10-20",
+      "regia": "William Wyler",
       "generi": [
+        "Storia",
+        "Dramma",
         "Avventura",
-        "Azione",
-        "Fantascienza"
+        "Azione"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 146,
-      "tagline": "Ogni rivoluzione nasce da una scintilla.",
+      "durata": 219,
+      "tagline": null,
       "cast": [
-        "Jennifer Lawrence (Katniss Everdeen)",
-        "Josh Hutcherson (Peeta Mellark)",
-        "Liam Hemsworth (Gale Hawthorne)",
-        "Woody Harrelson (Haymitch Abernathy)",
-        "Elizabeth Banks (Effie Abernathy)",
-        "Donald Sutherland (President Coriolanus Snow)"
+        "Charlton Heston (Judah Ben-Hur)",
+        "Stephen Boyd (Messala)",
+        "Hugh Griffith (Scheich Ildirim)",
+        "Jack Hawkins (Quintus Arrius)",
+        "Haya Harareet (Esther)",
+        "Martha Scott (Miriam)"
       ],
-      "tramaTmdb": "Tornati al loro distretto, Katniss e Peeta si preparano al tour e alla gloria che li attende a ogni stazione. Partita sotto la minaccia del Presidente Snow, Katniss si accorge di aver acceso la speranza nel cuore della gente di Panem. Accolta come un'eroina, Katniss morde il freno ma il ricatto di Snow la costringe a giocare il suo ruolo e a distrarre il popolo dai problemi reali. Temeraria e sfrontata, Katniss cresce tuttavia in fascino e ascendente. Snow Allarmato decide di diffamarla, a ogni costo, con ogni mezzo. L'incarico viene affidato a Plutarch Heavensbee, stratega volontario che ha s",
+      "tramaTmdb": "L'epopea del giudeo Ben-Hur, arrestato dall'amico Messala, tribuno dell'impero romano, inviato nelle galee come schiavo, riuscirà, dopo aver salvato il console Ario, a diventare un ricco romano e a tornare in patria per vendicarsi.",
       "motivi": [
-        "se ne parla adesso"
+        "avventura: il tuo terreno"
       ],
-      "impronta": "Hunger Games: La ragazza di fuoco|600|Francis Lawrence"
+      "impronta": "Ben-Hur|231|William Wyler"
     }
   ]
 }

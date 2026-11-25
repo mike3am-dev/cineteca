@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-11-24T15:28:16.624Z",
+  "preparato": "2026-11-25T15:14:11.504Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -79,39 +79,40 @@
   },
   "film": [
     {
-      "id": "tmdb-1022787",
-      "tmdbId": 1022787,
-      "imdbId": "tt4900148",
-      "titolo": "Elio",
+      "id": "tmdb-1226863",
+      "tmdbId": 1226863,
+      "imdbId": "tt28650488",
+      "titolo": "Super Mario Galaxy - Il film",
       "titoloOriginale": null,
-      "anno": "2025",
-      "uscitaItalia": "2025-06-18",
+      "anno": "2026",
+      "uscitaItalia": "2026-04-01",
       "lista": "casa",
-      "regia": "Domee Shi",
+      "regia": "Michael Jelenic",
       "generi": [
-        "Animazione",
-        "Avventura",
-        "Fantascienza",
         "Famiglia",
-        "Commedia"
+        "Commedia",
+        "Avventura",
+        "Fantasy",
+        "Animazione"
       ],
       "paesi": [
-        "USA"
+        "Giappone",
+        "United States"
       ],
-      "durata": 98,
-      "tagline": "L'universo ha chiamato ...il numero sbagliato.",
+      "durata": 105,
+      "tagline": "La galassia ti attende.",
       "cast": [
-        "Yonas Kibreab (Elio / Other Elio (voice))",
-        "Remy Edgerly (Glordon (voice))",
-        "Zoe Saldaña (Olga Solís (voice))",
-        "Brad Garrett (Lord Grigon (voice))",
-        "Brandon Moon (Ambassador Helix (voice))",
-        "Jameela Jamil (Ambassador Questa (voice))",
-        "Young Dylan (Bryce (voice))",
-        "Jake T. Getman (Caleb (voice))"
+        "Chris Pratt (Mario (voice))",
+        "Charlie Day (Luigi (voice))",
+        "Anya Taylor-Joy (Princess Peach (voice))",
+        "Jack Black (Bowser (voice))",
+        "Keegan-Michael Key (Toad (voice))",
+        "Benny Safdie (Bowser Junior (voice))",
+        "Donald Glover (Yoshi (voice))",
+        "Glen Powell (Fox McCloud (voice))"
       ],
-      "tramaTmdb": "Elio, un piccolo fanatico dello spazio con un'immaginazione viva, si trova in una disavventura cosmica in cui deve creare nuovi legami con forme di vita aliene eccentriche, affrontare una crisi di proporzioni intergalattiche e in qualche modo scoprire chi è veramente destinato a essere.",
-      "impronta": "Elio|287|Domee Shi"
+      "tramaTmdb": "Mario e Luigi, i gemelli idraulici, applicano il loro motto \"Let's-a-go\" per risolvere i problemi di ogni giorno nella loro nuova casa del Regno dei Funghi. Mentre sono impegnati ad aiutare la Principessa Peach e a riportare sulla retta via Bowser, rimpicciolito e imprigionato, incontrano un nuovo compagno: Yoshi. La festa di compleanno della Principessa Peach dà luogo a un'avventura galattica, che vede i due fratelli lanciarsi nello spazio per fermare i loschi piani di Bowser Jr. e salvare la principessa Rosalinda.",
+      "impronta": "Super Mario Galaxy - Il film|521|Michael Jelenic"
     }
   ]
 }
