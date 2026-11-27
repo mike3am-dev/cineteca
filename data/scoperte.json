@@ -1,7 +1,421 @@
 {
-  "aggiornato": "2026-11-26T14:38:59.178Z",
-  "giorno": "2026-11-26",
-  "film": [],
+  "aggiornato": "2026-11-27T14:35:15.636Z",
+  "giorno": "2026-11-27",
+  "film": [
+    {
+      "tmdbId": 11621,
+      "imdbId": "tt0104652",
+      "title": "Porco Rosso",
+      "originalTitle": "紅の豚",
+      "release": "2010-11-12",
+      "releaseFonte": "IT",
+      "genres": [
+        "Animazione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "countries": [
+        "Giappone"
+      ],
+      "runtime": 94,
+      "plot": "In quella che Miyazaki Hayao definisce “l’epoca degli idrovolanti”, Marco Pagot è un ex-pilota che si è misteriosamente ritrovato nelle mutate sembianze di un maiale antropomorfo. Con il nome di battaglia di Porco Rosso, vola alla ventura sui cieli dell’Adriatico a bordo del suo idrovolante vermiglio, sfuggendo al giogo fascista e sbarcando il lunario come cacciatore di taglie. Ma l’arrivo del pilota americano Curtis, assoldato dai Pirati del Cielo, lo costringerà a nuove battaglie per salvare il proprio onore e quello di una radiosa fanciulla, per la riconquista di un perduto amore e della fi",
+      "tagline": "Un maiale che è riuscito a volare.",
+      "poster": "/tf8bPa4RhARqQhZZlhBPHMRKsoV.jpg",
+      "backdrop": "/ec4m0EvVlEtVl5aySdw6ab9uG0b.jpg",
+      "director": "Hayao Miyazaki",
+      "cast": [
+        "森山周一郎",
+        "加藤登紀子",
+        "桂文枝 (6代目)",
+        "上條恒彦",
+        "Akemi Okamura"
+      ],
+      "castDetail": [
+        {
+          "name": "森山周一郎",
+          "character": "Porco Rosso (voice)",
+          "profile": "/dEvbRkdUknnNcjIh2yyXJXm7uIO.jpg"
+        },
+        {
+          "name": "加藤登紀子",
+          "character": "Madame Gina (voice)",
+          "profile": "/gEJE4cpBpGS1rq93qIwrmQ5duM8.jpg"
+        },
+        {
+          "name": "桂文枝 (6代目)",
+          "character": "Grandpa Piccolo (voice)",
+          "profile": "/nndJZXsxHqRPor6K8KZicUjMZgE.jpg"
+        },
+        {
+          "name": "上條恒彦",
+          "character": "Mamma Aiuto Boss (voice)",
+          "profile": "/v2poQi0qYEWdTaMf2pVTWmcdwZp.jpg"
+        },
+        {
+          "name": "Akemi Okamura",
+          "character": "Fio Piccolo (voice)",
+          "profile": "/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg"
+        },
+        {
+          "name": "Akio Ōtsuka",
+          "character": "Donald Curtis (voice)",
+          "profile": "/uH9oiqOOgrsz2zNnouVZ1qPzDyb.jpg"
+        },
+        {
+          "name": "関弘子",
+          "character": "Granny (voice)",
+          "profile": "/qT2lS6TuQIJkjJiReYFziXnpH9L.jpg"
+        },
+        {
+          "name": "稲垣雅之",
+          "character": "Major Ferrarin (voice)",
+          "profile": "/3TdwyaQ9ll2NOhk33nvcwFeRh2D.jpg"
+        }
+      ],
+      "tmdbRating": 7.79,
+      "tmdbVotes": 3909,
+      "popularity": 10.6775,
+      "trailer": "https://www.youtube.com/watch?v=Kl0bM4QQTXc",
+      "fonte": "avventura: il tuo terreno",
+      "categoria": "il tuo genere",
+      "perche": "avventura: il tuo terreno",
+      "motivi": [
+        "avventura: il tuo terreno"
+      ],
+      "proposto": "2026-11-27"
+    },
+    {
+      "tmdbId": 131631,
+      "imdbId": "tt1951265",
+      "title": "Hunger Games: Il canto della rivolta - Parte 1",
+      "originalTitle": "The Hunger Games: Mockingjay - Part 1",
+      "release": "2014-11-20",
+      "releaseFonte": "IT",
+      "genres": [
+        "Fantascienza",
+        "Avventura",
+        "Thriller"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 123,
+      "plot": "Katniss Everdeen (Jennifer Lawrence) si trova ora nel Distretto 13 dopo aver annientato i giochi per sempre. Sotto la guida della Presidente Coin (Julianne Moore) e i consigli dei suoi fidati amici, Katniss spiega le sue ali in una battaglia per salvare Peeta (Josh Hutcherson) e un intero Paese incoraggiato dalla sua forza.",
+      "tagline": "Il fuoco illuminerà l'oscurità.",
+      "poster": "/9LZSYohDOJkLU2TyRvPM1zIo62e.jpg",
+      "backdrop": "/lV1P1Q5gLDXVG1ZYCxZHStkcQC3.jpg",
+      "director": "Francis Lawrence",
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Liam Hemsworth",
+        "Woody Harrelson",
+        "Elizabeth Banks"
+      ],
+      "castDetail": [
+        {
+          "name": "Jennifer Lawrence",
+          "character": "Katniss Everdeen",
+          "profile": "/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg"
+        },
+        {
+          "name": "Josh Hutcherson",
+          "character": "Peeta Mellark",
+          "profile": "/f0eosZ1Fx0VBUyspq8K2f8sUSBn.jpg"
+        },
+        {
+          "name": "Liam Hemsworth",
+          "character": "Gale Hawthorne",
+          "profile": "/7UIm9RoBnlqS1uLlbElAY8urdWD.jpg"
+        },
+        {
+          "name": "Woody Harrelson",
+          "character": "Haymitch Abernathy",
+          "profile": "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg"
+        },
+        {
+          "name": "Elizabeth Banks",
+          "character": "Effie Abernathy",
+          "profile": "/hQ7IwCQjlpsBPSpnnjjhH3rjwSJ.jpg"
+        },
+        {
+          "name": "Julianne Moore",
+          "character": "President Alma Coin",
+          "profile": "/3YF19rWusxWfEI59ZM33dFhasRq.jpg"
+        },
+        {
+          "name": "Philip Seymour Hoffman",
+          "character": "Plutarch Heavensbee",
+          "profile": "/50rqDkmvXwjwVhFH7q6ph2Rkw7S.jpg"
+        },
+        {
+          "name": "Jeffrey Wright",
+          "character": "Beetee Latier",
+          "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
+        }
+      ],
+      "tmdbRating": 6.816,
+      "tmdbVotes": 17315,
+      "popularity": 83.5581,
+      "trailer": "https://www.youtube.com/watch?v=T-IhE84ytkM",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-11-27"
+    },
+    {
+      "tmdbId": 695721,
+      "imdbId": "tt10545296",
+      "title": "Hunger Games - La ballata dell'usignolo e del serpente",
+      "originalTitle": "The Hunger Games: The Ballad of Songbirds & Snakes",
+      "release": "2023-11-15",
+      "releaseFonte": "IT",
+      "genres": [
+        "Fantascienza",
+        "Azione",
+        "Avventura"
+      ],
+      "countries": [
+        "Germania",
+        "USA"
+      ],
+      "runtime": 157,
+      "plot": "Molto prima delle avventure di Hunger Games, Coriolanus Snow è un giovane ragazzo deciso a riabilitare il nome della sua famiglia caduta in disgrazia. La decima edizione degli Hunger Games si avvicina, e Snow è nominato mentore di Lucy Grey Baird, la ragazza tributo del miserabile Distretto 12.",
+      "tagline": null,
+      "poster": "/bk2Bh5mD3uvyKDaXKTAOGfoCTq5.jpg",
+      "backdrop": "/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+      "director": "Francis Lawrence",
+      "cast": [
+        "Tom Blyth",
+        "Rachel Zegler",
+        "Peter Dinklage",
+        "Jason Schwartzman",
+        "Hunter Schafer"
+      ],
+      "castDetail": [
+        {
+          "name": "Tom Blyth",
+          "character": "Coriolanus Snow",
+          "profile": "/q8bkN1GvXqjs1ZGFYWViH9o2WDq.jpg"
+        },
+        {
+          "name": "Rachel Zegler",
+          "character": "Lucy Gray Baird",
+          "profile": "/hoOOjXpdpSuhlsPW0ZcRNXHB2BI.jpg"
+        },
+        {
+          "name": "Peter Dinklage",
+          "character": "Dean Casca Highbottom",
+          "profile": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+        },
+        {
+          "name": "Jason Schwartzman",
+          "character": "Lucky Flickerman",
+          "profile": "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
+        },
+        {
+          "name": "Hunter Schafer",
+          "character": "Tigris",
+          "profile": "/AilBKow2NuvPBQbvGRx69RxKUBi.jpg"
+        },
+        {
+          "name": "Josh Rivera",
+          "character": "Sejanus Plinth",
+          "profile": "/YKPq9GKl4ffoEeat7DZmlsOlxx.jpg"
+        },
+        {
+          "name": "Viola Davis",
+          "character": "Dr. Volumnia Gaul",
+          "profile": "/xDssw6vpYNRjsybvMPRE30e0dPN.jpg"
+        },
+        {
+          "name": "Fionnula Flanagan",
+          "character": "Grandma’am",
+          "profile": "/ee3vqFhrmKMRsqqHFLm1rcwGE93.jpg"
+        }
+      ],
+      "tmdbRating": 6.9,
+      "tmdbVotes": 3909,
+      "popularity": 81.0411,
+      "trailer": "https://www.youtube.com/watch?v=jSDxSEcmp_U",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-11-27"
+    },
+    {
+      "tmdbId": 70160,
+      "imdbId": "tt1392170",
+      "title": "Hunger Games",
+      "originalTitle": "The Hunger Games",
+      "release": "2012-05-01",
+      "releaseFonte": "IT",
+      "genres": [
+        "Fantascienza",
+        "Avventura",
+        "Azione",
+        "Thriller"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 117,
+      "plot": "Ogni anno tra le rovine di quello che fu il Nord America, lo stato di Panem obbliga ognuno dei suoi dodici distretti a mandare un ragazzo e una ragazza a competere agli Hunger Games. In parte bizzarro spettacolo, in parte stratagemma intimidatorio del Governo, gli Hunger Games sono un evento televisivo nazionale nel quale i \"Tributi\" devono combattere gli uni con gli altri per la sopravvivenza. Contrapposta ai Tributi ben allenati che si sono preparati agli Hunger Games per tutta la vita, Katniss è costretta a contare sul suo brillante istinto oltre che sull'addestramento di un precedente vinc",
+      "tagline": "Possa la fortuna essere sempre a vostro favore.",
+      "poster": "/azsm2nqX2eMJQ2eI6FjCIk17ncx.jpg",
+      "backdrop": "/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+      "director": "Gary Ross",
+      "cast": [
+        "Jennifer Lawrence",
+        "Josh Hutcherson",
+        "Woody Harrelson",
+        "Elizabeth Banks",
+        "Lenny Kravitz"
+      ],
+      "castDetail": [
+        {
+          "name": "Jennifer Lawrence",
+          "character": "Katniss Everdeen",
+          "profile": "/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg"
+        },
+        {
+          "name": "Josh Hutcherson",
+          "character": "Peeta Mellark",
+          "profile": "/f0eosZ1Fx0VBUyspq8K2f8sUSBn.jpg"
+        },
+        {
+          "name": "Woody Harrelson",
+          "character": "Haymitch Abernathy",
+          "profile": "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg"
+        },
+        {
+          "name": "Elizabeth Banks",
+          "character": "Effie Trinket",
+          "profile": "/hQ7IwCQjlpsBPSpnnjjhH3rjwSJ.jpg"
+        },
+        {
+          "name": "Lenny Kravitz",
+          "character": "Cinna",
+          "profile": "/dUlUZgeCcichbLdnPEfFrD4iy5G.jpg"
+        },
+        {
+          "name": "Stanley Tucci",
+          "character": "Caesar Flickerman",
+          "profile": "/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
+        },
+        {
+          "name": "Donald Sutherland",
+          "character": "President Coriolanus Snow",
+          "profile": "/t9rN5Vni7GYmqqNi9nANCZbmewx.jpg"
+        },
+        {
+          "name": "Wes Bentley",
+          "character": "Seneca Crane",
+          "profile": "/voD93lzFZrr9xfAggwFcPRBi84i.jpg"
+        }
+      ],
+      "tmdbRating": 7.227,
+      "tmdbVotes": 24131,
+      "popularity": 90.6609,
+      "trailer": "https://www.youtube.com/watch?v=4S9a8ZZ1lvo",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-11-27"
+    },
+    {
+      "tmdbId": 603692,
+      "imdbId": "tt10366206",
+      "title": "John Wick 4",
+      "originalTitle": "John Wick: Chapter 4",
+      "release": "2023-03-23",
+      "releaseFonte": "IT",
+      "genres": [
+        "Azione",
+        "Thriller",
+        "Crime"
+      ],
+      "countries": [
+        "Germania",
+        "USA"
+      ],
+      "runtime": 169,
+      "plot": "John Wick trova una via per sconfiggere la Gran Tavola. Ma prima di guadagnare la libertà, Wick deve affrontare un nuovo nemico che ha potenti alleanze in tutto il mondo e ha mezzi tali da tramutare vecchi amici in nuovi nemici.",
+      "tagline": "Nessuna via di ritorno. Una sola via d'uscita.",
+      "poster": "/uD6w5fB04cgYye6G8qJ7gPtDZFb.jpg",
+      "backdrop": "/7I6VUdPj6tQECNHdviJkUHD2u89.jpg",
+      "director": "Chad Stahelski",
+      "cast": [
+        "Keanu Reeves",
+        "Donnie Yen",
+        "Bill Skarsgård",
+        "Ian McShane",
+        "Laurence Fishburne"
+      ],
+      "castDetail": [
+        {
+          "name": "Keanu Reeves",
+          "character": "John Wick",
+          "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
+        },
+        {
+          "name": "Donnie Yen",
+          "character": "Caine",
+          "profile": "/hTlhrrZMj8hZVvD17j4KyAFWBHc.jpg"
+        },
+        {
+          "name": "Bill Skarsgård",
+          "character": "Marquis",
+          "profile": "/xBXLx1m0uzhXIbY3wN8lmPGeUHl.jpg"
+        },
+        {
+          "name": "Ian McShane",
+          "character": "Winston",
+          "profile": "/rteBJYNgD1yGsHg2HGZAIrYHz1t.jpg"
+        },
+        {
+          "name": "Laurence Fishburne",
+          "character": "Bowery King",
+          "profile": "/2GbXERENPpl5MmlqOLlPVaVtifD.jpg"
+        },
+        {
+          "name": "Lance Reddick",
+          "character": "Charon",
+          "profile": "/22mVtEXZbpt0J7S0LhIhdkfRrZV.jpg"
+        },
+        {
+          "name": "Clancy Brown",
+          "character": "Harbinger",
+          "profile": "/1JeBRNG7VS7r64V9lOvej9bZXW5.jpg"
+        },
+        {
+          "name": "Hiroyuki Sanada",
+          "character": "Shimazu",
+          "profile": "/SOwDxhGnRccP2lAtssQ7TxCzOe.jpg"
+        }
+      ],
+      "tmdbRating": 7.706,
+      "tmdbVotes": 8574,
+      "popularity": 18.9354,
+      "trailer": "https://www.youtube.com/watch?v=049RtZzgAtA",
+      "fonte": "thriller: il tuo terreno",
+      "categoria": "il tuo genere",
+      "perche": "thriller: il tuo terreno",
+      "motivi": [
+        "thriller: il tuo terreno"
+      ],
+      "proposto": "2026-11-27"
+    }
+  ],
   "storico": {
     "11": "2026-10-03",
     "13": "2026-09-30",
@@ -150,6 +564,7 @@
     "11324": "2026-11-01",
     "11423": "2026-09-28",
     "11474": "2026-09-24",
+    "11621": "2026-11-27",
     "11878": "2026-09-21",
     "12155": "2026-09-15",
     "12444": "2026-10-10",
@@ -183,6 +598,7 @@
     "59967": "2026-09-22",
     "64690": "2026-09-13",
     "68718": "2026-10-01",
+    "70160": "2026-11-27",
     "73937": "2026-09-18",
     "75612": "2026-09-24",
     "76341": "2026-09-26",
@@ -195,6 +611,7 @@
     "110420": "2026-10-21",
     "118340": "2026-09-14",
     "122917": "2026-10-16",
+    "131631": "2026-11-27",
     "137113": "2026-09-17",
     "146233": "2026-09-15",
     "149871": "2026-10-08",
@@ -283,6 +700,7 @@
     "583689": "2026-10-02",
     "585511": "2026-09-19",
     "600354": "2026-10-07",
+    "603692": "2026-11-27",
     "606856": "2026-10-03",
     "610150": "2026-10-02",
     "615469": "2026-09-29",
@@ -291,6 +709,7 @@
     "635302": "2026-09-28",
     "637920": "2026-09-21",
     "646380": "2026-09-20",
+    "695721": "2026-11-27",
     "696374": "2026-10-02",
     "696506": "2026-09-15",
     "698687": "2026-10-06",
