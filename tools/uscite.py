@@ -57,29 +57,45 @@ def raccogli():
         candidati.update({m["id"]: m for m in dati["results"]})
         if pagina >= dati["total_pages"]:
             break
+    sale = json.loads((ROOT / "data/programmazione.json").read_text())["sale"]
+    titoli = {voce["titolo"] for sala in sale.values() for voce in sala if voce["finoAl"] >= oggi.isoformat()}
+    in_sala = set()
+    for titolo in sorted(titoli):
+        risultati = tmdb("search/movie", query=titolo, region="IT")["results"]
+        esatti = [m for m in risultati if normalizza(titolo) in
+                  (normalizza(m["title"]), normalizza(m["original_title"]))]
+        if len(esatti) == 1:
+            in_sala.add(esatti[0]["id"])
+            candidati[esatti[0]["id"]] = esatti[0]
+    notizie = json.loads((ROOT / "data/notizie.json").read_text())
+    citati = {s["tmdbId"] for n in notizie["notizie"] for s in n.get("soggetti", [])
+              if s.get("tipo") == "film" and s.get("tmdbId") and not s.get("inLibreria")}
+    candidati.update(dict.fromkeys(citati))
     proposte = []
     for identita in candidati:
         d = tmdb(f"movie/{identita}", append_to_response="release_dates,credits,videos,keywords", include_video_language="it,en,null")
         date = sorted({r["release_date"][:10] for paese in d["release_dates"]["results"] if paese["iso_3166_1"] == "IT"
-                       for r in paese["release_dates"] if r["type"] == 3 and oggi.isoformat() <= r["release_date"][:10] <= fine.isoformat()})
-        if not date:
+                       for r in paese["release_dates"] if r["type"] == 3 and ((identita in in_sala or identita in citati) or oggi.isoformat() <= r["release_date"][:10] <= fine.isoformat())})
+        if not date and identita not in in_sala and identita not in citati:
             continue
         generi = [g["name"] for g in d["genres"]]
         regia = next((c["name"] for c in d["credits"]["crew"] if c["job"] == "Director"), "")
         parole = {p["name"] for p in d["keywords"]["keywords"]}
-        if "jumanji" in d["title"].casefold() or ("superhero" in parole and identita != 969681) or "Famiglia" in generi or ("Commedia" in generi and any(p["iso_3166_1"] == "IT" for p in d["production_countries"])):
+        escluso = "jumanji" in d["title"].casefold() or ("superhero" in parole and identita != 969681) or "Famiglia" in generi or ("Commedia" in generi and any(p["iso_3166_1"] == "IT" for p in d["production_countries"]))
+        if escluso and identita not in in_sala and identita not in citati:
             continue
         trailer = sorted((v for v in d["videos"]["results"] if v["site"] == "YouTube" and v["type"] == "Trailer"), key=lambda v: v["iso_639_1"] != "it")
-        fonte = calendario_it.get((normalizza(d["title"]), date[0]))
+        uscita = next((data for data in date if data >= oggi.isoformat()), date[-1] if date else None)
+        fonte = calendario_it.get((normalizza(d["title"]), uscita))
         cast = d["credits"]["cast"][:8]
-        proposte.append(dict(tmdbId=identita, title=d["title"], originalTitle=d["original_title"], release=date[0], releaseFonte="IT",
+        proposte.append(dict(tmdbId=identita, title=d["title"], originalTitle=d["original_title"], release=uscita, releaseFonte="IT" if uscita else None, suggeribile=not escluso and bool(uscita and oggi.isoformat() <= uscita <= fine.isoformat()),
                              fonteIt=fonte, saga=(d.get("belongs_to_collection") or {}).get("name"), director=regia, genres=generi, cast=[c["name"] for c in cast], castDetail=[
                                  dict(name=c["name"], character=c["character"], profile=c["profile_path"]) for c in cast],
                              runtime=d["runtime"], plot=d["overview"], poster=d["poster_path"], backdrop=d["backdrop_path"],
                              trailer="https://www.youtube.com/watch?v="+trailer[0]["key"] if trailer else None))
     if not candidati or not calendario_it:
         raise ValueError("Fonti prive di risultati: conservo il calendario precedente")
-    return sorted(proposte, key=lambda m: (m["release"], m["title"]))
+    return sorted(proposte, key=lambda m: (m["release"] or "9999", m["title"]))
 
 
 if __name__ == "__main__":
