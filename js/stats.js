@@ -385,7 +385,7 @@ const Stats = (() => {
     const cinema = daVedere.filter(m => m.lista === 'cinema');
     const casa   = daVedere.filter(m => m.lista === 'casa');
     const minuti = daVedere.filter(m => m.runtime).reduce((s, m) => s + m.runtime, 0);
-    const prossimo = cinema.filter(m => (F.giorniA(m.releaseDate) ?? -1) >= 0)
+    const prossimo = cinema.filter(m => m.statoCinema === 'in-uscita')
       .sort((a, b) => a.releaseDate - b.releaseDate)[0];
 
     return blocco('Quel che ti aspetta', `

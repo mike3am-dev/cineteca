@@ -520,8 +520,8 @@ const Consiglia = (() => {
     const prev = F.prevendita(film);
     if (film.lista === 'cinema') {
       if (prev?.urgente)                return `${maiuscola(prev.testo)}.`;
+      if (film.statoCinema === 'in-sala') return 'È in sala adesso.';
       if (gg != null && gg > 0)         return `Esce fra ${gg} giorni.`;
-      if (gg != null && gg >= -70)      return 'È in sala adesso.';
       return null;
     }
     if (film.user?.pronto)              return 'Lo hai segnato come pronto: si guarda stasera.';

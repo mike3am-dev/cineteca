@@ -11,6 +11,7 @@ const Store = (() => {
   const KEY = 'cineteca:v1';
 
   let catalog = [];
+  let spettacoli = new Map();
   let state = { movies: {}, updatedAt: null };
   const listeners = new Set();
 
@@ -90,6 +91,9 @@ const Store = (() => {
 
   /** Rilegge il catalogo da disco/rete senza toccare lo stato personale. */
   async function refresh() {
+    const nuovaProgrammazione = fetch('data/programmazione.json', { cache: 'no-cache' })
+      .then(res => res.ok ? res.json() : null)
+      .catch(() => null);
     let data = null;
     for (const url of ['data/movies.json', 'data/seed.json']) {
       try {
@@ -108,6 +112,8 @@ const Store = (() => {
       cast:      m.cast      || [],
       releaseDate: m.release ? new Date(`${m.release}T00:00:00`) : null
     }));
+    const datiSale = await nuovaProgrammazione;
+    if (datiSale) spettacoli = Programmazione.indicizza(datiSale);
     return { enriched: Boolean(data.enrichedAt), enrichedAt: data.enrichedAt || null, source: data.generatedFrom };
   }
 
@@ -136,12 +142,14 @@ const Store = (() => {
     return info;
   }
 
-  /* film = dati catalogo + stato personale, sempre uniti.
-     Lo spostamento manuale ha la precedenza sulla lista del catalogo,
-     e i film che hai tolto non compaiono da nessuna parte. */
-  function conStato(m) {
+  /* Una scelta Cinema resta salvata anche quando il film passa a Da vedere.
+     Se torna in programmazione, torna visibile in Cinema. */
+  function conStato(m, oggi) {
     const user = userState(m.id);
-    return { ...m, lista: user.listaScelta || m.lista, user };
+    const listaScelta = user.listaScelta || m.lista;
+    const statoCinema = Programmazione.stato(m, spettacoli, oggi);
+    const lista = !user.seen && listaScelta === 'cinema' && !statoCinema ? 'casa' : listaScelta;
+    return { ...m, lista, listaScelta, statoCinema, user };
   }
   /* ── i film aggiunti da te ───────────────────────────────
      Dal trailer alla libreria con un tocco: il film non sta nel
@@ -193,9 +201,12 @@ const Store = (() => {
   const scartato  = tmdbId => Boolean((state.scartati || {})[`tmdb-${tmdbId}`]);
   const quantiScartati = () => Object.keys(state.scartati || {}).length;
 
-  const all = () => [...catalog, ...extra()].map(conStato).filter(m => !m.user.rimosso);
   /* Compresi quelli tolti: serve solo a poterli ripescare. */
-  const tutti = () => [...catalog, ...extra()].map(conStato);
+  const tutti = () => {
+    const oggi = Programmazione.oggi();
+    return [...catalog, ...extra()].map(m => conStato(m, oggi));
+  };
+  const all = () => tutti().filter(m => !m.user.rimosso);
   const byId = id => tutti().find(m => m.id === id) || null;
 
   const subscribe = fn => { listeners.add(fn); return () => listeners.delete(fn); };

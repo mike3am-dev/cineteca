@@ -8,12 +8,12 @@
    quando la rete non c'è.
    ══════════════════════════════════════════════════════════ */
 
-const CACHE = 'cineteca-v202611271435';
+const CACHE = 'cineteca-v202612090756';
 const SHELL = [
   './', './index.html', './css/styles.css',
-  './js/avviso.js', './js/store.js', './js/format.js', './js/charts.js',
+  './js/avviso.js', './js/programmazione.js', './js/store.js', './js/format.js', './js/charts.js',
   './js/schede.js', './js/consiglia.js', './js/persone.js', './js/ciechi.js', './js/perte.js', './js/notizie.js', './js/stats.js', './js/detail.js', './js/novita.js', './js/cloud-config.js', './js/cloud.js', './js/app.js',
-  './data/movies.json', './manifest.webmanifest', './assets/icon-180.png', './assets/icon-192.png'
+  './data/movies.json', './data/programmazione.json', './manifest.webmanifest', './assets/icon-180.png', './assets/icon-192.png'
 ];
 
 self.addEventListener('install', e => {
