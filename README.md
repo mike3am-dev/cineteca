@@ -18,6 +18,8 @@ di proiezioni, il film non visto compare in Da vedere. Il calcolo usa il calenda
 di Roma e lascia intatte le scelte personali, incluso Visto. Se il film torna in
 programmazione, la scelta Cinema torna ad avere effetto.
 
+Il workflow Cartelloni delle sale esegue `python3 tools/programmazione.py` cinque volte al giorno. MYmovies pubblica gli orari di oggi per ciascuna sala. Un errore di lettura interrompe la pubblicazione e conserva il file precedente.
+
 La PWA legge `data/programmazione.json`. Il file accetta un elenco per ciascuna
 sala: `uci-bicocca`, `the-space-vimercate`, `notorious-merlata` e
 `notorious-sesto`. Ogni voce contiene il `titolo` in cartellone e `finoAl`, la

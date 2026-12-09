@@ -1,0 +1,30 @@
+name: Cartelloni delle sale
+on:
+  schedule:
+    - cron: '5 5,11,17,22,23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiornamento
+  cancel-in-progress: false
+
+jobs:
+  cartelloni:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - run: python3 tools/programmazione.py
+      - name: Pubblica i cartelloni aggiornati
+        run: |
+          if git diff --quiet -- data/programmazione.json; then exit 0; fi
+          node tools/versione.mjs
+          git add data/programmazione.json index.html sw.js
+          git config user.name "Cineteca bot"
+          git config user.email "actions@github.com"
+          git commit -m "Aggiorna la programmazione delle quattro sale"
+          git push
