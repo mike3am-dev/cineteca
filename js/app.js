@@ -76,15 +76,11 @@
     // Il popcorn dice già che si può guardare: "uscito" sarebbe una ripetizione.
     if (m.user.pronto && !m.user.seen) return null;
     const g = F.giorniA(m.releaseDate);
+    if (m.lista === 'cinema' && m.statoCinema === 'in-sala') return { testo: 'IN SALA', live: true };
     if (g === null) return { testo: 'TBA', hot: false };
     if (g === 0)    return { testo: 'OGGI', hot: true };
     if (g > 0)      return { testo: `${g}G`, hot: g <= 30 };
-    // Già uscito: cambia cosa è utile sapere a seconda della lista.
-    if (m.lista === 'casa') return { testo: 'USCITO', hot: false };
-    // Nelle multisala la tenitura vera è di circa dieci settimane:
-    // oltre, dire "in sala" sarebbe una bugia.
-    if (g >= -70) return { testo: 'IN SALA', live: true };
-    return { testo: 'GIÀ PASSATO', hot: false };
+    return { testo: 'USCITO', hot: false };
   }
 
   /* Angolo in alto a destra: un voto solo, scelto per quanto ci si
@@ -170,17 +166,17 @@
 
   /* ── hero: il prossimo film che esce ─────────────────── */
   let prossimo = null;
+  let giornoRender = null;
 
   /* Solo le cifre, una volta al secondo: ridisegnare tutto l'hero
      ogni secondo farebbe sfarfallare l'immagine di sfondo. */
   function tickCountdown() {
+    if (Programmazione.oggi() !== giornoRender) render();
+    if (heroEl.hidden) return;
     const box = heroEl.querySelector('.hero-count');
     if (!box || !prossimo) return;
     const cd = F.countdown(prossimo.releaseDate);
     if (!cd.length) return;
-
-    // Scaduto: il film è uscito, la libreria va ricalcolata.
-    if (cd.every(c => c.v === 0)) { render(); return; }
 
     box.innerHTML = cd.map(c =>
       `<span class="cd"><b>${String(c.v).padStart(2, '0')}</b><i>${c.l[0]}</i></span>`).join('');
@@ -188,7 +184,7 @@
 
   function renderHero() {
     const next = Store.all()
-      .filter(m => m.lista === 'cinema' && !m.user.seen && (F.giorniA(m.releaseDate) ?? -1) >= 0)
+      .filter(m => m.lista === 'cinema' && !m.user.seen && m.statoCinema === 'in-uscita')
       .sort((a, b) => a.releaseDate - b.releaseDate)[0];
 
     prossimo = next || null;
@@ -214,6 +210,7 @@
 
   /* ── render principale ───────────────────────────────── */
   function render() {
+    giornoRender = Programmazione.oggi();
     const films = visibili();
     const tot = Store.all().length;
 

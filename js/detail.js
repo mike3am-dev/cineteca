@@ -56,7 +56,7 @@ const Detail = (() => {
       dataNonIT && { t: m.releaseFonte === 'US' ? 'data USA, non confermata in Italia'
                                                 : 'data internazionale, non confermata in Italia', avviso: true },
       (() => { const p = F.prevendita(m); return p && { t: `🎫 ${p.testo}`, prev: true, urgente: p.urgente }; })(),
-      { t: F.attesa(m.releaseDate) },
+      { t: m.statoCinema === 'in-sala' ? 'In sala' : F.attesa(m.releaseDate) },
       F.durata(m.runtime) && { t: F.durata(m.runtime) },
       ...m.genres.map(g => ({ t: g })),
       m.countries.length && { t: m.countries.join(' · ') },
@@ -138,6 +138,7 @@ const Detail = (() => {
   function comandi(m) {
     const u = m.user;
     const aCasa = m.lista === 'casa';
+    const puoSpostare = m.listaScelta === 'cinema' || (aCasa && m.statoCinema);
 
     return `<div class="d-actions">
       ${m.trailer ? `<a class="btn btn-primary" href="${F.esc(m.trailer)}" target="_blank" rel="noopener">
@@ -146,9 +147,9 @@ const Detail = (() => {
         <svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
         ${u.seen ? 'Visto' : 'Segna come visto'}
       </button>
-      ${m.lista !== 'visto' ? `<button class="btn btn-ghost" data-act="sposta">
-        <span class="btn-emoji">${aCasa ? '🎟️' : '🛋️'}</span>
-        ${aCasa ? 'Rimettilo al cinema' : 'Da vedere a casa'}
+      ${puoSpostare ? `<button class="btn btn-ghost" data-act="sposta">
+        <span class="btn-emoji">${m.listaScelta === 'cinema' ? '🛋️' : '🎟️'}</span>
+        ${m.listaScelta === 'cinema' ? (aCasa ? 'Tienilo in Da vedere' : 'Da vedere a casa') : 'Rimettilo al cinema'}
       </button>` : ''}
       ${aCasa && !u.seen ? `<button class="btn${u.pronto ? ' btn-pronto' : ' btn-ghost'}" data-act="pronto">
         <span class="btn-emoji">🍿</span>
@@ -374,7 +375,7 @@ const Detail = (() => {
     if (btn.dataset.act === 'pronto')  { Store.togglePronto(currentId);  aggiorna(true); }
     if (btn.dataset.act === 'sposta') {
       const m = Store.byId(currentId);
-      Store.spostaIn(currentId, m.lista === 'cinema' ? 'casa' : 'cinema');
+      Store.spostaIn(currentId, m.listaScelta === 'cinema' ? 'casa' : 'cinema');
       // Cambia anche quali comandi hanno senso (il popcorn compare o
       // sparisce), quindi qui serve il ridisegno intero.
       aggiorna();

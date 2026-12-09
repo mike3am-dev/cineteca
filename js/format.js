@@ -31,7 +31,6 @@ const F = (() => {
   function attesa(d) {
     const g = giorniA(d);
     if (g === null) return 'In arrivo';
-    if (g < -30) return 'Nelle sale';
     if (g < 0)   return `Uscito ${-g} ${-g === 1 ? 'giorno' : 'giorni'} fa`;
     if (g === 0) return 'Esce oggi';
     if (g === 1) return 'Domani';

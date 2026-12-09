@@ -10,6 +10,28 @@ node tools/serve.mjs
 
 Poi apri http://localhost:8123 (serve un server: aprendo `index.html` col doppio clic il browser blocca il caricamento del catalogo).
 
+## Cinema e Da vedere
+
+Cinema mostra i film scelti per la sala con almeno una proiezione ancora in
+programma oppure con una data di uscita futura. Al termine dell'ultima giornata
+di proiezioni, il film non visto compare in Da vedere. Il calcolo usa il calendario
+di Roma e lascia intatte le scelte personali, incluso Visto. Se il film torna in
+programmazione, la scelta Cinema torna ad avere effetto.
+
+Il workflow Cartelloni delle sale esegue `python3 tools/programmazione.py` cinque volte al giorno. MYmovies pubblica gli orari di oggi per ciascuna sala. Un errore di lettura interrompe la pubblicazione e conserva il file precedente.
+
+La PWA legge `data/programmazione.json`. Il file accetta un elenco per ciascuna
+sala: `uci-bicocca`, `the-space-vimercate`, `notorious-merlata` e
+`notorious-sesto`. Ogni voce contiene il `titolo` in cartellone e `finoAl`, la
+data ISO dell'ultima proiezione pubblicata. Per esempio:
+
+```json
+{ "sale": { "uci-bicocca": [{ "titolo": "Titolo di esempio", "finoAl": "2027-01-10" }] } }
+```
+
+Senza una programmazione disponibile, Cinema mostra le prossime uscite.
+I test con `node --test` coprono il cambio di lista e la conservazione dello stato.
+
 ## Come sono organizzati i dati
 
 | File | Ruolo |
