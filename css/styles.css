@@ -1367,3 +1367,5 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 .uscita h3 { margin: .25rem 0; }
 .uscita p { margin: .4rem 0; }
 .uscita-azioni { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .75rem; }
+
+.ras-scheda-link { display:flex; flex-direction:column; color:inherit; text-decoration:none; }

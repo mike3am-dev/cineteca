@@ -20,12 +20,12 @@ const Uscite = (() => {
     if (box.hidden) return;
     const oggi = Programmazione.oggi();
     const disponibili = film.filter(m => !Store.haFilm(m.tmdbId) && !Store.scartato(m.tmdbId)
-      && (m.release > oggi || (m.release === oggi && Store.inProgrammazione(m))));
+      && (Store.inProgrammazione(m) || (m.suggeribile !== false && m.release > oggi)));
     const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri Scopri per riprovare.',
       pronto: 'Hai esaminato tutte le uscite disponibili.' };
     elenco.innerHTML = disponibili.slice(0, limite).map(m => {
       const immagine = F.poster(m, 'w185');
-      const data = F.dataLunga(new Date(m.release + 'T00:00:00'));
+      const data = Store.inProgrammazione(m) ? 'In sala oggi' : F.dataLunga(new Date(m.release + 'T00:00:00'));
       return `<article class="uscita">
         ${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="">` : ''}
         <div><small>${F.esc(data)} · Italia</small><h3>${F.esc(m.title)}</h3>
@@ -48,7 +48,7 @@ const Uscite = (() => {
     try {
       const risposta = await fetch('data/uscite.json', { cache: 'no-cache' });
       if (!risposta.ok) throw new Error();
-      film = (await risposta.json()).sort((a,b) => affinita(b)[0] - affinita(a)[0] || a.release.localeCompare(b.release));
+      film = (await risposta.json()).sort((a,b) => affinita(b)[0] - affinita(a)[0] || (a.release || '').localeCompare(b.release || ''));
       stato = 'pronto';
     } catch { stato = 'errore'; }
     render();

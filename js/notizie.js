@@ -13,6 +13,7 @@ const Notizie = (() => {
   const LETTE = 'cineteca:notizie-lette';
   const TMDB = 'https://image.tmdb.org/t/p';
   let dati = null;
+  let uscite = [];
   let ultimaLettura = 0;
   let presentazioni = {};   // data/presentazioni.json: contesto e trama scritti dalla redazione
   let scoperte = null;      // data/scoperte.json: i dieci film di oggi per la cineteca virtuale
@@ -54,14 +55,16 @@ const Notizie = (() => {
       try { const res = await fetch(`data/${file}`, { cache: 'no-cache' }); return res.ok ? await res.json() : vuoto; }
       catch { return vuoto; }
     };
-    const [notizie, testi, proposte] = await Promise.all([
+    const [notizie, testi, proposte, calendario] = await Promise.all([
       leggi('notizie.json', null),
       leggi('presentazioni.json', presentazioni),
-      leggi('scoperte.json', scoperte)
+      leggi('scoperte.json', scoperte),
+      leggi('uscite.json', uscite)
     ]);
     if (notizie) { dati = notizie; ultimaLettura = Date.now(); }
     presentazioni = testi;
     scoperte = proposte;
+    uscite = calendario;
     return dati || { notizie: [] };
   }
 
@@ -110,10 +113,28 @@ const Notizie = (() => {
     return null;
   };
 
-  /* I film della libreria citati diventano un tag che apre la scheda. */
-  const tagFilm = n => (n.soggetti || []).filter(s => s.inLibreria && s.filmId).slice(0, 2)
-    .map(s => `<button class="ras-tag ras-tag-film" data-open="${F.esc(s.filmId)}">${
-      s.lista === 'cinema' ? '🎟️' : s.lista === 'visto' ? '✓' : '🛋️'} ${F.esc(s.nome)}</button>`).join('');
+  function tagFilm(n) {
+    const ids = new Set((n.soggetti || []).filter(s => s.tipo === 'film' && s.tmdbId).map(s => s.tmdbId));
+    const parole = testo => String(testo || '').toLocaleLowerCase('it').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const titolo = ' ' + parole(n.titolo) + ' ';
+    for (const film of uscite) {
+      const nome = parole(film.title);
+      if (nome.length >= 5 && titolo.includes(' ' + nome + ' ')) ids.add(film.tmdbId);
+    }
+    const bottoni = [];
+    for (const id of ids) {
+      const salvato = Store.byId(Store.idDiTmdb(id));
+      if (salvato) {
+        bottoni.push(`<button class="ras-tag ras-tag-film" data-open="${F.esc(salvato.id)}">Apri · ${F.esc(salvato.title)}</button>`);
+        continue;
+      }
+      const film = filmDi(id);
+      if (!film) continue;
+      const cinema = Store.inProgrammazione(film) || film.release > Programmazione.oggi();
+      bottoni.push(`<button class="ras-tag ras-tag-agg" data-aggiungi="${film.tmdbId}" data-lista="${cinema ? 'cinema' : 'casa'}">+ ${cinema ? 'Al cinema' : 'Sul divano'} · ${F.esc(film.title)}</button>`);
+    }
+    return bottoni.length ? `<div class="ras-tags">${bottoni.join('')}</div>` : '';
+  }
 
   const nuova = (n, viste) => viste.has(n.link) ? '' : ' is-nuova';
 
@@ -131,19 +152,19 @@ const Notizie = (() => {
           ${p ? `<span class="ras-perche">${F.esc(p)}</span>` : ''}
         </span>
       </a>
-      ${tagFilm(n) ? `<div class="ras-tags">${tagFilm(n)}</div>` : ''}
+      ${tagFilm(n)}
     </section>`;
   };
 
   const scheda = (n, viste) => {
     const src = immagine(n);
-    return `<a class="ras-scheda${nuova(n, viste)}" href="${F.esc(n.link)}" target="_blank" rel="noopener">
+    return `<article class="ras-scheda${nuova(n, viste)}"><a class="ras-scheda-link" href="${F.esc(n.link)}" target="_blank" rel="noopener">
       <span class="ras-scheda-img">${src ? img(n, src, 'loading="lazy"') : ''}</span>
       <span class="ras-scheda-testo">
         <span class="ras-meta">${fonte(n)}</span>
         <b>${F.esc(tit(n))}</b>
       </span>
-    </a>`;
+    </a>${tagFilm(n)}</article>`;
   };
 
   const riga = (n, viste, { conPerche = true, conImg = true } = {}) => {
@@ -159,14 +180,14 @@ const Notizie = (() => {
           <span class="ras-meta">${fonte(n)}</span>
         </span>
       </a>
-      ${tagFilm(n) ? `<div class="ras-tags">${tagFilm(n)}</div>` : ''}
+      ${tagFilm(n)}
     </div>`;
   };
 
-  const compatta = (n, viste) => `<a class="ras-compatta${nuova(n, viste)}" href="${F.esc(n.link)}" target="_blank" rel="noopener">
+  const compatta = (n, viste) => `<div><a class="ras-compatta${nuova(n, viste)}" href="${F.esc(n.link)}" target="_blank" rel="noopener">
       <b>${F.esc(tit(n))}</b>
       <span class="ras-meta">${fonte(n)}</span>
-    </a>`;
+    </a>${tagFilm(n)}</div>`;
 
   const tema = (t, perLink, viste) => {
     const voci = t.link.map(l => perLink.get(l)).filter(Boolean);
@@ -419,7 +440,8 @@ const Notizie = (() => {
 
   /* Il film di una proposta, ovunque stia: fra le scoperte o fra i trailer. */
   const filmDi = tmdbId => (scoperte?.film || []).find(x => x.tmdbId === tmdbId)
-                        || (dati?.trailer || []).find(x => x.tmdbId === tmdbId) || null;
+                        || (dati?.trailer || []).find(x => x.tmdbId === tmdbId)
+                        || uscite.find(x => x.tmdbId === tmdbId) || null;
 
   root.addEventListener('click', e => {
     const apri = e.target.closest('[data-open]');
@@ -434,7 +456,7 @@ const Notizie = (() => {
     const agg = e.target.closest('[data-aggiungi]');
     if (agg && dati) {
       const t = filmDi(Number(agg.dataset.aggiungi));
-      if (!t) return;
+      if (!t || Store.haFilm(t.tmdbId)) return;
       const lista = agg.dataset.lista;
       const id = Store.aggiungi(t, lista);
       render();

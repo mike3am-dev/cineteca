@@ -204,7 +204,8 @@ const Store = (() => {
   /* Compresi quelli tolti: serve solo a poterli ripescare. */
   const tutti = () => {
     const oggi = Programmazione.oggi();
-    return [...catalog, ...extra()].map(m => conStato(m, oggi));
+    const presenti = new Set(catalog.map(m => m.id));
+    return [...catalog, ...extra().filter(m => !presenti.has(m.id))].map(m => conStato(m, oggi));
   };
   const all = () => tutti().filter(m => !m.user.rimosso);
   const byId = id => tutti().find(m => m.id === id) || null;

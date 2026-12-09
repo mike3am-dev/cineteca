@@ -1712,6 +1712,54 @@
       "plot": null,
       "lista": "cinema",
       "source": "tmdb:1058424"
+    },
+    {
+      "id": "tmdb-1538497",
+      "tmdbId": 1538497,
+      "title": "Hexe - Il regno delle streghe",
+      "originalTitle": null,
+      "release": null,
+      "director": null,
+      "genres": [],
+      "countries": [],
+      "runtime": null,
+      "trailer": null,
+      "cast": [],
+      "plot": null,
+      "lista": "cinema",
+      "source": "tmdb:1538497"
+    },
+    {
+      "id": "tmdb-1583853",
+      "tmdbId": 1583853,
+      "title": "Se domani non torno",
+      "originalTitle": null,
+      "release": null,
+      "director": null,
+      "genres": [],
+      "countries": [],
+      "runtime": null,
+      "trailer": null,
+      "cast": [],
+      "plot": null,
+      "lista": "cinema",
+      "source": "tmdb:1583853"
+    },
+    {
+      "id": "tmdb-1567605",
+      "tmdbId": 1567605,
+      "title": "Scrooge e gli spiriti del Natale",
+      "originalTitle": null,
+      "release": null,
+      "director": null,
+      "genres": [],
+      "countries": [],
+      "runtime": null,
+      "trailer": null,
+      "cast": [],
+      "plot": null,
+      "lista": "cinema",
+      "source": "tmdb:1567605"
     }
   ]
 }
