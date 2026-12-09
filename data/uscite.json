@@ -6,6 +6,7 @@
     "release": "2026-12-09",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2025/i-swear/",
+    "saga": null,
     "director": "Kirk Jones",
     "genres": [
       "Dramma",
@@ -76,6 +77,7 @@
     "release": "2026-12-10",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2025/exit-8/",
+    "saga": null,
     "director": "川村元気",
     "genres": [
       "Horror",
@@ -146,6 +148,7 @@
     "release": "2026-12-10",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/il-caso-marieclaire/",
+    "saga": null,
     "director": "Yvo Muller",
     "genres": [
       "Storia",
@@ -216,6 +219,7 @@
     "release": "2026-12-10",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/il-grande-giaffa/",
+    "saga": null,
     "director": "Marco Santi",
     "genres": [
       "Dramma"
@@ -285,6 +289,7 @@
     "release": "2026-12-11",
     "releaseFonte": "IT",
     "fonteIt": null,
+    "saga": null,
     "director": "Alina Johannes",
     "genres": [
       "Dramma"
@@ -342,6 +347,7 @@
     "release": "2026-12-15",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/lultimo-tiziano/",
+    "saga": null,
     "director": "Valeria Parisi",
     "genres": [
       "Documentario"
@@ -399,6 +405,7 @@
     "release": "2026-12-16",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/dune-parte-tre/",
+    "saga": "Dune - Collezione",
     "director": "Denis Villeneuve",
     "genres": [
       "Fantascienza",
@@ -469,6 +476,7 @@
     "release": "2026-12-17",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
+    "saga": null,
     "director": "Ferzan Özpetek",
     "genres": [
       "Dramma"
@@ -538,6 +546,7 @@
     "release": "2026-12-17",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/un-talento-per-il-crimine/",
+    "saga": null,
     "director": "Anton Corbijn",
     "genres": [
       "Thriller",
@@ -609,6 +618,7 @@
     "release": "2026-12-24",
     "releaseFonte": "IT",
     "fonteIt": null,
+    "saga": null,
     "director": "Simon Stone",
     "genres": [
       "Dramma"
@@ -672,83 +682,13 @@
     "trailer": "https://www.youtube.com/watch?v=TpNEh5vvAns"
   },
   {
-    "tmdbId": 1260649,
-    "title": "Jumanji: Open World",
-    "originalTitle": "Jumanji: Open World",
-    "release": "2026-12-25",
-    "releaseFonte": "IT",
-    "fonteIt": "https://www.mymovies.it/film/2026/jumanji-open-world/",
-    "director": "Jake Kasdan",
-    "genres": [
-      "Avventura",
-      "Commedia",
-      "Fantasy"
-    ],
-    "cast": [
-      "Dwayne Johnson",
-      "Kevin Hart",
-      "Jack Black",
-      "Karen Gillan",
-      "Alex Wolff",
-      "Morgan Turner",
-      "Madison Iseman",
-      "Ser'Darius Blain"
-    ],
-    "castDetail": [
-      {
-        "name": "Dwayne Johnson",
-        "character": "Dr. Smolder Bravestone",
-        "profile": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
-      },
-      {
-        "name": "Kevin Hart",
-        "character": "Franklin 'Mouse' Finbar",
-        "profile": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-      },
-      {
-        "name": "Jack Black",
-        "character": "Professor Sheldon 'Shelly' Oberon",
-        "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-      },
-      {
-        "name": "Karen Gillan",
-        "character": "Ruby Roundhouse",
-        "profile": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
-      },
-      {
-        "name": "Alex Wolff",
-        "character": "Spencer Gilpin",
-        "profile": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
-      },
-      {
-        "name": "Morgan Turner",
-        "character": "Martha Kaply",
-        "profile": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
-      },
-      {
-        "name": "Madison Iseman",
-        "character": "Bethany",
-        "profile": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
-      },
-      {
-        "name": "Ser'Darius Blain",
-        "character": "Anthony 'Fridge' Johnson",
-        "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
-      }
-    ],
-    "runtime": 121,
-    "plot": "",
-    "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
-    "backdrop": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-    "trailer": "https://www.youtube.com/watch?v=j1q8fiYrJ9c"
-  },
-  {
     "tmdbId": 1442669,
     "title": "La venere elettrica",
     "originalTitle": "La Vénus électrique",
     "release": "2026-12-29",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/la-venere-elettrica/",
+    "saga": null,
     "director": "Pierre Salvadori",
     "genres": [
       "Dramma",
@@ -819,6 +759,7 @@
     "release": "2026-12-31",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/rocky-sono-io/",
+    "saga": null,
     "director": "Peter Farrelly",
     "genres": [
       "Dramma",
@@ -889,6 +830,7 @@
     "release": "2027-01-01",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/the-debut/",
+    "saga": null,
     "director": "Jesse Eisenberg",
     "genres": [
       "Musica",
@@ -960,6 +902,7 @@
     "release": "2027-01-01",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/werwulf/",
+    "saga": null,
     "director": "Robert Eggers",
     "genres": [
       "Horror",
@@ -1032,6 +975,7 @@
     "release": "2027-01-02",
     "releaseFonte": "IT",
     "fonteIt": null,
+    "saga": null,
     "director": "Agostino Di Cio",
     "genres": [
       "Dramma"
@@ -1089,6 +1033,7 @@
     "release": "2027-01-05",
     "releaseFonte": "IT",
     "fonteIt": null,
+    "saga": null,
     "director": "Lukas Dhont",
     "genres": [
       "Dramma",
@@ -1160,6 +1105,7 @@
     "release": "2027-01-06",
     "releaseFonte": "IT",
     "fonteIt": null,
+    "saga": null,
     "director": "Jean-Pierre Jeunet",
     "genres": [
       "Dramma"
@@ -1229,6 +1175,7 @@
     "release": "2027-01-14",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/il-regno-di-orisha/",
+    "saga": null,
     "director": "Gina Prince-Bythewood",
     "genres": [
       "Fantasy",
@@ -1300,6 +1247,7 @@
     "release": "2027-01-14",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/just-an-illusion-la-mia-famiglia-quasi-perfetta/",
+    "saga": null,
     "director": "Olivier Nakache",
     "genres": [
       "Commedia",
@@ -1370,6 +1318,7 @@
     "release": "2027-01-14",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/la-bola-negra/",
+    "saga": null,
     "director": "Javier Ambrossi",
     "genres": [
       "Dramma",
@@ -1440,6 +1389,7 @@
     "release": "2027-01-21",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2027/bianco/",
+    "saga": null,
     "director": "Daniele Vicari",
     "genres": [
       "Dramma",
@@ -1510,6 +1460,7 @@
     "release": "2027-01-21",
     "releaseFonte": "IT",
     "fonteIt": null,
+    "saga": null,
     "director": "Florian Zeller",
     "genres": [
       "Dramma",
@@ -1580,6 +1531,7 @@
     "release": "2027-01-21",
     "releaseFonte": "IT",
     "fonteIt": null,
+    "saga": "Ghost in the Shell - Collezione",
     "director": "押井守",
     "genres": [
       "Azione",
@@ -1651,6 +1603,7 @@
     "release": "2027-01-28",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/scherzetto/",
+    "saga": null,
     "director": "Mario Martone",
     "genres": [
       "Dramma"
@@ -1720,6 +1673,7 @@
     "release": "2027-01-28",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/witch-on-the-holy-night/",
+    "saga": null,
     "director": "近藤光",
     "genres": [
       "Animazione",
@@ -1779,6 +1733,7 @@
     "release": "2027-02-04",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/hugo-e-le-donne/",
+    "saga": null,
     "director": "Pascal Bonitzer",
     "genres": [
       "Dramma",
@@ -1849,6 +1804,7 @@
     "release": "2027-02-04",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/paper-tiger/",
+    "saga": null,
     "director": "James Gray",
     "genres": [
       "Crime",
@@ -1920,6 +1876,7 @@
     "release": "2027-02-04",
     "releaseFonte": "IT",
     "fonteIt": "https://www.mymovies.it/film/2026/rose/",
+    "saga": null,
     "director": "Markus Schleinzer",
     "genres": [
       "Dramma",
