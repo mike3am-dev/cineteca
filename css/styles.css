@@ -1358,3 +1358,12 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
   .sheet-close:hover{ transform:none; background:rgba(5,6,11,.7); }
   .grid.is-list .card:hover{ background:var(--panel); border-color:var(--line); }
 }
+
+.uscite { margin: 1rem 0; padding: 1rem; border: 1px solid currentColor; border-radius: 12px; }
+.uscite summary { cursor: pointer; font-weight: 650; }
+.uscita { display: flex; align-items: flex-start; gap: 1rem; padding: 1.25rem 0; border-top: 1px solid #ffffff24; }
+.uscita:first-child { margin-top: 1rem; }
+.uscita img { width: clamp(62px, 16vw, 106px); aspect-ratio: 2/3; object-fit: cover; border-radius: 6px; }
+.uscita h3 { margin: .25rem 0; }
+.uscita p { margin: .4rem 0; }
+.uscita-azioni { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .75rem; }

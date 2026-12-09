@@ -250,7 +250,7 @@ const Store = (() => {
     return cambiato;
   }
 
-  return { init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
+  return { inProgrammazione: m => Programmazione.stato(m, spettacoli) === 'in-sala', init, refresh, all, tutti, byId, userState, aggiungi, disfaAggiunta, haFilm, idDiTmdb,
            scarta, riammetti, scartato, quantiScartati,
            toggleSeen, toggleFav, toggleRewatch, togglePronto, rimuovi, ripristina, spostaIn, setRating, setNote, subscribe,
            stato, fondi, quantiToccati, riparaArchivio };

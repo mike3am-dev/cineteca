@@ -8,6 +8,7 @@ on:
       - tools/uscite.py
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: aggiornamento
   cancel-in-progress: false
@@ -28,3 +29,8 @@ jobs:
           git config user.email "actions@github.com"
           git commit -m "Aggiorna le nuove uscite italiane"
           git push
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}

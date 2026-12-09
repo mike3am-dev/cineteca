@@ -219,6 +219,7 @@
     emptyEl.hidden = films.length > 0;
 
     const cercando = filtro.q.trim().length > 0;
+    Uscite.mostra(!cercando && filtro.status === 'cinema');
     const etichetta = { cinema: 'da vedere al cinema', casa: 'da vedere a casa', seen: 'già visti' };
     countEl.textContent = cercando
       ? `${films.length} ${films.length === 1 ? 'risultato' : 'risultati'} in tutta la libreria`

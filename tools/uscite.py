@@ -20,7 +20,8 @@ def normalizza(testo):
 
 def calendario(inizio, fine):
     risultati = {}
-    mesi = {(d.year, d.month) for i in range((fine - inizio).days + 1) if (d := inizio + timedelta(days=i))}
+    giorni = (inizio + timedelta(days=i) for i in range((fine - inizio).days + 1))
+    mesi = {(giorno.year, giorno.month) for giorno in giorni}
     for anno, mese in sorted(mesi):
         base = f"https://www.mymovies.it/film/uscita/{MESI[mese-1]}/{anno}/"
         pagina = 1
@@ -66,13 +67,13 @@ def raccogli():
         generi = [g["name"] for g in d["genres"]]
         regia = next((c["name"] for c in d["credits"]["crew"] if c["job"] == "Director"), "")
         parole = {p["name"] for p in d["keywords"]["keywords"]}
-        if ("superhero" in parole and identita != 969681) or "Famiglia" in generi or ("Commedia" in generi and any(p["iso_3166_1"] == "IT" for p in d["production_countries"])):
+        if "jumanji" in d["title"].casefold() or ("superhero" in parole and identita != 969681) or "Famiglia" in generi or ("Commedia" in generi and any(p["iso_3166_1"] == "IT" for p in d["production_countries"])):
             continue
         trailer = sorted((v for v in d["videos"]["results"] if v["site"] == "YouTube" and v["type"] == "Trailer"), key=lambda v: v["iso_639_1"] != "it")
         fonte = calendario_it.get((normalizza(d["title"]), date[0]))
         cast = d["credits"]["cast"][:8]
         proposte.append(dict(tmdbId=identita, title=d["title"], originalTitle=d["original_title"], release=date[0], releaseFonte="IT",
-                             fonteIt=fonte, director=regia, genres=generi, cast=[c["name"] for c in cast], castDetail=[
+                             fonteIt=fonte, saga=(d.get("belongs_to_collection") or {}).get("name"), director=regia, genres=generi, cast=[c["name"] for c in cast], castDetail=[
                                  dict(name=c["name"], character=c["character"], profile=c["profile_path"]) for c in cast],
                              runtime=d["runtime"], plot=d["overview"], poster=d["poster_path"], backdrop=d["backdrop_path"],
                              trailer="https://www.youtube.com/watch?v="+trailer[0]["key"] if trailer else None))
