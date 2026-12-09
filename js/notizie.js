@@ -13,6 +13,7 @@ const Notizie = (() => {
   const LETTE = 'cineteca:notizie-lette';
   const TMDB = 'https://image.tmdb.org/t/p';
   let dati = null;
+  let ultimaLettura = 0;
   let presentazioni = {};   // data/presentazioni.json: contesto e trama scritti dalla redazione
   let scoperte = null;      // data/scoperte.json: i dieci film di oggi per la cineteca virtuale
   // Le conferme aperte ("sicuro?") e le stelle in attesa: stato di
@@ -48,17 +49,20 @@ const Notizie = (() => {
   };
 
   async function carica() {
-    if (dati) return dati;
+    if (dati && Date.now() - ultimaLettura < 5 * 60000) return dati;
     const leggi = async (file, vuoto) => {
-      try { const res = await fetch(`data/${file}?t=${Date.now()}`); return res.ok ? await res.json() : vuoto; }
+      try { const res = await fetch(`data/${file}`, { cache: 'no-cache' }); return res.ok ? await res.json() : vuoto; }
       catch { return vuoto; }
     };
-    [dati, presentazioni, scoperte] = await Promise.all([
-      leggi('notizie.json', { notizie: [] }),
-      leggi('presentazioni.json', {}),
-      leggi('scoperte.json', null)
+    const [notizie, testi, proposte] = await Promise.all([
+      leggi('notizie.json', null),
+      leggi('presentazioni.json', presentazioni),
+      leggi('scoperte.json', scoperte)
     ]);
-    return dati;
+    if (notizie) { dati = notizie; ultimaLettura = Date.now(); }
+    presentazioni = testi;
+    scoperte = proposte;
+    return dati || { notizie: [] };
   }
 
   /* ── pezzi comuni ─────────────────────────────────────── */
@@ -465,5 +469,8 @@ const Notizie = (() => {
     if (info) { window.open(`https://www.themoviedb.org/movie/${info.dataset.info}?language=it-IT`, '_blank', 'noopener'); }
   });
 
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && document.querySelector('#view-notizie.is-active')) render();
+  });
   return { render };
 })();

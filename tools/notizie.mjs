@@ -605,6 +605,8 @@ await Promise.all(fontiAttive.map(async f => {
   } catch (err) { console.warn(`  ✗ ${f.nome}: ${err.message}`); }
 }));
 
+if (!articoli.length) throw new Error("Nessun articolo dai feed: conservo la rassegna precedente.");
+
 /* ── archivio: la curatela già fatta non si ripaga ────── */
 let archivio = [];
 let segnalazioniVecchie = [];

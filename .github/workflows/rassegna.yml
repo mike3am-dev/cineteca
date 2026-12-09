@@ -12,10 +12,13 @@ on:
       - 'data/curatela.json'
       - 'data/schede.json'
       - 'data/presentazioni.json'
+  schedule:
+    - cron: '37 9 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: aggiornamento
@@ -26,6 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -51,15 +56,21 @@ jobs:
         run: node tools/scoperte.mjs
 
       - name: Pubblica se qualcosa è cambiato
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name  "Cineteca bot"
           git config user.email "actions@github.com"
           git add data/notizie.json data/da-curare.json data/curatela.json data/da-redigere.json data/schede.json \
-                  data/scoperte.json data/da-presentare.json data/presentazioni.json data/libreria-mia.json
+                  data/scoperte.json data/da-presentare.json data/presentazioni.json
+          if [ -f data/libreria-mia.json ]; then git add data/libreria-mia.json; fi
           if git diff --cached --quiet; then
             echo "Nessuna novità."
           else
             git commit -m "Rassegna: aggiornamento"
             git pull --rebase
             git push
+            if [ "$GITHUB_REF_NAME" = "main" ]; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+            fi
           fi

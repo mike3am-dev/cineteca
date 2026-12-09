@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 concurrency:
   group: aggiornamento
@@ -84,6 +85,8 @@ jobs:
         run: node tools/date-da-controllare.mjs
 
       - name: Pubblica se qualcosa è cambiato
+        env:
+          GH_TOKEN: ${{ github.token }}
         if: steps.ora.outputs.procedi == 'si'
         run: |
           git config user.name  "Cineteca bot"
@@ -100,5 +103,8 @@ jobs:
             git add index.html sw.js
             git commit -m "Aggiornamento quotidiano: voti, incassi, streaming, notizie"
             git push
+            if [ "$GITHUB_REF_NAME" = "main" ]; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+            fi
             echo "Pubblicato."
           fi
