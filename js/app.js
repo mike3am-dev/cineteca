@@ -219,6 +219,12 @@
     emptyEl.hidden = films.length > 0;
 
     const cercando = filtro.q.trim().length > 0;
+    const scopri = !cercando && filtro.status === 'scopri';
+    Uscite.mostra(scopri);
+    grid.hidden = scopri;
+    emptyEl.hidden = scopri || films.length > 0;
+    countEl.parentElement.hidden = scopri;
+    $('.controls-right').hidden = scopri;
     const etichetta = { cinema: 'da vedere al cinema', casa: 'da vedere a casa', seen: 'già visti' };
     countEl.textContent = cercando
       ? `${films.length} ${films.length === 1 ? 'risultato' : 'risultati'} in tutta la libreria`
@@ -228,7 +234,7 @@
     heroEl.hidden = cercando || filtro.status !== 'cinema';
     if (!heroEl.hidden) renderHero();
     if ($('#view-perte').classList.contains('is-active')) PerTe.render();
-    if ($('#view-stats').classList.contains('is-active')) Stats.render();
+    if ($('#view-stats').classList.contains('is-active')) renderStatistiche();
   }
 
   /* ── passare da una lista all'altra ───────────────────
@@ -239,10 +245,11 @@
      Cambiare lista non deve spostare la barra sotto il dito: segno
      dov'era prima, ridisegno, e riporto lo scroll dove serve perché
      resti allo stesso punto dello schermo. */
-  const LISTE = ['cinema', 'casa', 'seen'];
+  const LISTE = ['cinema', 'scopri', 'casa'];
 
   function cambiaLista(status, verso = 0) {
-    if (status === filtro.status) return;
+    if (status === 'scopri' && filtro.q) { filtro.q = ''; qInput.value = ''; }
+    else if (status === filtro.status) return;
 
     const barra = $('#filter-status');
     const prima = barra.getBoundingClientRect().top;
@@ -291,12 +298,20 @@
     if (tab) mostraVista(tab.dataset.view);
   });
 
+  function renderStatistiche() {
+    const visti = Store.all().filter(m => m.user.seen).sort((a,b) =>
+      (b.user.seenAt || '').localeCompare(a.user.seenAt || '') || a.title.localeCompare(b.title, 'it'));
+    $('#archivio-visti summary').textContent = `Visti (${visti.length})`;
+    $('#grid-visti').innerHTML = visti.map(card).join('') || '<p>Ancora nessun film visto.</p>';
+    Stats.render();
+  }
+
   function mostraVista(nome) {
     document.querySelectorAll('.tab').forEach(t =>
       t.classList.toggle('is-active', t.dataset.view === nome));
     document.querySelectorAll('.view').forEach(v =>
       v.classList.toggle('is-active', v.id === `view-${nome}`));
-    if (nome === 'stats')   Stats.render();
+    if (nome === 'stats') renderStatistiche();
     if (nome === 'perte')   PerTe.render();
     if (nome === 'notizie') Notizie.render();
     window.scrollTo({ top: 0, behavior: 'smooth' });

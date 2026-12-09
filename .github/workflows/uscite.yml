@@ -1,0 +1,36 @@
+name: Nuove uscite italiane
+on:
+  schedule:
+    - cron: '35 4 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/uscite.py
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: aggiornamento
+  cancel-in-progress: false
+jobs:
+  calendario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - run: python3 tools/uscite.py
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+      - run: |
+          git add data/uscite.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "Cineteca bot"
+          git config user.email "actions@github.com"
+          git commit -m "Aggiorna le nuove uscite italiane"
+          git push
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
+            gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}

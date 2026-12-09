@@ -6,13 +6,13 @@
 <title>CINETECA — la mia biblioteca cinematografica</title>
 <meta name="theme-color" content="#05060B">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png?v=202612090824">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=202612090824">
-<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png?v=202612090824">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png?v=202612091401">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=202612091401">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png?v=202612091401">
 <meta name="apple-mobile-web-app-title" content="Cineteca">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="css/styles.css?v=202612090824">
+<link rel="stylesheet" href="css/styles.css?v=202612091401">
 </head>
 <body>
 
@@ -47,9 +47,9 @@
          che è esattamente quello che hai chiesto cambiando lista. -->
     <div class="controls">
       <div class="chips chips-big" id="filter-status" role="group" aria-label="Dove vedere">
-        <button class="chip is-active" data-status="cinema">🎟️ Cinema</button>
-        <button class="chip" data-status="casa">🛋️ Da vedere</button>
-        <button class="chip" data-status="seen">✓ Visti</button>
+        <button class="chip is-active" data-status="cinema">🎟️ Al cinema</button>
+        <button class="chip" data-status="scopri">Scopri</button>
+        <button class="chip" data-status="casa">🛋️ Sul divano</button>
       </div>
 
       <div class="controls-right">
@@ -84,6 +84,11 @@
       </div>
     </div>
 
+    <section id="uscite" class="uscite" aria-label="Prossime uscite italiane" hidden>
+      <div class="uscite-elenco"></div>
+      <button class="btn btn-ghost uscite-altre" hidden>Mostra altre uscite</button>
+    </section>
+
     <section id="hero" class="hero" hidden></section>
 
     <p class="resultbar" aria-live="polite" aria-atomic="true"><span id="count"></span></p>
@@ -105,6 +110,9 @@
 
   <!-- ══════════ STATISTICHE ══════════ -->
   <section id="view-stats" class="view">
+    <details id="archivio-visti" class="uscite"><summary>Visti</summary>
+      <div id="grid-visti" class="grid"></div>
+    </details>
     <div id="stats"></div>
   </section>
 </main>
@@ -137,23 +145,24 @@
   </p>
 </footer>
 
-<script src="js/avviso.js?v=202612090824"></script>
-<script src="js/programmazione.js?v=202612090824"></script>
-<script src="js/store.js?v=202612090824"></script>
-<script src="js/format.js?v=202612090824"></script>
-<script src="js/charts.js?v=202612090824"></script>
-<script src="js/schede.js?v=202612090824"></script>
-<script src="js/consiglia.js?v=202612090824"></script>
-<script src="js/persone.js?v=202612090824"></script>
-<script src="js/ciechi.js?v=202612090824"></script>
-<script src="js/perte.js?v=202612090824"></script>
-<script src="js/notizie.js?v=202612090824"></script>
-<script src="js/stats.js?v=202612090824"></script>
-<script src="js/detail.js?v=202612090824"></script>
-<script src="js/novita.js?v=202612090824"></script>
+<script src="js/avviso.js?v=202612091401"></script>
+<script src="js/programmazione.js?v=202612091401"></script>
+<script src="js/store.js?v=202612091401"></script>
+<script src="js/format.js?v=202612091401"></script>
+<script src="js/charts.js?v=202612091401"></script>
+<script src="js/schede.js?v=202612091401"></script>
+<script src="js/consiglia.js?v=202612091401"></script>
+<script src="js/persone.js?v=202612091401"></script>
+<script src="js/ciechi.js?v=202612091401"></script>
+<script src="js/perte.js?v=202612091401"></script>
+<script src="js/notizie.js?v=202612091401"></script>
+<script src="js/stats.js?v=202612091401"></script>
+<script src="js/detail.js?v=202612091401"></script>
+<script src="js/novita.js?v=202612091401"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="js/cloud-config.js?v=202612090824"></script>
-<script src="js/app.js?v=202612090824"></script>
-<script src="js/cloud.js?v=202612090824"></script>
+<script src="js/cloud-config.js?v=202612091401"></script>
+<script src="js/uscite.js?v=202612091401"></script>
+<script src="js/app.js?v=202612091401"></script>
+<script src="js/cloud.js?v=202612091401"></script>
 </body>
 </html>

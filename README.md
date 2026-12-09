@@ -187,3 +187,16 @@ node tools/versione.mjs
 Senza, un telefono che ha già aperto la cineteca continua a servire il
 JavaScript vecchio. Lo script avvisa anche se hai aggiunto uno script
 all'index dimenticandolo nell'elenco `SHELL` di `sw.js`.
+
+## Scopri le prossime uscite
+
+Dalla libreria apri **Scopri**, tra **Al cinema** e **Sul divano**. I film visti sono in **Statistiche → Visti**. Le proposte coprono i prossimi
+60 giorni. **+ Cinema** salva il film nella libreria personale sincronizzata.
+**Non mi interessa** vale anche per le scoperte della rassegna. Entrambe le
+azioni si possono annullare dal messaggio di conferma.
+
+Il workflow Nuove uscite italiane aggiorna ogni giorno `data/uscite.json`.
+Parte dai candidati popolari di TMDB, verifica nel dettaglio del film una data
+italiana di tipo 3 (uscita in sala) e cerca titolo e data nel calendario
+MYmovies. La scheda collega la seconda fonte quando le date coincidono.
+Locandina, cast, trama e trailer disponibili provengono da TMDB.
