@@ -190,7 +190,7 @@ all'index dimenticandolo nell'elenco `SHELL` di `sw.js`.
 
 ## Scopri le prossime uscite
 
-In Cinema, apri **Scopri le prossime uscite**. Le proposte coprono i prossimi
+Dalla libreria apri **Scopri**, tra **Al cinema** e **Sul divano**. I film visti sono in **Statistiche → Visti**. Le proposte coprono i prossimi
 60 giorni. **+ Cinema** salva il film nella libreria personale sincronizzata.
 **Non mi interessa** vale anche per le scoperte della rassegna. Entrambe le
 azioni si possono annullare dal messaggio di conferma.

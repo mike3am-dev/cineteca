@@ -17,11 +17,11 @@ const Uscite = (() => {
   }
 
   function render() {
-    if (!box.open || box.hidden) return;
+    if (box.hidden) return;
     const oggi = Programmazione.oggi();
     const disponibili = film.filter(m => !Store.haFilm(m.tmdbId) && !Store.scartato(m.tmdbId)
       && (m.release > oggi || (m.release === oggi && Store.inProgrammazione(m))));
-    const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri la sezione per riprovare.',
+    const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri Scopri per riprovare.',
       pronto: 'Hai esaminato tutte le uscite disponibili.' };
     elenco.innerHTML = disponibili.slice(0, limite).map(m => {
       const immagine = F.poster(m, 'w185');
@@ -54,7 +54,6 @@ const Uscite = (() => {
     render();
   }
 
-  box.addEventListener('toggle', () => { if (box.open) carica(); });
   altri.onclick = () => { limite += 6; render(); };
   elenco.onclick = evento => {
     const btn = evento.target.closest('button');
@@ -70,5 +69,10 @@ const Uscite = (() => {
       Avviso.mostra('Proposta nascosta', 'Annulla', () => Store.riammetti(id));
     }
   };
-  return { mostra(visibile) { box.hidden = !visibile; render(); } };
+  return { mostra(visibile) {
+    const apertura = visibile && box.hidden;
+    box.hidden = !visibile;
+    if (apertura) carica();
+    else render();
+  } };
 })();
