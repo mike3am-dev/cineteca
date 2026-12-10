@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-09T14:11:39.165Z",
+  "preparato": "2026-12-10T11:07:20.365Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -102,14 +102,46 @@
         "Olivia Wilde (Carol Spedding)",
         "Eva Victor (Nadia Hynes)",
         "Will Arnett (Andy Serian)",
-        "Hank Azaria (Peter Serian)",
-        "Alexa Swinton (Viviana Glenn)"
+        "Erik Griffin (Bobby Royster)",
+        "Kaya Ralls (Bronte)"
       ],
       "tramaTmdb": "Alex Serian (Pedro Pascal), un violoncellista di grande talento, torna a casa a Los Angeles dopo vent’anni trascorsi in tournée. La musica, che è stata il filo conduttore e la forza trainante della sua vita, inizia a trascinare Alex in un’avventura che lo cambierà per sempre.",
       "motivi": [
         "dramma, il tuo terreno"
       ],
       "impronta": "Behemoth! - Una vita. Da ricomporre.|276|Tony Gilroy"
+    },
+    {
+      "id": "tmdb-1372443",
+      "tmdbId": 1372443,
+      "imdbId": "tt30093348",
+      "origine": "trailer",
+      "titolo": "Cuore di un campione",
+      "titoloOriginale": "Mr. Irrelevant",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-25",
+      "regia": "Jonathan Levine",
+      "generi": [
+        "Dramma"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 125,
+      "tagline": null,
+      "cast": [
+        "David Corenswet (John Tuggle)",
+        "Isabel May (Katie)",
+        "Michael Shannon (Bill Parcells)",
+        "David Krumholtz (Whitey Horai)",
+        "Greg Hatton (Ron Faye)",
+        "Tandi Wright (Anita Faye)"
+      ],
+      "tramaTmdb": "Ultimo giocatore scelto dai New York Giants nel draft NFL del 1983, John Tuggle smentisce ogni pronostico dentro e fuori dal campo, lottando per l'allenatore Bill Parcells, per il suo nuovo amore e per la squadra, e dimostrando che una speranza straordinaria e la perseveranza possono superare anche le sfide più difficili.",
+      "motivi": [
+        "dramma, il tuo terreno"
+      ],
+      "impronta": "Cuore di un campione|323|Jonathan Levine"
     },
     {
       "id": "tmdb-1003596",
@@ -174,6 +206,40 @@
         "dramma, il tuo terreno"
       ],
       "impronta": "Robbe'|0|Agostino Di Cio"
+    },
+    {
+      "id": "tmdb-1401586",
+      "tmdbId": 1401586,
+      "imdbId": "tt16744566",
+      "origine": "trailer",
+      "titolo": "Sonic 4 - Il film",
+      "titoloOriginale": "Sonic the Hedgehog 4",
+      "anno": "2027",
+      "uscitaItalia": "2027-03-18",
+      "regia": "Jeff Fowler",
+      "generi": [
+        "Commedia",
+        "Azione",
+        "Famiglia",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "USA",
+        "Giappone"
+      ],
+      "durata": null,
+      "tagline": null,
+      "cast": [
+        "Ben Schwartz (Sonic (voice))",
+        "Jim Carrey (Dr. Robotnik)",
+        "Kristen Bell (Amy Rose (voice))",
+        "Idris Elba (Knuckles (voice))",
+        "Keanu Reeves (Shadow (voice))",
+        "James Marsden (Tom Wachowski)"
+      ],
+      "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
+      "motivi": [],
+      "impronta": "Sonic 4 - Il film|467|Jeff Fowler"
     },
     {
       "id": "tmdb-1300926",
@@ -338,97 +404,38 @@
       "impronta": "Mary Anning - Cacciatrice di fossili|411|Marcel Barelli"
     },
     {
-      "id": "tmdb-1538497",
-      "tmdbId": 1538497,
-      "imdbId": "tt38077943",
-      "origine": "trailer",
-      "titolo": "Hexe - Il regno delle streghe",
-      "titoloOriginale": "Hexed",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-26",
-      "regia": "Jason Hand",
+      "id": "tmdb-555604",
+      "tmdbId": 555604,
+      "imdbId": "tt1488589",
+      "origine": "scoperta",
+      "titolo": "Pinocchio di Guillermo del Toro",
+      "titoloOriginale": "Guillermo del Toro's Pinocchio",
+      "anno": "2022",
+      "uscitaItalia": "2022-12-04",
+      "regia": "Mark Gustafson",
       "generi": [
         "Animazione",
-        "Avventura",
         "Fantasy",
-        "Famiglia",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA",
-        "Canada"
-      ],
-      "durata": 103,
-      "tagline": null,
-      "cast": [
-        "Hailee Steinfeld (Billie Doe (voice))",
-        "Rashida Jones (Alice Doe (voice))",
-        "Jodie Foster (Queen Celeste (voice))",
-        "Walton Goggins (Beef Roger Crummchuk (voice))",
-        "Henry Winkler (Nigel (voice))",
-        "Dan Stevens (Hieronymous / Crystal Ball Greeter (voice))"
-      ],
-      "tramaTmdb": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
-      "motivi": [],
-      "impronta": "Hexe - Il regno delle streghe|236|Jason Hand"
-    },
-    {
-      "id": "tmdb-1793631",
-      "tmdbId": 1793631,
-      "imdbId": "tt43576854",
-      "origine": "trailer",
-      "titolo": "Angelo Duro",
-      "titoloOriginale": "Angelo Duro",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-06",
-      "regia": "Gennaro Nunziante",
-      "generi": [
-        "Commedia"
-      ],
-      "paesi": [
-        "Italia"
-      ],
-      "durata": null,
-      "tagline": null,
-      "cast": [
-        "Angelo Duro"
-      ],
-      "tramaTmdb": "Nuovo film con Angelo Duro.",
-      "motivi": [],
-      "impronta": "Angelo Duro|27|Gennaro Nunziante"
-    },
-    {
-      "id": "tmdb-5915",
-      "tmdbId": 5915,
-      "imdbId": "tt0758758",
-      "origine": "scoperta",
-      "titolo": "Into the Wild - Nelle terre selvagge",
-      "titoloOriginale": "Into the Wild",
-      "anno": "2008",
-      "uscitaItalia": "2008-01-25",
-      "regia": "Sean Penn",
-      "generi": [
-        "Avventura",
-        "Dramma"
+        "Avventura"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 148,
-      "tagline": "Nel cuore. Nell'anima.",
+      "durata": 117,
+      "tagline": "L'amore vi darà la vita",
       "cast": [
-        "Emile Hirsch (Christopher McCandless / Alexander Supertramp)",
-        "Marcia Gay Harden (Billie McCandless)",
-        "William Hurt (Walt McCandless)",
-        "Jena Malone (Carine McCandless / Additional Narration (voice))",
-        "Brian H. Dierker (Rainey)",
-        "Catherine Keener (Jan Burres)"
+        "Ewan McGregor (Cricket (voice))",
+        "David Bradley (Geppetto (voice))",
+        "Gregory Mann (Pinocchio / Carlo (voice))",
+        "Burn Gorman (Priest (voice))",
+        "Ron Perlman (Podesta (voice))",
+        "John Turturro (Dottore (voice))"
       ],
-      "tramaTmdb": "Basato su una storia vera. Dopo aver conseguito la laurea alla Emory University, il ventiduenne Christopher McCandless (Emile Hirsch) abbandona la sua vita agiata, da’ in beneficenza i suoi risparmi (24.000 dollari) e parte in un viaggio verso l’ignoto. Il percorso di Christopher lo porta tra l’altro ad attraversare i campi di grano del Sud Dakota e a viaggiare controcorrente lungo il fiume Colorado: Chris incontrerà una serie di pittoreschi personaggi che cambieranno per sempre la sua visuale della vita, e si spingerà ancora oltre per raggiungere l’Alaska e vivere in mezzo alle “terre selvagg",
+      "tramaTmdb": "Geppetto, un vedovo falegname che vive nella grigia Italia fascista, costruisce una marionetta in onore del figlio perduto: Pinocchio. Pinocchio prende vita e, per rendere il padre fiero di lui, intraprende un viaggio in compagnia di Sebastian, il grillo che viveva nel tronco da cui è stato ricavato.",
       "motivi": [
         "avventura: il tuo terreno"
       ],
-      "impronta": "Into the Wild - Nelle terre selvagge|600|Sean Penn"
+      "impronta": "Pinocchio di Guillermo del Toro|301|Mark Gustafson"
     }
   ]
 }

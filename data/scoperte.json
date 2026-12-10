@@ -1,87 +1,88 @@
 {
-  "aggiornato": "2026-12-09T14:11:39.164Z",
-  "giorno": "2026-12-09",
+  "aggiornato": "2026-12-10T11:07:20.364Z",
+  "giorno": "2026-12-10",
   "film": [
     {
-      "tmdbId": 5915,
-      "imdbId": "tt0758758",
-      "title": "Into the Wild - Nelle terre selvagge",
-      "originalTitle": "Into the Wild",
-      "release": "2008-01-25",
+      "tmdbId": 555604,
+      "imdbId": "tt1488589",
+      "title": "Pinocchio di Guillermo del Toro",
+      "originalTitle": "Guillermo del Toro's Pinocchio",
+      "release": "2022-12-04",
       "releaseFonte": "IT",
       "genres": [
-        "Avventura",
-        "Dramma"
+        "Animazione",
+        "Fantasy",
+        "Avventura"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 148,
-      "plot": "Basato su una storia vera. Dopo aver conseguito la laurea alla Emory University, il ventiduenne Christopher McCandless (Emile Hirsch) abbandona la sua vita agiata, da’ in beneficenza i suoi risparmi (24.000 dollari) e parte in un viaggio verso l’ignoto. Il percorso di Christopher lo porta tra l’altro ad attraversare i campi di grano del Sud Dakota e a viaggiare controcorrente lungo il fiume Colorado: Chris incontrerà una serie di pittoreschi personaggi che cambieranno per sempre la sua visuale della vita, e si spingerà ancora oltre per raggiungere l’Alaska e vivere in mezzo alle “terre selvagg",
-      "tagline": "Nel cuore. Nell'anima.",
-      "poster": "/7X8vXr22itEk3JidSLC0mr8Gy8p.jpg",
-      "backdrop": "/87tmTU1NSR5EUGTKsF5rhLwZtZc.jpg",
-      "director": "Sean Penn",
+      "runtime": 117,
+      "plot": "Geppetto, un vedovo falegname che vive nella grigia Italia fascista, costruisce una marionetta in onore del figlio perduto: Pinocchio. Pinocchio prende vita e, per rendere il padre fiero di lui, intraprende un viaggio in compagnia di Sebastian, il grillo che viveva nel tronco da cui è stato ricavato.",
+      "tagline": "L'amore vi darà la vita",
+      "poster": "/tt8l8Iz3pWdlmC0HWNND9EkmInU.jpg",
+      "backdrop": "/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
+      "director": "Mark Gustafson",
       "cast": [
-        "Emile Hirsch",
-        "Marcia Gay Harden",
-        "William Hurt",
-        "Jena Malone",
-        "Brian H. Dierker"
+        "Ewan McGregor",
+        "David Bradley",
+        "Gregory Mann",
+        "Burn Gorman",
+        "Ron Perlman"
       ],
       "castDetail": [
         {
-          "name": "Emile Hirsch",
-          "character": "Christopher McCandless / Alexander Supertramp",
-          "profile": "/NQjX6KjtDDyLnvbxhrU9xQWaYJ.jpg"
+          "name": "Ewan McGregor",
+          "character": "Cricket (voice)",
+          "profile": "/q2UDxfwWnmXTB7khOUF3J9puBVP.jpg"
         },
         {
-          "name": "Marcia Gay Harden",
-          "character": "Billie McCandless",
-          "profile": "/5vxcHIHABJxqhweAsTiXVOhT4SE.jpg"
+          "name": "David Bradley",
+          "character": "Geppetto (voice)",
+          "profile": "/znpkwHitb3pcaJbUmgDqG0YenYp.jpg"
         },
         {
-          "name": "William Hurt",
-          "character": "Walt McCandless",
-          "profile": "/j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ.jpg"
+          "name": "Gregory Mann",
+          "character": "Pinocchio / Carlo (voice)",
+          "profile": "/j2CUCIhS3N7JsVHOUXVxPQT0kxC.jpg"
         },
         {
-          "name": "Jena Malone",
-          "character": "Carine McCandless / Additional Narration (voice)",
-          "profile": "/kGwV9iLmfUxJ6a73ehr0QvAnc8C.jpg"
+          "name": "Burn Gorman",
+          "character": "Priest (voice)",
+          "profile": "/hGmVCoFhe6FfOEvOQdQFuvEQibg.jpg"
         },
         {
-          "name": "Brian H. Dierker",
-          "character": "Rainey",
-          "profile": "/dcMKjuMB9XBJTnGUKoyAHOgI1iK.jpg"
+          "name": "Ron Perlman",
+          "character": "Podesta (voice)",
+          "profile": "/nfky6J9ueey1gMdWMNU9k9YdfGP.jpg"
         },
         {
-          "name": "Catherine Keener",
-          "character": "Jan Burres",
-          "profile": "/n4CTwGszs6cwS1wJRlDQ5Mlh7Ex.jpg"
+          "name": "John Turturro",
+          "character": "Dottore (voice)",
+          "profile": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
         },
         {
-          "name": "Vince Vaughn",
-          "character": "Wayne Westerberg",
-          "profile": "/qImHvsd7SFJh46Ujx50xUfkeMNz.jpg"
+          "name": "Finn Wolfhard",
+          "character": "Candlewick (voice)",
+          "profile": "/3lJmesUtNURlKu2wvS2YbVYTEiw.jpg"
         },
         {
-          "name": "Kristen Stewart",
-          "character": "Tracy Tatro",
-          "profile": "/ryhCjTGqS6G6OprbR0qUEH355lA.jpg"
+          "name": "Cate Blanchett",
+          "character": "Spazzatura (voice)",
+          "profile": "/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
         }
       ],
-      "tmdbRating": 7.795,
-      "tmdbVotes": 10548,
-      "popularity": 12.0781,
-      "trailer": "https://www.youtube.com/watch?v=LcHUVetO9-A",
+      "tmdbRating": 7.983,
+      "tmdbVotes": 3556,
+      "popularity": 8.7033,
+      "trailer": "https://www.youtube.com/watch?v=h7Txf27FDAA",
       "fonte": "avventura: il tuo terreno",
       "categoria": "il tuo genere",
       "perche": "avventura: il tuo terreno",
       "motivi": [
         "avventura: il tuo terreno"
       ],
-      "proposto": "2026-12-09"
+      "proposto": "2026-12-10"
     }
   ],
   "storico": {
@@ -363,6 +364,7 @@
     "533535": "2026-10-08",
     "550205": "2026-10-16",
     "554230": "2026-09-28",
+    "555604": "2026-12-10",
     "569094": "2026-10-02",
     "581528": "2026-10-07",
     "581734": "2026-09-25",

@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-09T14:11:31.552Z",
+  "preparato": "2026-12-10T11:07:08.175Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -79,71 +79,94 @@
   },
   "film": [
     {
-      "id": "tmdb-1226863",
-      "tmdbId": 1226863,
-      "imdbId": "tt28650488",
-      "titolo": "Super Mario Galaxy - Il film",
-      "titoloOriginale": null,
+      "id": "tmdb-1583853",
+      "tmdbId": 1583853,
+      "imdbId": null,
+      "titolo": "Se domani non torno",
+      "titoloOriginale": "Se domani non torno",
       "anno": "2026",
-      "uscitaItalia": "2026-04-01",
-      "lista": "casa",
-      "regia": "Aaron Horvath",
+      "uscitaItalia": "2026-11-05",
+      "lista": "cinema",
+      "regia": "Paola Randi",
       "generi": [
-        "Famiglia",
-        "Commedia",
-        "Avventura",
-        "Fantasy",
-        "Animazione"
+        "Dramma"
       ],
-      "paesi": [
-        "Giappone",
-        "United States"
-      ],
-      "durata": 105,
-      "tagline": "La galassia ti attende.",
+      "paesi": [],
+      "durata": 106,
+      "tagline": null,
       "cast": [
-        "Chris Pratt (Mario (voice))",
-        "Charlie Day (Luigi (voice))",
-        "Anya Taylor-Joy (Princess Peach (voice))",
-        "Jack Black (Bowser (voice))",
-        "Keegan-Michael Key (Toad (voice))",
-        "Benny Safdie (Bowser Jr. (voice))",
-        "Donald Glover (Yoshi (voice))",
-        "Glen Powell (Fox McCloud (voice))"
+        "Sabrina Martina (Giulia Cecchettin)",
+        "Filippo Timi (Gino Cecchettin)",
+        "Tecla Bossi (Elena Cecchettin)",
+        "Tommaso Allione (Davide Cecchettin)",
+        "Paolo Braghetto (Fotografo)",
+        "Sarah Biacchi (Inviata Mediaset)"
       ],
-      "tramaTmdb": "Mario e Luigi, i gemelli idraulici, applicano il loro motto \"Let's-a-go\" per risolvere i problemi di ogni giorno nella loro nuova casa del Regno dei Funghi. Mentre sono impegnati ad aiutare la Principessa Peach e a riportare sulla retta via Bowser, rimpicciolito e imprigionato, incontrano un nuovo compagno: Yoshi. La festa di compleanno della Principessa Peach dà luogo a un'avventura galattica, che vede i due fratelli lanciarsi nello spazio per fermare i loschi piani di Bowser Jr. e salvare la principessa Rosalinda.",
-      "impronta": "Super Mario Galaxy - Il film|521|Aaron Horvath"
+      "tramaTmdb": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+      "impronta": "Se domani non torno|882|Paola Randi"
     },
     {
-      "id": "tmdb-1255833",
-      "tmdbId": 1255833,
-      "imdbId": "tt28535715",
-      "titolo": "Whalefall - Nella balena",
-      "titoloOriginale": null,
+      "id": "tmdb-1567605",
+      "tmdbId": 1567605,
+      "imdbId": null,
+      "titolo": "Scrooge e gli spiriti del Natale",
+      "titoloOriginale": "Ebenezer",
       "anno": "2026",
-      "uscitaItalia": "2026-10-15",
-      "lista": "casa",
-      "regia": "Brian Duffield",
+      "uscitaItalia": "2026-11-12",
+      "lista": "cinema",
+      "regia": "Ti West",
       "generi": [
-        "Thriller"
+        "Fantasy",
+        "Commedia"
       ],
-      "paesi": [
-        "United States"
-      ],
-      "durata": 106,
-      "tagline": "Trattieni il respiro",
+      "paesi": [],
+      "durata": 118,
+      "tagline": null,
       "cast": [
-        "Austin Abrams (Jay Gardiner)",
-        "Josh Brolin (Mitt Gardiner)",
-        "Elisabeth Shue (Zara Gardiner)",
-        "John Ortiz (Hewey)",
-        "Jane Levy (Eva Gardiner)",
-        "Emily Rudd (Nan Gardiner)",
-        "Kamy D. Bruder (Whale Watcher Man)",
-        "Mark Meloro Jr. (Whale Watcher Man)"
+        "Johnny Depp (Ebenezer Scrooge)",
+        "Rupert Grint (Bob Cratchit)",
+        "Daisy Ridley (Clara)",
+        "Ian McKellen (Jacob Marley)",
+        "Andrea Riseborough (Ghost of Christmas Past)",
+        "Sam Claflin (Fred)",
+        "Tramell Tillman (Ghost of Christmas Present)",
+        "Arthur Conti (Young Ebenezer)"
       ],
-      "tramaTmdb": "Dopo la morte di suo padre, Jay Gardiner si immerge al largo della costa centrale della California alla ricerca dei suoi resti, ma viene inghiottito da un'enorme balena. Mentre è intrappolato nel suo ventre con solo un’ora di ossigeno a disposizione, Jay si rende conto che le lezioni apprese a fatica dal padre potrebbero essere la chiave per la sua fuga.",
-      "impronta": "Whalefall - Nella balena|356|Brian Duffield"
+      "tramaTmdb": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
+      "impronta": "Scrooge e gli spiriti del Natale|279|Ti West"
+    },
+    {
+      "id": "tmdb-1538497",
+      "tmdbId": 1538497,
+      "imdbId": null,
+      "titolo": "Hexe - Il regno delle streghe",
+      "titoloOriginale": "Hexed",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-26",
+      "lista": "cinema",
+      "regia": "Jason Hand",
+      "generi": [
+        "Animazione",
+        "Avventura",
+        "Fantasy",
+        "Famiglia",
+        "Commedia"
+      ],
+      "paesi": [],
+      "durata": 103,
+      "tagline": null,
+      "cast": [
+        "Hailee Steinfeld (Billie Doe (voice))",
+        "Rashida Jones (Alice Doe (voice))",
+        "Jodie Foster (Queen Celeste (voice))",
+        "Walton Goggins (Beef Roger Crummchuk (voice))",
+        "Henry Winkler (Nigel (voice))",
+        "Dan Stevens (Hieronymous / Crystal Ball Greeter (voice))",
+        "Brett Gelman (Principal Huggins (voice))",
+        "Tracey Ullman (Quill (voice))"
+      ],
+      "tramaTmdb": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
+      "impronta": "Hexe - Il regno delle streghe|236|Jason Hand"
     }
   ]
 }
