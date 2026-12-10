@@ -93,3 +93,16 @@ test('Il passaggio a Da vedere è automatico e non altera i record sincronizzati
   Store.toggleSeen('m');
   assert.equal(Store.byId('m').user.seen, true);
 });
+
+test('Ultima occasione solo con un calo osservato; uscita solo con cartellone aggiornato', () => {
+  const { Programmazione: p } = browser();
+  const film = { title: 'Film' };
+  const serie = p.storia({ storico: {
+    '2026-12-08': { Film: 3 }, '2026-12-09': { Film: 1 }
+  } });
+  assert.equal(p.avviso(film, serie, '2026-12-09').tipo, 'ultima');
+  assert.equal(p.avviso(film, serie, '2026-12-10'), null);
+  const fuori = p.storia({ storico: { '2026-12-09': { Film: 1 }, '2026-12-10': {} } });
+  assert.equal(p.avviso(film, fuori, '2026-12-10').data, '2026-12-09');
+  assert.equal(p.avviso({ title: 'Altro' }, fuori, '2026-12-10'), null);
+});

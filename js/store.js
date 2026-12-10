@@ -11,6 +11,7 @@ const Store = (() => {
   const KEY = 'cineteca:v1';
 
   let catalog = [];
+  let storicoSale = [];
   let spettacoli = new Map();
   let state = { movies: {}, updatedAt: null };
   const listeners = new Set();
@@ -113,7 +114,10 @@ const Store = (() => {
       releaseDate: m.release ? new Date(`${m.release}T00:00:00`) : null
     }));
     const datiSale = await nuovaProgrammazione;
-    if (datiSale) spettacoli = Programmazione.indicizza(datiSale);
+    if (datiSale) {
+      spettacoli = Programmazione.indicizza(datiSale);
+      storicoSale = Programmazione.storia(datiSale);
+    }
     return { enriched: Boolean(data.enrichedAt), enrichedAt: data.enrichedAt || null, source: data.generatedFrom };
   }
 
@@ -149,7 +153,9 @@ const Store = (() => {
     const listaScelta = user.listaScelta || m.lista;
     const statoCinema = Programmazione.stato(m, spettacoli, oggi);
     const lista = !user.seen && listaScelta === 'cinema' && !statoCinema ? 'casa' : listaScelta;
-    return { ...m, lista, listaScelta, statoCinema, user };
+    const avvisoSale = !user.seen && listaScelta === 'cinema' && statoCinema !== 'in-uscita'
+      ? Programmazione.avviso(m, storicoSale, oggi) : null;
+    return { ...m, lista, listaScelta, statoCinema, avvisoSale, user };
   }
   /* ── i film aggiunti da te ───────────────────────────────
      Dal trailer alla libreria con un tocco: il film non sta nel

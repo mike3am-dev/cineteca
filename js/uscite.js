@@ -3,6 +3,7 @@ const Uscite = (() => {
   const elenco = box.querySelector('.uscite-elenco');
   const altri = box.querySelector('.uscite-altre');
   let film = [];
+  let ricerca = '';
   let limite = 6;
   let stato = 'caricamento';
 
@@ -20,12 +21,14 @@ const Uscite = (() => {
     if (box.hidden) return;
     const oggi = Programmazione.oggi();
     const disponibili = film.filter(m => !Store.haFilm(m.tmdbId) && !Store.scartato(m.tmdbId)
-      && (Store.inProgrammazione(m) || (m.suggeribile !== false && m.release > oggi)));
+      && (ricerca ? [m.title, m.originalTitle, m.director, ...m.cast].some(v => v?.toLocaleLowerCase('it').includes(ricerca))
+        : Store.inProgrammazione(m) || (m.suggeribile !== false && m.release > oggi)));
     const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri Scopri per riprovare.',
-      pronto: 'Hai esaminato tutte le uscite disponibili.' };
+      pronto: ricerca ? 'Nessun altro film nel catalogo Scopri.' : 'Hai esaminato tutte le uscite disponibili.' };
     elenco.innerHTML = disponibili.slice(0, limite).map(m => {
       const immagine = F.poster(m, 'w185');
-      const data = Store.inProgrammazione(m) ? 'In sala oggi' : F.dataLunga(new Date(m.release + 'T00:00:00'));
+      const data = Store.inProgrammazione(m) ? 'In sala oggi' : m.release ? F.dataLunga(new Date(m.release + 'T00:00:00')) : 'Data da definire';
+      const lista = Store.inProgrammazione(m) || m.release > oggi ? 'cinema' : 'casa';
       return `<article class="uscita">
         ${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="">` : ''}
         <div><small>${F.esc(data)} · Italia</small><h3>${F.esc(m.title)}</h3>
@@ -35,7 +38,7 @@ const Uscite = (() => {
         <p>${F.esc(m.cast.slice(0,3).join(', '))}</p>
         <a target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(m.tmdbId)}">TMDB</a>
         ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Data confermata da MYmovies</a>` : ''}</details>
-        <div class="uscita-azioni"><button class="btn btn-primary" data-aggiungi="${m.tmdbId}">+ Cinema</button>
+        <div class="uscita-azioni"><button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Sul divano'}</button>
         ${m.trailer ? `<a class="btn btn-ghost" target="_blank" rel="noopener" href="${F.esc(m.trailer)}">Trailer</a>` : ''}
         <button class="btn btn-ghost" data-salta="${m.tmdbId}">Non mi interessa</button></div></div></article>`;
     }).join('') || `<p>${testo[stato]}</p>`;
@@ -62,14 +65,16 @@ const Uscite = (() => {
     const m = film.find(m => m.tmdbId === id);
     if (!m || Store.haFilm(id) || Store.scartato(id)) return;
     if (btn.dataset.aggiungi) {
-      const aggiunto = Store.aggiungi(m, 'cinema');
-      Avviso.mostra(`${F.esc(m.title)} aggiunto a Cinema`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
+      const aggiunto = Store.aggiungi(m, btn.dataset.lista);
+      Avviso.mostra(`${F.esc(m.title)} aggiunto alla libreria`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
     } else {
       Store.scarta(id);
       Avviso.mostra('Proposta nascosta', 'Annulla', () => Store.riammetti(id));
     }
   };
-  return { mostra(visibile) {
+  return { mostra(visibile, query) {
+    if (query.toLocaleLowerCase('it') !== ricerca) limite = 6;
+    ricerca = query.toLocaleLowerCase('it');
     const apertura = visibile && box.hidden;
     box.hidden = !visibile;
     if (apertura) carica();

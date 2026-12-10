@@ -155,6 +155,7 @@
         </span>` : ''}
       </button>
       <div class="card-meta">
+        ${m.avvisoSale?.tipo === 'ultima' ? '<span class="badge badge-hot">⌛ Ultima occasione?</span><p>Resta in una sola delle tue sale.</p>' : ''}
         <h3>${F.esc(m.title)}</h3>
         <p>${F.esc(F.dataBreve(m.releaseDate))}${
           m.releaseFonte === 'US' || m.releaseFonte === 'globale'
@@ -209,10 +210,29 @@
   }
 
   /* ── render principale ───────────────────────────────── */
+  const avvisiSale = $('#avvisi-sale');
+  let lettiSale = {};
+  try { lettiSale = JSON.parse(localStorage.getItem('cineteca:avvisi-sale')) || {}; } catch {}
+  function mostraAvvisi(films) {
+    const usciti = films.filter(m => m.avvisoSale?.tipo === 'uscito' && lettiSale[m.id] !== m.avvisoSale.data);
+    avvisiSale.hidden = !usciti.length;
+    avvisiSale.innerHTML = usciti.map(m => `<p><b>${F.esc(m.title)}</b> oggi non compare nei cartelloni delle tue sale. Lo trovi in <b>Sul divano</b>.
+      <button class="btn btn-ghost" data-letto="${F.esc(m.id)}" data-data="${m.avvisoSale.data}">Ho letto</button></p>`).join('');
+  }
+  avvisiSale.onclick = evento => {
+    const btn = evento.target.closest('[data-letto]');
+    if (!btn) return;
+    lettiSale[btn.dataset.letto] = btn.dataset.data;
+    try { localStorage.setItem('cineteca:avvisi-sale', JSON.stringify(lettiSale)); } catch {}
+    mostraAvvisi(Store.all());
+  };
+
   function render() {
     giornoRender = Programmazione.oggi();
     const films = visibili();
-    const tot = Store.all().length;
+    const tutti = Store.all();
+    const tot = tutti.length;
+    mostraAvvisi(tutti);
 
     grid.className = `grid${filtro.layout === 'list' ? ' is-list' : ''}`;
     grid.innerHTML = films.map(card).join('');
@@ -220,7 +240,7 @@
 
     const cercando = filtro.q.trim().length > 0;
     const scopri = !cercando && filtro.status === 'scopri';
-    Uscite.mostra(scopri);
+    Uscite.mostra(scopri || cercando, filtro.q.trim());
     grid.hidden = scopri;
     emptyEl.hidden = scopri || films.length > 0;
     countEl.parentElement.hidden = scopri;
