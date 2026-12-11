@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-11T02:53:32.937Z",
+  "preparato": "2026-12-11T23:12:33.686Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -62,7 +62,7 @@
       "Barbie (2023), Greta Gerwig",
       "The Whale (2023), Darren Aronofsky",
       "The Menu (2022), Mark Mylod",
-      "Super Mario Bros. Il Film (2023), Aaron Horvath",
+      "Super Mario Bros. Il Film (2023), Michael Jelenic",
       "La sirenetta (2023), Rob Marshall",
       "C'è ancora domani (2023), Paola Cortellesi",
       "Wonka (2023), Paul King",
@@ -78,6 +78,40 @@
     ]
   },
   "film": [
+    {
+      "id": "tmdb-1003596",
+      "tmdbId": 1003596,
+      "imdbId": "tt21357150",
+      "origine": "trailer",
+      "titolo": "Avengers: Doomsday",
+      "titoloOriginale": "Avengers: Doomsday",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-16",
+      "regia": "Joe Russo",
+      "generi": [
+        "Fantascienza",
+        "Azione",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 151,
+      "tagline": null,
+      "cast": [
+        "Robert Downey Jr. (Victor von Doom  / Doctor Doom)",
+        "Chris Evans (Steve Rogers)",
+        "Chris Hemsworth (Thor)",
+        "Pedro Pascal (Reed Richards / Mister Fantastic)",
+        "Paul Rudd (Scott Lang / Ant-Man)",
+        "Anthony Mackie (Sam Wilson / Captain America)"
+      ],
+      "tramaTmdb": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+      "motivi": [
+        "fantascienza e avventura: il tuo terreno"
+      ],
+      "impronta": "Avengers: Doomsday|384|Joe Russo"
+    },
     {
       "id": "tmdb-1452168",
       "tmdbId": 1452168,
@@ -146,6 +180,39 @@
       "impronta": "Elsinore|0|Simon Stone"
     },
     {
+      "id": "tmdb-1145110",
+      "tmdbId": 1145110,
+      "imdbId": "tt28228084",
+      "origine": "trailer",
+      "titolo": "किंग",
+      "titoloOriginale": "किंग",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-24",
+      "regia": "Siddharth Anand",
+      "generi": [
+        "Azione",
+        "Thriller"
+      ],
+      "paesi": [
+        "India"
+      ],
+      "durata": 197,
+      "tagline": null,
+      "cast": [
+        "शाहरुख़ ख़ान",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "रानी मुखर्जी",
+        "अनिल कपूर"
+      ],
+      "tramaTmdb": null,
+      "motivi": [
+        "thriller, il tuo terreno"
+      ],
+      "impronta": "किंग|0|Siddharth Anand"
+    },
+    {
       "id": "tmdb-1372443",
       "tmdbId": 1372443,
       "imdbId": "tt30093348",
@@ -176,40 +243,6 @@
         "dramma, il tuo terreno"
       ],
       "impronta": "Cuore di un campione|323|Jonathan Levine"
-    },
-    {
-      "id": "tmdb-1003596",
-      "tmdbId": 1003596,
-      "imdbId": "tt21357150",
-      "origine": "trailer",
-      "titolo": "Avengers: Doomsday",
-      "titoloOriginale": "Avengers: Doomsday",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-16",
-      "regia": "Joe Russo",
-      "generi": [
-        "Fantascienza",
-        "Azione",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 151,
-      "tagline": null,
-      "cast": [
-        "Robert Downey Jr. (Victor von Doom  / Doctor Doom)",
-        "Chris Evans (Steve Rogers)",
-        "Chris Hemsworth (Thor)",
-        "Pedro Pascal (Reed Richards / Mister Fantastic)",
-        "Paul Rudd (Scott Lang / Ant-Man)",
-        "Anthony Mackie (Sam Wilson / Captain America)"
-      ],
-      "tramaTmdb": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-      "motivi": [
-        "fantascienza e avventura: il tuo terreno"
-      ],
-      "impronta": "Avengers: Doomsday|384|Joe Russo"
     },
     {
       "id": "tmdb-1869792",
@@ -301,10 +334,10 @@
       "cast": [
         "Ben Schwartz (Sonic (voice))",
         "Jim Carrey (Dr. Robotnik)",
+        "Colleen O'Shaughnessey (Tails (voice))",
         "Kristen Bell (Amy Rose (voice))",
         "Idris Elba (Knuckles (voice))",
-        "Keanu Reeves (Shadow (voice))",
-        "James Marsden (Tom Wachowski)"
+        "Keanu Reeves (Shadow (voice))"
       ],
       "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
       "motivi": [],
@@ -373,101 +406,37 @@
       "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
-      "id": "tmdb-1260649",
-      "tmdbId": 1260649,
-      "imdbId": "tt26735127",
-      "origine": "trailer",
-      "titolo": "Jumanji: Open World",
-      "titoloOriginale": "Jumanji: Open World",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-25",
-      "regia": "Jake Kasdan",
+      "id": "tmdb-515042",
+      "tmdbId": 515042,
+      "imdbId": "tt7775622",
+      "origine": "scoperta",
+      "titolo": "Free Solo - Sfida estrema",
+      "titoloOriginale": "Free Solo",
+      "anno": "2019",
+      "uscitaItalia": "2019-02-21",
+      "regia": "Jimmy Chin",
       "generi": [
-        "Avventura",
-        "Commedia",
-        "Fantasy"
+        "Documentario",
+        "Avventura"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 121,
+      "durata": 100,
       "tagline": null,
       "cast": [
-        "Dwayne Johnson (Dr. Smolder Bravestone)",
-        "Kevin Hart (Franklin 'Mouse' Finbar)",
-        "Jack Black (Professor Sheldon 'Shelly' Oberon)",
-        "Karen Gillan (Ruby Roundhouse)",
-        "Alex Wolff (Spencer Gilpin)",
-        "Morgan Turner (Martha Kaply)"
+        "Alex Honnold (Self)",
+        "Tommy Caldwell (Self)",
+        "Jimmy Chin (Self)",
+        "Sanni McCandless (Self)",
+        "Mikey Schaefer (Self)",
+        "Cheyne Lempe (Self)"
       ],
-      "tramaTmdb": null,
-      "motivi": [],
-      "impronta": "Jumanji: Open World|0|Jake Kasdan"
-    },
-    {
-      "id": "tmdb-771",
-      "tmdbId": 771,
-      "imdbId": "tt0099785",
-      "origine": "scoperta",
-      "titolo": "Mamma, ho perso l'aereo",
-      "titoloOriginale": "Home Alone",
-      "anno": "1991",
-      "uscitaItalia": "1991-01-18",
-      "regia": "Chris Columbus",
-      "generi": [
-        "Commedia",
-        "Famiglia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 103,
-      "tagline": "Quando i McCallister partirono per le vacanze dimenticarono un piccolo dettaglio... Kevin!",
-      "cast": [
-        "Macaulay Culkin (Kevin)",
-        "Joe Pesci (Harry)",
-        "Daniel Stern (Marv)",
-        "John Heard (Peter)",
-        "Roberts Blossom (Marley)",
-        "Catherine O'Hara (Kate)"
-      ],
-      "tramaTmdb": "Nella fretta di prendere l'aereo diretto a Parigi dove vogliono passare le vacanze di Natale, i McCallister, una famiglia numerosa, dimenticano il piccolo Kevin a casa. Due malviventi cercano quindi di entrare nella villetta per fare razzia, ma sarà peggio per loro...",
+      "tramaTmdb": "Segui Alex Honnold mentre prova a diventare la prima persona ad aver mai scalato in solitaria la parete di oltre 900 metri di El Capitan, da molti ritenuto impossibile. Senza corde o attrezzatura di sicurezza, Alex tenta la più grande impresa nella storia dell'arrampicata su roccia.",
       "motivi": [
-        "se ne parla adesso"
+        "avventura: il tuo terreno"
       ],
-      "impronta": "Mamma, ho perso l'aereo|268|Chris Columbus"
-    },
-    {
-      "id": "tmdb-1765072",
-      "tmdbId": 1765072,
-      "imdbId": "tt45368240",
-      "origine": "scoperta",
-      "titolo": "You Can See Everything",
-      "titoloOriginale": "You Can See Everything",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-27",
-      "regia": "Nathan Fielder",
-      "generi": [
-        "Documentario"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 175,
-      "tagline": null,
-      "cast": [
-        "Elizabeth Holmes (Self)",
-        "Nathan Fielder (Self)",
-        "Billy Evans (Self)",
-        "Amanda Seyfried (Self / Elizabeth Holmes)",
-        "Christopher Abbott (Billy Evans)",
-        "Lance Oppenheim (Self)"
-      ],
-      "tramaTmdb": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "You Can See Everything|420|Nathan Fielder"
+      "impronta": "Free Solo - Sfida estrema|283|Jimmy Chin"
     }
   ]
 }

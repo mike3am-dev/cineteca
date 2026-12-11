@@ -1,167 +1,87 @@
 {
-  "aggiornato": "2026-12-11T02:53:32.936Z",
-  "giorno": "2026-12-11",
+  "aggiornato": "2026-12-11T23:12:33.685Z",
+  "giorno": "2026-12-12",
   "film": [
     {
-      "tmdbId": 771,
-      "imdbId": "tt0099785",
-      "title": "Mamma, ho perso l'aereo",
-      "originalTitle": "Home Alone",
-      "release": "1991-01-18",
+      "tmdbId": 515042,
+      "imdbId": "tt7775622",
+      "title": "Free Solo - Sfida estrema",
+      "originalTitle": "Free Solo",
+      "release": "2019-02-21",
       "releaseFonte": "IT",
       "genres": [
-        "Commedia",
-        "Famiglia"
+        "Documentario",
+        "Avventura"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 103,
-      "plot": "Nella fretta di prendere l'aereo diretto a Parigi dove vogliono passare le vacanze di Natale, i McCallister, una famiglia numerosa, dimenticano il piccolo Kevin a casa. Due malviventi cercano quindi di entrare nella villetta per fare razzia, ma sarà peggio per loro...",
-      "tagline": "Quando i McCallister partirono per le vacanze dimenticarono un piccolo dettaglio... Kevin!",
-      "poster": "/aQdJ8Q4CEUq55DTcBjItOyqMhTd.jpg",
-      "backdrop": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-      "director": "Chris Columbus",
-      "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern",
-        "John Heard",
-        "Roberts Blossom"
-      ],
-      "castDetail": [
-        {
-          "name": "Macaulay Culkin",
-          "character": "Kevin",
-          "profile": "/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
-        },
-        {
-          "name": "Joe Pesci",
-          "character": "Harry",
-          "profile": "/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
-        },
-        {
-          "name": "Daniel Stern",
-          "character": "Marv",
-          "profile": "/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
-        },
-        {
-          "name": "John Heard",
-          "character": "Peter",
-          "profile": "/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
-        },
-        {
-          "name": "Roberts Blossom",
-          "character": "Marley",
-          "profile": "/CP19Dvjvx2xSrkyJQEdmAC4wug.jpg"
-        },
-        {
-          "name": "Catherine O'Hara",
-          "character": "Kate",
-          "profile": "/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
-        },
-        {
-          "name": "Angela Goethals",
-          "character": "Linnie",
-          "profile": "/uX0ZLfklHtIk4IHZqduEvlOiNBL.jpg"
-        },
-        {
-          "name": "Devin Ratray",
-          "character": "Buzz",
-          "profile": "/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg"
-        }
-      ],
-      "tmdbRating": 7.477,
-      "tmdbVotes": 13266,
-      "popularity": 108.0867,
-      "trailer": "https://www.youtube.com/watch?v=BqllE1MUbhE",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "proposto": "2026-12-11"
-    },
-    {
-      "tmdbId": 1765072,
-      "imdbId": "tt45368240",
-      "title": "You Can See Everything",
-      "originalTitle": "You Can See Everything",
-      "release": "2026-11-27",
-      "releaseFonte": "IT",
-      "genres": [
-        "Documentario"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 175,
-      "plot": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+      "runtime": 100,
+      "plot": "Segui Alex Honnold mentre prova a diventare la prima persona ad aver mai scalato in solitaria la parete di oltre 900 metri di El Capitan, da molti ritenuto impossibile. Senza corde o attrezzatura di sicurezza, Alex tenta la più grande impresa nella storia dell'arrampicata su roccia.",
       "tagline": null,
-      "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
-      "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "director": "Nathan Fielder",
+      "poster": "/rY37zYTYwQYoKLQbgS6AaQrG3j6.jpg",
+      "backdrop": "/z2uuQasY4gQJ8VDAFki746JWeQJ.jpg",
+      "director": "Jimmy Chin",
       "cast": [
-        "Elizabeth Holmes",
-        "Nathan Fielder",
-        "Billy Evans",
-        "Amanda Seyfried",
-        "Christopher Abbott"
+        "Alex Honnold",
+        "Tommy Caldwell",
+        "Jimmy Chin",
+        "Sanni McCandless",
+        "Mikey Schaefer"
       ],
       "castDetail": [
         {
-          "name": "Elizabeth Holmes",
+          "name": "Alex Honnold",
           "character": "Self",
-          "profile": "/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg"
+          "profile": "/jKpVo1wTFK7VoCULHFKpoxDgHRw.jpg"
         },
         {
-          "name": "Nathan Fielder",
+          "name": "Tommy Caldwell",
           "character": "Self",
-          "profile": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg"
+          "profile": "/jEGsQatwOpN3Cy24y8pBZI4bctS.jpg"
         },
         {
-          "name": "Billy Evans",
+          "name": "Jimmy Chin",
           "character": "Self",
-          "profile": "/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg"
+          "profile": "/3ay242p85A9QzR785SuBv4xASAp.jpg"
         },
         {
-          "name": "Amanda Seyfried",
-          "character": "Self / Elizabeth Holmes",
-          "profile": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
-        },
-        {
-          "name": "Christopher Abbott",
-          "character": "Billy Evans",
-          "profile": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg"
-        },
-        {
-          "name": "Lance Oppenheim",
+          "name": "Sanni McCandless",
           "character": "Self",
-          "profile": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg"
+          "profile": "/62nnVlFdGBtp7eSY9xlPzoIrxlz.jpg"
         },
         {
-          "name": "Christian Rasmus Holmes IV",
+          "name": "Mikey Schaefer",
           "character": "Self",
-          "profile": "/m27JLpdojcJXaRM9gGUaomSUz0a.jpg"
+          "profile": "/ofAL0uF5lb0kKCqx25qU4fK95tb.jpg"
         },
         {
-          "name": "Noel Anne Holmes",
+          "name": "Cheyne Lempe",
           "character": "Self",
-          "profile": "/ja5uFBObNtfDTCq8ETefkoxoV47.jpg"
+          "profile": "/5M8a8dTiggrw5tsJtf8QUdDuT7T.jpg"
+        },
+        {
+          "name": "Mark Synnott",
+          "character": "Self",
+          "profile": "/bNpXIlmwpO1FiMOyl0S7i4ylmDy.jpg"
+        },
+        {
+          "name": "Peter Croft",
+          "character": "Self",
+          "profile": "/cxMN9reokk195T4cpw5AGZ1Ewhd.jpg"
         }
       ],
-      "tmdbRating": 8.323,
-      "tmdbVotes": 484,
-      "popularity": 87.5855,
-      "trailer": "https://www.youtube.com/watch?v=APL01D_3BRU",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
+      "tmdbRating": 7.898,
+      "tmdbVotes": 1638,
+      "popularity": 4.8589,
+      "trailer": "https://www.youtube.com/watch?v=urRVZ4SW7WU",
+      "fonte": "avventura: il tuo terreno",
+      "categoria": "il tuo genere",
+      "perche": "avventura: il tuo terreno",
       "motivi": [
-        "se ne parla adesso"
+        "avventura: il tuo terreno"
       ],
-      "proposto": "2026-12-11"
+      "proposto": "2026-12-12"
     }
   ],
   "storico": {
@@ -431,6 +351,7 @@
     "504253": "2026-10-16",
     "508442": "2026-10-14",
     "508965": "2026-10-21",
+    "515042": "2026-12-12",
     "517814": "2026-10-23",
     "520763": "2026-09-16",
     "522402": "2026-10-02",
