@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-10T11:07:20.365Z",
+  "preparato": "2026-12-11T02:53:32.937Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -112,6 +112,40 @@
       "impronta": "Behemoth! - Una vita. Da ricomporre.|276|Tony Gilroy"
     },
     {
+      "id": "tmdb-1599230",
+      "tmdbId": 1599230,
+      "imdbId": "tt37363222",
+      "origine": "trailer",
+      "titolo": "Elsinore",
+      "titoloOriginale": "Elsinore",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-24",
+      "regia": "Simon Stone",
+      "generi": [
+        "Dramma"
+      ],
+      "paesi": [
+        "Italia",
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 111,
+      "tagline": null,
+      "cast": [
+        "Andrew Scott (Ian Charleson)",
+        "Olivia Colman (Margaret Johnson)",
+        "Billie Piper (Patsy)",
+        "Johnny Flynn (Richard Eyre)",
+        "Luke Thompson (Georgie Randall)",
+        "David Dawson (Derek Jarman)"
+      ],
+      "tramaTmdb": null,
+      "motivi": [
+        "dramma, il tuo terreno"
+      ],
+      "impronta": "Elsinore|0|Simon Stone"
+    },
+    {
       "id": "tmdb-1372443",
       "tmdbId": 1372443,
       "imdbId": "tt30093348",
@@ -208,40 +242,6 @@
       "impronta": "Robbe'|0|Agostino Di Cio"
     },
     {
-      "id": "tmdb-1401586",
-      "tmdbId": 1401586,
-      "imdbId": "tt16744566",
-      "origine": "trailer",
-      "titolo": "Sonic 4 - Il film",
-      "titoloOriginale": "Sonic the Hedgehog 4",
-      "anno": "2027",
-      "uscitaItalia": "2027-03-18",
-      "regia": "Jeff Fowler",
-      "generi": [
-        "Commedia",
-        "Azione",
-        "Famiglia",
-        "Fantascienza"
-      ],
-      "paesi": [
-        "USA",
-        "Giappone"
-      ],
-      "durata": null,
-      "tagline": null,
-      "cast": [
-        "Ben Schwartz (Sonic (voice))",
-        "Jim Carrey (Dr. Robotnik)",
-        "Kristen Bell (Amy Rose (voice))",
-        "Idris Elba (Knuckles (voice))",
-        "Keanu Reeves (Shadow (voice))",
-        "James Marsden (Tom Wachowski)"
-      ],
-      "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
-      "motivi": [],
-      "impronta": "Sonic 4 - Il film|467|Jeff Fowler"
-    },
-    {
       "id": "tmdb-1300926",
       "tmdbId": 1300926,
       "imdbId": "tt32557122",
@@ -275,6 +275,40 @@
       "tramaTmdb": "Red affronta la sua sfida più grande: sopravvivere alla paternità… salvando al contempo il mondo.",
       "motivi": [],
       "impronta": "Angry Birds 3 - Terremoto in famiglia|97|John Rice"
+    },
+    {
+      "id": "tmdb-1401586",
+      "tmdbId": 1401586,
+      "imdbId": "tt16744566",
+      "origine": "trailer",
+      "titolo": "Sonic 4 - Il film",
+      "titoloOriginale": "Sonic the Hedgehog 4",
+      "anno": "2027",
+      "uscitaItalia": "2027-03-18",
+      "regia": "Jeff Fowler",
+      "generi": [
+        "Commedia",
+        "Azione",
+        "Famiglia",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "USA",
+        "Giappone"
+      ],
+      "durata": null,
+      "tagline": null,
+      "cast": [
+        "Ben Schwartz (Sonic (voice))",
+        "Jim Carrey (Dr. Robotnik)",
+        "Kristen Bell (Amy Rose (voice))",
+        "Idris Elba (Knuckles (voice))",
+        "Keanu Reeves (Shadow (voice))",
+        "James Marsden (Tom Wachowski)"
+      ],
+      "tramaTmdb": "Proprio quando la vita a Green Hills sembra tornata alla normalità, un misterioso riccio armato di martello di nome Amy arriva per lanciare un avvertimento: l'acerrimo nemico di Sonic, il Dr. Robotnik, è vivo e sta progettando di riscrivere la storia per governare il mondo. Ora tocca a Sonic e ai suoi amici, insieme a Shadow, intraprendere un emozionante viaggio ad alta velocità nel tempo per fermare Robotnik e la sua nuova creazione apparentemente inarrestabile.",
+      "motivi": [],
+      "impronta": "Sonic 4 - Il film|467|Jeff Fowler"
     },
     {
       "id": "tmdb-1400336",
@@ -371,71 +405,69 @@
       "impronta": "Jumanji: Open World|0|Jake Kasdan"
     },
     {
-      "id": "tmdb-947520",
-      "tmdbId": 947520,
-      "imdbId": "tt36639995",
-      "origine": "trailer",
-      "titolo": "Mary Anning - Cacciatrice di fossili",
-      "titoloOriginale": "Mary Anning, chasseuse de fossiles",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-17",
-      "regia": "Marcel Barelli",
-      "generi": [
-        "Animazione",
-        "Famiglia",
-        "Avventura"
-      ],
-      "paesi": [
-        "Svizzera",
-        "Belgio"
-      ],
-      "durata": 70,
-      "tagline": "La storia della prima paleontologa dell'era moderna",
-      "cast": [
-        "Camille D'Hainaut (Mary Anning (voice))",
-        "Jason Vansilliette (Joseph Anning (voice))",
-        "Alexia Depicker (Molly Anning (voice))",
-        "Bastien Van Dyck (Henry (voice))",
-        "Johanne Pastore (Elisabeth Philpot (voice))",
-        "Laurent Bonnet (Richard Anning (voice))"
-      ],
-      "tramaTmdb": "A 12 anni, Mary è un’adolescente determinata e curiosa, trascorre le sue giornate intenta a esplorare la costa alla ricerca di fossili, quelle strane pietre provenienti da un’altra epoca. È convinta che se riuscirà a svelare il segreto di un misterioso schizzo lasciatole in eredità dal padre, potrà salvare la sua famiglia dalla povertà. Quello che scoprirà renderà Mary la prima paleontologa dell’era moderna.",
-      "motivi": [],
-      "impronta": "Mary Anning - Cacciatrice di fossili|411|Marcel Barelli"
-    },
-    {
-      "id": "tmdb-555604",
-      "tmdbId": 555604,
-      "imdbId": "tt1488589",
+      "id": "tmdb-771",
+      "tmdbId": 771,
+      "imdbId": "tt0099785",
       "origine": "scoperta",
-      "titolo": "Pinocchio di Guillermo del Toro",
-      "titoloOriginale": "Guillermo del Toro's Pinocchio",
-      "anno": "2022",
-      "uscitaItalia": "2022-12-04",
-      "regia": "Mark Gustafson",
+      "titolo": "Mamma, ho perso l'aereo",
+      "titoloOriginale": "Home Alone",
+      "anno": "1991",
+      "uscitaItalia": "1991-01-18",
+      "regia": "Chris Columbus",
       "generi": [
-        "Animazione",
-        "Fantasy",
-        "Avventura"
+        "Commedia",
+        "Famiglia"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 117,
-      "tagline": "L'amore vi darà la vita",
+      "durata": 103,
+      "tagline": "Quando i McCallister partirono per le vacanze dimenticarono un piccolo dettaglio... Kevin!",
       "cast": [
-        "Ewan McGregor (Cricket (voice))",
-        "David Bradley (Geppetto (voice))",
-        "Gregory Mann (Pinocchio / Carlo (voice))",
-        "Burn Gorman (Priest (voice))",
-        "Ron Perlman (Podesta (voice))",
-        "John Turturro (Dottore (voice))"
+        "Macaulay Culkin (Kevin)",
+        "Joe Pesci (Harry)",
+        "Daniel Stern (Marv)",
+        "John Heard (Peter)",
+        "Roberts Blossom (Marley)",
+        "Catherine O'Hara (Kate)"
       ],
-      "tramaTmdb": "Geppetto, un vedovo falegname che vive nella grigia Italia fascista, costruisce una marionetta in onore del figlio perduto: Pinocchio. Pinocchio prende vita e, per rendere il padre fiero di lui, intraprende un viaggio in compagnia di Sebastian, il grillo che viveva nel tronco da cui è stato ricavato.",
+      "tramaTmdb": "Nella fretta di prendere l'aereo diretto a Parigi dove vogliono passare le vacanze di Natale, i McCallister, una famiglia numerosa, dimenticano il piccolo Kevin a casa. Due malviventi cercano quindi di entrare nella villetta per fare razzia, ma sarà peggio per loro...",
       "motivi": [
-        "avventura: il tuo terreno"
+        "se ne parla adesso"
       ],
-      "impronta": "Pinocchio di Guillermo del Toro|301|Mark Gustafson"
+      "impronta": "Mamma, ho perso l'aereo|268|Chris Columbus"
+    },
+    {
+      "id": "tmdb-1765072",
+      "tmdbId": 1765072,
+      "imdbId": "tt45368240",
+      "origine": "scoperta",
+      "titolo": "You Can See Everything",
+      "titoloOriginale": "You Can See Everything",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-27",
+      "regia": "Nathan Fielder",
+      "generi": [
+        "Documentario"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 175,
+      "tagline": null,
+      "cast": [
+        "Elizabeth Holmes (Self)",
+        "Nathan Fielder (Self)",
+        "Billy Evans (Self)",
+        "Amanda Seyfried (Self / Elizabeth Holmes)",
+        "Christopher Abbott (Billy Evans)",
+        "Lance Oppenheim (Self)"
+      ],
+      "tramaTmdb": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "You Can See Everything|420|Nathan Fielder"
     }
   ]
 }

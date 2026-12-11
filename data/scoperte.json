@@ -1,88 +1,167 @@
 {
-  "aggiornato": "2026-12-10T11:07:20.364Z",
-  "giorno": "2026-12-10",
+  "aggiornato": "2026-12-11T02:53:32.936Z",
+  "giorno": "2026-12-11",
   "film": [
     {
-      "tmdbId": 555604,
-      "imdbId": "tt1488589",
-      "title": "Pinocchio di Guillermo del Toro",
-      "originalTitle": "Guillermo del Toro's Pinocchio",
-      "release": "2022-12-04",
+      "tmdbId": 771,
+      "imdbId": "tt0099785",
+      "title": "Mamma, ho perso l'aereo",
+      "originalTitle": "Home Alone",
+      "release": "1991-01-18",
       "releaseFonte": "IT",
       "genres": [
-        "Animazione",
-        "Fantasy",
-        "Avventura"
+        "Commedia",
+        "Famiglia"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 117,
-      "plot": "Geppetto, un vedovo falegname che vive nella grigia Italia fascista, costruisce una marionetta in onore del figlio perduto: Pinocchio. Pinocchio prende vita e, per rendere il padre fiero di lui, intraprende un viaggio in compagnia di Sebastian, il grillo che viveva nel tronco da cui è stato ricavato.",
-      "tagline": "L'amore vi darà la vita",
-      "poster": "/tt8l8Iz3pWdlmC0HWNND9EkmInU.jpg",
-      "backdrop": "/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
-      "director": "Mark Gustafson",
+      "runtime": 103,
+      "plot": "Nella fretta di prendere l'aereo diretto a Parigi dove vogliono passare le vacanze di Natale, i McCallister, una famiglia numerosa, dimenticano il piccolo Kevin a casa. Due malviventi cercano quindi di entrare nella villetta per fare razzia, ma sarà peggio per loro...",
+      "tagline": "Quando i McCallister partirono per le vacanze dimenticarono un piccolo dettaglio... Kevin!",
+      "poster": "/aQdJ8Q4CEUq55DTcBjItOyqMhTd.jpg",
+      "backdrop": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "director": "Chris Columbus",
       "cast": [
-        "Ewan McGregor",
-        "David Bradley",
-        "Gregory Mann",
-        "Burn Gorman",
-        "Ron Perlman"
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "John Heard",
+        "Roberts Blossom"
       ],
       "castDetail": [
         {
-          "name": "Ewan McGregor",
-          "character": "Cricket (voice)",
-          "profile": "/q2UDxfwWnmXTB7khOUF3J9puBVP.jpg"
+          "name": "Macaulay Culkin",
+          "character": "Kevin",
+          "profile": "/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
         },
         {
-          "name": "David Bradley",
-          "character": "Geppetto (voice)",
-          "profile": "/znpkwHitb3pcaJbUmgDqG0YenYp.jpg"
+          "name": "Joe Pesci",
+          "character": "Harry",
+          "profile": "/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
         },
         {
-          "name": "Gregory Mann",
-          "character": "Pinocchio / Carlo (voice)",
-          "profile": "/j2CUCIhS3N7JsVHOUXVxPQT0kxC.jpg"
+          "name": "Daniel Stern",
+          "character": "Marv",
+          "profile": "/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
         },
         {
-          "name": "Burn Gorman",
-          "character": "Priest (voice)",
-          "profile": "/hGmVCoFhe6FfOEvOQdQFuvEQibg.jpg"
+          "name": "John Heard",
+          "character": "Peter",
+          "profile": "/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
         },
         {
-          "name": "Ron Perlman",
-          "character": "Podesta (voice)",
-          "profile": "/nfky6J9ueey1gMdWMNU9k9YdfGP.jpg"
+          "name": "Roberts Blossom",
+          "character": "Marley",
+          "profile": "/CP19Dvjvx2xSrkyJQEdmAC4wug.jpg"
         },
         {
-          "name": "John Turturro",
-          "character": "Dottore (voice)",
-          "profile": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
+          "name": "Catherine O'Hara",
+          "character": "Kate",
+          "profile": "/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
         },
         {
-          "name": "Finn Wolfhard",
-          "character": "Candlewick (voice)",
-          "profile": "/3lJmesUtNURlKu2wvS2YbVYTEiw.jpg"
+          "name": "Angela Goethals",
+          "character": "Linnie",
+          "profile": "/uX0ZLfklHtIk4IHZqduEvlOiNBL.jpg"
         },
         {
-          "name": "Cate Blanchett",
-          "character": "Spazzatura (voice)",
-          "profile": "/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
+          "name": "Devin Ratray",
+          "character": "Buzz",
+          "profile": "/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg"
         }
       ],
-      "tmdbRating": 7.983,
-      "tmdbVotes": 3556,
-      "popularity": 8.7033,
-      "trailer": "https://www.youtube.com/watch?v=h7Txf27FDAA",
-      "fonte": "avventura: il tuo terreno",
-      "categoria": "il tuo genere",
-      "perche": "avventura: il tuo terreno",
+      "tmdbRating": 7.477,
+      "tmdbVotes": 13266,
+      "popularity": 108.0867,
+      "trailer": "https://www.youtube.com/watch?v=BqllE1MUbhE",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
       "motivi": [
-        "avventura: il tuo terreno"
+        "se ne parla adesso"
       ],
-      "proposto": "2026-12-10"
+      "proposto": "2026-12-11"
+    },
+    {
+      "tmdbId": 1765072,
+      "imdbId": "tt45368240",
+      "title": "You Can See Everything",
+      "originalTitle": "You Can See Everything",
+      "release": "2026-11-27",
+      "releaseFonte": "IT",
+      "genres": [
+        "Documentario"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 175,
+      "plot": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+      "tagline": null,
+      "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+      "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "director": "Nathan Fielder",
+      "cast": [
+        "Elizabeth Holmes",
+        "Nathan Fielder",
+        "Billy Evans",
+        "Amanda Seyfried",
+        "Christopher Abbott"
+      ],
+      "castDetail": [
+        {
+          "name": "Elizabeth Holmes",
+          "character": "Self",
+          "profile": "/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg"
+        },
+        {
+          "name": "Nathan Fielder",
+          "character": "Self",
+          "profile": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg"
+        },
+        {
+          "name": "Billy Evans",
+          "character": "Self",
+          "profile": "/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg"
+        },
+        {
+          "name": "Amanda Seyfried",
+          "character": "Self / Elizabeth Holmes",
+          "profile": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
+        },
+        {
+          "name": "Christopher Abbott",
+          "character": "Billy Evans",
+          "profile": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg"
+        },
+        {
+          "name": "Lance Oppenheim",
+          "character": "Self",
+          "profile": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg"
+        },
+        {
+          "name": "Christian Rasmus Holmes IV",
+          "character": "Self",
+          "profile": "/m27JLpdojcJXaRM9gGUaomSUz0a.jpg"
+        },
+        {
+          "name": "Noel Anne Holmes",
+          "character": "Self",
+          "profile": "/ja5uFBObNtfDTCq8ETefkoxoV47.jpg"
+        }
+      ],
+      "tmdbRating": 8.323,
+      "tmdbVotes": 484,
+      "popularity": 87.5855,
+      "trailer": "https://www.youtube.com/watch?v=APL01D_3BRU",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-12-11"
     }
   ],
   "storico": {
@@ -174,6 +253,7 @@
     "694": "2026-10-21",
     "752": "2026-10-07",
     "769": "2026-09-30",
+    "771": "2026-12-11",
     "775": "2026-09-17",
     "782": "2026-10-08",
     "797": "2026-09-24",
@@ -423,7 +503,8 @@
     "1377237": "2026-10-24",
     "1419406": "2026-10-05",
     "1439930": "2026-09-18",
-    "1560520": "2026-09-17"
+    "1560520": "2026-09-17",
+    "1765072": "2026-12-11"
   },
   "persone": {
     "Denis Villeneuve": 137427,
