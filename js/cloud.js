@@ -59,7 +59,7 @@ const Cloud = (() => {
           return Object.keys(a).length === Object.keys(b).length &&
             Object.keys(a).every(k => uguali(a[k], b[k]));
         };
-        const campi = ['movies', 'extra', 'scartati', 'riammessi'];
+        const campi = ['movies', 'extra', 'scartati', 'riammessi', 'titoliEsclusi'];
         if (campi.every(k => uguali(locale[k] || {}, remoto[k] || {}))) return segnala('collegato');
         const data = { ...remoto, ...locale };
         const scrittura = riga

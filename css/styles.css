@@ -1662,3 +1662,39 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
   #stats .ph-numbers div:last-child { grid-column:1/-1; }
   .ph-numbers span { margin-top:5px; }
 }
+
+/* Calendario e disponibilità in Italia */
+#percorsi.linea-tempo { gap:10px; padding:6px 0 14px; scroll-padding-inline:1px; }
+.linea-tempo button { flex:1 0 168px; min-height:80px; padding:13px 10px 13px 62px; border-radius:17px;
+  background:var(--panel-2); color:var(--ink); overflow:hidden; }
+#percorsi.linea-tempo button { justify-content:center; gap:4px; }
+.linea-tempo button:first-child { padding-left:18px; flex:0 0 88px; }
+.linea-tempo button::before { inset:auto 0 0; height:3px; border:0; background:var(--line-2); }
+.linea-tempo button[aria-pressed=true] { background:var(--ink); color:var(--bg); }
+.linea-tempo button[aria-pressed=true]::before { background:var(--accent); }
+.linea-tempo button b::before { display:none; }
+.linea-tempo img { position:absolute; left:10px; width:42px; height:60px; object-fit:cover; border-radius:7px; }
+.linea-tempo i { position:absolute; left:5px; bottom:5px; color:white; background:#15192e; font:600 11px/21px var(--ff); border-radius:50%; width:21px; text-align:center; }
+#percorsi.linea-tempo b { font-size:14px; text-transform:none; white-space:nowrap; }
+.linea-tempo b::first-letter { text-transform:uppercase; }
+.linea-tempo span { font-weight:550; color:var(--ink-2); }
+.linea-tempo [aria-pressed=true] span { color:inherit; }
+#servizi { margin:0 0 5px; }
+#credito-offerte,.fonte-offerte { color:var(--ink-2); font-size:13px; line-height:1.45; }
+.disponibile { display:grid; gap:5px; margin-top:9px; font-size:13px; line-height:1.4; font-weight:550; }
+.is-list .disponibile { flex-basis:100%; }
+.disponibile span { display:block; }
+.disponibile a,.fonte-offerte a { color:var(--accent); text-underline-offset:3px; }
+.disponibile .prezzo-basso { color:var(--good); font-weight:750; }
+.d-section .disponibile { font-size:15px; }
+@media(max-width:700px) {
+  #percorsi.linea-tempo { gap:7px; }
+  .linea-tempo button { flex-basis:155px; padding-left:51px; min-height:70px; }
+  .linea-tempo button:first-child { flex-basis:68px; padding-left:10px; }
+  .linea-tempo img { width:34px; height:50px; left:8px; }
+  #percorsi.linea-tempo b,.disponibile { font-size:12px; }
+}
+#esclusi { margin-top:-12px; }
+#esclusi summary { padding:12px 0; color:var(--ink-2); }
+#esclusi p { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+#esclusi a { color:var(--accent); }

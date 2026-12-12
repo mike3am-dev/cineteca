@@ -63,8 +63,9 @@ const FONTI = [
   { nome: 'The Guardian',  url: 'https://www.theguardian.com/film/rss',           lingua: 'en', peso: 1.1 }
 ];
 
-const GIORNI   = 10;   // oltre, un articolo non è più notizia
-const MEMORIA  = 14;   // per quanto conservo l'archivio (e la curatela già pagata)
+import '../js/freschezza.js';
+const GIORNI   = 7;   // oltre, un articolo non è più notizia
+const MEMORIA  = GIORNI;   // per quanto conservo l'archivio (e la curatela già pagata)
 
 /* ── chiavi ──────────────────────────────────────────── */
 async function chiavi() {
@@ -484,7 +485,7 @@ async function accaddeOggi(movies, lib) {
    Il modo più onesto di scoprire un film è vederne il trailer
    prima che esca. Qui: i film sotto i riflettori (in arrivo, in
    sala, di tendenza) che NON hai in libreria e che hanno
-   pubblicato un trailer negli ultimi dieci giorni. Con abbastanza
+   pubblicato un trailer negli ultimi sette giorni. Con abbastanza
    dati da poterli aggiungere alla libreria con un tocco, e una
    riga che dice perché potrebbero piacerti — quando c'è un
    legame vero con quello che hai visto.                        */
@@ -496,14 +497,14 @@ async function trailerDellaSettimana(movies, lib, trend) {
   if (!KEY) return [];
   const inLib = new Set(movies.map(m => m.tmdbId).filter(Boolean));
   const candidati = trend.filter(t => !inLib.has(t.id)).slice(0, 50);
-  const limite = Date.now() - 10 * 86400000;
+
   const out = [];
 
   await aLotti(candidati, 5, async t => {
     const d = await tmdb(`/movie/${t.id}`, { append_to_response: 'videos,credits,release_dates', include_video_language: 'it,en,null' });
     if (!d) return;
     const video = (d.videos?.results || [])
-      .filter(v => v.site === 'YouTube' && ['Trailer', 'Teaser'].includes(v.type) && v.published_at && new Date(v.published_at).getTime() >= limite)
+      .filter(v => v.site === 'YouTube' && ['Trailer', 'Teaser'].includes(v.type) && Freschezza.valida(v.published_at))
       .sort((a, b) => (b.type === 'Trailer') - (a.type === 'Trailer') || (b.iso_639_1 === 'it') - (a.iso_639_1 === 'it') || new Date(b.published_at) - new Date(a.published_at))[0];
     if (!video) return;
 
@@ -618,14 +619,14 @@ try {
 const gia = new Map(archivio.map(n => [n.link, n]));
 
 /* ── selezione ────────────────────────────────────────── */
-const limite = Date.now() - GIORNI * 86400000;
+
 const tenuti = [];
 const vistiLink = new Set();
 
 for (const a of articoli) {
   if (vistiLink.has(a.link)) continue;
   vistiLink.add(a.link);
-  if (a.data && new Date(a.data).getTime() < limite) continue;
+  if (!Freschezza.valida(a.data)) continue;
 
   const testo = normalizza(`${a.titolo} ${a.sommario} ${a.categorie.join(' ')}`);
   const soloTitolo = normalizza(a.titolo);
@@ -722,7 +723,7 @@ if (senzaFoto.length) console.log(`Foto cercate nelle pagine: ${trovate}/${senza
 const attive = new Set(fontiAttive.map(f => f.nome));
 for (const n of archivio) {
   if (vistiLink.has(n.link) || !attive.has(n.fonte)) continue;
-  if (new Date(n.data || n.vistoIl).getTime() < Date.now() - MEMORIA * 86400000) continue;
+  if (!Freschezza.valida(n.data)) continue;
   if (n.lingua === 'en' && !n.it) continue;
   if (!Array.isArray(n.soggetti)) continue;   // forma vecchia dell'archivio
   tenuti.push({ ...n, rilievo: Math.max(0, (n.rilievo || 0) - 2) });
@@ -855,7 +856,7 @@ const notizieOut = uniche
     immagineGrande: n.immagineGrande || null, fotoCercata: !!n.fotoCercata
   }));
 
-await writeFile(join(ROOT, 'data', 'notizie.json'), JSON.stringify({
+await writeFile(join(ROOT, 'data', 'notizie.json'), JSON.stringify(Freschezza.filtra({
   aggiornato: new Date().toISOString(),
   curatela: Object.keys(curatela).length > 0,
   fonti: fontiAttive.map(f => f.nome),
@@ -872,7 +873,7 @@ await writeFile(join(ROOT, 'data', 'notizie.json'), JSON.stringify({
   accaddeOggi: anniversari,
   trailer: trailerSettimana,
   notizie: notizieOut
-}, null, 2) + '\n');
+}), null, 2) + '\n');
 
 /* La curatela si pota da sola: un link sparito dai feed e
    dall'archivio non tornerà, non serve conservarne la riscrittura. */
