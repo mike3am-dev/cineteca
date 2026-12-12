@@ -1361,11 +1361,56 @@ main{ max-width:var(--maxw); margin-inline:auto; padding:0 var(--pad) 96px; }
 
 .uscite { margin: 1rem 0; padding: 1rem; border: 1px solid currentColor; border-radius: 12px; }
 .uscite summary { cursor: pointer; font-weight: 650; }
-.uscita { display: flex; align-items: flex-start; gap: 1rem; padding: 1.25rem 0; border-top: 1px solid #ffffff24; }
-.uscita:first-child { margin-top: 1rem; }
-.uscita img { width: clamp(62px, 16vw, 106px); aspect-ratio: 2/3; object-fit: cover; border-radius: 6px; }
-.uscita h3 { margin: .25rem 0; }
-.uscita p { margin: .4rem 0; }
-.uscita-azioni { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .75rem; }
+#uscite { padding:0; border:0; margin:20px 0; }
+.uscite-elenco { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.uscita {
+  display:flex; flex-direction:column; min-width:0; overflow-wrap:anywhere;
+  padding:clamp(18px,1.8vw,26px); border:1px solid var(--line); border-radius:var(--r-l);
+  background:linear-gradient(140deg,#151925,#0d1019 72%);
+}
+.uscita-testa { display:grid; grid-template-columns:30% minmax(0,1fr); align-items:center; gap:5%; }
+.uscita-poster {
+  position:relative; aspect-ratio:2/3; border-radius:var(--r-s); overflow:hidden;
+  background:var(--bg-2) url('../assets/icon-192.png') center/45% no-repeat;
+  box-shadow:0 10px 24px #0006;
+}
+.uscita-poster img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.uscita-info small { color:var(--accent); font:600 12px/1.4 var(--ff-mono); text-transform:uppercase; letter-spacing:.06em; }
+.uscita-info .in-sala { color:var(--good); }
+.uscita-info .in-sala::before { content:""; display:inline-block; width:7px; height:7px; border-radius:50%; background:currentColor; margin-right:7px; }
+.uscita h3 { margin:7px 0; font-size:clamp(22px,2vw,30px); letter-spacing:-.03em; line-height:1.12; text-wrap:balance; }
+.uscita-info p { margin:4px 0; font-size:14px; line-height:1.45; }
+.uscita-info span, .uscita-paesi, .uscita-generi { color:var(--ink-2); }
+.uscita-info .uscita-generi { margin-bottom:14px; }
+.uscita-testo { margin:20px 0 4px; font-size:15px; line-height:1.55; color:#d5d9e6; }
+.uscita-testo p { margin:0 0 6px; max-width:65ch; }
+.uscita summary { display:flex; align-items:center; gap:8px; min-height:44px; list-style:none; color:var(--ink-2); font-size:14px; }
+.uscita summary::-webkit-details-marker { display:none; }
+.uscita summary::after { content:""; width:6px; height:6px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg) translateY(-2px); }
+.uscita details[open] summary::after { transform:rotate(225deg); }
+.uscita details a { display:inline-block; padding:10px 0; color:var(--accent); }
+.uscita-azioni { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin-top:auto; padding-top:14px; border-top:1px solid var(--line); }
+.uscita-azioni .btn { font-size:14px; min-height:44px; padding:10px 16px; box-shadow:none; text-decoration:none; justify-content:center; }
+.uscita-azioni a span { border-left:9px solid currentColor; border-block:6px solid transparent; }
+.uscita-salta { margin-left:auto; min-height:44px; background:none; border:0; color:var(--ink-2); font:500 13px var(--ff); cursor:pointer; padding:0 4px; }
+.uscita-salta:hover, .uscita summary:hover { color:var(--ink); }
+.uscite-altre { display:flex; margin:22px auto; }
+@media(max-width:980px) {
+  .uscite-elenco { grid-template-columns:minmax(0,1fr); gap:16px; max-width:680px; margin:auto; }
+  .uscita-testa { grid-template-columns:min(32%,155px) minmax(0,1fr); }
+}
+@media(max-width:520px) {
+  .uscita { padding:15px; border-radius:var(--r-m); }
+  .uscita-info small { font-size:11px; }
+  .uscita-info p { font-size:13px; line-height:1.35; }
+  .uscita-info .uscita-generi { margin-bottom:9px; }
+  .uscita-testo { margin-top:15px; }
+  .uscita-azioni .btn { padding:10px 13px; flex:1 1 auto; }
+  .uscita-azioni { gap:6px; padding-top:10px; }
+  .uscita-salta { font-size:12px; }
+}
+@media(max-width:389px) {
+  .uscita-salta { flex-basis:100%; }
+}
 
 .ras-scheda-link { display:flex; flex-direction:column; color:inherit; text-decoration:none; }

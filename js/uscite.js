@@ -31,7 +31,7 @@ const Uscite = (() => {
     const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri Scopri per riprovare.',
       pronto: ricerca ? 'Nessun altro film nel catalogo Scopri.' : 'Hai esaminato tutte le uscite disponibili.' };
     elenco.innerHTML = disponibili.slice(0, limite).map(m => {
-      const immagine = F.poster(m, 'w185');
+      const immagine = F.poster(m, 'w342');
       const data = Store.inProgrammazione(m) ? 'In sala oggi' : m.release ? F.dataLunga(new Date(m.release + 'T00:00:00')) : 'Data da definire';
       const lista = Store.inProgrammazione(m) || m.release > oggi ? 'cinema' : 'casa';
       const presentazione = presentazioni[`tmdb-${m.tmdbId}`];
@@ -43,21 +43,31 @@ const Uscite = (() => {
       const seguito = fineFrase < 0 ? '' : testoTrama.slice(fineFrase + 1).trim();
       const motivo = presentazione?.contesto || affinita(m)[1];
       const cast = (m.cast || []).slice(0, 2).join(', ');
+      const dati = [...m.genres.slice(0, 2), m.runtime && F.durata(m.runtime)].filter(Boolean);
       return `<article class="uscita">
-        ${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="">` : ''}
-        <div><small>${F.esc(data)}${m.countries?.length ? ` · ${F.esc(m.countries.join(', '))}` : ''}</small><h3>${F.esc(m.title)}</h3>
-        <p>${F.esc([m.director, ...m.genres.slice(0,2)].filter(Boolean).join(' · '))}</p>
-        ${cast ? `<p>Con ${F.esc(cast)}</p>` : ''}
+        <header class="uscita-testa">
+          <div class="uscita-poster">${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="" onerror="this.remove()">` : ''}</div>
+          <div class="uscita-info">
+            <small class="${Store.inProgrammazione(m) ? 'in-sala' : ''}">${F.esc(data)}</small>
+            <h3>${F.esc(m.title)}</h3>
+            <p class="uscita-generi">${F.esc(dati.join(' · '))}</p>
+            ${m.director ? `<p><span>Regia</span> ${F.esc(m.director)}</p>` : ''}
+            ${cast ? `<p><span>Con</span> ${F.esc(cast)}</p>` : ''}
+            ${m.countries?.length ? `<p class="uscita-paesi">${F.esc(m.countries.join(', '))}</p>` : ''}
+          </div>
+        </header>
+        <div class="uscita-testo">
         ${breve ? `<p>${F.esc(breve)}</p>` : ''}
+        <details><summary>Dettagli</summary>
         ${motivo ? `<p>${F.esc(motivo)}</p>` : ''}
-        <details><summary>Trama e dettagli</summary>
         ${seguito ? `<p>${F.esc(seguito)}</p>` : ''}
         ${(m.cast || []).length > 2 ? `<p>Nel cast anche ${F.esc(m.cast.slice(2).join(', '))}</p>` : ''}
         <a target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(m.tmdbId)}">TMDB</a>
         ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Data confermata da MYmovies</a>` : ''}</details>
+        </div>
         <div class="uscita-azioni"><button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Sul divano'}</button>
-        ${m.trailer ? `<a class="btn btn-ghost" target="_blank" rel="noopener" href="${F.esc(m.trailer)}">Trailer</a>` : ''}
-        <button class="btn btn-ghost" data-salta="${m.tmdbId}">Non mi interessa</button></div></div></article>`;
+        ${m.trailer ? `<a class="btn btn-ghost" target="_blank" rel="noopener" href="${F.esc(m.trailer)}"><span aria-hidden="true"></span> Trailer</a>` : ''}
+        <button class="uscita-salta" data-salta="${m.tmdbId}">Non mi interessa</button></div></article>`;
     }).join('') || `<p>${testo[stato]}</p>`;
     altri.hidden = disponibili.length <= limite;
   }
