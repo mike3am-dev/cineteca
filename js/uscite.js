@@ -32,7 +32,11 @@ const Uscite = (() => {
       const lista = Store.inProgrammazione(m) || m.release > oggi ? 'cinema' : 'casa';
       const presentazione = presentazioni[`tmdb-${m.tmdbId}`];
       const trama = presentazione?.trama || m.plot || '';
-      const breve = trama.length > 200 ? trama.slice(0, 197).replace(/\s+\S*$/, '') + '…' : trama;
+      // La prima frase resta visibile; il seguito compare solo nei dettagli.
+      const testoTrama = trama.trim();
+      const fineFrase = testoTrama.search(/[.!?](?=\s|$)/);
+      const breve = fineFrase < 0 ? testoTrama : testoTrama.slice(0, fineFrase + 1);
+      const seguito = fineFrase < 0 ? '' : testoTrama.slice(fineFrase + 1).trim();
       const motivo = presentazione?.contesto || affinita(m)[1];
       const cast = (m.cast || []).slice(0, 2).join(', ');
       return `<article class="uscita">
@@ -42,8 +46,9 @@ const Uscite = (() => {
         ${cast ? `<p>Con ${F.esc(cast)}</p>` : ''}
         ${breve ? `<p>${F.esc(breve)}</p>` : ''}
         ${motivo ? `<p>${F.esc(motivo)}</p>` : ''}
-        <details><summary>Trama e dettagli</summary><p>${F.esc(m.plot || 'Trama in arrivo.')}</p>
-        <p>${F.esc(m.cast.slice(0,3).join(', '))}</p>
+        <details><summary>Trama e dettagli</summary>
+        ${seguito ? `<p>${F.esc(seguito)}</p>` : ''}
+        ${(m.cast || []).length > 2 ? `<p>Nel cast anche ${F.esc(m.cast.slice(2).join(', '))}</p>` : ''}
         <a target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(m.tmdbId)}">TMDB</a>
         ${m.fonteIt ? ` · <a target="_blank" rel="noopener" href="${F.esc(m.fonteIt)}">Data confermata da MYmovies</a>` : ''}</details>
         <div class="uscita-azioni"><button class="btn btn-primary" data-aggiungi="${m.tmdbId}" data-lista="${lista}">+ ${lista === 'cinema' ? 'Al cinema' : 'Sul divano'}</button>
