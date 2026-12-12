@@ -8,7 +8,7 @@
    quando la rete non c'è.
    ══════════════════════════════════════════════════════════ */
 
-const CACHE = 'cineteca-v202612121222';
+const CACHE = 'cineteca-v202612121326';
 const SHELL = [
   './', './index.html', './css/styles.css',
   './js/avviso.js', './js/programmazione.js', './js/store.js', './js/format.js', './js/charts.js',
@@ -27,7 +27,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k))))
+      .then(ks => Promise.all(ks.filter(k => k.startsWith('cineteca-v') && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -35,7 +35,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const { request } = e;
   if (request.method !== 'GET') return;
-  if (!request.url.startsWith('http')) return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
 
   e.respondWith(
     fetch(request)
@@ -48,10 +49,12 @@ self.addEventListener('fetch', e => {
         return res;
       })
       .catch(async () => {
-        const hit = await caches.match(request);
+        // La shell è precaricata senza la versione nella query.
+        const cache = await caches.open(CACHE);
+        const hit = await cache.match(request, { ignoreSearch: ['style', 'script'].includes(request.destination) });
         if (hit) return hit;
         // Navigazione offline senza corrispondenza: rimando alla home.
-        if (request.mode === 'navigate') return caches.match('./index.html');
+        if (request.mode === 'navigate') return cache.match('./index.html');
         return Response.error();
       })
   );

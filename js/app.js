@@ -179,10 +179,18 @@
     const cd = F.countdown(prossimo.releaseDate);
     if (!cd.length) return;
 
-    box.innerHTML = cd.map(c =>
-      `<span class="cd"><b>${String(c.v).padStart(2, '0')}</b><i>${c.l[0]}</i></span>`).join('');
+    if (box.children.length !== cd.length) {
+      box.innerHTML = cd.map(() => '<span class="cd"><b></b><i></i></span>').join('');
+    }
+    cd.forEach((c, i) => {
+      const cella = box.children[i];
+      const valore = String(c.v).padStart(2, '0');
+      if (cella.firstChild.textContent !== valore) cella.firstChild.textContent = valore;
+      if (cella.lastChild.textContent !== c.l[0]) cella.lastChild.textContent = c.l[0];
+    });
   }
 
+  let ultimaHero;
   function renderHero() {
     const next = Store.all()
       .filter(m => m.lista === 'cinema' && !m.user.seen && m.statoCinema === 'in-uscita')
@@ -193,6 +201,9 @@
     heroEl.hidden = false;
 
     const bg = F.backdrop(next) || F.poster(next, 'w780');
+    const chiave = JSON.stringify([next.id, bg, next.title, next.release, next.director, next.trailer]);
+    if (chiave === ultimaHero) return tickCountdown();
+    ultimaHero = chiave;
     heroEl.innerHTML = `
       ${bg ? `<img class="hero-bg" src="${bg}" alt="">` : ''}
       <button class="hero-inner" data-open="${F.esc(next.id)}">
@@ -200,13 +211,11 @@
         <h1>${F.esc(next.title)}</h1>
         <p class="hero-sub">${F.esc(F.dataLunga(next.releaseDate))}${
           next.director ? ` · ${F.esc(next.director)}` : ''}</p>
-        <div class="hero-count">
-          ${F.countdown(next.releaseDate).map(c =>
-            `<span class="cd"><b>${String(c.v).padStart(2, '0')}</b><i>${c.l[0]}</i></span>`).join('')}
-        </div>
+        <div class="hero-count"></div>
       </button>
       ${next.trailer ? `<a class="hero-trailer" href="${F.esc(next.trailer)}" target="_blank" rel="noopener"
         aria-label="Trailer"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8V4z"/></svg></a>` : ''}`;
+    tickCountdown();
   }
 
   /* ── render principale ───────────────────────────────── */
@@ -241,6 +250,8 @@
     const cercando = filtro.q.trim().length > 0;
     const scopri = !cercando && filtro.status === 'scopri';
     Uscite.mostra(scopri || cercando, filtro.q.trim());
+    $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
+    $('#view-library').dataset.lista = cercando ? 'ricerca' : filtro.status;
     grid.hidden = scopri;
     emptyEl.hidden = scopri || films.length > 0;
     countEl.parentElement.hidden = scopri;
@@ -262,24 +273,15 @@
      arriva toccando o scorrendo col dito: è lo stesso movimento,
      quindi è lo stesso codice.
 
-     Cambiare lista non deve spostare la barra sotto il dito: segno
-     dov'era prima, ridisegno, e riporto lo scroll dove serve perché
-     resti allo stesso punto dello schermo. */
+  */
   const LISTE = ['cinema', 'scopri', 'casa'];
 
   function cambiaLista(status, verso = 0) {
-    if (status === 'scopri' && filtro.q) { filtro.q = ''; qInput.value = ''; }
-    else if (status === filtro.status) return;
-
-    const barra = $('#filter-status');
-    const prima = barra.getBoundingClientRect().top;
-
+    const aggiorna = filtro.q || status !== filtro.status;
+    filtro.q = qInput.value = '';
     filtro.status = status;
-    syncChips('#filter-status', 'status');
-    render();
-
-    const scarto = barra.getBoundingClientRect().top - prima;
-    if (scarto) window.scrollBy(0, scarto);
+    mostraVista('library');
+    if (aggiorna) render();
 
     // Col dito la lista entra dal lato da cui l'hai chiamata.
     if (verso) {
@@ -327,14 +329,17 @@
   }
 
   function mostraVista(nome) {
-    document.querySelectorAll('.tab').forEach(t =>
-      t.classList.toggle('is-active', t.dataset.view === nome));
+    document.querySelectorAll('.tab, .stats-link').forEach(t => {
+      const attiva = nome === 'library' ? t.dataset.status === filtro.status : t.dataset.view === nome;
+      t.classList.toggle('is-active', attiva);
+      t.setAttribute('aria-pressed', String(attiva));
+    });
     document.querySelectorAll('.view').forEach(v =>
       v.classList.toggle('is-active', v.id === `view-${nome}`));
     if (nome === 'stats') renderStatistiche();
     if (nome === 'perte')   PerTe.render();
     if (nome === 'notizie') Notizie.render();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo(0, 0);
   }
 
   function syncChips(container, attr) {
@@ -387,7 +392,11 @@
     cambiaLista(LISTE[j], dx < 0 ? 1 : -1);
   }, { passive: true });
 
-  qInput.addEventListener('input', () => { filtro.q = qInput.value; render(); });
+  qInput.addEventListener('input', () => {
+    filtro.q = qInput.value;
+    if (!$('#view-library').classList.contains('is-active')) mostraVista('library');
+    render();
+  });
   /* Come si chiama il verso, criterio per criterio. Dire "crescente"
      e "decrescente" è corretto e non serve a niente: quello che vuoi
      sapere è se in cima trovi i film vecchi o quelli nuovi. */
@@ -470,11 +479,11 @@
   async function riprendi() {
     try {
       meta = await Store.refresh();
-      render();
+      if (meta.cambiato || giornoRender !== Programmazione.oggi()) render();
       aggiornaFooter();
     } catch (err) {
       console.warn('Catalogo non ricaricabile, tengo quello già in memoria.', err);
-      render();
+      if (giornoRender !== Programmazione.oggi()) render();
     }
   }
 

@@ -406,12 +406,9 @@ const Stats = (() => {
   </section>`;
 
   root.addEventListener('click', e => {
-    const apri = e.target.closest('[data-open]');
-    if (apri) return Detail.open(apri.dataset.open);
 
     const vai = e.target.closest('[data-vai]');
     if (vai) {
-      document.querySelector('[data-view="library"]').click();
       document.querySelector(`[data-status="${vai.dataset.vai}"]`).click();
     }
   });

@@ -5,14 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CINETECA — la mia biblioteca cinematografica</title>
 <meta name="theme-color" content="#05060B">
+<script>
+  (() => {
+    const root = document.documentElement;
+    function apply(theme) {
+      root.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f5f6fa' : '#101321';
+      document.querySelectorAll('[data-mode]').forEach(button =>
+        button.setAttribute('aria-pressed', String(button.dataset.mode === theme)));
+    }
+    let theme;
+    try { theme = localStorage.getItem('cineteca.theme'); } catch {}
+    if (!['light', 'dark'].includes(theme)) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    apply(theme);
+    document.addEventListener('DOMContentLoaded', () => {
+      apply(theme);
+      document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
+        apply(button.dataset.mode);
+        try { localStorage.setItem('cineteca.theme', button.dataset.mode); } catch {}
+      }));
+    });
+  })();
+</script>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png?v=202612121222">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=202612121222">
-<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png?v=202612121222">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png?v=202612121326">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=202612121326">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png?v=202612121326">
 <meta name="apple-mobile-web-app-title" content="Cineteca">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="css/styles.css?v=202612121222">
+<link rel="stylesheet" href="css/styles.css?v=202612121326">
 </head>
 <body>
 
@@ -30,8 +52,21 @@
     <input id="q" type="search" placeholder="Cerca titolo, regista, attore…" autocomplete="off" spellcheck="false">
     <kbd>/</kbd>
   </label>
-
+  <div class="tema" role="group" aria-label="Aspetto">
+    <button data-mode="light" title="Tema chiaro" aria-label="Tema chiaro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Chiaro</span></button>
+    <button data-mode="dark" title="Tema scuro" aria-label="Tema scuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg><span>Scuro</span></button>
+  </div>
+  <button class="stats-link" data-view="stats" title="Statistiche e visti" aria-label="Statistiche e visti" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-7h3v7zm7 0V4h3v16zm7 0V9h3v11z"/></svg><span>Statistiche</span>
+  </button>
 </header>
+<nav class="tabs" id="tabs" aria-label="Sezioni">
+  <button class="tab is-active" data-status="cinema" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M7 5v14M17 5v14M3 10h4M3 14h4M17 10h4M17 14h4"/></svg><span>Al cinema</span></button>
+  <button class="tab" data-status="scopri" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2Q12 12 22 12Q12 12 12 22Q12 12 2 12Q12 12 12 2ZM19 2v5M16.5 4.5h5"/></svg><span>Scopri</span></button>
+  <button class="tab" data-status="casa" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11V7q0-3 3-3h8q3 0 3 3v4M3 18h18v-6a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0zM5 18v2m14-2v2"/></svg><span>Sul divano</span></button>
+  <button class="tab" data-view="perte" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 3 12C-2 5 7 0 12 6C17 0 26 5 21 12Z"/></svg><span>Per te</span></button>
+  <button class="tab" data-view="notizie" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V4h15v15a2 2 0 0 0 4 0V8h-4M5 21h15M3 19q0 2 2 2M7 9h7M7 13h7M7 17h4"/></svg><span>Notizie</span></button>
+</nav>
 
 <main>
   <!-- ══════════ LIBRERIA ══════════ -->
@@ -40,19 +75,8 @@
     <aside id="avvisi-sale" class="uscite" aria-live="polite" hidden></aside>
     <aside id="novita" class="novita" hidden></aside>
 
-    <!-- I filtri stanno SOPRA la prossima uscita, non sotto.
-         L'hero esiste solo per la lista del cinema: se sta sopra, ogni
-         volta che passi a "da vedere" sparisce e si tira dietro la
-         barra, che salta di trecento pixel proprio sotto il dito.
-         Sopra, la barra non si muove mai: cambia quello che c'è sotto,
-         che è esattamente quello che hai chiesto cambiando lista. -->
     <div class="controls">
-      <div class="chips chips-big" id="filter-status" role="group" aria-label="Dove vedere">
-        <button class="chip is-active" data-status="cinema">🎟️ Al cinema</button>
-        <button class="chip" data-status="scopri">Scopri</button>
-        <button class="chip" data-status="casa">🛋️ Sul divano</button>
-      </div>
-
+      <h2 id="lista-titolo">Al cinema</h2>
       <div class="controls-right">
         <label class="select">
           <span>Ordina</span>
@@ -111,6 +135,7 @@
 
   <!-- ══════════ STATISTICHE ══════════ -->
   <section id="view-stats" class="view">
+    <h2>Statistiche</h2>
     <details id="archivio-visti" class="uscite"><summary>Visti</summary>
       <div id="grid-visti" class="grid"></div>
     </details>
@@ -118,12 +143,7 @@
   </section>
 </main>
 
-<nav class="tabs" id="tabs" aria-label="Sezioni">
-  <button class="tab is-active" data-view="library">Libreria</button>
-  <button class="tab" data-view="notizie">Notizie</button>
-  <button class="tab" data-view="perte">Per te</button>
-  <button class="tab" data-view="stats">Statistiche</button>
-</nav>
+
 
 <!-- ══════════ DETTAGLIO ══════════ -->
 <div id="sheet" class="sheet" hidden>
@@ -146,24 +166,24 @@
   </p>
 </footer>
 
-<script src="js/avviso.js?v=202612121222"></script>
-<script src="js/programmazione.js?v=202612121222"></script>
-<script src="js/store.js?v=202612121222"></script>
-<script src="js/format.js?v=202612121222"></script>
-<script src="js/charts.js?v=202612121222"></script>
-<script src="js/schede.js?v=202612121222"></script>
-<script src="js/consiglia.js?v=202612121222"></script>
-<script src="js/persone.js?v=202612121222"></script>
-<script src="js/ciechi.js?v=202612121222"></script>
-<script src="js/perte.js?v=202612121222"></script>
-<script src="js/notizie.js?v=202612121222"></script>
-<script src="js/stats.js?v=202612121222"></script>
-<script src="js/detail.js?v=202612121222"></script>
-<script src="js/novita.js?v=202612121222"></script>
+<script src="js/avviso.js?v=202612121326"></script>
+<script src="js/programmazione.js?v=202612121326"></script>
+<script src="js/store.js?v=202612121326"></script>
+<script src="js/format.js?v=202612121326"></script>
+<script src="js/charts.js?v=202612121326"></script>
+<script src="js/schede.js?v=202612121326"></script>
+<script src="js/consiglia.js?v=202612121326"></script>
+<script src="js/persone.js?v=202612121326"></script>
+<script src="js/ciechi.js?v=202612121326"></script>
+<script src="js/perte.js?v=202612121326"></script>
+<script src="js/notizie.js?v=202612121326"></script>
+<script src="js/stats.js?v=202612121326"></script>
+<script src="js/detail.js?v=202612121326"></script>
+<script src="js/novita.js?v=202612121326"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="js/cloud-config.js?v=202612121222"></script>
-<script src="js/uscite.js?v=202612121222"></script>
-<script src="js/app.js?v=202612121222"></script>
-<script src="js/cloud.js?v=202612121222"></script>
+<script src="js/cloud-config.js?v=202612121326"></script>
+<script src="js/uscite.js?v=202612121326"></script>
+<script src="js/app.js?v=202612121326"></script>
+<script src="js/cloud.js?v=202612121326"></script>
 </body>
 </html>

@@ -91,6 +91,7 @@ const Store = (() => {
   /* ── catalogo ────────────────────────────────────────── */
 
   /** Rilegge il catalogo da disco/rete senza toccare lo stato personale. */
+  let ultimoCatalogo, ultimeSale;
   async function refresh() {
     const nuovaProgrammazione = fetch('data/programmazione.json', { cache: 'no-cache' })
       .then(res => res.ok ? res.json() : null)
@@ -98,13 +99,21 @@ const Store = (() => {
     let data = null;
     for (const url of ['data/movies.json', 'data/seed.json']) {
       try {
-        const res = await fetch(`${url}?t=${Date.now()}`);
+        const res = await fetch(url, { cache: 'no-cache' });
         if (!res.ok) continue;
         data = await res.json();
         break;
       } catch (err) { /* provo la sorgente successiva */ }
     }
     if (!data) throw new Error('Nessun catalogo caricabile (data/movies.json o data/seed.json).');
+
+    // Ignora i timestamp di generazione e conserva il cartellone se la rete manca.
+    const datiSale = await nuovaProgrammazione;
+    const filmJSON = JSON.stringify(data.movies);
+    const saleJSON = datiSale ? JSON.stringify(datiSale) : ultimeSale;
+    const cambiato = filmJSON !== ultimoCatalogo || saleJSON !== ultimeSale;
+    const info = { cambiato, enriched: Boolean(data.enrichedAt), enrichedAt: data.enrichedAt || null, source: data.generatedFrom };
+    if (!cambiato) return info;
 
     catalog = (data.movies || []).map(m => ({
       ...m,
@@ -113,12 +122,13 @@ const Store = (() => {
       cast:      m.cast      || [],
       releaseDate: m.release ? new Date(`${m.release}T00:00:00`) : null
     }));
-    const datiSale = await nuovaProgrammazione;
     if (datiSale) {
       spettacoli = Programmazione.indicizza(datiSale);
       storicoSale = Programmazione.storia(datiSale);
     }
-    return { enriched: Boolean(data.enrichedAt), enrichedAt: data.enrichedAt || null, source: data.generatedFrom };
+    ultimoCatalogo = filmJSON;
+    ultimeSale = saleJSON;
+    return info;
   }
 
   /* Fino alla v2 il valore di partenza "visto" non veniva applicato
