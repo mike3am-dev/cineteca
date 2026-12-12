@@ -128,6 +128,7 @@ const Notizie = (() => {
         bottoni.push(`<button class="ras-tag ras-tag-film" data-open="${F.esc(salvato.id)}">Apri · ${F.esc(salvato.title)}</button>`);
         continue;
       }
+      if (Store.scartato(id)) continue;
       const film = filmDi(id);
       if (!film) continue;
       const cinema = Store.inProgrammazione(film) || film.release > Programmazione.oggi();
@@ -352,7 +353,8 @@ const Notizie = (() => {
       </section>` : '';
 
   /* ── la pagina ─────────────────────────────────────────── */
-  let ultimaRassegna;
+  let ultimaRassegna, timerScadenza;
+  let scade = Infinity;
   let pagina = 'Prima pagina';
   let copertina = 0;
   let aperture = [];
@@ -370,12 +372,21 @@ const Notizie = (() => {
     root.querySelectorAll('[data-pagina]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.pagina === pagina)));
   }
   async function render(ripresa = false) {
-    const d = await carica();
+    if (Date.now() >= scade) {
+      root.replaceChildren();
+      ultimaRassegna = null;
+    }
+    const d = Freschezza.filtra(await carica());
+    clearTimeout(timerScadenza);
+    scade = Freschezza.scadenza(d);
+    timerScadenza = setTimeout(() => {
+      if (document.querySelector('#view-notizie.is-active')) render(true);
+    }, Math.max(1, Math.min(scade - Date.now(), 15 * 60000)));
     const firma = JSON.stringify([Programmazione.oggi(), d, presentazioni, scoperte, uscite, Store.stato()]);
     if (ripresa && firma === ultimaRassegna) return;
     ultimaRassegna = firma;
     const tutte = d.notizie || [];
-    if (!tutte.length) {
+    if (!tutte.length && !d.trailer.length) {
       root.innerHTML = '<p class="empty">La rassegna è vuota: il prossimo aggiornamento la riempie.</p>';
       return;
     }
@@ -470,7 +481,7 @@ const Notizie = (() => {
         ? ' Titoli e sommari riscritti in italiano da un redattore automatico; le fonti in inglese sono tradotte.'
         : ' Solo testate italiane, testi originali.'} Le immagini sono delle rispettive testate e di TMDB.</p>`;
 
-    const pagine = new Set(['Prima pagina']);
+    const pagine = new Set(tutte.length ? ['Prima pagina'] : []);
     const rubriche = { 'Trailer della settimana':'Trailer', 'Costruisci la cineteca':'Scelte',
       'I tuoi film':'Per te', 'Nel tuo radar':'Per te', 'Approfondimenti':'Storie',
       'Curiosità':'Storie', 'Dal passato':'Archivio', 'Accadde oggi':'Archivio', 'E ancora':'Storie' };
@@ -480,7 +491,7 @@ const Notizie = (() => {
       sezione.dataset.rubrica = rubrica;
       pagine.add(rubrica);
     }
-    if (!pagine.has(pagina)) pagina = 'Prima pagina';
+    if (!pagine.has(pagina)) pagina = pagine.values().next().value;
     root.querySelector('.rubriche').innerHTML = [...pagine].map(p =>
       `<button data-pagina="${p}">${p}</button>`).join('');
     mostraPagina();
@@ -492,6 +503,7 @@ const Notizie = (() => {
                         || uscite.find(x => x.tmdbId === tmdbId) || null;
 
   root.addEventListener('click', e => {
+    if (Date.now() >= scade) { e.preventDefault(); render(true); return; }
     const rubrica = e.target.closest('[data-pagina]');
     if (rubrica) { pagina = rubrica.dataset.pagina; mostraPagina(); return; }
     const volta = e.target.closest('[data-passo], [data-edizione]');
@@ -508,7 +520,7 @@ const Notizie = (() => {
       viste.add(articolo.getAttribute('href'));
       segna(viste);
       articolo.closest('.is-nuova')?.classList.remove('is-nuova');
-      const numero = dati.notizie.filter(n => !viste.has(n.link)).length;
+      const numero = dati.notizie.filter(n => Freschezza.valida(n.data) && !viste.has(n.link)).length;
       root.querySelector('.ras-masthead-stato').textContent = numero ? numero + ' da leggere' : 'Tutto letto';
     }
     const apri = e.target.closest('[data-open]');
@@ -546,7 +558,7 @@ const Notizie = (() => {
       const tmdbId = Number(scarta.dataset.scarta);
       const t = filmDi(tmdbId);
       conferma = null;
-      Store.scarta(tmdbId);
+      Store.scarta(tmdbId, t);
       render();
       Avviso.mostra(`<b>${F.esc(t?.title || 'Film')}</b> non ti verrà più proposto`,
         'Annulla', () => { Store.riammetti(tmdbId); render(); });
@@ -563,6 +575,9 @@ const Notizie = (() => {
   });
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden && document.querySelector('#view-notizie.is-active')) render(true);
+  });
+  window.addEventListener('pageshow', () => {
+    if (Date.now() >= scade && document.querySelector('#view-notizie.is-active')) render(true);
   });
   return { render };
 })();

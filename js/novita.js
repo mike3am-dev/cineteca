@@ -113,11 +113,23 @@ const Novita = (() => {
 
   /* Segnalazioni pescate dalla stampa: un articolo parla di prevendite
      per un film che hai in lista e di cui non conosco ancora la data. */
-  let segnalazioni = [];
+  let segnalazioni = [], scadenza;
   async function caricaSegnalazioni() {
     try {
-      const res = await fetch(`data/notizie.json?t=${Date.now()}`);
-      if (res.ok) segnalazioni = (await res.json()).segnalazioniPrevendita || [];
+      const res = await fetch("data/notizie.json", {cache: "no-cache"});
+      if (res.ok) {
+        const d = Freschezza.filtra(await res.json());
+        segnalazioni = d.segnalazioniPrevendita;
+        clearTimeout(scadenza);
+        if (segnalazioni.length) {
+          const scade = Freschezza.scadenza(d);
+          scadenza = setTimeout(() => {
+            segnalazioni = [];
+            contenitore.querySelectorAll('.nov-link').forEach(a => a.closest('li').remove());
+            render(Store.all());
+          }, Math.max(1, scade - Date.now()));
+        }
+      }
     } catch { /* niente rassegna, pazienza */ }
     return segnalazioni;
   }

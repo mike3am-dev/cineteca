@@ -36,7 +36,7 @@ jobs:
         id: ora
         run: |
           OGGI=$(TZ=Europe/Rome date +%F)
-          ULTIMO=$(TZ=Europe/Rome date -d "$(node -p "require('./data/notizie.json').aggiornato")" +%F 2>/dev/null || echo "mai")
+          ULTIMO=$(TZ=Europe/Rome date -d "$(node -p "require('./data/movies.json').enrichedAt")" +%F 2>/dev/null || echo "mai")
           echo "Oggi a Roma è il $OGGI; l'ultimo aggiornamento è del $ULTIMO."
           if [ "$ULTIMO" = "$OGGI" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
             echo "procedi=no" >> "$GITHUB_OUTPUT"
@@ -69,6 +69,14 @@ jobs:
         env:
           TMDB_KEY: ${{ secrets.TMDB_KEY }}
         run: node tools/notizie.mjs
+
+      - name: Disponibilità e noleggi in Italia
+        if: steps.ora.outputs.procedi == 'si'
+        continue-on-error: true
+        timeout-minutes: 12
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+        run: python3 tools/offerte.py
 
       - name: Prepara le schede da redigere
         if: steps.ora.outputs.procedi == 'si'

@@ -1,6 +1,6 @@
 name: Rassegna stampa
 
-# Una volta al giorno basta. La raccolta dei feed la fa già
+# Tre passaggi aggiuntivi. La raccolta del mattino la fa già
 # l'aggiornamento quotidiano (aggiorna.yml) alle 7 di Roma; questo
 # workflow serve al passo dopo: la routine mattutina di Claude Code
 # scrive data/curatela.json e fa push, e quel push fa ripartire la
@@ -13,7 +13,7 @@ on:
       - 'data/schede.json'
       - 'data/presentazioni.json'
   schedule:
-    - cron: '37 9 * * *'
+    - cron: '37 9,15,21 * * *'
   workflow_dispatch:
 
 permissions:

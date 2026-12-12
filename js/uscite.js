@@ -110,7 +110,7 @@ const Uscite = (() => {
       const aggiunto = Store.aggiungi(m, btn.dataset.lista);
       Avviso.mostra(`${F.esc(m.title)} aggiunto alla libreria`, 'Annulla', () => Store.disfaAggiunta(aggiunto));
     } else {
-      Store.scarta(id);
+      Store.scarta(id, m);
       Avviso.mostra('Proposta nascosta', 'Annulla', () => Store.riammetti(id));
     }
   };

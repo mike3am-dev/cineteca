@@ -93,7 +93,10 @@ const Store = (() => {
 
   /** Rilegge il catalogo da disco/rete senza toccare lo stato personale. */
   let ultimoCatalogo, ultimeSale;
+  let offerte = {};
   async function refresh() {
+    const nuoveOfferte = fetch('data/offerte.json', { cache:'no-cache' })
+      .then(res => res.ok ? res.json() : null).catch(() => null);
     const nuovaProgrammazione = fetch('data/programmazione.json', { cache: 'no-cache' })
       .then(res => res.ok ? res.json() : null)
       .catch(() => null);
@@ -112,7 +115,10 @@ const Store = (() => {
     const datiSale = await nuovaProgrammazione;
     const filmJSON = JSON.stringify(data.movies);
     const saleJSON = datiSale ? JSON.stringify(datiSale) : ultimeSale;
-    const cambiato = filmJSON !== ultimoCatalogo || saleJSON !== ultimeSale;
+    const prezzi = await nuoveOfferte;
+    const prezziCambiati = prezzi && JSON.stringify(prezzi) !== JSON.stringify(offerte);
+    if (prezziCambiati) offerte = prezzi;
+    const cambiato = !!prezziCambiati || filmJSON !== ultimoCatalogo || saleJSON !== ultimeSale;
     const info = { cambiato, enriched: Boolean(data.enrichedAt), enrichedAt: data.enrichedAt || null, source: data.generatedFrom };
     if (!cambiato) return info;
 
@@ -166,7 +172,7 @@ const Store = (() => {
     const lista = !user.seen && listaScelta === 'cinema' && !statoCinema ? 'casa' : listaScelta;
     const avvisoSale = !user.seen && listaScelta === 'cinema' && statoCinema !== 'in-uscita'
       ? Programmazione.avviso(m, storicoSale, oggi) : null;
-    return { ...m, lista, listaScelta, statoCinema, avvisoSale, user };
+    return { ...m, lista, listaScelta, statoCinema, avvisoSale, user, offerte: offerte[m.tmdbId] };
   }
   /* ── i film aggiunti da te ───────────────────────────────
      Dal trailer alla libreria con un tocco: il film non sta nel
@@ -216,9 +222,13 @@ const Store = (() => {
      Un "no" detto a un trailer o a una proposta vale per sempre:
      quel film non torna né fra i trailer né fra le scoperte. È
      stato personale come il resto, quindi viaggia con la sincronia. */
-  function scarta(tmdbId) {
+  function scarta(tmdbId, film) {
     const id = `tmdb-${tmdbId}`;
     state.scartati ||= {};
+    if (film?.title) {
+      state.titoliEsclusi ||= {};
+      state.titoliEsclusi[id] = film.title;
+    }
     const precedente = Date.parse(state.riammessi?.[id]) || 0;
     state.scartati[id] = new Date(Math.max(new Date().getTime(), precedente + 1)).toISOString();
     save();
@@ -275,6 +285,10 @@ const Store = (() => {
     }
     for (const id of Object.keys(state.extra)) {
       if (state.movies[id]?.annullato) { delete state.extra[id]; cambiato = true; }
+    }
+    for (const [id, titolo] of Object.entries(remoto.titoliEsclusi || {})) {
+      state.titoliEsclusi ||= {};
+      if (!state.titoliEsclusi[id]) { state.titoliEsclusi[id] = titolo; cambiato = true; }
     }
     for (const campo of ['scartati', 'riammessi']) {
       state[campo] ||= {};

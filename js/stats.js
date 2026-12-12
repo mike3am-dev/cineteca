@@ -31,7 +31,36 @@ const Stats = (() => {
     return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null;
   }
 
+  const esclusi = document.querySelector('#esclusi');
+  const titoli = new Map();
+  function mostraEsclusi() {
+    const stato = Store.stato();
+    const ids = Object.keys(stato.scartati || {}).filter(id => /^tmdb-\d+$/.test(id));
+    esclusi.querySelector('summary').textContent = `Film esclusi (${ids.length})`;
+    esclusi.querySelector('div').innerHTML = ids.reverse().map(id => {
+      const n = Number(id.slice(5));
+      const titolo = stato.titoliEsclusi?.[id] || titoli.get(n) || Store.byId(id)?.title;
+      return `<p>${titolo ? F.esc(titolo) : `<a href="https://www.themoviedb.org/movie/${n}" target="_blank" rel="noopener">Film TMDB ${n} ↗</a>`}
+        <button class="btn btn-ghost" data-riammetti="${n}">Riammetti</button></p>`;
+    }).join('') || '<p>Nessun film escluso.</p>';
+  }
+  esclusi.addEventListener('click', e => {
+    const tasto = e.target.closest('[data-riammetti]');
+    if (tasto) Store.riammetti(Number(tasto.dataset.riammetti));
+  });
+  esclusi.addEventListener('toggle', async () => {
+    if (!esclusi.open || !Store.quantiScartati() || titoli.size) return;
+    await Promise.all(['uscite', 'scoperte', 'notizie'].map(async file => {
+      try {
+        const d = await (await fetch(`data/${file}.json`)).json();
+        for (const m of d.film || d.trailer || d) titoli.set(m.tmdbId, m.title);
+      } catch { /* Il link TMDB resta disponibile offline. */ }
+    }));
+    mostraEsclusi();
+  });
+
   function render() {
+    mostraEsclusi();
     try { disegna(); }
     catch (err) {
       // Meglio dire cosa è andato storto che lasciare la pagina bianca.

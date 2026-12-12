@@ -99,6 +99,7 @@ const Detail = (() => {
           </div>
         </section>
 
+        ${m.lista === 'casa' ? Divano.mostra(m, true) : ''}
         ${perche(m)}
 
         ${trama(m)}

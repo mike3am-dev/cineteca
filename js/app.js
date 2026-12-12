@@ -12,6 +12,7 @@
   const qInput  = $('#q');
 
   const filtro = { q: '', status: 'cinema', sort: 'release', verso: 1, layout: 'grid' };
+  const ordiniLista = { casa: {sort:'release', verso:-1}, cinema:{sort:'release', verso:1} };
   let meta = {};
 
   /* ── selezione e ordinamento ─────────────────────────── */
@@ -50,12 +51,16 @@
        dalla fine. Un solo interruttore per tutti gli ordinamenti,
        invece di raddoppiare le voci dell'elenco. */
     const criterio = ordini[filtro.sort] || ordini.release;
-    films.sort((a, b) => criterio(a, b) * filtro.verso);
-
-    // Quelli che hai segnato pronti restano sempre in testa: sono
-    // la risposta a "cosa guardo stasera", e non è una questione
-    // di ordine ma di urgenza — quindi il verso non li tocca.
-    if (!q) films.sort((a, b) => (b.user.pronto === true) - (a.user.pronto === true));
+    films.sort((a, b) => {
+      if (filtro.sort === 'release') {
+        if (!q && filtro.status === 'cinema') {
+          const sala = Number(b.statoCinema === 'in-sala') - Number(a.statoCinema === 'in-sala');
+          if (sala) return sala;
+        }
+        if (!a.release || !b.release) return Number(!!b.release) - Number(!!a.release);
+      }
+      return criterio(a, b) * filtro.verso || ordini.added(a, b);
+    });
     return films;
   }
 
@@ -161,6 +166,7 @@
           m.releaseFonte === 'US' || m.releaseFonte === 'globale'
             ? '<span class="stimata" title="Data non ancora confermata per l\'Italia">≈</span>' : ''
           } · ${F.esc(m.genres[0] || '—')}${F.durata(m.runtime) ? ` · ${F.durata(m.runtime)}` : ''}</p>
+        ${m.lista === 'casa' && !m.user.seen ? Divano.mostra(m) : ''}
       </div>
     </div>`;
   }
@@ -237,6 +243,37 @@
     mostraAvvisi(Store.all());
   };
 
+  let servizio = '';
+  const servizi = $('#servizi');
+  function filtraServizi(films) {
+    servizi.hidden = $('#credito-offerte').hidden = filtro.status !== 'casa' || !!filtro.q;
+    if (servizi.hidden) return films;
+    const gruppi = new Map([['', films]]);
+    for (const m of films) {
+      const o = Divano.offerte(m);
+      if (!o) continue;
+      const chiavi = [...o.inclusi];
+      if (o.gratis.length) chiavi.push('Gratis');
+      if (o.noleggi.length) chiavi.push('Noleggio');
+      if (o.minimo != null && o.minimo <= 99) chiavi.push('Fino a 0,99 €');
+      for (const nome of chiavi) {
+        if (!gruppi.has(nome)) gruppi.set(nome, []);
+        gruppi.get(nome).push(m);
+      }
+    }
+    if (!gruppi.has(servizio)) servizio = '';
+    const html = [...gruppi.keys()].map(k => `<button data-servizio="${F.esc(k)}" aria-pressed="${servizio === k}">${F.esc(k || 'Tutti i servizi')}</button>`).join('');
+    if (servizi.innerHTML !== html) servizi.innerHTML = html;
+    return gruppi.get(servizio);
+  }
+  servizi.onclick = e => {
+    const btn = e.target.closest('[data-servizio]');
+    if (!btn) return;
+    servizio = servizio === btn.dataset.servizio ? '' : btn.dataset.servizio;
+    render();
+    servizi.querySelector('[aria-pressed=true]').focus({ preventScroll:true });
+  };
+
   let selezione = '';
   const percorso = $('#percorsi');
   const periodo = m => m.statoCinema === 'in-sala' ? 'ora' : m.release?.slice(0, 7) || '';
@@ -260,11 +297,13 @@
     percorso.className = cinema ? 'linea-tempo' : 'generi';
     const html = [['', films], ...gruppi].map(([nome, lista]) => {
       const m = lista.slice().sort((a,b) => (a.release || '').localeCompare(b.release || ''))[0];
-      const img = !cinema && nome && (F.backdrop(m,'w780') || F.poster(m));
+      const img = nome && (cinema ? F.poster(m,'w185') : F.backdrop(m,'w780') || F.poster(m));
+      const etichetta = cinema && nome ? `${nome} · ${lista.length} film` : nome || 'Tutti';
       const quando = cinema && nome && nome !== 'In sala' ? F.distanza(m.release) : '';
-      return `<button data-gruppo="${F.esc(nome)}" aria-pressed="${nome === selezione}">
+      return `<button aria-label="${F.esc(etichetta)}" data-gruppo="${F.esc(nome)}" aria-pressed="${nome === selezione}">
         ${img ? `<img alt="" loading="lazy" src="${F.esc(img)}">` : ''}
         <b>${F.esc(nome || 'Tutti')}</b><span>${quando || lista.length + ' film'}</span>
+        ${cinema && nome && lista.length > 1 ? `<i>${lista.length}</i>` : ''}
       </button>`;
     }).join('');
     if (percorso.dataset.filtro !== filtro.status) percorso.scrollLeft = 0;
@@ -285,7 +324,7 @@
 
   function render() {
     giornoRender = Programmazione.oggi();
-    const films = percorsi(visibili());
+    const films = filtraServizi(percorsi(visibili()));
     const tutti = Store.all();
     const tot = tutti.length;
     mostraAvvisi(tutti);
@@ -324,7 +363,12 @@
   const LISTE = ['cinema', 'scopri', 'casa'];
 
   function cambiaLista(status, verso = 0) {
-    const aggiorna = filtro.q || selezione || status !== filtro.status;
+    const aggiorna = filtro.q || selezione || servizio || status !== filtro.status;
+    ordiniLista[filtro.status] = {sort:filtro.sort, verso:filtro.verso};
+    Object.assign(filtro, ordiniLista[status] || ordiniLista.cinema);
+    $('#sort').value = filtro.sort;
+    syncVerso();
+    servizio = '';
     selezione = '';
     filtro.q = qInput.value = '';
     filtro.status = status;
@@ -490,7 +534,7 @@
     // Ogni criterio riparte dal suo verso naturale: passando a
     // "titolo" ci si aspetta la A in cima, non la Z perché prima si
     // guardavano i film dal più recente.
-    filtro.verso = 1;
+    filtro.verso = filtro.status === 'casa' && filtro.sort === 'release' ? -1 : 1;
     syncVerso();
     render();
   });
