@@ -42,6 +42,7 @@ const Stats = (() => {
     }
   }
 
+  let attiva = 'In breve';
   function disegna() {
     const films = Store.all();
     const visti = films.filter(m => m.user.seen);
@@ -49,20 +50,32 @@ const Stats = (() => {
     if (!films.length) { root.innerHTML = '<p class="empty">Catalogo vuoto.</p>'; return; }
     if (!visti.length) { root.innerHTML = '<p class="empty">Segna qualche film come visto e qui comparirà la tua stagione.</p>'; return; }
 
-    root.innerHTML = [
-      manifesto(visti),
-      classificheDelMese(films),
-      podio(visti),
-      botteghino(visti),
-      moltiplicatore(visti),
-      verdetti(visti),
-      volti(visti),
-      firme(visti),
-      anatomia(visti),
-      inSala(films),
-      ritmo(visti),
-      davanti(films.filter(m => !m.user.seen))
-    ].join('');
+    const record = [
+      ['Il più lungo', 'runtime', F.durata],
+      ['Il più costoso', 'budget', F.soldi],
+      ['Il più votato su IMDb', 'imdbVotes', n => n.toLocaleString('it-IT') + ' voti'],
+      ['Il più antico', 'release', d => d.slice(0, 4)]
+    ].map(([titolo, campo, formato]) => {
+      const m = visti.filter(m => m[campo]).sort((a,b) => campo === 'release'
+        ? a.release.localeCompare(b.release) : b[campo] - a[campo])[0];
+      if (!m) return '';
+      return `<button data-open="${F.esc(m.id)}" class="record">
+        ${m.poster ? `<img alt="" src="${F.esc(F.poster(m,'w185'))}">` : ''}
+        <span><small>${titolo}</small><strong>${F.esc(String(formato(m[campo])))}</strong>${F.esc(m.title)}</span>
+      </button>`;
+    }).join('');
+    const sezioni = {
+      'In breve': () => manifesto(visti) + `<div class="record-grid">${record}</div>` + davanti(films.filter(m => !m.user.seen)),
+      'Classifiche': () => classificheDelMese(films) + podio(visti) + verdetti(visti),
+      'Box office': () => botteghino(visti) + moltiplicatore(visti),
+      'Cast e regia': () => volti(visti) + firme(visti),
+      'Abitudini': () => anatomia(visti) + ritmo(visti) + inSala(films)
+    };
+    root.innerHTML = `<div class="rubriche">${Object.keys(sezioni).map(nome =>
+      `<button data-stat="${nome}" aria-pressed="${attiva === nome}">${nome}</button>`).join('')}</div>` +
+      (sezioni[attiva]() || '<p>Servono altri dati sui film visti per questa sezione.</p>');
+    const tasto = root.querySelector('[data-stat][aria-pressed=true]');
+    tasto.parentElement.scrollLeft = tasto.offsetLeft - 16;
   }
 
   /* ══ 1. manifesto ═════════════════════════════════════ */
@@ -82,7 +95,7 @@ const Stats = (() => {
     return `<section class="poster-hero">
       ${bg ? `<img src="${bg}" alt="" class="ph-bg">` : ''}
       <div class="ph-inner">
-        <span class="ph-kicker">La stagione ${new Date().getFullYear()}</span>
+        <span class="ph-kicker">I tuoi film visti</span>
         <div class="ph-numbers">
           ${numeri.map(x => `<div><b>${F.esc(String(x.n))}</b><span>${F.esc(x.e)}${
             x.nota ? `<i>${F.esc(x.nota)}</i>` : ''}</span></div>`).join('')}
@@ -407,6 +420,8 @@ const Stats = (() => {
 
   root.addEventListener('click', e => {
 
+    const voce = e.target.closest('[data-stat]');
+    if (voce) { attiva = voce.dataset.stat; render(); return; }
     const vai = e.target.closest('[data-vai]');
     if (vai) {
       document.querySelector(`[data-status="${vai.dataset.vai}"]`).click();

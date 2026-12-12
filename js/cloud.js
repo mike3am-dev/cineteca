@@ -13,6 +13,7 @@
 const Cloud = (() => {
   const pronto = typeof window.supabase !== 'undefined' && typeof SUPABASE_URL !== 'undefined';
   if (!pronto) {
+    document.getElementById('account').textContent = 'Solo su questo dispositivo · sincronizzazione non disponibile';
     console.warn('[cloud] Supabase non disponibile: la cineteca resta solo locale.');
     return { disponibile: false, render: () => {} };
   }
@@ -21,59 +22,65 @@ const Cloud = (() => {
   const TABELLA = 'cineteca_states';
 
   let utente = null;
-  let cloudPieno = false;      // il cloud aveva dati all'ultimo scaricamento
+  let coda = Promise.resolve();
+  let fusione = false;
   let timerPush = null;
   let stato = 'scollegato';    // scollegato | collegato | invio | errore
 
   const guscio = document.getElementById('account');
 
-  /* ── invio ───────────────────────────────────────────── */
+  // Una richiesta alla volta. Se un altro dispositivo scrive fra la
+  // lettura e l'aggiornamento, rileggi prima di riprovare.
+  function scarica() {
+    const id = utente?.id;
+    if (!id) return;
+    clearTimeout(timerPush);
+    timerPush = null;
+    coda = coda.then(async () => {
+      if (utente?.id !== id) return;
+      segnala('invio');
+      for (let tentativo = 0; tentativo < 3; tentativo++) {
+        const { data: riga, error } = await sb.from(TABELLA)
+          .select('data,updated_at').eq('user_id', id).maybeSingle();
+        if (utente?.id !== id) return;
+        if (error) throw error;
+        const remoto = riga?.data || {};
+        fusione = true;
+        let cambiato;
+        try { cambiato = Store.fondi({ ...remoto, movies: remoto.movies || {} }); }
+        finally { fusione = false; }
+        if (cambiato) {
+          document.dispatchEvent(new Event('cineteca:aggiornato'));
+        }
+        const locale = Store.stato();
+        const uguali = (a, b) => {
+          if (a === b) return true;
+          if (!a || !b || typeof a !== 'object' || typeof b !== 'object') return false;
+          return Object.keys(a).length === Object.keys(b).length &&
+            Object.keys(a).every(k => uguali(a[k], b[k]));
+        };
+        const campi = ['movies', 'extra', 'scartati', 'riammessi'];
+        if (campi.every(k => uguali(locale[k] || {}, remoto[k] || {}))) return segnala('collegato');
+        const data = { ...remoto, ...locale };
+        const scrittura = riga
+          ? sb.from(TABELLA).update({ data }).eq('user_id', id).eq('updated_at', riga.updated_at)
+          : sb.from(TABELLA).insert({ user_id: id, data });
+        const esito = await scrittura.select('updated_at').maybeSingle();
+        if (utente?.id !== id) return;
+        if (esito.error?.code === '23505') continue;
+        if (esito.error) throw esito.error;
+        if (esito.data) return segnala('collegato');
+      }
+      throw new Error('Modifiche simultanee. Riprova la sincronizzazione.');
+    }).catch(err => {
+      if (utente?.id === id) segnala('errore', err.message);
+    });
+    return coda;
+  }
+
   function programmaInvio() {
     clearTimeout(timerPush);
-    timerPush = setTimeout(invia, 800);
-  }
-
-  async function invia() {
-    if (!utente) return;
-
-    /* Rete di sicurezza: se il cloud ha dati e qui non c'è niente
-       (Safari che svuota lo storage, browser nuovo) non cancello
-       l'archivio — scarico invece di caricare. */
-    if (cloudPieno && Store.quantiToccati() === 0) {
-      console.warn('[cloud] invio bloccato: stato locale vuoto ma il cloud ha dati');
-      return scarica();
-    }
-
-    segnala('invio');
-    const { error } = await sb.from(TABELLA)
-      .upsert({ user_id: utente.id, data: Store.stato() }, { onConflict: 'user_id' });
-
-    if (error) { console.error('[cloud] invio fallito:', error.message); segnala('errore', error.message); }
-    else { cloudPieno = Store.quantiToccati() > 0; segnala('collegato'); }
-  }
-
-  /* ── scaricamento e fusione ──────────────────────────── */
-  async function scarica() {
-    if (!utente) return;
-    segnala('invio');
-
-    const { data, error } = await sb.from(TABELLA)
-      .select('data').eq('user_id', utente.id).maybeSingle();
-
-    if (error) { console.error('[cloud] scaricamento fallito:', error.message); return segnala('errore', error.message); }
-
-    const remoto = data?.data || null;
-    cloudPieno = Boolean(remoto && Object.keys(remoto.movies || {}).length);
-
-    if (cloudPieno) {
-      const cambiato = Store.fondi(remoto);
-      Store.riparaArchivio?.();
-      if (cambiato) document.dispatchEvent(new Event('cineteca:aggiornato'));
-    }
-
-    segnala('collegato');
-    // Quel che ho in più qui va comunque caricato.
-    if (Store.quantiToccati() > 0) invia();
+    timerPush = setTimeout(scarica, 350);
   }
 
   /* ── accesso ─────────────────────────────────────────── */
@@ -115,19 +122,21 @@ const Cloud = (() => {
 
   function render() {
     if (!guscio) return;
+    const aperto = guscio.querySelector('[data-acc-pannello]:not([hidden])');
     guscio.innerHTML = utente ? dentro() : fuori();
+    if (utente && aperto) guscio.querySelector('[data-acc-pannello]').hidden = false;
   }
 
   const dentro = () => `
     <button class="acc-chip is-${stato}" data-acc="apri" title="${F.esc(utente.email)}">
       <i class="acc-spia"></i>
-      <span class="acc-nome">${F.esc(utente.email.split('@')[0])}</span>
+      <span>${F.esc(ETICHETTE[stato])}</span>
     </button>
     <div class="acc-pannello" hidden data-acc-pannello>
       <p class="acc-titolo">${F.esc(ETICHETTE[stato])}</p>
       <p class="acc-mail">${F.esc(utente.email)}</p>
       ${messaggio ? `<p class="acc-errore">${F.esc(messaggio)}</p>` : ''}
-      <p class="acc-nota">I tuoi voti viaggiano fra i dispositivi. Il catalogo dei film no: quello è uguale per tutti.</p>
+      <p class="acc-nota">Aggiunte, liste e voti si sincronizzano sui dispositivi collegati a questo account.</p>
       <div class="acc-azioni">
         <button class="btn btn-ghost" data-acc="scarica">Sincronizza ora</button>
         <button class="btn btn-ghost" data-acc="esci">Esci</button>
@@ -136,12 +145,11 @@ const Cloud = (() => {
 
   const fuori = () => `
     <button class="acc-chip is-scollegato" data-acc="apri">
-      <i class="acc-spia"></i><span class="acc-nome">Accedi</span>
+      <i class="acc-spia"></i><span class="acc-nome">Solo locale · Accedi</span>
     </button>
     <div class="acc-pannello" hidden data-acc-pannello>
-      <p class="acc-titolo">Sincronizza i tuoi voti</p>
-      <p class="acc-nota">Senza accesso la cineteca funziona lo stesso, ma voti e "da rivedere"
-      restano su questo dispositivo. Accedendo li ritrovi ovunque.</p>
+      <p class="acc-titolo">Sincronizza la libreria</p>
+      <p class="acc-nota">Senza accesso le aggiunte e i voti restano solo in questo browser.</p>
       <label class="acc-campo"><span>Email</span><input type="email" data-acc-email autocomplete="email"></label>
       <label class="acc-campo"><span>Password</span><input type="password" data-acc-pw autocomplete="current-password"></label>
       ${messaggio ? `<p class="acc-errore">${F.esc(messaggio)}</p>` : ''}
@@ -193,12 +201,16 @@ const Cloud = (() => {
 
   /* Ogni modifica locale parte verso il cloud, con un attimo di respiro
      per non fare una chiamata per ogni stella premuta. */
-  Store.subscribe(() => { if (utente) programmaInvio(); });
+  Store.subscribe(() => { if (utente && !fusione) programmaInvio(); });
 
+  window.addEventListener('online', scarica);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden || timerPush) scarica();
+  });
   sb.auth.onAuthStateChange((_evento, sessione) => {
     utente = sessione?.user || null;
-    if (utente) { messaggio = ''; scarica(); }
-    else { cloudPieno = false; segnala('scollegato'); }
+    if (utente) { messaggio = ''; programmaInvio(); }
+    else { clearTimeout(timerPush); segnala('scollegato'); }
   });
 
   render();

@@ -139,7 +139,18 @@ const F = (() => {
     return [...c.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0])));
   }
 
-  return { MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
+  function distanza(data, oggi = Programmazione.oggi()) {
+    const giorni = Math.round((Date.parse(data) - Date.parse(oggi)) / GIORNO_MS);
+    if (!Number.isFinite(giorni) || giorni < 0) return '';
+    if (!giorni) return 'Oggi';
+    if (giorni === 1) return 'Domani';
+    if (giorni < 14) return `Tra ${giorni} giorni`;
+    if (giorni < 45) return `Tra ${Math.round(giorni / 7)} settimane`;
+    const mesi = Math.round(giorni / 30.44);
+    return mesi === 1 ? 'Tra un mese' : `Tra ${mesi} mesi`;
+  }
+
+  return { distanza, MESI, dataLunga, dataBreve, meseAnno, giorniA, attesa, countdown,
            durata, soldi, poster, backdrop, profilo, iniziali, conArticolo, prevendita,
            esc, raggruppa, conteggio };
 })();

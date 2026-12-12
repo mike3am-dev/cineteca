@@ -50,14 +50,22 @@ const PerTe = (() => {
     const divano = pescaOggi(
       Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci, 3, 'divano');
 
-    root.innerHTML = percorsi + ritratto(esito.profilo, esito.visti)
-      + coda('Se stasera resti sul divano', divano, tutti,
-          'Tre pescati fra i più affini della tua lista, diversi ogni giorno.')
-      + daRivedere(tutti)
-      + Persone.sezione(tutti)
-      + cipenserei(tutti)
-      + Ciechi.sezione(tutti)
-      + affinita(tutti);
+    const consigli = divano.length ? divano : esito.voci.slice(0, 3);
+    root.innerHTML = `<h2>Stasera per te</h2><div class="scelte">${consigli.map(({film}) => {
+      const p = Consiglia.perche(film, tutti);
+      const motivo = p?.vibes?.length ? 'Ricorda ' + p.vibes.slice(0, 2).join(' e ')
+        : p?.gancio?.umore || film.director;
+      return `<button class="scelta" data-open="${F.esc(film.id)}">
+        ${film.poster ? `<img alt="" src="${F.esc(F.poster(film,'w342'))}">` : ''}
+        <span><small>${F.esc([film.genres[0], F.durata(film.runtime)].filter(Boolean).join(' · '))}</small>
+        <strong>${F.esc(film.title)}</strong>${F.esc(motivo || '')}</span>
+      </button>`;
+    }).join('')}</div>` + percorsi +
+      [['I tuoi gusti', ritratto(esito.profilo, esito.visti) + affinita(tutti)],
+       ['Da rivedere', daRivedere(tutti)], ['Attori e registi', Persone.sezione(tutti)],
+       ['Fuori dai soliti generi', Ciechi.sezione(tutti)], ['Su cui riflettere', cipenserei(tutti)]
+      ].filter(([,html]) => html).map(([nome,html]) =>
+        `<details class="extra-perte"><summary>${nome}</summary>${html}</details>`).join('');
   }
 
   /* ── i titoli su cui hai dei dubbi ────────────────────
@@ -160,44 +168,6 @@ const PerTe = (() => {
   }
 
   /* ── la coda riordinata ──────────────────────────────── */
-  function coda(titolo, voci, tutti, nota = '') {
-    if (!voci.length) return '';
-
-    return `<section class="s-block">
-      <h3>${F.esc(titolo)}</h3>
-      <div class="consigli">
-        ${voci.map((v, i) => {
-          const m = v.film;
-          // Una frase scritta per questo film, non tre etichette uguali per tutti.
-          const p = Consiglia.perche(m, tutti);
-          const coda2 = [p?.caveat, p?.pratico].filter(Boolean).join(' ');
-          // Prima cosa che leggi: cosa succede nel film. Il legame con
-          // la tua libreria viene dopo, in tono minore — è la conferma,
-          // non l'esca.
-          const amo = p?.gancio;
-          return `<button class="cons" data-open="${F.esc(m.id)}">
-            <span class="cons-pos">${i + 1}</span>
-            <span class="cons-ph">${F.poster(m, 'w185')
-              ? `<img src="${F.poster(m, 'w185')}" alt="" loading="lazy">` : ''}</span>
-            <span class="cons-body">
-              <b>${F.esc(m.title)}</b>
-              <span class="cons-meta">${F.esc(F.dataBreve(m.releaseDate))}${
-                m.genres[0] ? ` · ${F.esc(m.genres[0])}` : ''}${
-                F.durata(m.runtime) ? ` · ${F.durata(m.runtime)}` : ''}</span>
-              ${amo ? `<span class="cons-gancio">${
-                amo.umore ? `<b>${F.esc(amo.umore)}.</b> ` : ''}${F.esc(amo.premessa)}</span>` : ''}
-              ${p?.frase ? `<span class="cons-perche">${p.frase}</span>` : ''}
-              ${coda2 ? `<span class="cons-coda">${coda2}</span>` : ''}
-            </span>
-            <span class="cons-punti" title="Affinità stimata">${Math.round(v.punti)}</span>
-          </button>`;
-        }).join('')}
-      </div>
-      ${nota ? `<p class="nota">${F.esc(nota)}</p>` : ''}
-    </section>`;
-  }
-
-  /* ── quanto i tuoi voti si allontanano dalla critica ─── */
   function affinita(tutti) {
     const con = tutti.filter(m => m.user.seen && m.user.myRating
       && (m.rtScore != null || m.metascore != null));

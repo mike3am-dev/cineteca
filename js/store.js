@@ -62,7 +62,8 @@ const Store = (() => {
     const next = { ...userState(id), ...changes };
     if (!next.addedAt) next.addedAt = new Date().toISOString();
     // Serve a fondere due dispositivi: a parità di film vince il più recente.
-    next.updatedAt = new Date().toISOString();
+    const precedente = Date.parse(next.updatedAt || next.addedAt) || 0;
+    next.updatedAt = new Date(Math.max(new Date().getTime(), precedente + 1)).toISOString();
     state.movies[id] = next;
     save();
     return next;
@@ -191,10 +192,13 @@ const Store = (() => {
       state.extra[id] = { ...dati, id, lista: dove, addedAt: new Date().toISOString() };
     }
     // Se l'avevi scartato e ora lo vuoi, il ripensamento vince.
-    if ((state.scartati || {})[id]) delete state.scartati[id];
+    if (scartato(film.tmdbId)) riabilita(id);
+    if (state.movies[id]?.annullato) {
+      state.movies[id] = { updatedAt: state.movies[id].updatedAt };
+    }
     patch(id, visto
-      ? { listaScelta: dove, rimosso: false, seen: true, seenAt: new Date().toISOString() }
-      : { listaScelta: dove, rimosso: false });
+      ? { listaScelta: dove, rimosso: false, annullato: false, seen: true, seenAt: new Date().toISOString() }
+      : { listaScelta: dove, rimosso: false, annullato: false });
     return id;
   }
   /* L'"annulla" di un'aggiunta appena fatta: il film aggiunto da te
@@ -202,7 +206,7 @@ const Store = (() => {
      proposta torna proponibile. Per un film del catalogo, che non si
      può cancellare, resta il vecchio "tolto dalla libreria". */
   function disfaAggiunta(id) {
-    if ((state.extra || {})[id]) { delete state.extra[id]; delete state.movies[id]; save(); }
+    if ((state.extra || {})[id]) { delete state.extra[id]; patch(id, { annullato: true, rimosso: true }); }
     else rimuovi(id);
   }
   const haFilm = tmdbId => catalog.some(m => m.tmdbId === tmdbId) || Boolean((state.extra || {})[`tmdb-${tmdbId}`]);
@@ -212,8 +216,19 @@ const Store = (() => {
      Un "no" detto a un trailer o a una proposta vale per sempre:
      quel film non torna né fra i trailer né fra le scoperte. È
      stato personale come il resto, quindi viaggia con la sincronia. */
-  const scarta    = tmdbId => { state.scartati = state.scartati || {}; state.scartati[`tmdb-${tmdbId}`] = new Date().toISOString(); save(); };
-  const riammetti = tmdbId => { if ((state.scartati || {})[`tmdb-${tmdbId}`]) { delete state.scartati[`tmdb-${tmdbId}`]; save(); } };
+  function scarta(tmdbId) {
+    const id = `tmdb-${tmdbId}`;
+    state.scartati ||= {};
+    const precedente = Date.parse(state.riammessi?.[id]) || 0;
+    state.scartati[id] = new Date(Math.max(new Date().getTime(), precedente + 1)).toISOString();
+    save();
+  }
+  function riabilita(id) {
+    state.riammessi ||= {};
+    state.riammessi[id] = new Date(Math.max(new Date().getTime(), Date.parse(state.scartati[id]) || 0)).toISOString();
+    delete state.scartati[id];
+  }
+  const riammetti = tmdbId => { if (scartato(tmdbId)) { riabilita(`tmdb-${tmdbId}`); save(); } };
   const scartato  = tmdbId => Boolean((state.scartati || {})[`tmdb-${tmdbId}`]);
   const quantiScartati = () => Object.keys(state.scartati || {}).length;
 
@@ -253,15 +268,23 @@ const Store = (() => {
       if (quandoLoro > quandoMio) { state.movies[id] = loro; cambiato = true; }
     }
 
-    // Anche i film aggiunti a mano viaggiano fra i dispositivi.
-    for (const [id, loro] of Object.entries(remoto.extra || {})) {
-      if (!(state.extra || {})[id]) { state.extra = state.extra || {}; state.extra[id] = loro; cambiato = true; }
+    // Un annullamento più recente prevale su una vecchia copia del film.
+    state.extra ||= {};
+    for (const [id, film] of Object.entries(remoto.extra || {})) {
+      if (!state.extra[id] && !state.movies[id]?.annullato) { state.extra[id] = film; cambiato = true; }
     }
-    // E i "no": un film scartato su un dispositivo sparisce anche sugli altri.
-    for (const [id, quando] of Object.entries(remoto.scartati || {})) {
-      if (!(state.scartati || {})[id]) { state.scartati = state.scartati || {}; state.scartati[id] = quando; cambiato = true; }
+    for (const id of Object.keys(state.extra)) {
+      if (state.movies[id]?.annullato) { delete state.extra[id]; cambiato = true; }
     }
-
+    for (const campo of ['scartati', 'riammessi']) {
+      state[campo] ||= {};
+      for (const [id, quando] of Object.entries(remoto[campo] || {})) {
+        if (quando > (state[campo][id] || '')) { state[campo][id] = quando; cambiato = true; }
+      }
+    }
+    for (const [id, quando] of Object.entries(state.riammessi)) {
+      if (state.scartati[id] && quando >= state.scartati[id]) delete state.scartati[id];
+    }
     if (remoto.schema > (state.schema || 0)) state.schema = remoto.schema;
     if (cambiato) save();
     return cambiato;
