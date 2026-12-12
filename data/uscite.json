@@ -6,6 +6,9 @@
     "release": "2026-07-29",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": null,
     "saga": "Spider-Man (MCU) - Collezione",
     "director": "Destin Daniel Cretton",
@@ -79,6 +82,10 @@
     "release": "2026-11-05",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Regno Unito",
+      "USA"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Erica Rivinoja",
@@ -154,6 +161,9 @@
     "release": "2026-11-05",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Paola Randi",
@@ -213,6 +223,9 @@
     "release": "2026-11-12",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Paolo Genovese",
@@ -284,6 +297,10 @@
     "release": "2026-11-12",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA",
+      "Regno Unito"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Ti West",
@@ -356,6 +373,10 @@
     "release": "2026-11-19",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA",
+      "Germania"
+    ],
     "fonteIt": null,
     "saga": "Hunger Games (Nuova trilogia) - Collezione",
     "director": "Francis Lawrence",
@@ -429,6 +450,10 @@
     "release": "2026-11-26",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA",
+      "Canada"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Jason Hand",
@@ -504,6 +529,9 @@
     "release": "2026-11-26",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Alessandro Genovesi",
@@ -575,6 +603,9 @@
     "release": "2026-11-26",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": null,
     "saga": "Ti presento... - Collezione",
     "director": "John Hamburg",
@@ -647,6 +678,9 @@
     "release": "2026-12-03",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/behemoth/",
     "saga": null,
     "director": "Tony Gilroy",
@@ -698,7 +732,7 @@
       {
         "name": "Alexa Swinton",
         "character": "Viviana Glenn",
-        "profile": "/1PPKZqXddkxu8q6XEHGAddOkdck.jpg"
+        "profile": "/tSmHfRNqZNqBGH1FD43C1SYL3W4.jpg"
       },
       {
         "name": "JoBeth Williams",
@@ -713,84 +747,16 @@
     "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E"
   },
   {
-    "tmdbId": 1585239,
-    "title": "Club Kid",
-    "originalTitle": "Club Kid",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "fonteIt": "https://www.mymovies.it/film/2026/club-kid/",
-    "saga": null,
-    "director": "Jordan Firstman",
-    "genres": [
-      "Commedia",
-      "Dramma"
-    ],
-    "cast": [
-      "Jordan Firstman",
-      "Reggie Absolom",
-      "Cara Delevingne",
-      "Diego Calva",
-      "Kirby Howell-Baptiste",
-      "Colleen Camp",
-      "Vicki Pepperdine",
-      "Nigil Whyte"
-    ],
-    "castDetail": [
-      {
-        "name": "Jordan Firstman",
-        "character": "Peter Green",
-        "profile": "/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
-      },
-      {
-        "name": "Reggie Absolom",
-        "character": "Arlo Baker",
-        "profile": "/xm5tTBhdtljTh4hugT4ap0HX3Rd.jpg"
-      },
-      {
-        "name": "Cara Delevingne",
-        "character": "Sophie",
-        "profile": "/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
-      },
-      {
-        "name": "Diego Calva",
-        "character": "Oscar",
-        "profile": "/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
-      },
-      {
-        "name": "Kirby Howell-Baptiste",
-        "character": "Edison",
-        "profile": "/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
-      },
-      {
-        "name": "Colleen Camp",
-        "character": "Evelyn",
-        "profile": "/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
-      },
-      {
-        "name": "Vicki Pepperdine",
-        "character": "Lydia Chestworth",
-        "profile": "/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
-      },
-      {
-        "name": "Nigil Whyte",
-        "character": "Devon",
-        "profile": "/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
-      }
-    ],
-    "runtime": 122,
-    "plot": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e dissoluto con una responsabilità che non aveva mai avuto.",
-    "poster": "/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
-    "backdrop": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-    "trailer": "https://www.youtube.com/watch?v=51EPh6iX0E0"
-  },
-  {
     "tmdbId": 1181107,
     "title": "Il re dei re - La più grande storia mai raccontata",
     "originalTitle": "The King of Kings",
     "release": "2026-12-03",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Corea del Sud",
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2025/il-re-dei-re-la-piu-grande-storia-mai-raccontata/",
     "saga": null,
     "director": "장성호",
@@ -865,6 +831,11 @@
     "release": "2026-12-03",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA",
+      "Canada",
+      "Germania"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/novembre-1963/",
     "saga": null,
     "director": "Roland Joffé",
@@ -938,6 +909,9 @@
     "release": "2026-12-03",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2001/shrek/",
     "saga": "Shrek - Collezione",
     "director": "Andrew Adamson",
@@ -1013,6 +987,11 @@
     "release": "2026-12-03",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Italia",
+      "Spagna",
+      "Francia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
     "saga": null,
     "director": "Nanni Moretti",
@@ -1086,6 +1065,9 @@
     "release": "2026-12-03",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/unaltra-notte-violenta-e-silenziosa/",
     "saga": "Una notte violenta e silenziosa - Collezione",
     "director": "Tommy Wirkola",
@@ -1158,6 +1140,9 @@
     "release": "2026-12-09",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Regno Unito"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2025/i-swear/",
     "saga": null,
     "director": "Kirk Jones",
@@ -1230,6 +1215,9 @@
     "release": "2026-12-10",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Giappone"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2025/exit-8/",
     "saga": null,
     "director": "川村元気",
@@ -1302,6 +1290,10 @@
     "release": "2026-12-10",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Francia",
+      "Belgium"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/il-corsetto/",
     "saga": null,
     "director": "Louis Clichy",
@@ -1375,6 +1367,9 @@
     "release": "2026-12-10",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/il-grande-giaffa/",
     "saga": null,
     "director": "Marco Santi",
@@ -1446,6 +1441,9 @@
     "release": "2026-12-10",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/il-mio-nemico-immaginario/",
     "saga": null,
     "director": "Antónia Lišková",
@@ -1512,118 +1510,13 @@
     "trailer": "https://www.youtube.com/watch?v=jGh_vnmEx_o"
   },
   {
-    "tmdbId": 1858332,
-    "title": "Hysteria",
-    "originalTitle": "Hysteria",
-    "release": "2026-12-11",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "fonteIt": null,
-    "saga": null,
-    "director": "Alina Johannes",
-    "genres": [
-      "Dramma"
-    ],
-    "cast": [
-      "Christine Buchmann",
-      "Paul Heimel",
-      "Theresa Martini",
-      "Sören Kneidl",
-      "Friederike Tiefenbacher",
-      "Christian Dungl"
-    ],
-    "castDetail": [
-      {
-        "name": "Christine Buchmann",
-        "character": "Maya",
-        "profile": null
-      },
-      {
-        "name": "Paul Heimel",
-        "character": "Jonas",
-        "profile": null
-      },
-      {
-        "name": "Theresa Martini",
-        "character": "Lilly",
-        "profile": "/ekdwatr6YA2ciNr6npdmoK1oFFK.jpg"
-      },
-      {
-        "name": "Sören Kneidl",
-        "character": "Daniel",
-        "profile": null
-      },
-      {
-        "name": "Friederike Tiefenbacher",
-        "character": "Elli",
-        "profile": null
-      },
-      {
-        "name": "Christian Dungl",
-        "character": "Mandred",
-        "profile": null
-      }
-    ],
-    "runtime": 4,
-    "plot": "",
-    "poster": null,
-    "backdrop": null,
-    "trailer": null
-  },
-  {
-    "tmdbId": 1858056,
-    "title": "Non ti scordar di noi",
-    "originalTitle": "Non ti scordar di noi",
-    "release": "2026-12-11",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "fonteIt": null,
-    "saga": null,
-    "director": "Giulia Minella",
-    "genres": [
-      "Fantasy"
-    ],
-    "cast": [
-      "Alice Isanto",
-      "Assunta Salerno",
-      "Dominique Barra",
-      "Domenico Rizzo"
-    ],
-    "castDetail": [
-      {
-        "name": "Alice Isanto",
-        "character": "Alice",
-        "profile": null
-      },
-      {
-        "name": "Assunta Salerno",
-        "character": "Madre",
-        "profile": null
-      },
-      {
-        "name": "Dominique Barra",
-        "character": "Padre",
-        "profile": null
-      },
-      {
-        "name": "Domenico Rizzo",
-        "character": "Abitante",
-        "profile": null
-      }
-    ],
-    "runtime": 18,
-    "plot": "Tra i tristi fantasmi di un paese abbandonato, una bambina trova una misteriosa maschera.",
-    "poster": "/oXH2hg5dt3yJocuKubNtTrY64Az.jpg",
-    "backdrop": null,
-    "trailer": null
-  },
-  {
     "tmdbId": 1841602,
     "title": "L'Ultimo Tiziano",
     "originalTitle": "L'Ultimo Tiziano",
     "release": "2026-12-15",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [],
     "fonteIt": "https://www.mymovies.it/film/2026/lultimo-tiziano/",
     "saga": null,
     "director": "Valeria Parisi",
@@ -1683,6 +1576,9 @@
     "release": "2026-12-16",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/avengers-doomsday/",
     "saga": "Avengers - Collezione",
     "director": "Joe Russo",
@@ -1756,6 +1652,10 @@
     "release": "2026-12-16",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "USA",
+      "United Arab Emirates"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/dune-parte-tre/",
     "saga": "Dune - Collezione",
     "director": "Denis Villeneuve",
@@ -1828,6 +1728,10 @@
     "release": "2026-12-17",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Switzerland",
+      "Belgium"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2025/mary-anning-cacciatrice-di-fossili/",
     "saga": null,
     "director": "Marcel Barelli",
@@ -1901,6 +1805,9 @@
     "release": "2026-12-17",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
     "saga": null,
     "director": "Ferzan Özpetek",
@@ -1972,6 +1879,14 @@
     "release": "2026-12-17",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Australia",
+      "Ireland",
+      "Regno Unito",
+      "Italia",
+      "Switzerland",
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/un-talento-per-il-crimine/",
     "saga": null,
     "director": "Anton Corbijn",
@@ -2045,6 +1960,11 @@
     "release": "2026-12-24",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Italia",
+      "Regno Unito",
+      "USA"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Simon Stone",
@@ -2116,6 +2036,10 @@
     "release": "2026-12-29",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Francia",
+      "Belgium"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/la-venere-elettrica/",
     "saga": null,
     "director": "Pierre Salvadori",
@@ -2188,6 +2112,10 @@
     "release": "2026-12-31",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "USA",
+      "Australia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/rocky-sono-io/",
     "saga": null,
     "director": "Peter Farrelly",
@@ -2260,6 +2188,9 @@
     "release": "2027-01-01",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/the-debut/",
     "saga": null,
     "director": "Jesse Eisenberg",
@@ -2333,6 +2264,10 @@
     "release": "2027-01-01",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Regno Unito",
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/werwulf/",
     "saga": null,
     "director": "Robert Eggers",
@@ -2404,6 +2339,7 @@
     "release": "2027-01-02",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [],
     "fonteIt": null,
     "saga": null,
     "director": "Agostino Di Cio",
@@ -2463,6 +2399,12 @@
     "release": "2027-01-05",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Belgium",
+      "Francia",
+      "Netherlands",
+      "Regno Unito"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Lukas Dhont",
@@ -2536,6 +2478,9 @@
     "release": "2027-01-06",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Gennaro Nunziante",
@@ -2565,6 +2510,11 @@
     "release": "2027-01-06",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Francia",
+      "Italia",
+      "Belgium"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Jean-Pierre Jeunet",
@@ -2636,6 +2586,9 @@
     "release": "2027-01-07",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Stefano Calvagna",
@@ -2707,6 +2660,9 @@
     "release": "2027-01-14",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "USA"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/il-regno-di-orisha/",
     "saga": null,
     "director": "Gina Prince-Bythewood",
@@ -2780,6 +2736,9 @@
     "release": "2027-01-14",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Francia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/just-an-illusion-la-mia-famiglia-quasi-perfetta/",
     "saga": null,
     "director": "Olivier Nakache",
@@ -2852,6 +2811,10 @@
     "release": "2027-01-14",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Spagna",
+      "Francia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/la-bola-negra/",
     "saga": null,
     "director": "Javier Ambrossi",
@@ -2924,6 +2887,11 @@
     "release": "2027-01-21",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Italia",
+      "Francia",
+      "Belgium"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2027/bianco/",
     "saga": null,
     "director": "Daniele Vicari",
@@ -2996,6 +2964,11 @@
     "release": "2027-01-21",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Francia",
+      "Spagna",
+      "USA"
+    ],
     "fonteIt": null,
     "saga": null,
     "director": "Florian Zeller",
@@ -3068,6 +3041,10 @@
     "release": "2027-01-21",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Giappone",
+      "Regno Unito"
+    ],
     "fonteIt": null,
     "saga": "Ghost in the Shell - Collezione",
     "director": "押井守",
@@ -3141,6 +3118,9 @@
     "release": "2027-01-28",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/scherzetto/",
     "saga": null,
     "director": "Mario Martone",
@@ -3212,6 +3192,9 @@
     "release": "2027-01-28",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Giappone"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/witch-on-the-holy-night/",
     "saga": null,
     "director": "近藤光",
@@ -3273,6 +3256,9 @@
     "release": "2027-02-04",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Francia"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/hugo-e-le-donne/",
     "saga": null,
     "director": "Pascal Bonitzer",
@@ -3345,6 +3331,15 @@
     "release": "2027-02-04",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "USA",
+      "Brazil",
+      "Italia",
+      "Francia",
+      "Cyprus",
+      "Regno Unito",
+      "Qatar"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/paper-tiger/",
     "saga": null,
     "director": "James Gray",
@@ -3418,6 +3413,10 @@
     "release": "2027-02-04",
     "releaseFonte": "IT",
     "suggeribile": true,
+    "countries": [
+      "Austria",
+      "Germania"
+    ],
     "fonteIt": "https://www.mymovies.it/film/2026/rose/",
     "saga": null,
     "director": "Markus Schleinzer",
@@ -3491,6 +3490,10 @@
     "release": "2027-03-18",
     "releaseFonte": "IT",
     "suggeribile": false,
+    "countries": [
+      "USA",
+      "Giappone"
+    ],
     "fonteIt": null,
     "saga": "Sonic - Collezione",
     "director": "Jeff Fowler",
@@ -3565,6 +3568,9 @@
     "release": null,
     "releaseFonte": null,
     "suggeribile": false,
+    "countries": [
+      "Giappone"
+    ],
     "fonteIt": null,
     "saga": "Detective Conan - Collezione",
     "director": "蓮井隆弘",
@@ -3631,220 +3637,5 @@
     "poster": "/qMzhkivbO2zgUohZCBDND7vrCHP.jpg",
     "backdrop": "/zT5S4GNs8Eu2gIkGORoN6yC1uE2.jpg",
     "trailer": "https://www.youtube.com/watch?v=DAVJV71ffS0"
-  },
-  {
-    "tmdbId": 1457866,
-    "title": "Le nuove disavventure di Cliff Booth",
-    "originalTitle": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "fonteIt": null,
-    "saga": "C'era una volta a… Hollywood - Collezione",
-    "director": "David Fincher",
-    "genres": [
-      "Thriller",
-      "Crime",
-      "Commedia"
-    ],
-    "cast": [
-      "Brad Pitt",
-      "Elizabeth Debicki",
-      "Scott Caan",
-      "Yahya Abdul-Mateen II",
-      "Carla Gugino",
-      "Peter Weller",
-      "Matt Groove",
-      "JB Tadena"
-    ],
-    "castDetail": [
-      {
-        "name": "Brad Pitt",
-        "character": "Cliff Booth",
-        "profile": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
-      },
-      {
-        "name": "Elizabeth Debicki",
-        "character": "Karen Crosby",
-        "profile": "/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
-      },
-      {
-        "name": "Scott Caan",
-        "character": "Charlie Peters",
-        "profile": "/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg"
-      },
-      {
-        "name": "Yahya Abdul-Mateen II",
-        "character": "Hot Rod Harrison",
-        "profile": "/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg"
-      },
-      {
-        "name": "Carla Gugino",
-        "character": "Toni Becka",
-        "profile": "/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg"
-      },
-      {
-        "name": "Peter Weller",
-        "character": "Gus Booth",
-        "profile": "/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
-      },
-      {
-        "name": "Matt Groove",
-        "character": "Eddie Verdusco",
-        "profile": "/mi5j53C24Pfc338xwzZnzfQ6MQF.jpg"
-      },
-      {
-        "name": "JB Tadena",
-        "character": "Fernando Verdusco",
-        "profile": "/lAVmnngcImft4VXYevsgpSqwtQm.jpg"
-      }
-    ],
-    "runtime": 141,
-    "plot": "Otto anni dopo gli eventi di C'era una volta a... Hollywood, Cliff Booth torna in una Los Angeles in trasformazione. Ora lavora come risolutore di problemi nell'ombra del sistema degli studi di Hollywood e si ritrova invischiato in una pericolosa rete di segreti, crimini e tradimenti che metterà alla prova tutto ciò che sa sulla lealtà e sulla sopravvivenza.",
-    "poster": "/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
-    "backdrop": "/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-    "trailer": "https://www.youtube.com/watch?v=WQQUOwOJ4z8"
-  },
-  {
-    "tmdbId": 1480665,
-    "title": "Quasimodo, l'anima di Parigi",
-    "originalTitle": "Quasimodo, l'âme de Paris",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "fonteIt": null,
-    "saga": null,
-    "director": "Jean-François Richet",
-    "genres": [
-      "Dramma"
-    ],
-    "cast": [
-      "Vincent Cassel",
-      "Karim Leklou",
-      "Daphné Patakia",
-      "Benjamin Voisin",
-      "Noémie Lvovsky",
-      "Sébastien Pouderoux",
-      "Eli Nachmani",
-      "Alexis Rosenstiehl"
-    ],
-    "castDetail": [
-      {
-        "name": "Vincent Cassel",
-        "character": "Quasimodo",
-        "profile": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
-      },
-      {
-        "name": "Karim Leklou",
-        "character": "Coco-Lacour",
-        "profile": "/bgOpQ2WAwvxLFoRYFsPRAT0esAh.jpg"
-      },
-      {
-        "name": "Daphné Patakia",
-        "character": "Agnès / Esméralda",
-        "profile": "/vpk284xJs2TfPvA1BLrfOpiZ3oX.jpg"
-      },
-      {
-        "name": "Benjamin Voisin",
-        "character": "Doctor Gaspard de Tournier de Vaillac",
-        "profile": "/oe37Uv6isNH7p9uwGunQj11Iy4R.jpg"
-      },
-      {
-        "name": "Noémie Lvovsky",
-        "character": "Camille Rewinds",
-        "profile": "/rCAE48eQMBRxLGksTdbjTjeiPbP.jpg"
-      },
-      {
-        "name": "Sébastien Pouderoux",
-        "character": "D'Artagnan",
-        "profile": "/3TOhTuoDJMQJQ8GYL0Y9dVvqSAW.jpg"
-      },
-      {
-        "name": "Eli Nachmani",
-        "character": "Gavroche",
-        "profile": null
-      },
-      {
-        "name": "Alexis Rosenstiehl",
-        "character": "Armel",
-        "profile": "/lSa63zKMIJurglCQv7SASzZled4.jpg"
-      }
-    ],
-    "runtime": 106,
-    "plot": "Parigi, 1830. Mentre il colera minaccia di devastare la città, un gobbo braccato per esperimenti medici è intrappolato tra disordini politici e amore impossibile.",
-    "poster": "/ba1Gyh9ZnkSCoLMAFfpMonnsYbN.jpg",
-    "backdrop": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-    "trailer": "https://www.youtube.com/watch?v=Fbo4fQYuQxQ"
-  },
-  {
-    "tmdbId": 1765072,
-    "title": "You Can See Everything",
-    "originalTitle": "You Can See Everything",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "fonteIt": null,
-    "saga": null,
-    "director": "Nathan Fielder",
-    "genres": [
-      "Documentario"
-    ],
-    "cast": [
-      "Elizabeth Holmes",
-      "Nathan Fielder",
-      "Billy Evans",
-      "Amanda Seyfried",
-      "Christopher Abbott",
-      "Lance Oppenheim",
-      "Christian Rasmus Holmes IV",
-      "Noel Anne Holmes"
-    ],
-    "castDetail": [
-      {
-        "name": "Elizabeth Holmes",
-        "character": "Self",
-        "profile": "/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg"
-      },
-      {
-        "name": "Nathan Fielder",
-        "character": "Self",
-        "profile": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg"
-      },
-      {
-        "name": "Billy Evans",
-        "character": "Self",
-        "profile": "/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg"
-      },
-      {
-        "name": "Amanda Seyfried",
-        "character": "Self / Elizabeth Holmes",
-        "profile": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
-      },
-      {
-        "name": "Christopher Abbott",
-        "character": "Billy Evans",
-        "profile": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg"
-      },
-      {
-        "name": "Lance Oppenheim",
-        "character": "Self",
-        "profile": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg"
-      },
-      {
-        "name": "Christian Rasmus Holmes IV",
-        "character": "Self",
-        "profile": "/m27JLpdojcJXaRM9gGUaomSUz0a.jpg"
-      },
-      {
-        "name": "Noel Anne Holmes",
-        "character": "Self",
-        "profile": "/ja5uFBObNtfDTCq8ETefkoxoV47.jpg"
-      }
-    ],
-    "runtime": 175,
-    "plot": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
-    "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
-    "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-    "trailer": "https://www.youtube.com/watch?v=APL01D_3BRU"
   }
 ]
