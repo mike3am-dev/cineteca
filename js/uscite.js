@@ -56,7 +56,7 @@ const Uscite = (() => {
         ${immagine ? `<img class="uscita-luce" loading="lazy" src="${F.esc(immagine)}" alt="" onerror="this.remove()">` : ''}
           <div class="uscita-poster">${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="" onerror="this.remove()">` : ''}</div>
           <div class="uscita-info">
-            <small class="${Store.inProgrammazione(m) ? 'in-sala' : ''}">${F.esc(data)}</small>
+            <small class="${Store.inProgrammazione(m) ? 'in-sala' : ''}">${F.esc(data)}${!Store.inProgrammazione(m) && F.distanza(m.release) ? ' · ' + F.distanza(m.release) : ''}</small>
             <h3>${F.esc(m.title)}</h3>
             <p class="uscita-generi">${F.esc(dati.join(' · '))}</p>
             ${m.director ? `<p><span>Regia</span> ${F.esc(m.director)}</p>` : ''}

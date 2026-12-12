@@ -123,3 +123,76 @@ test('Una ripresa senza novità non richiede un ridisegno, anche offline nelle s
   assert.equal((await Store.refresh()).cambiato, false);
   assert.equal(salvataggi(), prima);
 });
+
+test('Le aggiunte e gli annullamenti sopravvivono allo scambio tra due browser', async () => {
+  const a = browser().Store, b = browser().Store;
+  await Promise.all([a.init(), b.init()]);
+  const id = a.aggiungi({ tmdbId: 808, title: 'Shrek' }, 'cinema');
+  b.aggiungi({ tmdbId: 1408208, title: 'Exit 8' }, 'cinema');
+  a.fondi(b.stato());
+  b.fondi(a.stato());
+  assert.equal(b.all().length, 2);
+  assert.equal(b.userState(id).seen, false);
+  a.disfaAggiunta(id);
+  a.fondi(b.stato());
+  b.fondi(a.stato());
+  assert.equal(a.haFilm(808), false);
+  assert.equal(b.haFilm(808), false);
+  assert.equal(b.haFilm(1408208), true);
+  a.scarta(808);
+  b.fondi(a.stato());
+  b.riammetti(808);
+  b.fondi(a.stato());
+  assert.equal(b.scartato(808), false);
+});
+
+test('Timeline con date italiane e cambio di anno', async () => {
+  const codice = await readFile(new URL('../js/format.js', import.meta.url), 'utf8');
+  const F = vm.runInNewContext(codice + '\nF');
+  assert.equal(F.distanza('2027-03-12', '2026-12-12'), 'Tra 3 mesi');
+  assert.equal(F.distanza('2027-01-01', '2026-12-31'), 'Domani');
+  assert.equal(F.distanza(null, '2026-12-12'), '');
+});
+
+test('Supabase rilegge una modifica concorrente prima di salvare e mantiene i voti', async () => {
+  const Store = browser().Store;
+  await Store.init();
+  Store.aggiungi({ tmdbId: 808, title: 'Shrek' }, 'cinema');
+  const cloudJS = await readFile(new URL('../js/cloud.js', import.meta.url), 'utf8');
+  let sessione, tentativi = 0;
+  let riga = { updated_at: 'v1', data: { movies: {} } };
+  const client = {
+    auth: { onAuthStateChange(fn) { sessione = fn; } },
+    from() {
+      let scrittura, versione;
+      return {
+        select() { return this; },
+        eq(campo, valore) { if (campo === 'updated_at') versione = valore; return this; },
+        update(v) { scrittura = v; return this; },
+        async maybeSingle() {
+          if (!scrittura) return { data: structuredClone(riga) };
+          if (++tentativi === 1) {
+            riga = { updated_at: 'v2', data: { movies: { altro: { seen: true, myRating: 5 } } } };
+          }
+          if (versione !== riga.updated_at) return { data: null };
+          riga = { ...scrittura, updated_at: 'v3' };
+          return { data: { updated_at: 'v3' } };
+        }
+      };
+    }
+  };
+  const Cloud = vm.runInNewContext(cloudJS + '\nCloud', {
+    Store, Event, SUPABASE_URL: 'test', SUPABASE_ANON_KEY: 'test',
+    setTimeout() {}, clearTimeout() {},
+    document: { getElementById() {}, addEventListener() {}, dispatchEvent() {} },
+    window: { addEventListener() {}, supabase: { createClient: () => client } }
+  });
+  sessione('SIGNED_IN', { user: { id: 'a' } });
+  await Cloud.scarica();
+  assert.equal(tentativi, 2);
+  assert.equal(riga.data.movies.altro.myRating, 5);
+  assert.equal(riga.data.movies.altro.seen, true);
+  assert.equal(riga.data.extra['tmdb-808'].title, 'Shrek');
+  await Cloud.scarica();
+  assert.equal(tentativi, 2);
+});

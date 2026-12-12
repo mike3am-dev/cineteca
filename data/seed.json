@@ -1760,6 +1760,73 @@
       "plot": null,
       "lista": "cinema",
       "source": "tmdb:1567605"
+    },
+    {
+      "id": "tmdb-1408208",
+      "tmdbId": 1408208,
+      "title": "Exit 8",
+      "originalTitle": "８番出口",
+      "release": "2026-12-10",
+      "director": "川村元気",
+      "genres": [
+        "Horror",
+        "Mistero"
+      ],
+      "countries": [
+        "Giappone"
+      ],
+      "runtime": 95,
+      "trailer": "https://www.youtube.com/watch?v=Jy1HIBaKivc",
+      "cast": [
+        "Kazunari Ninomiya",
+        "河内大和",
+        "浅沼成",
+        "花瀬琴音",
+        "小松菜奈",
+        "大塚ヒロタ",
+        "中島多羅",
+        "曽田怜央"
+      ],
+      "plot": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+      "lista": "cinema",
+      "source": "tmdb:1408208",
+      "poster": "/7IkfaPA5v3PmACvfebQkpubHOy1.jpg",
+      "backdrop": "/3cVrg7tzSf5AgEecYWDOSAzXAeX.jpg"
+    },
+    {
+      "id": "tmdb-808",
+      "tmdbId": 808,
+      "title": "Shrek",
+      "originalTitle": "Shrek",
+      "release": "2026-12-03",
+      "director": "Andrew Adamson",
+      "genres": [
+        "Animazione",
+        "Commedia",
+        "Fantasy",
+        "Avventura",
+        "Famiglia"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 89,
+      "trailer": "https://www.youtube.com/watch?v=m7kzgMeXBqM",
+      "cast": [
+        "Mike Myers",
+        "Eddie Murphy",
+        "Cameron Diaz",
+        "John Lithgow",
+        "Vincent Cassel",
+        "Peter Dennis",
+        "Clive Pearse",
+        "Jim Cummings"
+      ],
+      "plot": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+      "lista": "cinema",
+      "source": "tmdb:808",
+      "poster": "/qqxK3j98UZ12mbRXgnAbVKAPwHu.jpg",
+      "backdrop": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg"
     }
   ]
 }

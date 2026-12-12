@@ -353,6 +353,22 @@ const Notizie = (() => {
 
   /* ── la pagina ─────────────────────────────────────────── */
   let ultimaRassegna;
+  let pagina = 'Prima pagina';
+  let copertina = 0;
+  let aperture = [];
+
+  function sfoglia(viste) {
+    if (!aperture.length) return '';
+    copertina %= aperture.length;
+    return apertura(aperture[copertina], viste) + (aperture.length > 1 ?
+      `<div class="sfoglia"><button data-passo="-1" aria-label="Articolo precedente">←</button>
+       <span>${copertina + 1} / ${aperture.length}</span>
+       <button data-passo="1" aria-label="Articolo successivo">→</button></div>` : '');
+  }
+  function mostraPagina() {
+    root.querySelectorAll('[data-rubrica]').forEach(el => { el.hidden = el.dataset.rubrica !== pagina; });
+    root.querySelectorAll('[data-pagina]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.pagina === pagina)));
+  }
   async function render(ripresa = false) {
     const d = await carica();
     const firma = JSON.stringify([Programmazione.oggi(), d, presentazioni, scoperte, uscite, Store.stato()]);
@@ -369,7 +385,17 @@ const Notizie = (() => {
     const prendi = lista => (lista || []).map(l => perLink.get(l)).filter(Boolean);
 
     const ap = perLink.get(d.apertura);
-    const ultime = prendi(d.ultime);
+    // Alterna i soggetti in copertina, senza perdere le altre notizie.
+    const cinema = tutte.filter(n => !/\b(videogioc\w*|game awards|switch [12]|playstation|xbox|capcom|nuovo gioco|gameplay)\b/i.test(tit(n)));
+    const soggetti = new Set();
+    aperture = [...new Set([ap, ...cinema].filter(n => n && cinema.includes(n)))].filter(n => {
+      const chiave = n.soggetti?.[0]?.tmdbId || n.link;
+      if (soggetti.has(chiave)) return false;
+      soggetti.add(chiave);
+      return true;
+    }).slice(0, 5);
+    if (!aperture.length) aperture = tutte.slice(0, 5);
+    const ultime = prendi(d.ultime).filter(n => n !== aperture[0]);
     const temi = (d.temi || []).filter(t => t.link.some(l => perLink.has(l)));
     const radar = prendi(d.radar);
     const libreria = prendi(d.libreria);
@@ -377,6 +403,7 @@ const Notizie = (() => {
     const curiosita = prendi(d.curiosita);
     const passato = prendi(d.passato);
     const altre = prendi(d.altre);
+    if (ap && !aperture.includes(ap) && !altre.includes(ap)) altre.unshift(ap);
     const anni = d.accaddeOggi || [];
     // I trailer di film che hai scartato non tornano più.
     const trailerVivi = (d.trailer || []).filter(t => !Store.scartato(t.tmdbId));
@@ -387,13 +414,18 @@ const Notizie = (() => {
     root.innerHTML = `
       <header class="ras-masthead">
         <div>
-          <span class="ras-masthead-nome">La rassegna</span>
+          <span class="ras-masthead-nome">La redazione</span>
           <span class="ras-masthead-data">${F.esc(oggiEsteso())}</span>
         </div>
         <span class="ras-masthead-stato">${nuove ? `<i class="ras-punto"></i>${nuove} ${nuove === 1 ? 'nuova' : 'nuove'} · ` : ''}aggiornata ${F.esc(quando(d.aggiornato))}</span>
       </header>
 
-      ${ap ? apertura(ap, viste) : ''}
+      <div class="rubriche"></div>
+      <div data-rubrica="Prima pagina" class="prima">
+        <div class="copertina" aria-live="polite">${sfoglia(viste)}</div>
+        <div class="sommario"><h3>Da leggere</h3>${aperture.slice(1).map((n,i) =>
+          `<button data-edizione="${i+1}"><small>${F.esc(n.fonte)}</small>${F.esc(tit(n))}</button>`).join('')}</div>
+      </div>
 
       ${sezione('Ultime ore', 'in ordine di arrivo',
         ultime.length ? `<div class="ras-scorri">${ultime.map(n => scheda(n, viste)).join('')}</div>` : '', 'ras-ultime')}
@@ -438,8 +470,20 @@ const Notizie = (() => {
         ? ' Titoli e sommari riscritti in italiano da un redattore automatico; le fonti in inglese sono tradotte.'
         : ' Solo testate italiane, testi originali.'} Le immagini sono delle rispettive testate e di TMDB.</p>`;
 
-    // Aprire la scheda vale come lettura, dopo qualche secondo.
-    setTimeout(() => segna(new Set([...viste, ...tutte.map(n => n.link)])), 4000);
+    const pagine = new Set(['Prima pagina']);
+    const rubriche = { 'Trailer della settimana':'Trailer', 'Costruisci la cineteca':'Scelte',
+      'I tuoi film':'Per te', 'Nel tuo radar':'Per te', 'Approfondimenti':'Storie',
+      'Curiosità':'Storie', 'Dal passato':'Archivio', 'Accadde oggi':'Archivio', 'E ancora':'Storie' };
+    for (const sezione of root.querySelectorAll('.ras-sezione')) {
+      const titolo = sezione.querySelector('.ras-testa-kicker').textContent;
+      const rubrica = rubriche[titolo] || 'Prima pagina';
+      sezione.dataset.rubrica = rubrica;
+      pagine.add(rubrica);
+    }
+    if (!pagine.has(pagina)) pagina = 'Prima pagina';
+    root.querySelector('.rubriche').innerHTML = [...pagine].map(p =>
+      `<button data-pagina="${p}">${p}</button>`).join('');
+    mostraPagina();
   }
 
   /* Il film di una proposta, ovunque stia: fra le scoperte o fra i trailer. */
@@ -448,8 +492,27 @@ const Notizie = (() => {
                         || uscite.find(x => x.tmdbId === tmdbId) || null;
 
   root.addEventListener('click', e => {
+    const rubrica = e.target.closest('[data-pagina]');
+    if (rubrica) { pagina = rubrica.dataset.pagina; mostraPagina(); return; }
+    const volta = e.target.closest('[data-passo], [data-edizione]');
+    if (volta) {
+      copertina = volta.dataset.edizione ? Number(volta.dataset.edizione)
+        : (copertina + Number(volta.dataset.passo) + aperture.length) % aperture.length;
+      root.querySelector('.copertina').innerHTML = sfoglia(lette());
+      if (volta.dataset.edizione) root.querySelector('.prima').scrollIntoView({block:'start'});
+      return;
+    }
+    const articolo = e.target.closest('a[href]');
+    if (articolo && dati?.notizie?.some(n => n.link === articolo.getAttribute('href'))) {
+      const viste = lette();
+      viste.add(articolo.getAttribute('href'));
+      segna(viste);
+      articolo.closest('.is-nuova')?.classList.remove('is-nuova');
+      const numero = dati.notizie.filter(n => !viste.has(n.link)).length;
+      root.querySelector('.ras-masthead-stato').textContent = numero ? numero + ' da leggere' : 'Tutto letto';
+    }
     const apri = e.target.closest('[data-open]');
-    if (apri) { e.preventDefault(); return Detail.open(apri.dataset.open); }
+    if (apri) return;
 
     /* Le stelle sulla card appena segnata "visto". */
     const stella = e.target.closest('[data-stella]');
@@ -495,6 +558,9 @@ const Notizie = (() => {
     if (info) { window.open(`https://www.themoviedb.org/movie/${info.dataset.info}?language=it-IT`, '_blank', 'noopener'); }
   });
 
+  document.addEventListener('cineteca:aggiornato', () => {
+    if (document.querySelector('#view-notizie.is-active')) render(true);
+  });
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden && document.querySelector('#view-notizie.is-active')) render(true);
   });

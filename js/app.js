@@ -79,7 +79,7 @@
     if (m.lista === 'cinema' && m.statoCinema === 'in-sala') return { testo: 'IN SALA', live: true };
     if (g === null) return { testo: 'TBA', hot: false };
     if (g === 0)    return { testo: 'OGGI', hot: true };
-    if (g > 0)      return { testo: `${g}G`, hot: g <= 30 };
+    if (g > 0)      return { testo: F.distanza(m.release), hot: g <= 30 };
     return { testo: 'USCITO', hot: false };
   }
 
@@ -193,7 +193,7 @@
   let ultimaHero;
   function renderHero() {
     const next = Store.all()
-      .filter(m => m.lista === 'cinema' && !m.user.seen && m.statoCinema === 'in-uscita')
+      .filter(m => (!selezione || (m.releaseDate && F.meseAnno(m.releaseDate) === selezione)) && m.lista === 'cinema' && !m.user.seen && m.statoCinema === 'in-uscita')
       .sort((a, b) => a.releaseDate - b.releaseDate)[0];
 
     prossimo = next || null;
@@ -201,13 +201,14 @@
     heroEl.hidden = false;
 
     const bg = F.backdrop(next) || F.poster(next, 'w780');
-    const chiave = JSON.stringify([next.id, bg, next.title, next.release, next.director, next.trailer]);
+    const chiave = JSON.stringify([giornoRender, next.id, next.poster, bg, next.title, next.release, next.director, next.trailer]);
     if (chiave === ultimaHero) return tickCountdown();
     ultimaHero = chiave;
     heroEl.innerHTML = `
       ${bg ? `<img class="hero-bg" src="${bg}" alt="">` : ''}
+      ${next.poster ? `<img class="hero-locandina" alt="" src="${F.esc(F.poster(next,'w342'))}">` : ''}
       <button class="hero-inner" data-open="${F.esc(next.id)}">
-        <span class="hero-kicker">Prossima uscita</span>
+        <span class="hero-kicker">Prossima uscita · ${F.distanza(next.release)}</span>
         <h1>${F.esc(next.title)}</h1>
         <p class="hero-sub">${F.esc(F.dataLunga(next.releaseDate))}${
           next.director ? ` · ${F.esc(next.director)}` : ''}</p>
@@ -236,9 +237,55 @@
     mostraAvvisi(Store.all());
   };
 
+  let selezione = '';
+  const percorso = $('#percorsi');
+  const periodo = m => m.statoCinema === 'in-sala' ? 'ora' : m.release?.slice(0, 7) || '';
+  const categorie = [
+    ['Brividi', ['Horror', 'Thriller']], ['Altri mondi', ['Fantasy', 'Fantascienza']],
+    ['Azione', ['Azione', 'Avventura']], ['Storie di vita', ['Dramma', 'Romance']],
+    ['Risate', ['Commedia']], ['Indagini', ['Crime', 'Mistero']]
+  ];
+
+  function percorsi(films) {
+    percorso.hidden = !!filtro.q.trim() || filtro.status === 'scopri' || !films.length;
+    if (percorso.hidden) return films;
+    const cinema = filtro.status === 'cinema';
+    const gruppi = cinema
+      ? [...new Set(films.map(periodo))].sort((a,b) => a === 'ora' ? -1 : b === 'ora' ? 1 : a.localeCompare(b))
+        .map(k => [k === 'ora' ? 'In sala' : F.meseAnno(new Date(k + '-01T12:00:00')), films.filter(m => periodo(m) === k)])
+      : categorie.map(([nome, generi]) => [nome, films.filter(m => m.genres.some(g => generi.includes(g)))])
+        .filter(([,lista]) => lista.length);
+    const attivi = gruppi.find(([nome]) => nome === selezione);
+    if (!attivi) selezione = '';
+    percorso.className = cinema ? 'linea-tempo' : 'generi';
+    const html = [['', films], ...gruppi].map(([nome, lista]) => {
+      const m = lista.slice().sort((a,b) => (a.release || '').localeCompare(b.release || ''))[0];
+      const img = !cinema && nome && (F.backdrop(m,'w780') || F.poster(m));
+      const quando = cinema && nome && nome !== 'In sala' ? F.distanza(m.release) : '';
+      return `<button data-gruppo="${F.esc(nome)}" aria-pressed="${nome === selezione}">
+        ${img ? `<img alt="" loading="lazy" src="${F.esc(img)}">` : ''}
+        <b>${F.esc(nome || 'Tutti')}</b><span>${quando || lista.length + ' film'}</span>
+      </button>`;
+    }).join('');
+    if (percorso.dataset.filtro !== filtro.status) percorso.scrollLeft = 0;
+    percorso.dataset.filtro = filtro.status;
+    if (percorso.innerHTML !== html) percorso.innerHTML = html;
+    return attivi ? attivi[1] : films;
+  }
+
+  percorso.addEventListener('click', e => {
+    const scelta = e.target.closest('[data-gruppo]');
+    if (!scelta) return;
+    const prima = percorso.getBoundingClientRect().top;
+    selezione = selezione === scelta.dataset.gruppo ? '' : scelta.dataset.gruppo;
+    render();
+    window.scrollBy(0, percorso.getBoundingClientRect().top - prima);
+    percorso.querySelector('[aria-pressed=true]')?.focus({ preventScroll:true });
+  });
+
   function render() {
     giornoRender = Programmazione.oggi();
-    const films = visibili();
+    const films = percorsi(visibili());
     const tutti = Store.all();
     const tot = tutti.length;
     mostraAvvisi(tutti);
@@ -277,7 +324,8 @@
   const LISTE = ['cinema', 'scopri', 'casa'];
 
   function cambiaLista(status, verso = 0) {
-    const aggiorna = filtro.q || status !== filtro.status;
+    const aggiorna = filtro.q || selezione || status !== filtro.status;
+    selezione = '';
     filtro.q = qInput.value = '';
     filtro.status = status;
     mostraVista('library');
@@ -393,6 +441,7 @@
   }, { passive: true });
 
   qInput.addEventListener('input', () => {
+    selezione = '';
     filtro.q = qInput.value;
     if (!$('#view-library').classList.contains('is-active')) mostraVista('library');
     render();
