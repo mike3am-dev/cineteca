@@ -1,87 +1,88 @@
 {
-  "aggiornato": "2026-12-12T02:50:20.222Z",
-  "giorno": "2026-12-12",
+  "aggiornato": "2026-12-12T23:57:23.768Z",
+  "giorno": "2026-12-13",
   "film": [
     {
-      "tmdbId": 515042,
-      "imdbId": "tt7775622",
-      "title": "Free Solo - Sfida estrema",
-      "originalTitle": "Free Solo",
-      "release": "2019-02-21",
+      "tmdbId": 10674,
+      "imdbId": "tt0120762",
+      "title": "Mulan",
+      "originalTitle": "Mulan",
+      "release": "1998-12-04",
       "releaseFonte": "IT",
       "genres": [
-        "Documentario",
+        "Animazione",
+        "Famiglia",
         "Avventura"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 100,
-      "plot": "Segui Alex Honnold mentre prova a diventare la prima persona ad aver mai scalato in solitaria la parete di oltre 900 metri di El Capitan, da molti ritenuto impossibile. Senza corde o attrezzatura di sicurezza, Alex tenta la più grande impresa nella storia dell'arrampicata su roccia.",
+      "runtime": 88,
+      "plot": "Ispirato a un'antica leggenda popolare cinese, è la storia di Mulan, unica figlia della famiglia Fa che vive in un piccolo villaggio della Cina. Quando il feroce capo degli Unni Shan-Yu minaccia di invadere il paese, il saggio imperatore diffonde un proclama con cui chiede a ogni famiglia di mandare un uomo a combattere nell'armata imperiale. Per impedire al padre, anziano e malato, di partire, Mulan si traveste da uomo e si unisce all'esercito. Con l'aiuto di Cri-Cri, il suo grillo portafortuna, e di Mushu, un minuscolo dragone che vuole riconquistare il ruolo di genio protettore della famigl",
       "tagline": null,
-      "poster": "/rY37zYTYwQYoKLQbgS6AaQrG3j6.jpg",
-      "backdrop": "/z2uuQasY4gQJ8VDAFki746JWeQJ.jpg",
-      "director": "Jimmy Chin",
+      "poster": "/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+      "backdrop": "/mUYV0ZdsDEliGaQahcQH1F3grsP.jpg",
+      "director": "Tony Bancroft",
       "cast": [
-        "Alex Honnold",
-        "Tommy Caldwell",
-        "Jimmy Chin",
-        "Sanni McCandless",
-        "Mikey Schaefer"
+        "Ming-Na Wen",
+        "Eddie Murphy",
+        "BD Wong",
+        "Miguel Ferrer",
+        "Harvey Fierstein"
       ],
       "castDetail": [
         {
-          "name": "Alex Honnold",
-          "character": "Self",
-          "profile": "/jKpVo1wTFK7VoCULHFKpoxDgHRw.jpg"
+          "name": "Ming-Na Wen",
+          "character": "Mulan (voice)",
+          "profile": "/eqCzFF83It56cUdjpskzvg8jgq.jpg"
         },
         {
-          "name": "Tommy Caldwell",
-          "character": "Self",
-          "profile": "/jEGsQatwOpN3Cy24y8pBZI4bctS.jpg"
+          "name": "Eddie Murphy",
+          "character": "Mushu (voice)",
+          "profile": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
         },
         {
-          "name": "Jimmy Chin",
-          "character": "Self",
-          "profile": "/3ay242p85A9QzR785SuBv4xASAp.jpg"
+          "name": "BD Wong",
+          "character": "Shang (voice)",
+          "profile": "/w7Hs9m6ocS2qlibvrLOvmyCKbAN.jpg"
         },
         {
-          "name": "Sanni McCandless",
-          "character": "Self",
-          "profile": "/62nnVlFdGBtp7eSY9xlPzoIrxlz.jpg"
+          "name": "Miguel Ferrer",
+          "character": "Shan-Yu (voice)",
+          "profile": "/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg"
         },
         {
-          "name": "Mikey Schaefer",
-          "character": "Self",
-          "profile": "/ofAL0uF5lb0kKCqx25qU4fK95tb.jpg"
+          "name": "Harvey Fierstein",
+          "character": "Yao (voice)",
+          "profile": "/4th4mr9iR23DdjFjVGhrtCnJRNq.jpg"
         },
         {
-          "name": "Cheyne Lempe",
-          "character": "Self",
-          "profile": "/5M8a8dTiggrw5tsJtf8QUdDuT7T.jpg"
+          "name": "Freda Foh Shen",
+          "character": "Fa Li (voice)",
+          "profile": "/zxEbCZDN1XFaPU2gs5XKPy9dauJ.jpg"
         },
         {
-          "name": "Mark Synnott",
-          "character": "Self",
-          "profile": "/bNpXIlmwpO1FiMOyl0S7i4ylmDy.jpg"
+          "name": "June Foray",
+          "character": "Grandmother Fa (voice)",
+          "profile": "/6s5sWcOPGtVdbMFtZwkWadArj2I.jpg"
         },
         {
-          "name": "Peter Croft",
-          "character": "Self",
-          "profile": "/cxMN9reokk195T4cpw5AGZ1Ewhd.jpg"
+          "name": "James Hong",
+          "character": "Chi Fu (voice)",
+          "profile": "/v3lfw5aHOy0paOCx6WHiSnwzbH0.jpg"
         }
       ],
-      "tmdbRating": 7.898,
-      "tmdbVotes": 1638,
-      "popularity": 4.8589,
-      "trailer": "https://www.youtube.com/watch?v=urRVZ4SW7WU",
+      "tmdbRating": 7.899,
+      "tmdbVotes": 10885,
+      "popularity": 16.8901,
+      "trailer": "https://www.youtube.com/watch?v=EyQQLJHXSvk",
       "fonte": "avventura: il tuo terreno",
       "categoria": "il tuo genere",
       "perche": "avventura: il tuo terreno",
       "motivi": [
         "avventura: il tuo terreno"
       ],
-      "proposto": "2026-12-12"
+      "proposto": "2026-12-13"
     }
   ],
   "storico": {
@@ -227,6 +228,7 @@
     "10386": "2026-10-04",
     "10494": "2026-09-30",
     "10515": "2026-11-23",
+    "10674": "2026-12-13",
     "10681": "2026-09-12",
     "10775": "2026-09-27",
     "11036": "2026-10-02",

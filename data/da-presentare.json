@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-12T02:50:20.222Z",
+  "preparato": "2026-12-12T23:57:23.769Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -406,37 +406,38 @@
       "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
-      "id": "tmdb-515042",
-      "tmdbId": 515042,
-      "imdbId": "tt7775622",
+      "id": "tmdb-10674",
+      "tmdbId": 10674,
+      "imdbId": "tt0120762",
       "origine": "scoperta",
-      "titolo": "Free Solo - Sfida estrema",
-      "titoloOriginale": "Free Solo",
-      "anno": "2019",
-      "uscitaItalia": "2019-02-21",
-      "regia": "Jimmy Chin",
+      "titolo": "Mulan",
+      "titoloOriginale": "Mulan",
+      "anno": "1998",
+      "uscitaItalia": "1998-12-04",
+      "regia": "Tony Bancroft",
       "generi": [
-        "Documentario",
+        "Animazione",
+        "Famiglia",
         "Avventura"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 100,
+      "durata": 88,
       "tagline": null,
       "cast": [
-        "Alex Honnold (Self)",
-        "Tommy Caldwell (Self)",
-        "Jimmy Chin (Self)",
-        "Sanni McCandless (Self)",
-        "Mikey Schaefer (Self)",
-        "Cheyne Lempe (Self)"
+        "Ming-Na Wen (Mulan (voice))",
+        "Eddie Murphy (Mushu (voice))",
+        "BD Wong (Shang (voice))",
+        "Miguel Ferrer (Shan-Yu (voice))",
+        "Harvey Fierstein (Yao (voice))",
+        "Freda Foh Shen (Fa Li (voice))"
       ],
-      "tramaTmdb": "Segui Alex Honnold mentre prova a diventare la prima persona ad aver mai scalato in solitaria la parete di oltre 900 metri di El Capitan, da molti ritenuto impossibile. Senza corde o attrezzatura di sicurezza, Alex tenta la più grande impresa nella storia dell'arrampicata su roccia.",
+      "tramaTmdb": "Ispirato a un'antica leggenda popolare cinese, è la storia di Mulan, unica figlia della famiglia Fa che vive in un piccolo villaggio della Cina. Quando il feroce capo degli Unni Shan-Yu minaccia di invadere il paese, il saggio imperatore diffonde un proclama con cui chiede a ogni famiglia di mandare un uomo a combattere nell'armata imperiale. Per impedire al padre, anziano e malato, di partire, Mulan si traveste da uomo e si unisce all'esercito. Con l'aiuto di Cri-Cri, il suo grillo portafortuna, e di Mushu, un minuscolo dragone che vuole riconquistare il ruolo di genio protettore della famigl",
       "motivi": [
         "avventura: il tuo terreno"
       ],
-      "impronta": "Free Solo - Sfida estrema|283|Jimmy Chin"
+      "impronta": "Mulan|600|Tony Bancroft"
     }
   ]
 }

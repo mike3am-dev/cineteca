@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-12T02:50:10.162Z",
+  "preparato": "2026-12-12T23:57:16.599Z",
   "ritratto": {
     "generi": [
       "Avventura (14)",
@@ -175,6 +175,73 @@
       ],
       "tramaTmdb": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe. Con la cauta madre Alice indaga sui segreti di famiglia legati al mondo delle streghe.",
       "impronta": "Hexe - Il regno delle streghe|236|Jason Hand"
+    },
+    {
+      "id": "tmdb-808",
+      "tmdbId": 808,
+      "imdbId": null,
+      "titolo": "Shrek",
+      "titoloOriginale": "Shrek",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-03",
+      "lista": "cinema",
+      "regia": "Andrew Adamson",
+      "generi": [
+        "Animazione",
+        "Commedia",
+        "Fantasy",
+        "Avventura",
+        "Famiglia"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 89,
+      "tagline": null,
+      "cast": [
+        "Mike Myers (Shrek / Blind Mouse (voice))",
+        "Eddie Murphy (Donkey (voice))",
+        "Cameron Diaz (Princess Fiona (voice))",
+        "John Lithgow (Lord Farquaad (voice))",
+        "Vincent Cassel (Monsieur Hood (voice))",
+        "Peter Dennis (Ogre Hunter (voice))",
+        "Clive Pearse (Ogre Hunter (voice))",
+        "Jim Cummings (Captain of the Guards (voice))"
+      ],
+      "tramaTmdb": "Shrek, un orco dal cuore d'oro, insieme al suo \"destriero\" Ciuchino cerca di tornare in possesso della sua palude, ora occupata dai personaggi delle fiabe, i quali sono stati imprigionati dal perfido Lord Farquaad, tiranno della terra di Duloc. L'orco e l'inseparabile asinello devono inoltre darsi da fare per liberare una principessa sottoposta a un sortilegio e tenuta prigioniera in un castello sorvegliato da un drago.",
+      "impronta": "Shrek|423|Andrew Adamson"
+    },
+    {
+      "id": "tmdb-1408208",
+      "tmdbId": 1408208,
+      "imdbId": null,
+      "titolo": "Exit 8",
+      "titoloOriginale": "８番出口",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-10",
+      "lista": "cinema",
+      "regia": "川村元気",
+      "generi": [
+        "Horror",
+        "Mistero"
+      ],
+      "paesi": [
+        "Giappone"
+      ],
+      "durata": 95,
+      "tagline": null,
+      "cast": [
+        "Kazunari Ninomiya (Lost Man)",
+        "河内大和 (Walking Man)",
+        "浅沼成 (The Boy)",
+        "花瀬琴音 (High School Student)",
+        "小松菜奈 (Lost Man's Partner)",
+        "大塚ヒロタ (Screaming Man on Train)",
+        "中島多羅 (Mother on Train)",
+        "曽田怜央 (Child)"
+      ],
+      "tramaTmdb": "Un uomo intrappolato in un infinito corridoio sterile della metropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ricerca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se scopri un'anomalia, torna immediatamente indietro. Se non la trovi, prosegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al punto di partenza. Riuscirà mai a raggiungere il suo obiettivo e a fuggire da questo corridoio infinito?",
+      "impronta": "Exit 8|455|川村元気"
     },
     {
       "id": "tmdb-574475",
