@@ -352,8 +352,12 @@ const Notizie = (() => {
       </section>` : '';
 
   /* ── la pagina ─────────────────────────────────────────── */
-  async function render() {
+  let ultimaRassegna;
+  async function render(ripresa = false) {
     const d = await carica();
+    const firma = JSON.stringify([Programmazione.oggi(), d, presentazioni, scoperte, uscite, Store.stato()]);
+    if (ripresa && firma === ultimaRassegna) return;
+    ultimaRassegna = firma;
     const tutte = d.notizie || [];
     if (!tutte.length) {
       root.innerHTML = '<p class="empty">La rassegna è vuota: il prossimo aggiornamento la riempie.</p>';
@@ -492,7 +496,7 @@ const Notizie = (() => {
   });
 
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && document.querySelector('#view-notizie.is-active')) render();
+    if (!document.hidden && document.querySelector('#view-notizie.is-active')) render(true);
   });
   return { render };
 })();

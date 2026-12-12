@@ -5,14 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CINETECA — la mia biblioteca cinematografica</title>
 <meta name="theme-color" content="#05060B">
+<script>
+  (() => {
+    const root = document.documentElement;
+    function apply(theme) {
+      root.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#f5f6fa' : '#101321';
+      document.querySelectorAll('[data-mode]').forEach(button =>
+        button.setAttribute('aria-pressed', String(button.dataset.mode === theme)));
+    }
+    let theme;
+    try { theme = localStorage.getItem('cineteca.theme'); } catch {}
+    if (!['light', 'dark'].includes(theme)) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    apply(theme);
+    document.addEventListener('DOMContentLoaded', () => {
+      apply(theme);
+      document.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
+        apply(button.dataset.mode);
+        try { localStorage.setItem('cineteca.theme', button.dataset.mode); } catch {}
+      }));
+    });
+  })();
+</script>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png?v=202612121226">
-<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=202612121226">
-<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png?v=202612121226">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png?v=202612121244">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png?v=202612121244">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png?v=202612121244">
 <meta name="apple-mobile-web-app-title" content="Cineteca">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="stylesheet" href="css/styles.css?v=202612121226">
+<link rel="stylesheet" href="css/styles.css?v=202612121244">
 </head>
 <body>
 
@@ -30,7 +52,10 @@
     <input id="q" type="search" placeholder="Cerca titolo, regista, attore…" autocomplete="off" spellcheck="false">
     <kbd>/</kbd>
   </label>
-
+  <div class="tema" role="group" aria-label="Aspetto">
+    <button data-mode="light" title="Tema chiaro" aria-label="Tema chiaro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span>Chiaro</span></button>
+    <button data-mode="dark" title="Tema scuro" aria-label="Tema scuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></svg><span>Scuro</span></button>
+  </div>
 </header>
 
 <main>
@@ -146,24 +171,24 @@
   </p>
 </footer>
 
-<script src="js/avviso.js?v=202612121226"></script>
-<script src="js/programmazione.js?v=202612121226"></script>
-<script src="js/store.js?v=202612121226"></script>
-<script src="js/format.js?v=202612121226"></script>
-<script src="js/charts.js?v=202612121226"></script>
-<script src="js/schede.js?v=202612121226"></script>
-<script src="js/consiglia.js?v=202612121226"></script>
-<script src="js/persone.js?v=202612121226"></script>
-<script src="js/ciechi.js?v=202612121226"></script>
-<script src="js/perte.js?v=202612121226"></script>
-<script src="js/notizie.js?v=202612121226"></script>
-<script src="js/stats.js?v=202612121226"></script>
-<script src="js/detail.js?v=202612121226"></script>
-<script src="js/novita.js?v=202612121226"></script>
+<script src="js/avviso.js?v=202612121244"></script>
+<script src="js/programmazione.js?v=202612121244"></script>
+<script src="js/store.js?v=202612121244"></script>
+<script src="js/format.js?v=202612121244"></script>
+<script src="js/charts.js?v=202612121244"></script>
+<script src="js/schede.js?v=202612121244"></script>
+<script src="js/consiglia.js?v=202612121244"></script>
+<script src="js/persone.js?v=202612121244"></script>
+<script src="js/ciechi.js?v=202612121244"></script>
+<script src="js/perte.js?v=202612121244"></script>
+<script src="js/notizie.js?v=202612121244"></script>
+<script src="js/stats.js?v=202612121244"></script>
+<script src="js/detail.js?v=202612121244"></script>
+<script src="js/novita.js?v=202612121244"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="js/cloud-config.js?v=202612121226"></script>
-<script src="js/uscite.js?v=202612121226"></script>
-<script src="js/app.js?v=202612121226"></script>
-<script src="js/cloud.js?v=202612121226"></script>
+<script src="js/cloud-config.js?v=202612121244"></script>
+<script src="js/uscite.js?v=202612121244"></script>
+<script src="js/app.js?v=202612121244"></script>
+<script src="js/cloud.js?v=202612121244"></script>
 </body>
 </html>

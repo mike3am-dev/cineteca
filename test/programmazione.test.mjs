@@ -106,3 +106,20 @@ test('Ultima occasione solo con un calo osservato; uscita solo con cartellone ag
   assert.equal(p.avviso(film, fuori, '2026-12-10').data, '2026-12-09');
   assert.equal(p.avviso({ title: 'Altro' }, fuori, '2026-12-10'), null);
 });
+
+test('Una ripresa senza novità non richiede un ridisegno, anche offline nelle sale', async () => {
+  const movies = [{ id: '1', title: 'Evento', lista: 'cinema' }];
+  const { Store, cambiaDati, salvataggi } = browser({ movies });
+  await Store.init();
+  const prima = salvataggi();
+  assert.equal((await Store.refresh()).cambiato, false);
+  cambiaDati({ sale: { 'uci-bicocca': [{ titolo: 'Evento', finoAl: '2026-12-11' }] } });
+  assert.equal((await Store.refresh()).cambiato, true);
+  cambiaDati(null);
+  assert.equal((await Store.refresh()).cambiato, false);
+  assert.equal(Store.inProgrammazione(movies[0]), true);
+  movies[0].title = 'Nuovo titolo';
+  assert.equal((await Store.refresh()).cambiato, true);
+  assert.equal((await Store.refresh()).cambiato, false);
+  assert.equal(salvataggi(), prima);
+});

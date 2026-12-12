@@ -33,7 +33,8 @@ const Avviso = (() => {
   function chiudi() {
     if (!box) return;
     box.classList.remove('is-vivo');
-    setTimeout(() => { if (box) box.hidden = true; }, 300);
+    clearTimeout(timer);
+    timer = setTimeout(() => { if (box) box.hidden = true; }, 300);
   }
 
   return { mostra, chiudi };
