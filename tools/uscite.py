@@ -10,6 +10,8 @@ from urllib.parse import urlencode
 from urllib.request import urlopen
 from zoneinfo import ZoneInfo
 
+PAESI = {"US": "USA", "GB": "Regno Unito", "IT": "Italia", "FR": "Francia", "DE": "Germania", "ES": "Spagna", "JP": "Giappone", "CA": "Canada", "AU": "Australia", "KR": "Corea del Sud"}
+
 ROOT = Path(__file__).resolve().parents[1]
 MESI = "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split()
 
@@ -89,6 +91,7 @@ def raccogli():
         fonte = calendario_it.get((normalizza(d["title"]), uscita))
         cast = d["credits"]["cast"][:8]
         proposte.append(dict(tmdbId=identita, title=d["title"], originalTitle=d["original_title"], release=uscita, releaseFonte="IT" if uscita else None, suggeribile=not escluso and bool(uscita and oggi.isoformat() <= uscita <= fine.isoformat()),
+                             countries=[PAESI.get(c["iso_3166_1"], c["name"]) for c in d.get("production_countries", []) if c.get("name")],
                              fonteIt=fonte, saga=(d.get("belongs_to_collection") or {}).get("name"), director=regia, genres=generi, cast=[c["name"] for c in cast], castDetail=[
                                  dict(name=c["name"], character=c["character"], profile=c["profile_path"]) for c in cast],
                              runtime=d["runtime"], plot=d["overview"], poster=d["poster_path"], backdrop=d["backdrop_path"],

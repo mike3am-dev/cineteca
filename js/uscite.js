@@ -41,7 +41,7 @@ const Uscite = (() => {
       const cast = (m.cast || []).slice(0, 2).join(', ');
       return `<article class="uscita">
         ${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="">` : ''}
-        <div><small>${F.esc(data)} · Italia</small><h3>${F.esc(m.title)}</h3>
+        <div><small>${F.esc(data)}${m.countries?.length ? ` · ${F.esc(m.countries.join(', '))}` : ''}</small><h3>${F.esc(m.title)}</h3>
         <p>${F.esc([m.director, ...m.genres.slice(0,2)].filter(Boolean).join(' · '))}</p>
         ${cast ? `<p>Con ${F.esc(cast)}</p>` : ''}
         ${breve ? `<p>${F.esc(breve)}</p>` : ''}

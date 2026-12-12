@@ -8,7 +8,7 @@
    quando la rete non c'è.
    ══════════════════════════════════════════════════════════ */
 
-const CACHE = 'cineteca-v202612121217';
+const CACHE = 'cineteca-v202612121221';
 const SHELL = [
   './', './index.html', './css/styles.css',
   './js/avviso.js', './js/programmazione.js', './js/store.js', './js/format.js', './js/charts.js',
