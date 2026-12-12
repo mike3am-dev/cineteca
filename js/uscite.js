@@ -24,6 +24,10 @@ const Uscite = (() => {
     const disponibili = film.filter(m => !Store.haFilm(m.tmdbId) && !Store.scartato(m.tmdbId)
       && (ricerca ? [m.title, m.originalTitle, m.director, ...m.cast].some(v => v?.toLocaleLowerCase('it').includes(ricerca))
         : Store.inProgrammazione(m) || (m.suggeribile !== false && m.release > oggi)));
+    disponibili.sort((a, b) => {
+      const sala = Number(Store.inProgrammazione(b)) - Number(Store.inProgrammazione(a));
+      return sala || (a.release || '9999').localeCompare(b.release || '9999') || a.title.localeCompare(b.title, 'it');
+    });
     const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri Scopri per riprovare.',
       pronto: ricerca ? 'Nessun altro film nel catalogo Scopri.' : 'Hai esaminato tutte le uscite disponibili.' };
     elenco.innerHTML = disponibili.slice(0, limite).map(m => {
@@ -68,7 +72,7 @@ const Uscite = (() => {
       ]);
       if (testi?.ok) presentazioni = await testi.json();
       if (!risposta.ok) throw new Error();
-      film = (await risposta.json()).sort((a,b) => affinita(b)[0] - affinita(a)[0] || (a.release || '').localeCompare(b.release || ''));
+      film = await risposta.json();
       stato = 'pronto';
     } catch { stato = 'errore'; }
     render();
