@@ -38,8 +38,9 @@ const PerTe = (() => {
     const tutti = Store.all();
     const esito = Consiglia.classifica(tutti, { quanti: 10 });
 
+    const percorsi = atmosfere(tutti);
     if (!esito.pronti) {
-      root.innerHTML = `<p class="empty">Servono almeno 3 film visti per capire i tuoi gusti.<br>
+      root.innerHTML = percorsi + `<p class="empty">Servono almeno 3 film visti per capire i tuoi gusti.<br>
         Al momento ne ho ${esito.visti}.</p>`;
       return;
     }
@@ -49,7 +50,7 @@ const PerTe = (() => {
     const divano = pescaOggi(
       Consiglia.classifica(tutti, { lista: 'casa', quanti: 10 }).voci, 3, 'divano');
 
-    root.innerHTML = ritratto(esito.profilo, esito.visti)
+    root.innerHTML = percorsi + ritratto(esito.profilo, esito.visti)
       + coda('Se stasera resti sul divano', divano, tutti,
           'Tre pescati fra i più affini della tua lista, diversi ogni giorno.')
       + daRivedere(tutti)
@@ -223,10 +224,28 @@ const PerTe = (() => {
     </section>`;
   }
 
-  root.addEventListener('click', e => {
-    const apri = e.target.closest('[data-open]');
-    if (apri) Detail.open(apri.dataset.open);
-  });
+  // Ogni atmosfera apre un titolo diverso della propria lista.
+  function atmosfere(tutti) {
+    const scelte = new Set();
+    const gruppi = [
+      ['Mondi lontani', ['Fantascienza', 'Fantasy']],
+      ['Brividi al buio', ['Horror', 'Thriller']],
+      ['Storie di vita', ['Dramma', 'Romance']],
+      ['A tutta velocità', ['Azione', 'Avventura']]
+    ];
+    const schede = gruppi.map(([nome, generi], i) => {
+      const film = tutti.filter(m => !m.user.seen && !scelte.has(m.id)
+        && (m.backdrop || m.poster) && m.genres.some(g => generi.includes(g)));
+      const [m] = pescaOggi(film, 1, nome);
+      if (!m) return '';
+      scelte.add(m.id);
+      return `<button class="atmosfera tono-${i}" data-open="${F.esc(m.id)}">
+        <img alt="" src="${F.esc(F.backdrop(m, 'w780') || F.poster(m))}">
+        <strong>${nome}</strong><span>${F.esc(m.title)}</span>
+      </button>`;
+    }).join('');
+    return schede ? `<h2>Che serata vuoi?</h2><div class="atmosfere">${schede}</div>` : '';
+  }
 
   return { render };
 })();

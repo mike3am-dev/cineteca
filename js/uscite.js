@@ -31,7 +31,14 @@ const Uscite = (() => {
     });
     const testo = { caricamento: 'Caricamento delle uscite…', errore: 'Calendario non disponibile. Riapri Scopri per riprovare.',
       pronto: ricerca ? 'Nessun altro film nel catalogo Scopri.' : 'Hai esaminato tutte le uscite disponibili.' };
+    let gruppo;
     const html = disponibili.slice(0, limite).map(m => {
+      const periodo = Store.inProgrammazione(m) ? 'In sala oggi' : m.release
+        ? new Date(m.release + 'T12:00:00').toLocaleDateString('it-IT', {month:'long',year:'numeric'})
+        : 'Da definire';
+      const intestazione = periodo !== gruppo && !ricerca
+        ? `<h3 class="mese">${F.esc(periodo)}</h3>` : '';
+      gruppo = periodo;
       const immagine = F.poster(m, 'w342');
       const data = Store.inProgrammazione(m) ? 'In sala oggi' : m.release ? F.dataLunga(new Date(m.release + 'T00:00:00')) : 'Data da definire';
       const lista = Store.inProgrammazione(m) || m.release > oggi ? 'cinema' : 'casa';
@@ -45,7 +52,7 @@ const Uscite = (() => {
       const motivo = presentazione?.contesto || affinita(m)[1];
       const cast = (m.cast || []).slice(0, 2).join(', ');
       const dati = [...m.genres.slice(0, 2), m.runtime && F.durata(m.runtime)].filter(Boolean);
-      return `<article class="uscita">
+      return `${intestazione}<article class="uscita">
         ${immagine ? `<img class="uscita-luce" loading="lazy" src="${F.esc(immagine)}" alt="" onerror="this.remove()">` : ''}
           <div class="uscita-poster">${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="" onerror="this.remove()">` : ''}</div>
           <div class="uscita-info">

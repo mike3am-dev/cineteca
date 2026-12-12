@@ -250,6 +250,8 @@
     const cercando = filtro.q.trim().length > 0;
     const scopri = !cercando && filtro.status === 'scopri';
     Uscite.mostra(scopri || cercando, filtro.q.trim());
+    $('#lista-titolo').textContent = cercando ? 'Risultati' : { cinema: 'Al cinema', scopri: 'Scopri', casa: 'Sul divano' }[filtro.status];
+    $('#view-library').dataset.lista = cercando ? 'ricerca' : filtro.status;
     grid.hidden = scopri;
     emptyEl.hidden = scopri || films.length > 0;
     countEl.parentElement.hidden = scopri;
@@ -271,24 +273,15 @@
      arriva toccando o scorrendo col dito: è lo stesso movimento,
      quindi è lo stesso codice.
 
-     Cambiare lista non deve spostare la barra sotto il dito: segno
-     dov'era prima, ridisegno, e riporto lo scroll dove serve perché
-     resti allo stesso punto dello schermo. */
+  */
   const LISTE = ['cinema', 'scopri', 'casa'];
 
   function cambiaLista(status, verso = 0) {
-    if (filtro.q) { filtro.q = ''; qInput.value = ''; }
-    else if (status === filtro.status) return;
-
-    const barra = $('#filter-status');
-    const prima = barra.getBoundingClientRect().top;
-
+    const aggiorna = filtro.q || status !== filtro.status;
+    filtro.q = qInput.value = '';
     filtro.status = status;
-    syncChips('#filter-status', 'status');
-    render();
-
-    const scarto = barra.getBoundingClientRect().top - prima;
-    if (scarto) window.scrollBy(0, scarto);
+    mostraVista('library');
+    if (aggiorna) render();
 
     // Col dito la lista entra dal lato da cui l'hai chiamata.
     if (verso) {
@@ -336,14 +329,17 @@
   }
 
   function mostraVista(nome) {
-    document.querySelectorAll('.tab').forEach(t =>
-      t.classList.toggle('is-active', t.dataset.view === nome));
+    document.querySelectorAll('.tab, .stats-link').forEach(t => {
+      const attiva = nome === 'library' ? t.dataset.status === filtro.status : t.dataset.view === nome;
+      t.classList.toggle('is-active', attiva);
+      t.setAttribute('aria-pressed', String(attiva));
+    });
     document.querySelectorAll('.view').forEach(v =>
       v.classList.toggle('is-active', v.id === `view-${nome}`));
     if (nome === 'stats') renderStatistiche();
     if (nome === 'perte')   PerTe.render();
     if (nome === 'notizie') Notizie.render();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo(0, 0);
   }
 
   function syncChips(container, attr) {
