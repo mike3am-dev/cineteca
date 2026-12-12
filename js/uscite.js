@@ -3,6 +3,7 @@ const Uscite = (() => {
   const elenco = box.querySelector('.uscite-elenco');
   const altri = box.querySelector('.uscite-altre');
   let film = [];
+  let presentazioni = {};
   let ricerca = '';
   let limite = 6;
   let stato = 'caricamento';
@@ -11,10 +12,10 @@ const Uscite = (() => {
     if (['Robert Eggers', 'David Fincher', 'Denis Villeneuve', 'Christopher Nolan', 'Aaron Sorkin'].includes(m.director))
       return [3, `La regia è di ${m.director}, tra gli autori che segui.`];
     const genere = m.genres.find(g => ['Horror', 'Thriller'].includes(g));
-    if (genere) return [2, `Un ${genere.toLowerCase()} per la tua prossima serata in sala.`];
+    if (genere) return [2, null];
     if (m.saga) return [2, `Fa parte della saga ${m.saga.replace(/ - (Collezione|Collection)$/i, '')}.`];
-    if (m.genres.includes('Dramma')) return [1, 'Un dramma da valutare se hai voglia di cambiare ritmo.'];
-    return [0, 'Fuori dai tuoi generi abituali.'];
+    if (m.genres.includes('Dramma')) return [1, null];
+    return [0, null];
   }
 
   function render() {
@@ -29,11 +30,18 @@ const Uscite = (() => {
       const immagine = F.poster(m, 'w185');
       const data = Store.inProgrammazione(m) ? 'In sala oggi' : m.release ? F.dataLunga(new Date(m.release + 'T00:00:00')) : 'Data da definire';
       const lista = Store.inProgrammazione(m) || m.release > oggi ? 'cinema' : 'casa';
+      const presentazione = presentazioni[`tmdb-${m.tmdbId}`];
+      const trama = presentazione?.trama || m.plot || '';
+      const breve = trama.length > 200 ? trama.slice(0, 197).replace(/\s+\S*$/, '') + '…' : trama;
+      const motivo = presentazione?.contesto || affinita(m)[1];
+      const cast = (m.cast || []).slice(0, 2).join(', ');
       return `<article class="uscita">
         ${immagine ? `<img loading="lazy" src="${F.esc(immagine)}" alt="">` : ''}
         <div><small>${F.esc(data)} · Italia</small><h3>${F.esc(m.title)}</h3>
         <p>${F.esc([m.director, ...m.genres.slice(0,2)].filter(Boolean).join(' · '))}</p>
-        <p>${F.esc(affinita(m)[1])}</p>
+        ${cast ? `<p>Con ${F.esc(cast)}</p>` : ''}
+        ${breve ? `<p>${F.esc(breve)}</p>` : ''}
+        ${motivo ? `<p>${F.esc(motivo)}</p>` : ''}
         <details><summary>Trama e dettagli</summary><p>${F.esc(m.plot || 'Trama in arrivo.')}</p>
         <p>${F.esc(m.cast.slice(0,3).join(', '))}</p>
         <a target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${Number(m.tmdbId)}">TMDB</a>
@@ -49,7 +57,11 @@ const Uscite = (() => {
     stato = 'caricamento';
     render();
     try {
-      const risposta = await fetch('data/uscite.json', { cache: 'no-cache' });
+      const [risposta, testi] = await Promise.all([
+        fetch('data/uscite.json', { cache: 'no-cache' }),
+        fetch('data/presentazioni.json', { cache: 'no-cache' }).catch(() => null)
+      ]);
+      if (testi?.ok) presentazioni = await testi.json();
       if (!risposta.ok) throw new Error();
       film = (await risposta.json()).sort((a,b) => affinita(b)[0] - affinita(a)[0] || (a.release || '').localeCompare(b.release || ''));
       stato = 'pronto';
