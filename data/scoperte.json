@@ -1,830 +1,826 @@
 {
-  "aggiornato": "2026-12-19T19:16:29.982Z",
-  "giorno": "2026-12-19",
+  "aggiornato": "2026-12-19T23:59:30.452Z",
+  "giorno": "2026-12-20",
   "film": [
     {
-      "tmdbId": 561,
-      "imdbId": "tt0360486",
-      "title": "Constantine",
-      "originalTitle": "Constantine",
-      "release": "2005-02-25",
+      "tmdbId": 13398,
+      "imdbId": "tt0388473",
+      "title": "Tokyo Godfathers",
+      "originalTitle": "東京ゴッドファーザーズ",
+      "release": "2005-02-04",
       "releaseFonte": "IT",
       "genres": [
-        "Fantasy",
-        "Azione",
-        "Horror"
+        "Animazione",
+        "Dramma",
+        "Commedia"
       ],
       "countries": [
-        "Germania",
-        "USA"
-      ],
-      "runtime": 121,
-      "plot": "John Constantine è un insolente detective del soprannaturale che è stato letteralmente all'inferno e poi tornato sulla terra. Quando Constantine inizia a collaborare con la poliziotta Angela Dodson per risolvere il misterioso suicidio della sorella gemella, le indagini li portano in un mondo di demoni ed angeli che esiste dietro la facciata della Los Angeles contemporanea. Coinvolti in una catastrofica serie di eventi soprannaturali, i due si legano l'un l'altra nella ricerca della pace ad ogni costo.",
-      "tagline": "La sfida tra Inferno e Paradiso si decide sulla Terra",
-      "poster": "/5HKF84aecm3WSrtxWGpDOWrbCXK.jpg",
-      "backdrop": "/26OvB15pqk3eiKJG8LrXDVzO7Mw.jpg",
-      "director": "Francis Lawrence",
-      "cast": [
-        "Keanu Reeves",
-        "Rachel Weisz",
-        "Shia LaBeouf",
-        "Djimon Hounsou",
-        "Max Baker"
-      ],
-      "castDetail": [
-        {
-          "name": "Keanu Reeves",
-          "character": "John Constantine",
-          "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
-        },
-        {
-          "name": "Rachel Weisz",
-          "character": "Angela Dodson / Isabel Dodson",
-          "profile": "/9tfHL5tholha1YF6bSKt422ETPM.jpg"
-        },
-        {
-          "name": "Shia LaBeouf",
-          "character": "Chas Kramer",
-          "profile": "/egvlIdeizCkSkuHVoDuuduIThFA.jpg"
-        },
-        {
-          "name": "Djimon Hounsou",
-          "character": "Midnite",
-          "profile": "/tpvtxxvCx2Mb5DV632hmuYlHoiY.jpg"
-        },
-        {
-          "name": "Max Baker",
-          "character": "Beeman",
-          "profile": "/z3hNp4zntZJVQPBUd08IXSAiWAL.jpg"
-        },
-        {
-          "name": "Pruitt Taylor Vince",
-          "character": "Father Hennessy",
-          "profile": "/jqC1v8tF92QcmkQycnaLSuJiQfl.jpg"
-        },
-        {
-          "name": "Gavin Rossdale",
-          "character": "Balthazar",
-          "profile": "/zjvzezZJwfKX2gJqyT3aF9RukAM.jpg"
-        },
-        {
-          "name": "Tilda Swinton",
-          "character": "Gabriel",
-          "profile": "/dzjT4LKgs7eOma84GsPy78DsGNH.jpg"
-        }
-      ],
-      "tmdbRating": 7.22,
-      "tmdbVotes": 8844,
-      "popularity": 13.4987,
-      "trailer": "https://www.youtube.com/watch?v=QpsQKvVPK5U",
-      "fonte": "horror: tra i più votati",
-      "categoria": "per genere",
-      "perche": "horror: tra i più votati",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "proposto": "2026-12-19"
-    },
-    {
-      "tmdbId": 2252,
-      "imdbId": "tt0765443",
-      "title": "La promessa dell'assassino",
-      "originalTitle": "Eastern Promises",
-      "release": "2007-12-14",
-      "releaseFonte": "IT",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Mistero"
-      ],
-      "countries": [
-        "Canada",
-        "Regno Unito",
-        "USA"
-      ],
-      "runtime": 100,
-      "plot": "Il misterioso e ruvido Nikolai è legato ad una delle più note famiglie criminali di Londra. Nikolai gestisce la sua vita in maniera attenta e metodica; tutto questo viene però sconvolto quando sulla strada di Nikolai appare Anna, un'ostetrica che vuole indagare sulla mistero che circonda una sua paziente, una prostituta morta durante il parto. Nel corso delle sue ricerche Anna scopre accidentalmente delle prove compromettenti per la famiglia cui Nikolai è legato. L’incontro con Anna scatenerà una serie di delitti, menzogne e ricompense, con Nikolai a fare da perno a tutti gli avvenimenti.",
-      "tagline": "Ogni peccato  è macchiato col sangue",
-      "poster": "/eee3nD3nSuyxKbWvmy9EaIs56z.jpg",
-      "backdrop": "/n8qBEB8gMTrtm8O0DTTw8xEiUcb.jpg",
-      "director": "David Cronenberg",
-      "cast": [
-        "Viggo Mortensen",
-        "Naomi Watts",
-        "Vincent Cassel",
-        "Armin Mueller-Stahl",
-        "Sinéad Cusack"
-      ],
-      "castDetail": [
-        {
-          "name": "Viggo Mortensen",
-          "character": "Nikolai Luzhin",
-          "profile": "/vH5gVSpHAMhDaFWfh0Q7BG61O1y.jpg"
-        },
-        {
-          "name": "Naomi Watts",
-          "character": "Anna Ivanovna Khitrova",
-          "profile": "/7ysvff7ZhW388SIh2YjQ0XIryOn.jpg"
-        },
-        {
-          "name": "Vincent Cassel",
-          "character": "Kirill",
-          "profile": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
-        },
-        {
-          "name": "Armin Mueller-Stahl",
-          "character": "Semyon",
-          "profile": "/yDT9hMg3osAbiWl5YZXTYG4SmGj.jpg"
-        },
-        {
-          "name": "Sinéad Cusack",
-          "character": "Helen",
-          "profile": "/sEYOT1L4t32QDPpRlzYqWBrsXco.jpg"
-        },
-        {
-          "name": "Donald Sumpter",
-          "character": "Yuri",
-          "profile": "/jfdH7vojRZ3fRSesLF8K3tZwwtq.jpg"
-        },
-        {
-          "name": "Jerzy Skolimowski",
-          "character": "Stepan",
-          "profile": "/2gAkOxAf9sgr6RtXQeUSPu15kFx.jpg"
-        },
-        {
-          "name": "Josef Altin",
-          "character": "Ekrem",
-          "profile": "/ri3WcFanvd94dD5G0UxzgmCBIKW.jpg"
-        }
-      ],
-      "tmdbRating": 7.343,
-      "tmdbVotes": 3978,
-      "popularity": 5.4851,
-      "trailer": "https://www.youtube.com/watch?v=qZh5-gJ-jyM",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "proposto": "2026-12-19"
-    },
-    {
-      "tmdbId": 346364,
-      "imdbId": "tt1396484",
-      "title": "It - Capitolo uno",
-      "originalTitle": "IT",
-      "release": "2017-10-19",
-      "releaseFonte": "IT",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Dramma"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 135,
-      "plot": "Ottobre 1988, nella cittadina di Derry. Il piccolo Georgie esce di casa nella pioggia per far navigare la barchetta di carta preparatagli dal fratello maggiore Billy, costretto a casa dall'influenza. La barchetta scorre per i rivoli lungo i marciapiedi, ma finisce in uno scolo che conduce alla rete fognaria. Georgie, contrariato, si china a guardare nella feritoia e incontra lo sguardo del bizzarro clown che abita nelle fogne, Pennywise. Per quanto strano sia trovare un clown in quel luogo, Georgie si intrattiene con lui sin quando il clown non lo addenta e lo cattura portandolo giù con sé. Gi",
-      "tagline": "Anche voi galleggerete.",
-      "poster": "/ru0gDnxKzBjzrPxfRyZIuse9hfu.jpg",
-      "backdrop": "/tcheoA2nPATCm2vvXw2hVQoaEFD.jpg",
-      "director": "Andy Muschietti",
-      "cast": [
-        "Jaeden Martell",
-        "Sophia Lillis",
-        "Finn Wolfhard",
-        "Jeremy Ray Taylor",
-        "Jack Dylan Grazer"
-      ],
-      "castDetail": [
-        {
-          "name": "Jaeden Martell",
-          "character": "Bill Denbrough",
-          "profile": "/oR7ZJsOHMNFzM1HeugV4a4qCMSF.jpg"
-        },
-        {
-          "name": "Sophia Lillis",
-          "character": "Beverly Marsh",
-          "profile": "/4jUkLBBhGnFi6LymePzWVw4oVFa.jpg"
-        },
-        {
-          "name": "Finn Wolfhard",
-          "character": "Richie Tozier",
-          "profile": "/3lJmesUtNURlKu2wvS2YbVYTEiw.jpg"
-        },
-        {
-          "name": "Jeremy Ray Taylor",
-          "character": "Ben Hanscom",
-          "profile": "/czfmzjsDrGqIvDA3kkq62h9RCA1.jpg"
-        },
-        {
-          "name": "Jack Dylan Grazer",
-          "character": "Eddie Kaspbrak",
-          "profile": "/wkLAOleFx9Pis97g6t3noJRhAwg.jpg"
-        },
-        {
-          "name": "Chosen Jacobs",
-          "character": "Mike Hanlon",
-          "profile": "/y7Aho0JOSIyT6SH7nyhheRibPCf.jpg"
-        },
-        {
-          "name": "Wyatt Oleff",
-          "character": "Stanley Uris",
-          "profile": "/wEka1IzC5OtkKGGhlMmItAfDUqW.jpg"
-        },
-        {
-          "name": "Bill Skarsgård",
-          "character": "Pennywise",
-          "profile": "/xBXLx1m0uzhXIbY3wN8lmPGeUHl.jpg"
-        }
-      ],
-      "tmdbRating": 7.242,
-      "tmdbVotes": 21033,
-      "popularity": 13.3456,
-      "trailer": "https://www.youtube.com/watch?v=A1x1s__vlKU",
-      "fonte": "horror: tra i più votati",
-      "categoria": "per genere",
-      "perche": "horror: tra i più votati",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "proposto": "2026-12-19"
-    },
-    {
-      "tmdbId": 10925,
-      "imdbId": "tt0089907",
-      "title": "Il ritorno dei morti viventi",
-      "originalTitle": "The Return of the Living Dead",
-      "release": "1985-04-25",
-      "releaseFonte": "IT",
-      "genres": [
-        "Commedia",
-        "Horror",
-        "Fantascienza"
-      ],
-      "countries": [
-        "USA"
+        "Giappone"
       ],
       "runtime": 91,
-      "plot": "Il giovane Freddy viene assunto dalla Uneeda, una società scientifica che si occupa di esportare in tutto il paese cadaveri per le università, scheletri per le facoltà di medicina e modelli finti per studi farmacologici. Il suo primo giorno di lavoro, a Freddy viene fatto visitare il magazzino da parte del reggente Frank (James Karen). Tra le tante cose da cui rimane stupito Freddy v'è una stanza con cadaveri, che vengono mandati ai distretti di medicina di tutta la regione.",
-      "tagline": "Sono tornati dalla tomba e pronti per la festa!",
-      "poster": "/tKRctusj8y4IRqJ3Mhg6I9vTScx.jpg",
-      "backdrop": "/1FrQyuhqvQm5G1SqTEgpZtrkitd.jpg",
-      "director": "Dan O'Bannon",
+      "plot": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
+      "tagline": "Incontra l'ultima famiglia disfunzionale.",
+      "poster": "/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
+      "backdrop": "/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
+      "director": "Satoshi Kon",
       "cast": [
-        "Clu Gulager",
-        "James Karen",
-        "Don Calfa",
-        "Thom Mathews",
-        "Miguel A. Núñez Jr."
+        "岡本綾",
+        "梅垣義明",
+        "江守徹",
+        "Satomi Kōrogi",
+        "Mamiko Noto"
       ],
       "castDetail": [
         {
-          "name": "Clu Gulager",
-          "character": "Burt",
-          "profile": "/yknfEYk9ate8XdG3XnPr6WAEgwX.jpg"
+          "name": "岡本綾",
+          "character": "Miyuki (voice)",
+          "profile": "/fRyDwNLmUCxdsu54kdbtSWghCUC.jpg"
         },
         {
-          "name": "James Karen",
-          "character": "Frank",
-          "profile": "/kW947hrR36DTHcm9mxes5nWkgVX.jpg"
+          "name": "梅垣義明",
+          "character": "Hana (voice)",
+          "profile": "/qlSGkSgrs18ZMUWplD1703HDxVr.jpg"
         },
         {
-          "name": "Don Calfa",
-          "character": "Ernie",
-          "profile": "/A0zAgiICXRnHwo0TseGoGGWJs2a.jpg"
+          "name": "江守徹",
+          "character": "Gin (voice)",
+          "profile": "/Qdzjq7UANUZfko03sCsebTniVL.jpg"
         },
         {
-          "name": "Thom Mathews",
-          "character": "Freddy",
-          "profile": "/x1F6jwzwCFs2CgnGM50XV9lj08M.jpg"
+          "name": "Satomi Kōrogi",
+          "character": "Kiyoko (voice)",
+          "profile": "/zNJyGVOJQULuyO0isN8sTVwPaX0.jpg"
         },
         {
-          "name": "Miguel A. Núñez Jr.",
-          "character": "Spider",
-          "profile": "/96N3fiIDGfu4yDArkVGfT7rLRvH.jpg"
+          "name": "Mamiko Noto",
+          "character": "Kiyoko, Gin's daughter (voice)",
+          "profile": "/wCSD7Umgzc66p8VGXrrMZtSLSuS.jpg"
         },
         {
-          "name": "Brian Peck",
-          "character": "Scuz",
-          "profile": "/fx0ijJdSjd6wrAjhjoBS2gK9HNy.jpg"
+          "name": "槐柳二",
+          "character": "Roujin (voice)",
+          "profile": "/fGCuIdYNTiP7U6jqfPEUaPn8FXi.jpg"
         },
         {
-          "name": "John Philbin",
-          "character": "Chuck",
-          "profile": "/qROfKLIhfbXwcAgINg1hfH5VpHo.jpg"
+          "name": "寺瀬今日子",
+          "character": "Sachiko (voice)",
+          "profile": "/z6vPr939Frh589X3AhHXxwZNuP1.jpg"
         },
         {
-          "name": "Linnea Quigley",
-          "character": "Trash",
-          "profile": "/wzvoBCwcAbX6JuYU6qOhMsZf2G1.jpg"
+          "name": "Rikiya Koyama",
+          "character": "Shinrou (voice)",
+          "profile": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
         }
       ],
-      "tmdbRating": 7.212,
-      "tmdbVotes": 2422,
-      "popularity": 6.4909,
-      "trailer": "https://www.youtube.com/watch?v=Sf8Lenwa984",
-      "fonte": "horror: tra i più votati",
+      "tmdbRating": 7.926,
+      "tmdbVotes": 1627,
+      "popularity": 10.8679,
+      "trailer": "https://www.youtube.com/watch?v=exwX-3CNYOw",
+      "fonte": "commedia: tra i più votati",
       "categoria": "per genere",
-      "perche": "horror: tra i più votati",
+      "perche": "commedia: tra i più votati",
       "motivi": [
-        "horror: tra i più votati"
+        "commedia: tra i più votati"
       ],
-      "proposto": "2026-12-19"
+      "proposto": "2026-12-20"
     },
     {
-      "tmdbId": 663260,
-      "imdbId": "tt10341034",
-      "title": "Black Box - La scatola nera",
-      "originalTitle": "Boîte noire",
-      "release": "2021-09-08",
-      "releaseFonte": "globale",
-      "genres": [
-        "Mistero",
-        "Thriller",
-        "Dramma"
-      ],
-      "countries": [
-        "Francia",
-        "Belgio"
-      ],
-      "runtime": 130,
-      "plot": "Matthieu è un giovane e talentuoso analista della scatola nera in missione per risolvere la ragione dietro lo schianto mortale di un aereo nuovo di zecca. Tuttavia, quando il caso viene chiuso dalle autorità, Matthieu non può fare a meno di sentire che c'è qualcosa di sbagliato nelle prove. Mentre riascolta le tracce, inizia a rilevare alcuni dettagli davvero inquietanti. Il nastro potrebbe essere stato modificato? Andando contro gli ordini del suo capo, Matthieu inizia la sua indagine personale - una ricerca ossessiva e pericolosa della verità che minaccerà ben più della sua carriera...",
-      "tagline": null,
-      "poster": "/9YByNQ7IZErlqT3XaRKTaGpQXCL.jpg",
-      "backdrop": "/92tLofRwuX0mdqcybPz03xhpIgS.jpg",
-      "director": "Yann Gozlan",
-      "cast": [
-        "Pierre Niney",
-        "Lou de Laâge",
-        "André Dussollier",
-        "Sébastien Pouderoux",
-        "Olivier Rabourdin"
-      ],
-      "castDetail": [
-        {
-          "name": "Pierre Niney",
-          "character": "Mathieu Vasseur",
-          "profile": "/z1GlY8YJcBbrnPKJyr7499qDqvQ.jpg"
-        },
-        {
-          "name": "Lou de Laâge",
-          "character": "Noémie Vasseur",
-          "profile": "/fhQlsnS5v5T9gCyjWvOWQxvDyKJ.jpg"
-        },
-        {
-          "name": "André Dussollier",
-          "character": "Philippe Rénier",
-          "profile": "/rw3J5sNFr7VYvTKAPak9d14F7R6.jpg"
-        },
-        {
-          "name": "Sébastien Pouderoux",
-          "character": "Xavier Renaud",
-          "profile": "/3TOhTuoDJMQJQ8GYL0Y9dVvqSAW.jpg"
-        },
-        {
-          "name": "Olivier Rabourdin",
-          "character": "Victor Pollock",
-          "profile": "/r15C7VnXnyMJk8JyNQOJGaauiKA.jpg"
-        },
-        {
-          "name": "Guillaume Marquet",
-          "character": "Antoine Balsan",
-          "profile": "/cmmNay0tVE14Nb3fadjVpfiHkWa.jpg"
-        },
-        {
-          "name": "Mehdi Djaadi",
-          "character": "Samir Jellab",
-          "profile": "/ppXe5tRtC7OptkuhMRdSHjK1vUD.jpg"
-        },
-        {
-          "name": "Aurélien Recoing",
-          "character": "Claude Varins",
-          "profile": "/slDvlNa3l9eadFF2sANRk7jcjCl.jpg"
-        }
-      ],
-      "tmdbRating": 7.323,
-      "tmdbVotes": 1548,
-      "popularity": 3.4892,
-      "trailer": "https://www.youtube.com/watch?v=_dooRWLaKns",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "proposto": "2026-12-19"
-    },
-    {
-      "tmdbId": 45612,
-      "imdbId": "tt0945513",
-      "title": "Source Code",
-      "originalTitle": "Source Code",
-      "release": "2011-04-29",
+      "tmdbId": 693134,
+      "imdbId": "tt15239678",
+      "title": "Dune - Parte due",
+      "originalTitle": "Dune: Part Two",
+      "release": "2024-02-28",
       "releaseFonte": "IT",
       "genres": [
-        "Thriller",
         "Fantascienza",
-        "Mistero"
-      ],
-      "countries": [
-        "USA",
-        "Francia"
-      ],
-      "runtime": 93,
-      "plot": "Il capitano Colter Stevens, pilota di elicotteri e veterano della guerra in Afghanistan, si risveglia su un treno di pendolari senza avere la minima idea di dove si trovi. Di fronte a lui Christina, una bella ragazza che lo conosce ma che lui non riconosce affatto. In tasca (e nello specchio) l'identità di un giovane insegnante di nome Sean Fentress. Poi l'esplosione, che squarcia il convoglio. Ma Colter non è morto, da un monitor un ufficiale donna lo informa che dovrà tornare sul treno per identificare l'attentatore e prevenire un successivo, più micidiale attacco. Ogni volta che farà ritorn",
-      "tagline": "Cambia il passato. Salva il futuro.",
-      "poster": "/cPjreWNgAdhGFN8rfNb6KIzpmjj.jpg",
-      "backdrop": "/mDb4uku4zEElsITXDpbir4fR0HW.jpg",
-      "director": "Duncan Jones",
-      "cast": [
-        "Jake Gyllenhaal",
-        "Michelle Monaghan",
-        "Vera Farmiga",
-        "Jeffrey Wright",
-        "Michael Arden"
-      ],
-      "castDetail": [
-        {
-          "name": "Jake Gyllenhaal",
-          "character": "Colter Stevens",
-          "profile": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
-        },
-        {
-          "name": "Michelle Monaghan",
-          "character": "Christina Warren",
-          "profile": "/z5j4HVHEYf1RR9eiz1QkcxaSExZ.jpg"
-        },
-        {
-          "name": "Vera Farmiga",
-          "character": "Colleen Goodwin",
-          "profile": "/5Vs7huBmTKftwlsc2BPAntyaQYj.jpg"
-        },
-        {
-          "name": "Jeffrey Wright",
-          "character": "Dr. Rutledge",
-          "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
-        },
-        {
-          "name": "Michael Arden",
-          "character": "Derek Frost",
-          "profile": "/tdrCDSuIBWNazW7wY8I2Cej0ChR.jpg"
-        },
-        {
-          "name": "Cas Anvar",
-          "character": "Hazmi",
-          "profile": "/ohEulMvF1Ji2osI3aSBVGb5FFUb.jpg"
-        },
-        {
-          "name": "Russell Peters",
-          "character": "Max Denoff",
-          "profile": "/x0o1NclxcwvvliVR95NKjgMDwD7.jpg"
-        },
-        {
-          "name": "Brent Skagford",
-          "character": "George Troxel",
-          "profile": "/zyqBiHqsd7JnrHTPw3vCWHipIff.jpg"
-        }
-      ],
-      "tmdbRating": 7.3,
-      "tmdbVotes": 9690,
-      "popularity": 19.4795,
-      "trailer": "https://www.youtube.com/watch?v=EmqcIgdjjjQ",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "proposto": "2026-12-19"
-    },
-    {
-      "tmdbId": 6537,
-      "imdbId": "tt0464141",
-      "title": "The Orphanage",
-      "originalTitle": "El orfanato",
-      "release": "2008-11-14",
-      "releaseFonte": "IT",
-      "genres": [
-        "Horror",
-        "Dramma",
-        "Thriller"
-      ],
-      "countries": [
-        "Spagna"
-      ],
-      "runtime": 105,
-      "plot": "Dei bambini stanno giocando. Sono gli ospiti di un orfanotrofio e una di loro, Laura, sta per andarsene perché adottata. Divenuta adulta Laura torna in quel luogo con il marito Carlos. Vuole farlo divenire un istituto accogliente per bambini bisognosi di cure come Simon, il piccolo che ha adottato. Il bambino è affetto dall'HIV e non gli resta molto da vivere. Simon ha degli amici immaginari che però lasciano anche impronte sul terreno. Laura cerca di assecondarlo ma non riesce a togliersi di dosso la paura. Finché un giorno giunge un'anziana assistente sociale che consegna un dossier sul picc",
-      "tagline": "Non bisogna vedere per credere, ma credere per vedere",
-      "poster": "/ccbiVLk3Mjv9JWBE91vyKj6sTkT.jpg",
-      "backdrop": "/g6pNnKmvTkNlEvn0ScwstYvhFE.jpg",
-      "director": "J. A. Bayona",
-      "cast": [
-        "Belén Rueda",
-        "Fernando Cayo",
-        "Roger Príncep",
-        "Mabel Rivera",
-        "Montserrat Carulla"
-      ],
-      "castDetail": [
-        {
-          "name": "Belén Rueda",
-          "character": "Laura",
-          "profile": "/aDsAbbf492dFKBuZ9Bd7sWo2Hfl.jpg"
-        },
-        {
-          "name": "Fernando Cayo",
-          "character": "Carlos",
-          "profile": "/sglfXHNFlzOBBLuRrbDkxghSW4H.jpg"
-        },
-        {
-          "name": "Roger Príncep",
-          "character": "Simón",
-          "profile": "/7VtUVSt4ENpS4w5v4vzvxtEh4aS.jpg"
-        },
-        {
-          "name": "Mabel Rivera",
-          "character": "Pilar",
-          "profile": "/qxz8C0UHfuGNTAQgMTuf40LbwWL.jpg"
-        },
-        {
-          "name": "Montserrat Carulla",
-          "character": "Benigna",
-          "profile": "/dJq3gMHqhIiYEwHoKyaD7tPf7hC.jpg"
-        },
-        {
-          "name": "Andrés Gertrúdix",
-          "character": "Enrique",
-          "profile": "/qR9EyorWi9Z8WnoFcY5AskYBW4B.jpg"
-        },
-        {
-          "name": "Edgar Vivar",
-          "character": "Balaban",
-          "profile": "/frijAScYO4vIbFAMzPDJrEiklNb.jpg"
-        },
-        {
-          "name": "Óscar Casas",
-          "character": "Tomás",
-          "profile": "/mkC54jBk1QgApPzUggCCQDUfTDl.jpg"
-        }
-      ],
-      "tmdbRating": 7.229,
-      "tmdbVotes": 3302,
-      "popularity": 5.0026,
-      "trailer": "https://www.youtube.com/watch?v=WotDfJXRt8k",
-      "fonte": "horror: tra i più votati",
-      "categoria": "per genere",
-      "perche": "horror: tra i più votati",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "proposto": "2026-12-19"
-    },
-    {
-      "tmdbId": 2654,
-      "imdbId": "tt0113409",
-      "title": "Il seme della follia",
-      "originalTitle": "In the Mouth of Madness",
-      "release": "1995-05-04",
-      "releaseFonte": "IT",
-      "genres": [
-        "Horror",
-        "Mistero"
+        "Avventura"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 95,
-      "plot": "Trent viene ingaggiato dall'editore Harglow per ritrovare Sutter Cane, scrittore di libri horror di successo. Tuttavia Trent è convinto che la presunta scomparsa dello scrittore possa essere una trovata pubblicitaria per lanciare l'uscita del nuovo libro. Prima di partire alla ricerca di Cane, Trent legge i suoi libri (che in qualche modo lo colpiscono) e, ricomponendo le relative copertine, scopre che Cane dovrebbe trovarsi in una remota cittadina del New England, Hobb's End, che si credeva essere solo un luogo di finzione dei suoi romanzi. Trent e l'assistente di Harglow raggiungono Hobb's E",
-      "tagline": null,
-      "poster": "/iLYevK234eWJLyIU2uhJfZsv5JV.jpg",
-      "backdrop": "/uofxTi1d3IIAdRdyzKl5se5PGf1.jpg",
-      "director": "John Carpenter",
+      "runtime": 167,
+      "plot": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
+      "tagline": "Lunga vita ai combattenti",
+      "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+      "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "director": "Denis Villeneuve",
       "cast": [
-        "Sam Neill",
-        "Julie Carmen",
-        "Jürgen Prochnow",
-        "David Warner",
-        "John Glover"
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson",
+        "Javier Bardem",
+        "Josh Brolin"
       ],
       "castDetail": [
         {
-          "name": "Sam Neill",
-          "character": "John Trent",
-          "profile": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+          "name": "Timothée Chalamet",
+          "character": "Paul Atreides",
+          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
         },
         {
-          "name": "Julie Carmen",
-          "character": "Linda Styles",
-          "profile": "/o8PSFlMyIAj6edruQNyf3JvoVA.jpg"
+          "name": "Zendaya",
+          "character": "Chani",
+          "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
         },
         {
-          "name": "Jürgen Prochnow",
-          "character": "Sutter Cane",
-          "profile": "/4489XcYBPCY0CoqLHN04Bjz4A3q.jpg"
+          "name": "Rebecca Ferguson",
+          "character": "Jessica",
+          "profile": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
         },
         {
-          "name": "David Warner",
-          "character": "Dr. Wrenn",
-          "profile": "/AlsZcAY2c4chfOxMW69gHQzH1B2.jpg"
+          "name": "Javier Bardem",
+          "character": "Stilgar",
+          "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
         },
         {
-          "name": "John Glover",
-          "character": "Saperstein",
-          "profile": "/aPmq20MXqFALrUxaaJoC2Xonumo.jpg"
+          "name": "Josh Brolin",
+          "character": "Gurney Halleck",
+          "profile": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
         },
         {
-          "name": "Bernie Casey",
-          "character": "Robinson",
-          "profile": "/xxmL2k2lxWswkFOJJEdi2Tf51YK.jpg"
+          "name": "Austin Butler",
+          "character": "Feyd-Rautha",
+          "profile": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
         },
         {
-          "name": "Peter Jason",
-          "character": "Mr. Paul",
-          "profile": "/xoqIuVvEH6BG6sOg4NnZzUKFnaf.jpg"
+          "name": "Florence Pugh",
+          "character": "Princess Irulan",
+          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
         },
         {
-          "name": "Charlton Heston",
-          "character": "Jackson Harglow",
-          "profile": "/mJabHWZrjlFiF8U8Bbr8lSFtLX6.jpg"
+          "name": "Dave Bautista",
+          "character": "Beast Rabban",
+          "profile": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
         }
       ],
-      "tmdbRating": 7.212,
-      "tmdbVotes": 2096,
-      "popularity": 5.0519,
-      "trailer": "https://www.youtube.com/watch?v=VixHsirgQw0",
-      "fonte": "horror: tra i più votati",
-      "categoria": "per genere",
-      "perche": "horror: tra i più votati",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "proposto": "2026-12-19"
-    },
-    {
-      "tmdbId": 617126,
-      "imdbId": "tt10676052",
-      "title": "I Fantastici 4 - Gli inizi",
-      "originalTitle": "The Fantastic 4: First Steps",
-      "release": "2025-07-23",
-      "releaseFonte": "IT",
-      "genres": [
-        "Fantascienza",
-        "Avventura",
-        "Azione"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 130,
-      "plot": "Sullo sfondo di un vivace mondo retro-futuristico ispirato agli anni ’60, ecco la Prima Famiglia Marvel composta da Reed Richards/Mister Fantastic, Sue Storm/Donna Invisibile, Johnny Storm/Torcia Umana e Ben Grimm/la Cosa alle prese con la sfida più difficile mai affrontata. Costretti a bilanciare il loro ruolo di eroi con la forza del loro legame familiare, i protagonisti devono difendere la Terra da una vorace divinità spaziale chiamata Galactus e dal suo enigmatico Araldo, Silver Surfer. E se il piano di Galactus di divorare l'intero pianeta e tutti i suoi abitanti non fosse già abbastanza ",
-      "tagline": "Benvenuti in famiglia",
-      "poster": "/lnatQ2ZgpTJet7jqjGPRo2h9Xuw.jpg",
-      "backdrop": "/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "director": "Matt Shakman",
-      "cast": [
-        "Pedro Pascal",
-        "Vanessa Kirby",
-        "Ebon Moss-Bachrach",
-        "Joseph Quinn",
-        "Ralph Ineson"
-      ],
-      "castDetail": [
-        {
-          "name": "Pedro Pascal",
-          "character": "Reed Richards / Mister Fantastic",
-          "profile": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-        },
-        {
-          "name": "Vanessa Kirby",
-          "character": "Sue Storm / Invisible Woman",
-          "profile": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
-        },
-        {
-          "name": "Ebon Moss-Bachrach",
-          "character": "Ben Grimm / The Thing",
-          "profile": "/bpynXAyo75U5c3nkPHAEGv37OXK.jpg"
-        },
-        {
-          "name": "Joseph Quinn",
-          "character": "Johnny Storm / Human Torch",
-          "profile": "/zshhuioZaH8S5ZKdMcojzWi1ntl.jpg"
-        },
-        {
-          "name": "Ralph Ineson",
-          "character": "Galactus",
-          "profile": "/sn3ONJw2pJxMHiCqPwvkaiWr5mc.jpg"
-        },
-        {
-          "name": "Julia Garner",
-          "character": "Shalla-Bal / Silver Surfer",
-          "profile": "/ud1RXbvW70J89iqeic7no8olxvb.jpg"
-        },
-        {
-          "name": "Paul Walter Hauser",
-          "character": "Harvey Elder / Mole Man",
-          "profile": "/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
-        },
-        {
-          "name": "Natasha Lyonne",
-          "character": "Rachel Rozman",
-          "profile": "/2QJoTBEIeYyjGSDot9qxv2ayPH3.jpg"
-        }
-      ],
-      "tmdbRating": 6.9,
-      "tmdbVotes": 4355,
-      "popularity": 56.793,
-      "trailer": "https://www.youtube.com/watch?v=HGE_zR8yhUE",
+      "tmdbRating": 8.1,
+      "tmdbVotes": 9343,
+      "popularity": 116.3978,
+      "trailer": "https://www.youtube.com/watch?v=Q9LIrwAFLeA",
       "fonte": "se ne parla adesso",
       "categoria": "di tendenza",
       "perche": "se ne parla adesso",
       "motivi": [
         "se ne parla adesso"
       ],
-      "proposto": "2026-12-19"
+      "proposto": "2026-12-20"
     },
     {
-      "tmdbId": 705996,
-      "imdbId": "tt12477480",
-      "title": "Decision to Leave",
-      "originalTitle": "헤어질 결심",
-      "release": "2023-02-02",
+      "tmdbId": 862,
+      "imdbId": "tt0114709",
+      "title": "Toy Story - Il mondo dei giocattoli",
+      "originalTitle": "Toy Story",
+      "release": "1996-03-22",
       "releaseFonte": "IT",
       "genres": [
-        "Thriller",
-        "Mistero",
-        "Romance"
+        "Famiglia",
+        "Commedia",
+        "Animazione",
+        "Avventura"
       ],
       "countries": [
-        "Corea del Sud"
+        "USA"
       ],
-      "runtime": 138,
-      "plot": "Un austero detective deve indagare su un possibile caso di omicidio in una zona rurale limitrofa. Non ci vorrà molto, però, prima che i suoi sospetti ricadano sulla moglie della vittima, per la quale il detective comincia anche a provare qualcosa.",
-      "tagline": "Più osservi da vicino, più rischi di perderti",
-      "poster": "/980Zfix859QLVEBN4QRt8m5tZEC.jpg",
-      "backdrop": "/y7efrL5RlIRsGfrhcaiP35V1x2g.jpg",
-      "director": "Park Chan-wook",
+      "runtime": 81,
+      "plot": "Guidati da Woody, i giocattoli di Andy vivono felici nella sua stanza fino al compleanno di Andy che porta Buzz Lightyear sulla scena. Temendo di perdere il suo posto nel cuore di Andy, Woody trama contro Buzz. Ma quando le circostanze separano Buzz e Woody dal loro proprietario, la coppia alla fine impara a mettere da parte le loro differenze.",
+      "tagline": null,
+      "poster": "/9E1UvfLS9PIO9c8TJEOQ7kfFq3Z.jpg",
+      "backdrop": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "director": "John Lasseter",
       "cast": [
-        "汤唯",
-        "박해일",
-        "이정현",
-        "고경표",
-        "박용우"
+        "Tom Hanks",
+        "Tim Allen",
+        "Don Rickles",
+        "Jim Varney",
+        "Wallace Shawn"
       ],
       "castDetail": [
         {
-          "name": "汤唯",
-          "character": "Song Seo-rae",
-          "profile": "/A5eAHtL05a3vDkHKcXJrtQ7Rl7s.jpg"
+          "name": "Tom Hanks",
+          "character": "Woody (voice)",
+          "profile": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
         },
         {
-          "name": "박해일",
-          "character": "Jang Hae-joon",
-          "profile": "/8ltdBxd40m2iAnsRKV0JMbv7rZT.jpg"
+          "name": "Tim Allen",
+          "character": "Buzz Lightyear (voice)",
+          "profile": "/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
         },
         {
-          "name": "이정현",
-          "character": "Jeong-ahn",
-          "profile": "/rOm1wgpRGDAyc8YvsWW3A99zmbi.jpg"
+          "name": "Don Rickles",
+          "character": "Mr. Potato Head (voice)",
+          "profile": "/iGMOVxIQoTPepRvqSCtRulfpx7u.jpg"
         },
         {
-          "name": "고경표",
-          "character": "Soo-wan",
-          "profile": "/71ey2m4Ono5wHYAl4cUjJvYwrzP.jpg"
+          "name": "Jim Varney",
+          "character": "Slinky Dog (voice)",
+          "profile": "/zvBFmvKUrPvE6FW35O3RP4i1ZPp.jpg"
         },
         {
-          "name": "박용우",
-          "character": "Lim Ho-shin",
-          "profile": "/kT0n5LGzij0RNaYXBxg8hDpTR9Z.jpg"
+          "name": "Wallace Shawn",
+          "character": "Rex (voice)",
+          "profile": "/wVaM1WlFKDce4esThwL4XtNLhOe.jpg"
         },
         {
-          "name": "김신영",
-          "character": "Yeon-su",
-          "profile": "/sJ7fQPyL3gQeywZvKzupZM60NmY.jpg"
+          "name": "John Ratzenberger",
+          "character": "Hamm (voice)",
+          "profile": "/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
         },
         {
-          "name": "정영숙",
-          "character": "Monday Granny",
-          "profile": "/z2mZFjNXrT1ZnYM39e4pW1f1l9X.jpg"
+          "name": "Annie Potts",
+          "character": "Bo Peep (voice)",
+          "profile": "/nugPVN28qOhOIoHawrDJ6fIfrxR.jpg"
         },
         {
-          "name": "유승목",
-          "character": "Ki Do-soo",
-          "profile": "/jbHLHMMSuWYR27znM8ZSA6m2kJw.jpg"
+          "name": "John Morris",
+          "character": "Andy (voice)",
+          "profile": "/lSdNMhN3DoXEQJ37IeOD5mTMUQK.jpg"
         }
       ],
-      "tmdbRating": 7.322,
-      "tmdbVotes": 1712,
-      "popularity": 10.6603,
-      "trailer": "https://www.youtube.com/watch?v=-FKkI5ZXCRk",
-      "fonte": "mistero: tra i più votati",
+      "tmdbRating": 7.991,
+      "tmdbVotes": 21009,
+      "popularity": 26.325,
+      "trailer": "https://www.youtube.com/watch?v=uK6DdQmdp7s",
+      "fonte": "famiglia: tra i più votati",
       "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
+      "perche": "famiglia: tra i più votati",
       "motivi": [
-        "mistero: tra i più votati"
+        "famiglia: tra i più votati"
       ],
-      "proposto": "2026-12-19"
+      "proposto": "2026-12-20"
+    },
+    {
+      "tmdbId": 810693,
+      "imdbId": "tt14331144",
+      "title": "Jujutsu Kaisen 0 - Il film",
+      "originalTitle": "劇場版 呪術廻戦 0",
+      "release": "2022-06-09",
+      "releaseFonte": "IT",
+      "genres": [
+        "Animazione",
+        "Azione",
+        "Fantasy"
+      ],
+      "countries": [
+        "Giappone"
+      ],
+      "runtime": 105,
+      "plot": "Yuta Okkotsu è uno studente liceale nervoso che soffre di un problema serio: la sua amica d'infanzia Rika si è trasformata in una maledizione e non lo lascerà in pace. Dal momento che Rika non è una maledizione ordinaria, la sua situazione viene notata da Satoru Gojo, un insegnante del liceo Jujutsu, una scuola in cui gli esorcisti alle prime armi imparano a combattere le maledizioni. Gojo convince Yuta ad iscriversi, ma riuscirà a imparare abbastanza in tempo per affrontare la maledizione che lo perseguita?",
+      "tagline": null,
+      "poster": "/54e5HWCetLZCbgXSDB83ykr0twJ.jpg",
+      "backdrop": "/rcEDPOOOUTLFxLLQJggfLffbofe.jpg",
+      "director": "박성후",
+      "cast": [
+        "緒方恵美",
+        "Kana Hanazawa",
+        "Yuichi Nakamura",
+        "Takahiro Sakurai",
+        "Mikako Komatsu"
+      ],
+      "castDetail": [
+        {
+          "name": "緒方恵美",
+          "character": "Yuta Okkotsu (voice)",
+          "profile": "/eNdfMUyZgG5P4TNIZpbTAu8gBs9.jpg"
+        },
+        {
+          "name": "Kana Hanazawa",
+          "character": "Rika Orimoto (voice)",
+          "profile": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
+        },
+        {
+          "name": "Yuichi Nakamura",
+          "character": "Satoru Gojo (voice)",
+          "profile": "/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
+        },
+        {
+          "name": "Takahiro Sakurai",
+          "character": "Suguru Geto (voice)",
+          "profile": "/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
+        },
+        {
+          "name": "Mikako Komatsu",
+          "character": "Maki Zen'in (voice)",
+          "profile": "/13tQEZ1tLdOmi7oGoRJ4xep1ODQ.jpg"
+        },
+        {
+          "name": "Kōki Uchiyama",
+          "character": "Toge Inumaki (voice)",
+          "profile": "/sllSm3iZZWVLTBrDZQRtWrZUfEj.jpg"
+        },
+        {
+          "name": "Tomokazu Seki",
+          "character": "Panda (voice)",
+          "profile": "/jGQC9KkfNMh2wBgizw81GLX2KN2.jpg"
+        },
+        {
+          "name": "Mitsuo Iwata",
+          "character": "Kiyotaka Ijichi (voice)",
+          "profile": "/xCAsuzc5OBQZWhG5WSZIyhBZ7xj.jpg"
+        }
+      ],
+      "tmdbRating": 8.094,
+      "tmdbVotes": 1927,
+      "popularity": 9.5161,
+      "trailer": "https://www.youtube.com/watch?v=Ac7OCuwHrpM",
+      "fonte": "animazione: tra i più votati",
+      "categoria": "per genere",
+      "perche": "animazione: tra i più votati",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "proposto": "2026-12-20"
+    },
+    {
+      "tmdbId": 930094,
+      "imdbId": "tt10172266",
+      "title": "Rosso, bianco & sangue blu",
+      "originalTitle": "Red, White & Royal Blue",
+      "release": "2023-07-27",
+      "releaseFonte": "globale",
+      "genres": [
+        "Commedia",
+        "Romance"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 118,
+      "plot": "Il messicano-americano Alex Claremont-Diaz, quando sua madre viene eletta Presidente, diventa l’equivalente americano di un giovane membro della famiglia reale. Bello, carismatico, brillante, la sua immagine è oro puro per il marketing della Casa Bianca. C’è solo un problema: Alex è da sempre in lotta con il suo omologo d’oltreoceano, il Principe Henry. E quando i tabloid entrano in possesso di una foto che li vede coinvolti in una rissa, le relazioni tra Stati Uniti e Regno Unito subiscono un brusco cambio di rotta. I capo famiglia, lo Stato e altri addetti governativi creano un piano per lim",
+      "tagline": null,
+      "poster": "/ogTKZvuC9TL4evwKbPj0ZYELmRN.jpg",
+      "backdrop": "/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg",
+      "director": "Matthew López",
+      "cast": [
+        "Taylor Zakhar Perez",
+        "Nicholas Galitzine",
+        "Uma Thurman",
+        "Clifton Collins Jr.",
+        "Rachel Hilson"
+      ],
+      "castDetail": [
+        {
+          "name": "Taylor Zakhar Perez",
+          "character": "Alex Claremont-Diaz",
+          "profile": "/hLJo1a0Ca49QRQjUvq2c07wSVTN.jpg"
+        },
+        {
+          "name": "Nicholas Galitzine",
+          "character": "Henry Hanover-Stuart Fox",
+          "profile": "/hG4rH7eBMs117746bBOd8fUa4PA.jpg"
+        },
+        {
+          "name": "Uma Thurman",
+          "character": "Ellen Claremont",
+          "profile": "/sBgAZWi3o4FsnaTvnTNtK6jpQcF.jpg"
+        },
+        {
+          "name": "Clifton Collins Jr.",
+          "character": "Oscar Diaz",
+          "profile": "/xfD0scqaPvAxKCPHYLo8553Le5g.jpg"
+        },
+        {
+          "name": "Rachel Hilson",
+          "character": "Nora Holleran",
+          "profile": "/nweHoDB305tViP7998kI14QjCK3.jpg"
+        },
+        {
+          "name": "Sarah Shahi",
+          "character": "Zahra Bankston",
+          "profile": "/shiLCJNyvi9xlUZw4bTuRkhrKpm.jpg"
+        },
+        {
+          "name": "Ellie Bamber",
+          "character": "Beatrice Hanover-Stuart Fox",
+          "profile": "/9j6D1LH5C0CLtKXfmKo34T6G63.jpg"
+        },
+        {
+          "name": "Thomas Flynn",
+          "character": "Philip Hanover-Stuart Fox",
+          "profile": "/neN8aknq1f8oYcWeDuNhNyHF9IZ.jpg"
+        }
+      ],
+      "tmdbRating": 7.9,
+      "tmdbVotes": 1689,
+      "popularity": 11.0905,
+      "trailer": "https://www.youtube.com/watch?v=RH0coxDLqnE",
+      "fonte": "commedia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "commedia: tra i più votati",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "proposto": "2026-12-20"
+    },
+    {
+      "tmdbId": 1400940,
+      "imdbId": "tt34890576",
+      "title": "Clayface",
+      "originalTitle": "Clayface",
+      "release": "2026-10-22",
+      "releaseFonte": "IT",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Fantascienza"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 109,
+      "plot": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
+      "tagline": "Guarda la paura in faccia",
+      "poster": "/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
+      "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "director": "James Watkins",
+      "cast": [
+        "Tom Rhys Harries",
+        "Naomi Ackie",
+        "Eddie Marsan",
+        "Max Minghella",
+        "David Dencik"
+      ],
+      "castDetail": [
+        {
+          "name": "Tom Rhys Harries",
+          "character": "Matt Hagen",
+          "profile": "/rSmdo0YnGHUL5sua6jg3YlWWGL4.jpg"
+        },
+        {
+          "name": "Naomi Ackie",
+          "character": "Caitlyn Corr",
+          "profile": "/1MhRVn6xlShHhftRdK24HuO3TNR.jpg"
+        },
+        {
+          "name": "Eddie Marsan",
+          "character": "Frank Fitzpatrick",
+          "profile": "/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
+        },
+        {
+          "name": "Max Minghella",
+          "character": "John Borrelli",
+          "profile": "/AhVDxsOOoAnwwVBL7ZY8W0mGsYJ.jpg"
+        },
+        {
+          "name": "David Dencik",
+          "character": "Markos Szabo",
+          "profile": "/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
+        },
+        {
+          "name": "Tim Faraday",
+          "character": "Limo Driver",
+          "profile": "/rsvGQ50FcCJg2yfcZV3mTbgXoYL.jpg"
+        },
+        {
+          "name": "Naomi Joy Todd",
+          "character": "Dialogue Coach",
+          "profile": "/A2u5l32wi29OHh4htJL7tbDN8C3.jpg"
+        },
+        {
+          "name": "Melanie-Joyce Bermudez",
+          "character": "Makeup Artist",
+          "profile": "/1oqOgAxWmrCVKi72fyBOQFsSoWg.jpg"
+        }
+      ],
+      "tmdbRating": 7.7,
+      "tmdbVotes": 1173,
+      "popularity": 134.7982,
+      "trailer": "https://www.youtube.com/watch?v=PiqMoq2gmBs",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-12-20"
+    },
+    {
+      "tmdbId": 8290,
+      "imdbId": "tt0060474",
+      "title": "Tre uomini in fuga",
+      "originalTitle": "La Grande Vadrouille",
+      "release": "1966-12-08",
+      "releaseFonte": "globale",
+      "genres": [
+        "Commedia",
+        "Guerra"
+      ],
+      "countries": [
+        "Francia",
+        "Regno Unito"
+      ],
+      "runtime": 132,
+      "plot": "Tre aviatori inglesi, atterrati in Francia nel 1942 col paracadute, sfuggono ai tedeschi grazie all'aiuto dei francesi e a una forte dose di fortuna. Film d'inseguimento in cadenze di farsa, condotto a ritmo forsennato, con una bella squadra di comici tra cui spicca l'esagitato L. de Funès. Record d'incassi in Francia tra i film sull'occupazione anche se _ o proprio perché _ ribadisce il falso mito e gli stereotipi della Francia unita contro i tedeschi. Scritto da Oury con M. Jullian e, per la prima volta, da sua figlia Danièle Thompson.",
+      "tagline": null,
+      "poster": "/dYGswtwBaofkpXifFnA5MyYkT8V.jpg",
+      "backdrop": "/7db8Z5jgPbTErb0bdezzxhI8qg7.jpg",
+      "director": "Gérard Oury",
+      "cast": [
+        "Bourvil",
+        "Louis de Funès",
+        "Terry-Thomas",
+        "Claudio Brook",
+        "Mike Marshall"
+      ],
+      "castDetail": [
+        {
+          "name": "Bourvil",
+          "character": "Augustin Bouvet",
+          "profile": "/h9eYqmgnBhRoccnTFKo0Y05dI8b.jpg"
+        },
+        {
+          "name": "Louis de Funès",
+          "character": "Stanislas Lefort",
+          "profile": "/8R8WVggSEKxxT4n2HRKHjxHrIQZ.jpg"
+        },
+        {
+          "name": "Terry-Thomas",
+          "character": "Reginald Brook",
+          "profile": "/NKPVvPZy9NNYES1fhwuhLquHhI.jpg"
+        },
+        {
+          "name": "Claudio Brook",
+          "character": "Peter Cunningham",
+          "profile": "/k0WhSM75jPNlflgvAd928npRfAi.jpg"
+        },
+        {
+          "name": "Mike Marshall",
+          "character": "Alan MacIntosh",
+          "profile": "/lfQlTpasMJZQaAht6IE21dvAeuv.jpg"
+        },
+        {
+          "name": "Marie Dubois",
+          "character": "Juliette",
+          "profile": "/dBReb1CqLpGmZYG2pHJzxoFgFts.jpg"
+        },
+        {
+          "name": "Pierre Bertin",
+          "character": "Juliette's Grandfather",
+          "profile": "/q384IH4ZAVYabUd9ynR3NE8Jmkd.jpg"
+        },
+        {
+          "name": "Andréa Parisy",
+          "character": "Marie-Odile",
+          "profile": "/5ogiMX0QQkhf5dioenRY6YHgXUb.jpg"
+        }
+      ],
+      "tmdbRating": 7.9,
+      "tmdbVotes": 1535,
+      "popularity": 4.9623,
+      "trailer": "https://www.youtube.com/watch?v=ZmWcxvB1j_E",
+      "fonte": "commedia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "commedia: tra i più votati",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "proposto": "2026-12-20"
+    },
+    {
+      "tmdbId": 28178,
+      "imdbId": "tt1028532",
+      "title": "Hachiko - Il tuo migliore amico",
+      "originalTitle": "Hachi: A Dog's Tale",
+      "release": "2009-12-30",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Famiglia"
+      ],
+      "countries": [
+        "Regno Unito",
+        "USA"
+      ],
+      "runtime": 94,
+      "plot": "Hachi è un cucciolo di razza Akita perduto sulla banchina di una stazione da un facchino sbadato. Approdato in America dal lontano Tibet, Hachi è raccolto dall'abbraccio amorevole di Parker Wilson, insegnante di musica ispirato, marito e padre esemplare. Vincendo le resistenze della moglie, Parker lo accoglie nella sua casa e nella sua vita, scandita dai treni, quello delle otto e quello delle cinque. Hachi, deciso a non perdersi un respiro del suo padrone, lo accompagna ogni mattina al binario e lo attende ogni sera nel piazzale della stazione. Tra una partita degli Yankees e una pallina da b",
+      "tagline": "La vera storia di una grande amicizia",
+      "poster": "/ag59RClKGBa60Ymbcucr73394yV.jpg",
+      "backdrop": "/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
+      "director": "Lasse Hallström",
+      "cast": [
+        "Richard Gere",
+        "Joan Allen",
+        "Sarah Roemer",
+        "Cary-Hiroyuki Tagawa",
+        "Erick Avari"
+      ],
+      "castDetail": [
+        {
+          "name": "Richard Gere",
+          "character": "Parker Wilson",
+          "profile": "/i7wcBNmFldh2E4QInCvmv7CPSIR.jpg"
+        },
+        {
+          "name": "Joan Allen",
+          "character": "Cate Wilson",
+          "profile": "/aLYQFv11lb8hyBuP7ewkuxWbK8q.jpg"
+        },
+        {
+          "name": "Sarah Roemer",
+          "character": "Andy",
+          "profile": "/cD3bfcFmxoUC5U0ADMd9uHlDyFY.jpg"
+        },
+        {
+          "name": "Cary-Hiroyuki Tagawa",
+          "character": "Ken",
+          "profile": "/5F8MQ4J4qIqUwGIfcWN4osrTUtP.jpg"
+        },
+        {
+          "name": "Erick Avari",
+          "character": "Jasjeet",
+          "profile": "/aO53uKgLUCID9rCI0SRAIEdsIex.jpg"
+        },
+        {
+          "name": "Robbie Sublett",
+          "character": "Michael",
+          "profile": "/ov3esoHRD0wSxg9SoPqJi4U1vva.jpg"
+        },
+        {
+          "name": "Davenia McFadden",
+          "character": "Mary Anne",
+          "profile": "/edoxqYrRPUHb7YJ3b5Ijwwn0Yan.jpg"
+        },
+        {
+          "name": "Jason Alexander",
+          "character": "Carl",
+          "profile": "/qRezZ2yhM2bmBERt7jVcxo8RVSA.jpg"
+        }
+      ],
+      "tmdbRating": 8.008,
+      "tmdbVotes": 7458,
+      "popularity": 10.1362,
+      "trailer": "https://www.youtube.com/watch?v=ROzV-JUbKb4",
+      "fonte": "famiglia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "famiglia: tra i più votati",
+      "motivi": [
+        "famiglia: tra i più votati"
+      ],
+      "proposto": "2026-12-20"
+    },
+    {
+      "tmdbId": 1084244,
+      "imdbId": "tt29355505",
+      "title": "Toy Story 5",
+      "originalTitle": "Toy Story 5",
+      "release": "2026-06-18",
+      "releaseFonte": "IT",
+      "genres": [
+        "Animazione",
+        "Famiglia",
+        "Commedia",
+        "Avventura"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 102,
+      "plot": "Quando Bonnie riceve in regalo un tablet Lilypad e ne diventa ossessionata, per Buzz, Woody, Jessie e il resto della banda, il lavoro si complica enormemente: dovranno affrontare una nuova, temibile minaccia al mondo del gioco.",
+      "tagline": "Ciao! Giochiamo!",
+      "poster": "/i7eQGriXCmNpScSVzepNHn9nMPM.jpg",
+      "backdrop": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "director": "Andrew Stanton",
+      "cast": [
+        "Joan Cusack",
+        "Tom Hanks",
+        "Tim Allen",
+        "Conan O'Brien",
+        "Scarlett Spears"
+      ],
+      "castDetail": [
+        {
+          "name": "Joan Cusack",
+          "character": "Jessie (voice)",
+          "profile": "/59UIeHZFYrKyP20lXqijtfTXglO.jpg"
+        },
+        {
+          "name": "Tom Hanks",
+          "character": "Woody (voice)",
+          "profile": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+        },
+        {
+          "name": "Tim Allen",
+          "character": "Buzz Lightyear (voice)",
+          "profile": "/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
+        },
+        {
+          "name": "Conan O'Brien",
+          "character": "Smarty Pants (voice)",
+          "profile": "/deRbViPut0t80miscBpP2DhBJU5.jpg"
+        },
+        {
+          "name": "Scarlett Spears",
+          "character": "Bonnie (voice)",
+          "profile": "/h0loJ4v3wbUfUA6dxUYv7B6fET1.jpg"
+        },
+        {
+          "name": "Greta Lee",
+          "character": "Lilypad (voice)",
+          "profile": "/6SydTis4XUcovlwIGskT59JowLX.jpg"
+        },
+        {
+          "name": "Shelby Rabara",
+          "character": "Snappy (voice)",
+          "profile": "/ouMiEKlhCj2LFKEQtI6fGRMDemF.jpg"
+        },
+        {
+          "name": "Mykal-Michelle Harris",
+          "character": "Blaze (voice)",
+          "profile": "/4TvVJYo8gEks8cegfNoZogXJgp2.jpg"
+        }
+      ],
+      "tmdbRating": 8.204,
+      "tmdbVotes": 3033,
+      "popularity": 33.5985,
+      "trailer": "https://www.youtube.com/watch?v=52hxgmyUzQY",
+      "fonte": "animazione: tra i più votati",
+      "categoria": "per genere",
+      "perche": "animazione: tra i più votati",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "proposto": "2026-12-20"
+    },
+    {
+      "tmdbId": 194,
+      "imdbId": "tt0211915",
+      "title": "Il favoloso mondo di Amélie",
+      "originalTitle": "Le Fabuleux Destin d'Amélie Poulain",
+      "release": "2002-01-25",
+      "releaseFonte": "IT",
+      "genres": [
+        "Commedia",
+        "Romance"
+      ],
+      "countries": [
+        "Francia",
+        "Germania"
+      ],
+      "runtime": 122,
+      "plot": "Amélie cresce in provincia, siamo in Francia. Suo padre è un medico fin troppo originale: visita ogni mese la figlia, che si agita ogni volta, e crede che sia malata di cuore. La madre, uscita dalla chiesa, viene schiacciata da una suicida. Più grande la ragazza va a Parigi. Fa la cameriera e incontra tanta gente. Il 31 agosto 1997 è il giorno decisivo della sua vita: vede in tv il servizio dulla morte di lady Diana, le cade di mano un tappo di bottiglia che finisce sotto una piastrella, dove Amélie trova una vecchia scatola di cianfrusaglie (figurine, la foto di un calciatore, un ciclista di ",
+      "tagline": null,
+      "poster": "/ugVnbzXJugaI83XHIvBNMsXnC35.jpg",
+      "backdrop": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+      "director": "Jean-Pierre Jeunet",
+      "cast": [
+        "Audrey Tautou",
+        "Mathieu Kassovitz",
+        "Rufus",
+        "Serge Merlin",
+        "Jamel Debbouze"
+      ],
+      "castDetail": [
+        {
+          "name": "Audrey Tautou",
+          "character": "Amélie Poulain",
+          "profile": "/d1HVrV8zXy1FJVptmOCkHWG8Jf2.jpg"
+        },
+        {
+          "name": "Mathieu Kassovitz",
+          "character": "Nino Quincampoix",
+          "profile": "/3FRBEdKKlxhvPWPt0jzgmSjeHwn.jpg"
+        },
+        {
+          "name": "Rufus",
+          "character": "Raphaël Poulain",
+          "profile": "/aC6rEJrBgCNjeG6vetJPBdgj5h3.jpg"
+        },
+        {
+          "name": "Serge Merlin",
+          "character": "Raymond Dufayel",
+          "profile": "/90Kwb8hfORDXcEeA1lzikAubcQe.jpg"
+        },
+        {
+          "name": "Jamel Debbouze",
+          "character": "Lucien",
+          "profile": "/aiqWSWbRJ6rrjxxVE6y2Xb3KdSp.jpg"
+        },
+        {
+          "name": "Clotilde Mollet",
+          "character": "Gina",
+          "profile": "/pu1sHxq0mvv61gTJGRhYGfMbZ18.jpg"
+        },
+        {
+          "name": "Claire Maurier",
+          "character": "Suzanne",
+          "profile": "/rlMYKpiTIzZCw2ee3YGENJZQKPC.jpg"
+        },
+        {
+          "name": "Isabelle Nanty",
+          "character": "Georgette",
+          "profile": "/9EQOZfhnqTL8enSFGFHMVU99q2P.jpg"
+        }
+      ],
+      "tmdbRating": 7.922,
+      "tmdbVotes": 12942,
+      "popularity": 17.9512,
+      "trailer": "https://www.youtube.com/watch?v=go8KLBPndOs",
+      "fonte": "commedia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "commedia: tra i più votati",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "proposto": "2026-12-20"
     }
   ],
   "storico": {
@@ -861,6 +857,7 @@
     "162": "2026-12-16",
     "165": "2026-09-28",
     "185": "2026-10-23",
+    "194": "2026-12-20",
     "207": "2026-09-29",
     "213": "2026-10-04",
     "218": "2026-09-15",
@@ -933,6 +930,7 @@
     "832": "2026-09-21",
     "843": "2026-10-07",
     "857": "2026-10-04",
+    "862": "2026-12-20",
     "871": "2026-10-09",
     "872": "2026-10-16",
     "901": "2026-09-18",
@@ -970,6 +968,7 @@
     "5925": "2026-10-04",
     "6537": "2026-12-19",
     "6977": "2026-09-26",
+    "8290": "2026-12-20",
     "8587": "2026-10-03",
     "8871": "2026-09-28",
     "9016": "2026-10-08",
@@ -1001,6 +1000,7 @@
     "12444": "2026-10-10",
     "12445": "2026-09-30",
     "12477": "2026-09-16",
+    "13398": "2026-12-20",
     "13855": "2026-10-01",
     "14160": "2026-10-13",
     "14306": "2026-09-12",
@@ -1015,6 +1015,7 @@
     "24428": "2026-09-29",
     "25237": "2026-10-02",
     "27205": "2026-09-27",
+    "28178": "2026-12-20",
     "37165": "2026-09-17",
     "37724": "2026-09-27",
     "44214": "2026-10-13",
@@ -1157,6 +1158,7 @@
     "646380": "2026-09-20",
     "663260": "2026-12-19",
     "687163": "2026-12-17",
+    "693134": "2026-12-20",
     "695721": "2026-11-27",
     "696374": "2026-10-02",
     "696506": "2026-09-15",
@@ -1169,10 +1171,12 @@
     "766507": "2026-10-01",
     "791373": "2026-09-30",
     "792307": "2026-09-15",
+    "810693": "2026-12-20",
     "823219": "2026-10-03",
     "843847": "2026-09-13",
     "872585": "2026-12-17",
     "916224": "2026-11-25",
+    "930094": "2026-12-20",
     "931285": "2026-10-06",
     "936075": "2026-12-17",
     "939243": "2026-11-08",
@@ -1185,6 +1189,7 @@
     "994108": "2026-09-29",
     "1007757": "2026-09-19",
     "1058424": "2026-10-24",
+    "1084244": "2026-12-20",
     "1084736": "2026-11-20",
     "1087192": "2026-10-04",
     "1101412": "2026-10-17",
@@ -1206,6 +1211,7 @@
     "1339713": "2026-12-18",
     "1375646": "2026-09-18",
     "1377237": "2026-10-24",
+    "1400940": "2026-12-20",
     "1419406": "2026-10-05",
     "1423191": "2026-12-18",
     "1439930": "2026-09-18",

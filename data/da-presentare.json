@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-19T19:16:29.983Z",
+  "preparato": "2026-12-19T23:59:30.453Z",
   "film": [
     {
       "id": "tmdb-1421967",
@@ -66,348 +66,344 @@
       "impronta": "The Debut - La grande occasione|380|Jesse Eisenberg"
     },
     {
-      "id": "tmdb-561",
-      "tmdbId": 561,
-      "imdbId": "tt0360486",
+      "id": "tmdb-13398",
+      "tmdbId": 13398,
+      "imdbId": "tt0388473",
       "origine": "scoperta",
-      "titolo": "Constantine",
-      "titoloOriginale": "Constantine",
+      "titolo": "Tokyo Godfathers",
+      "titoloOriginale": "東京ゴッドファーザーズ",
       "anno": "2005",
-      "uscitaItalia": "2005-02-25",
-      "regia": "Francis Lawrence",
+      "uscitaItalia": "2005-02-04",
+      "regia": "Satoshi Kon",
       "generi": [
-        "Fantasy",
+        "Animazione",
+        "Dramma",
+        "Commedia"
+      ],
+      "paesi": [
+        "Giappone"
+      ],
+      "durata": 91,
+      "tagline": "Incontra l'ultima famiglia disfunzionale.",
+      "cast": [
+        "岡本綾 (Miyuki (voice))",
+        "梅垣義明 (Hana (voice))",
+        "江守徹 (Gin (voice))",
+        "Satomi Kōrogi (Kiyoko (voice))",
+        "Mamiko Noto (Kiyoko, Gin's daughter (voice))",
+        "槐柳二 (Roujin (voice))"
+      ],
+      "tramaTmdb": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "impronta": "Tokyo Godfathers|162|Satoshi Kon"
+    },
+    {
+      "id": "tmdb-693134",
+      "tmdbId": 693134,
+      "imdbId": "tt15239678",
+      "origine": "scoperta",
+      "titolo": "Dune - Parte due",
+      "titoloOriginale": "Dune: Part Two",
+      "anno": "2024",
+      "uscitaItalia": "2024-02-28",
+      "regia": "Denis Villeneuve",
+      "generi": [
+        "Fantascienza",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 167,
+      "tagline": "Lunga vita ai combattenti",
+      "cast": [
+        "Timothée Chalamet (Paul Atreides)",
+        "Zendaya (Chani)",
+        "Rebecca Ferguson (Jessica)",
+        "Javier Bardem (Stilgar)",
+        "Josh Brolin (Gurney Halleck)",
+        "Austin Butler (Feyd-Rautha)"
+      ],
+      "tramaTmdb": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Dune - Parte due|309|Denis Villeneuve"
+    },
+    {
+      "id": "tmdb-862",
+      "tmdbId": 862,
+      "imdbId": "tt0114709",
+      "origine": "scoperta",
+      "titolo": "Toy Story - Il mondo dei giocattoli",
+      "titoloOriginale": "Toy Story",
+      "anno": "1996",
+      "uscitaItalia": "1996-03-22",
+      "regia": "John Lasseter",
+      "generi": [
+        "Famiglia",
+        "Commedia",
+        "Animazione",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 81,
+      "tagline": null,
+      "cast": [
+        "Tom Hanks (Woody (voice))",
+        "Tim Allen (Buzz Lightyear (voice))",
+        "Don Rickles (Mr. Potato Head (voice))",
+        "Jim Varney (Slinky Dog (voice))",
+        "Wallace Shawn (Rex (voice))",
+        "John Ratzenberger (Hamm (voice))"
+      ],
+      "tramaTmdb": "Guidati da Woody, i giocattoli di Andy vivono felici nella sua stanza fino al compleanno di Andy che porta Buzz Lightyear sulla scena. Temendo di perdere il suo posto nel cuore di Andy, Woody trama contro Buzz. Ma quando le circostanze separano Buzz e Woody dal loro proprietario, la coppia alla fine impara a mettere da parte le loro differenze.",
+      "motivi": [
+        "famiglia: tra i più votati"
+      ],
+      "impronta": "Toy Story - Il mondo dei giocattoli|346|John Lasseter"
+    },
+    {
+      "id": "tmdb-810693",
+      "tmdbId": 810693,
+      "imdbId": "tt14331144",
+      "origine": "scoperta",
+      "titolo": "Jujutsu Kaisen 0 - Il film",
+      "titoloOriginale": "劇場版 呪術廻戦 0",
+      "anno": "2022",
+      "uscitaItalia": "2022-06-09",
+      "regia": "박성후",
+      "generi": [
+        "Animazione",
         "Azione",
-        "Horror"
+        "Fantasy"
       ],
       "paesi": [
-        "Germania",
-        "USA"
+        "Giappone"
       ],
-      "durata": 121,
-      "tagline": "La sfida tra Inferno e Paradiso si decide sulla Terra",
+      "durata": 105,
+      "tagline": null,
       "cast": [
-        "Keanu Reeves (John Constantine)",
-        "Rachel Weisz (Angela Dodson / Isabel Dodson)",
-        "Shia LaBeouf (Chas Kramer)",
-        "Djimon Hounsou (Midnite)",
-        "Max Baker (Beeman)",
-        "Pruitt Taylor Vince (Father Hennessy)"
+        "緒方恵美 (Yuta Okkotsu (voice))",
+        "Kana Hanazawa (Rika Orimoto (voice))",
+        "Yuichi Nakamura (Satoru Gojo (voice))",
+        "Takahiro Sakurai (Suguru Geto (voice))",
+        "Mikako Komatsu (Maki Zen'in (voice))",
+        "Kōki Uchiyama (Toge Inumaki (voice))"
       ],
-      "tramaTmdb": "John Constantine è un insolente detective del soprannaturale che è stato letteralmente all'inferno e poi tornato sulla terra. Quando Constantine inizia a collaborare con la poliziotta Angela Dodson per risolvere il misterioso suicidio della sorella gemella, le indagini li portano in un mondo di demoni ed angeli che esiste dietro la facciata della Los Angeles contemporanea. Coinvolti in una catastrofica serie di eventi soprannaturali, i due si legano l'un l'altra nella ricerca della pace ad ogni costo.",
+      "tramaTmdb": "Yuta Okkotsu è uno studente liceale nervoso che soffre di un problema serio: la sua amica d'infanzia Rika si è trasformata in una maledizione e non lo lascerà in pace. Dal momento che Rika non è una maledizione ordinaria, la sua situazione viene notata da Satoru Gojo, un insegnante del liceo Jujutsu, una scuola in cui gli esorcisti alle prime armi imparano a combattere le maledizioni. Gojo convince Yuta ad iscriversi, ma riuscirà a imparare abbastanza in tempo per affrontare la maledizione che lo perseguita?",
       "motivi": [
-        "horror: tra i più votati"
+        "animazione: tra i più votati"
       ],
-      "impronta": "Constantine|506|Francis Lawrence"
+      "impronta": "Jujutsu Kaisen 0 - Il film|513|박성후"
     },
     {
-      "id": "tmdb-2252",
-      "tmdbId": 2252,
-      "imdbId": "tt0765443",
+      "id": "tmdb-930094",
+      "tmdbId": 930094,
+      "imdbId": "tt10172266",
       "origine": "scoperta",
-      "titolo": "La promessa dell'assassino",
-      "titoloOriginale": "Eastern Promises",
-      "anno": "2007",
-      "uscitaItalia": "2007-12-14",
-      "regia": "David Cronenberg",
-      "generi": [
-        "Thriller",
-        "Crime",
-        "Mistero"
-      ],
-      "paesi": [
-        "Canada",
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 100,
-      "tagline": "Ogni peccato  è macchiato col sangue",
-      "cast": [
-        "Viggo Mortensen (Nikolai Luzhin)",
-        "Naomi Watts (Anna Ivanovna Khitrova)",
-        "Vincent Cassel (Kirill)",
-        "Armin Mueller-Stahl (Semyon)",
-        "Sinéad Cusack (Helen)",
-        "Donald Sumpter (Yuri)"
-      ],
-      "tramaTmdb": "Il misterioso e ruvido Nikolai è legato ad una delle più note famiglie criminali di Londra. Nikolai gestisce la sua vita in maniera attenta e metodica; tutto questo viene però sconvolto quando sulla strada di Nikolai appare Anna, un'ostetrica che vuole indagare sulla mistero che circonda una sua paziente, una prostituta morta durante il parto. Nel corso delle sue ricerche Anna scopre accidentalmente delle prove compromettenti per la famiglia cui Nikolai è legato. L’incontro con Anna scatenerà una serie di delitti, menzogne e ricompense, con Nikolai a fare da perno a tutti gli avvenimenti.",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "impronta": "La promessa dell'assassino|595|David Cronenberg"
-    },
-    {
-      "id": "tmdb-346364",
-      "tmdbId": 346364,
-      "imdbId": "tt1396484",
-      "origine": "scoperta",
-      "titolo": "It - Capitolo uno",
-      "titoloOriginale": "IT",
-      "anno": "2017",
-      "uscitaItalia": "2017-10-19",
-      "regia": "Andy Muschietti",
-      "generi": [
-        "Horror",
-        "Thriller",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 135,
-      "tagline": "Anche voi galleggerete.",
-      "cast": [
-        "Jaeden Martell (Bill Denbrough)",
-        "Sophia Lillis (Beverly Marsh)",
-        "Finn Wolfhard (Richie Tozier)",
-        "Jeremy Ray Taylor (Ben Hanscom)",
-        "Jack Dylan Grazer (Eddie Kaspbrak)",
-        "Chosen Jacobs (Mike Hanlon)"
-      ],
-      "tramaTmdb": "Ottobre 1988, nella cittadina di Derry. Il piccolo Georgie esce di casa nella pioggia per far navigare la barchetta di carta preparatagli dal fratello maggiore Billy, costretto a casa dall'influenza. La barchetta scorre per i rivoli lungo i marciapiedi, ma finisce in uno scolo che conduce alla rete fognaria. Georgie, contrariato, si china a guardare nella feritoia e incontra lo sguardo del bizzarro clown che abita nelle fogne, Pennywise. Per quanto strano sia trovare un clown in quel luogo, Georgie si intrattiene con lui sin quando il clown non lo addenta e lo cattura portandolo giù con sé. Gi",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "It - Capitolo uno|600|Andy Muschietti"
-    },
-    {
-      "id": "tmdb-10925",
-      "tmdbId": 10925,
-      "imdbId": "tt0089907",
-      "origine": "scoperta",
-      "titolo": "Il ritorno dei morti viventi",
-      "titoloOriginale": "The Return of the Living Dead",
-      "anno": "1985",
-      "uscitaItalia": "1985-04-25",
-      "regia": "Dan O'Bannon",
+      "titolo": "Rosso, bianco & sangue blu",
+      "titoloOriginale": "Red, White & Royal Blue",
+      "anno": "2023",
+      "uscitaItalia": "2023-07-27",
+      "regia": "Matthew López",
       "generi": [
         "Commedia",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 118,
+      "tagline": null,
+      "cast": [
+        "Taylor Zakhar Perez (Alex Claremont-Diaz)",
+        "Nicholas Galitzine (Henry Hanover-Stuart Fox)",
+        "Uma Thurman (Ellen Claremont)",
+        "Clifton Collins Jr. (Oscar Diaz)",
+        "Rachel Hilson (Nora Holleran)",
+        "Sarah Shahi (Zahra Bankston)"
+      ],
+      "tramaTmdb": "Il messicano-americano Alex Claremont-Diaz, quando sua madre viene eletta Presidente, diventa l’equivalente americano di un giovane membro della famiglia reale. Bello, carismatico, brillante, la sua immagine è oro puro per il marketing della Casa Bianca. C’è solo un problema: Alex è da sempre in lotta con il suo omologo d’oltreoceano, il Principe Henry. E quando i tabloid entrano in possesso di una foto che li vede coinvolti in una rissa, le relazioni tra Stati Uniti e Regno Unito subiscono un brusco cambio di rotta. I capo famiglia, lo Stato e altri addetti governativi creano un piano per lim",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "impronta": "Rosso, bianco & sangue blu|600|Matthew López"
+    },
+    {
+      "id": "tmdb-1400940",
+      "tmdbId": 1400940,
+      "imdbId": "tt34890576",
+      "origine": "scoperta",
+      "titolo": "Clayface",
+      "titoloOriginale": "Clayface",
+      "anno": "2026",
+      "uscitaItalia": "2026-10-22",
+      "regia": "James Watkins",
+      "generi": [
         "Horror",
+        "Thriller",
         "Fantascienza"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 91,
-      "tagline": "Sono tornati dalla tomba e pronti per la festa!",
+      "durata": 109,
+      "tagline": "Guarda la paura in faccia",
       "cast": [
-        "Clu Gulager (Burt)",
-        "James Karen (Frank)",
-        "Don Calfa (Ernie)",
-        "Thom Mathews (Freddy)",
-        "Miguel A. Núñez Jr. (Spider)",
-        "Brian Peck (Scuz)"
+        "Tom Rhys Harries (Matt Hagen)",
+        "Naomi Ackie (Caitlyn Corr)",
+        "Eddie Marsan (Frank Fitzpatrick)",
+        "Max Minghella (John Borrelli)",
+        "David Dencik (Markos Szabo)",
+        "Tim Faraday (Limo Driver)"
       ],
-      "tramaTmdb": "Il giovane Freddy viene assunto dalla Uneeda, una società scientifica che si occupa di esportare in tutto il paese cadaveri per le università, scheletri per le facoltà di medicina e modelli finti per studi farmacologici. Il suo primo giorno di lavoro, a Freddy viene fatto visitare il magazzino da parte del reggente Frank (James Karen). Tra le tante cose da cui rimane stupito Freddy v'è una stanza con cadaveri, che vengono mandati ai distretti di medicina di tutta la regione.",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "Il ritorno dei morti viventi|479|Dan O'Bannon"
-    },
-    {
-      "id": "tmdb-663260",
-      "tmdbId": 663260,
-      "imdbId": "tt10341034",
-      "origine": "scoperta",
-      "titolo": "Black Box - La scatola nera",
-      "titoloOriginale": "Boîte noire",
-      "anno": "2021",
-      "uscitaItalia": "2021-09-08",
-      "regia": "Yann Gozlan",
-      "generi": [
-        "Mistero",
-        "Thriller",
-        "Dramma"
-      ],
-      "paesi": [
-        "Francia",
-        "Belgio"
-      ],
-      "durata": 130,
-      "tagline": null,
-      "cast": [
-        "Pierre Niney (Mathieu Vasseur)",
-        "Lou de Laâge (Noémie Vasseur)",
-        "André Dussollier (Philippe Rénier)",
-        "Sébastien Pouderoux (Xavier Renaud)",
-        "Olivier Rabourdin (Victor Pollock)",
-        "Guillaume Marquet (Antoine Balsan)"
-      ],
-      "tramaTmdb": "Matthieu è un giovane e talentuoso analista della scatola nera in missione per risolvere la ragione dietro lo schianto mortale di un aereo nuovo di zecca. Tuttavia, quando il caso viene chiuso dalle autorità, Matthieu non può fare a meno di sentire che c'è qualcosa di sbagliato nelle prove. Mentre riascolta le tracce, inizia a rilevare alcuni dettagli davvero inquietanti. Il nastro potrebbe essere stato modificato? Andando contro gli ordini del suo capo, Matthieu inizia la sua indagine personale - una ricerca ossessiva e pericolosa della verità che minaccerà ben più della sua carriera...",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "impronta": "Black Box - La scatola nera|594|Yann Gozlan"
-    },
-    {
-      "id": "tmdb-45612",
-      "tmdbId": 45612,
-      "imdbId": "tt0945513",
-      "origine": "scoperta",
-      "titolo": "Source Code",
-      "titoloOriginale": "Source Code",
-      "anno": "2011",
-      "uscitaItalia": "2011-04-29",
-      "regia": "Duncan Jones",
-      "generi": [
-        "Thriller",
-        "Fantascienza",
-        "Mistero"
-      ],
-      "paesi": [
-        "USA",
-        "Francia"
-      ],
-      "durata": 93,
-      "tagline": "Cambia il passato. Salva il futuro.",
-      "cast": [
-        "Jake Gyllenhaal (Colter Stevens)",
-        "Michelle Monaghan (Christina Warren)",
-        "Vera Farmiga (Colleen Goodwin)",
-        "Jeffrey Wright (Dr. Rutledge)",
-        "Michael Arden (Derek Frost)",
-        "Cas Anvar (Hazmi)"
-      ],
-      "tramaTmdb": "Il capitano Colter Stevens, pilota di elicotteri e veterano della guerra in Afghanistan, si risveglia su un treno di pendolari senza avere la minima idea di dove si trovi. Di fronte a lui Christina, una bella ragazza che lo conosce ma che lui non riconosce affatto. In tasca (e nello specchio) l'identità di un giovane insegnante di nome Sean Fentress. Poi l'esplosione, che squarcia il convoglio. Ma Colter non è morto, da un monitor un ufficiale donna lo informa che dovrà tornare sul treno per identificare l'attentatore e prevenire un successivo, più micidiale attacco. Ogni volta che farà ritorn",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "impronta": "Source Code|600|Duncan Jones"
-    },
-    {
-      "id": "tmdb-6537",
-      "tmdbId": 6537,
-      "imdbId": "tt0464141",
-      "origine": "scoperta",
-      "titolo": "The Orphanage",
-      "titoloOriginale": "El orfanato",
-      "anno": "2008",
-      "uscitaItalia": "2008-11-14",
-      "regia": "J. A. Bayona",
-      "generi": [
-        "Horror",
-        "Dramma",
-        "Thriller"
-      ],
-      "paesi": [
-        "Spagna"
-      ],
-      "durata": 105,
-      "tagline": "Non bisogna vedere per credere, ma credere per vedere",
-      "cast": [
-        "Belén Rueda (Laura)",
-        "Fernando Cayo (Carlos)",
-        "Roger Príncep (Simón)",
-        "Mabel Rivera (Pilar)",
-        "Montserrat Carulla (Benigna)",
-        "Andrés Gertrúdix (Enrique)"
-      ],
-      "tramaTmdb": "Dei bambini stanno giocando. Sono gli ospiti di un orfanotrofio e una di loro, Laura, sta per andarsene perché adottata. Divenuta adulta Laura torna in quel luogo con il marito Carlos. Vuole farlo divenire un istituto accogliente per bambini bisognosi di cure come Simon, il piccolo che ha adottato. Il bambino è affetto dall'HIV e non gli resta molto da vivere. Simon ha degli amici immaginari che però lasciano anche impronte sul terreno. Laura cerca di assecondarlo ma non riesce a togliersi di dosso la paura. Finché un giorno giunge un'anziana assistente sociale che consegna un dossier sul picc",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "The Orphanage|600|J. A. Bayona"
-    },
-    {
-      "id": "tmdb-2654",
-      "tmdbId": 2654,
-      "imdbId": "tt0113409",
-      "origine": "scoperta",
-      "titolo": "Il seme della follia",
-      "titoloOriginale": "In the Mouth of Madness",
-      "anno": "1995",
-      "uscitaItalia": "1995-05-04",
-      "regia": "John Carpenter",
-      "generi": [
-        "Horror",
-        "Mistero"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 95,
-      "tagline": null,
-      "cast": [
-        "Sam Neill (John Trent)",
-        "Julie Carmen (Linda Styles)",
-        "Jürgen Prochnow (Sutter Cane)",
-        "David Warner (Dr. Wrenn)",
-        "John Glover (Saperstein)",
-        "Bernie Casey (Robinson)"
-      ],
-      "tramaTmdb": "Trent viene ingaggiato dall'editore Harglow per ritrovare Sutter Cane, scrittore di libri horror di successo. Tuttavia Trent è convinto che la presunta scomparsa dello scrittore possa essere una trovata pubblicitaria per lanciare l'uscita del nuovo libro. Prima di partire alla ricerca di Cane, Trent legge i suoi libri (che in qualche modo lo colpiscono) e, ricomponendo le relative copertine, scopre che Cane dovrebbe trovarsi in una remota cittadina del New England, Hobb's End, che si credeva essere solo un luogo di finzione dei suoi romanzi. Trent e l'assistente di Harglow raggiungono Hobb's E",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "Il seme della follia|600|John Carpenter"
-    },
-    {
-      "id": "tmdb-617126",
-      "tmdbId": 617126,
-      "imdbId": "tt10676052",
-      "origine": "scoperta",
-      "titolo": "I Fantastici 4 - Gli inizi",
-      "titoloOriginale": "The Fantastic 4: First Steps",
-      "anno": "2025",
-      "uscitaItalia": "2025-07-23",
-      "regia": "Matt Shakman",
-      "generi": [
-        "Fantascienza",
-        "Avventura",
-        "Azione"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 130,
-      "tagline": "Benvenuti in famiglia",
-      "cast": [
-        "Pedro Pascal (Reed Richards / Mister Fantastic)",
-        "Vanessa Kirby (Sue Storm / Invisible Woman)",
-        "Ebon Moss-Bachrach (Ben Grimm / The Thing)",
-        "Joseph Quinn (Johnny Storm / Human Torch)",
-        "Ralph Ineson (Galactus)",
-        "Julia Garner (Shalla-Bal / Silver Surfer)"
-      ],
-      "tramaTmdb": "Sullo sfondo di un vivace mondo retro-futuristico ispirato agli anni ’60, ecco la Prima Famiglia Marvel composta da Reed Richards/Mister Fantastic, Sue Storm/Donna Invisibile, Johnny Storm/Torcia Umana e Ben Grimm/la Cosa alle prese con la sfida più difficile mai affrontata. Costretti a bilanciare il loro ruolo di eroi con la forza del loro legame familiare, i protagonisti devono difendere la Terra da una vorace divinità spaziale chiamata Galactus e dal suo enigmatico Araldo, Silver Surfer. E se il piano di Galactus di divorare l'intero pianeta e tutti i suoi abitanti non fosse già abbastanza ",
+      "tramaTmdb": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
       "motivi": [
         "se ne parla adesso"
       ],
-      "impronta": "I Fantastici 4 - Gli inizi|600|Matt Shakman"
+      "impronta": "Clayface|220|James Watkins"
     },
     {
-      "id": "tmdb-705996",
-      "tmdbId": 705996,
-      "imdbId": "tt12477480",
+      "id": "tmdb-8290",
+      "tmdbId": 8290,
+      "imdbId": "tt0060474",
       "origine": "scoperta",
-      "titolo": "Decision to Leave",
-      "titoloOriginale": "헤어질 결심",
-      "anno": "2023",
-      "uscitaItalia": "2023-02-02",
-      "regia": "Park Chan-wook",
+      "titolo": "Tre uomini in fuga",
+      "titoloOriginale": "La Grande Vadrouille",
+      "anno": "1966",
+      "uscitaItalia": "1966-12-08",
+      "regia": "Gérard Oury",
       "generi": [
-        "Thriller",
-        "Mistero",
+        "Commedia",
+        "Guerra"
+      ],
+      "paesi": [
+        "Francia",
+        "Regno Unito"
+      ],
+      "durata": 132,
+      "tagline": null,
+      "cast": [
+        "Bourvil (Augustin Bouvet)",
+        "Louis de Funès (Stanislas Lefort)",
+        "Terry-Thomas (Reginald Brook)",
+        "Claudio Brook (Peter Cunningham)",
+        "Mike Marshall (Alan MacIntosh)",
+        "Marie Dubois (Juliette)"
+      ],
+      "tramaTmdb": "Tre aviatori inglesi, atterrati in Francia nel 1942 col paracadute, sfuggono ai tedeschi grazie all'aiuto dei francesi e a una forte dose di fortuna. Film d'inseguimento in cadenze di farsa, condotto a ritmo forsennato, con una bella squadra di comici tra cui spicca l'esagitato L. de Funès. Record d'incassi in Francia tra i film sull'occupazione anche se _ o proprio perché _ ribadisce il falso mito e gli stereotipi della Francia unita contro i tedeschi. Scritto da Oury con M. Jullian e, per la prima volta, da sua figlia Danièle Thompson.",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "impronta": "Tre uomini in fuga|543|Gérard Oury"
+    },
+    {
+      "id": "tmdb-28178",
+      "tmdbId": 28178,
+      "imdbId": "tt1028532",
+      "origine": "scoperta",
+      "titolo": "Hachiko - Il tuo migliore amico",
+      "titoloOriginale": "Hachi: A Dog's Tale",
+      "anno": "2009",
+      "uscitaItalia": "2009-12-30",
+      "regia": "Lasse Hallström",
+      "generi": [
+        "Dramma",
+        "Famiglia"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 94,
+      "tagline": "La vera storia di una grande amicizia",
+      "cast": [
+        "Richard Gere (Parker Wilson)",
+        "Joan Allen (Cate Wilson)",
+        "Sarah Roemer (Andy)",
+        "Cary-Hiroyuki Tagawa (Ken)",
+        "Erick Avari (Jasjeet)",
+        "Robbie Sublett (Michael)"
+      ],
+      "tramaTmdb": "Hachi è un cucciolo di razza Akita perduto sulla banchina di una stazione da un facchino sbadato. Approdato in America dal lontano Tibet, Hachi è raccolto dall'abbraccio amorevole di Parker Wilson, insegnante di musica ispirato, marito e padre esemplare. Vincendo le resistenze della moglie, Parker lo accoglie nella sua casa e nella sua vita, scandita dai treni, quello delle otto e quello delle cinque. Hachi, deciso a non perdersi un respiro del suo padrone, lo accompagna ogni mattina al binario e lo attende ogni sera nel piazzale della stazione. Tra una partita degli Yankees e una pallina da b",
+      "motivi": [
+        "famiglia: tra i più votati"
+      ],
+      "impronta": "Hachiko - Il tuo migliore amico|600|Lasse Hallström"
+    },
+    {
+      "id": "tmdb-1084244",
+      "tmdbId": 1084244,
+      "imdbId": "tt29355505",
+      "origine": "scoperta",
+      "titolo": "Toy Story 5",
+      "titoloOriginale": "Toy Story 5",
+      "anno": "2026",
+      "uscitaItalia": "2026-06-18",
+      "regia": "Andrew Stanton",
+      "generi": [
+        "Animazione",
+        "Famiglia",
+        "Commedia",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 102,
+      "tagline": "Ciao! Giochiamo!",
+      "cast": [
+        "Joan Cusack (Jessie (voice))",
+        "Tom Hanks (Woody (voice))",
+        "Tim Allen (Buzz Lightyear (voice))",
+        "Conan O'Brien (Smarty Pants (voice))",
+        "Scarlett Spears (Bonnie (voice))",
+        "Greta Lee (Lilypad (voice))"
+      ],
+      "tramaTmdb": "Quando Bonnie riceve in regalo un tablet Lilypad e ne diventa ossessionata, per Buzz, Woody, Jessie e il resto della banda, il lavoro si complica enormemente: dovranno affrontare una nuova, temibile minaccia al mondo del gioco.",
+      "motivi": [
+        "animazione: tra i più votati"
+      ],
+      "impronta": "Toy Story 5|227|Andrew Stanton"
+    },
+    {
+      "id": "tmdb-194",
+      "tmdbId": 194,
+      "imdbId": "tt0211915",
+      "origine": "scoperta",
+      "titolo": "Il favoloso mondo di Amélie",
+      "titoloOriginale": "Le Fabuleux Destin d'Amélie Poulain",
+      "anno": "2002",
+      "uscitaItalia": "2002-01-25",
+      "regia": "Jean-Pierre Jeunet",
+      "generi": [
+        "Commedia",
         "Romance"
       ],
       "paesi": [
-        "Corea del Sud"
+        "Francia",
+        "Germania"
       ],
-      "durata": 138,
-      "tagline": "Più osservi da vicino, più rischi di perderti",
+      "durata": 122,
+      "tagline": null,
       "cast": [
-        "汤唯 (Song Seo-rae)",
-        "박해일 (Jang Hae-joon)",
-        "이정현 (Jeong-ahn)",
-        "고경표 (Soo-wan)",
-        "박용우 (Lim Ho-shin)",
-        "김신영 (Yeon-su)"
+        "Audrey Tautou (Amélie Poulain)",
+        "Mathieu Kassovitz (Nino Quincampoix)",
+        "Rufus (Raphaël Poulain)",
+        "Serge Merlin (Raymond Dufayel)",
+        "Jamel Debbouze (Lucien)",
+        "Clotilde Mollet (Gina)"
       ],
-      "tramaTmdb": "Un austero detective deve indagare su un possibile caso di omicidio in una zona rurale limitrofa. Non ci vorrà molto, però, prima che i suoi sospetti ricadano sulla moglie della vittima, per la quale il detective comincia anche a provare qualcosa.",
+      "tramaTmdb": "Amélie cresce in provincia, siamo in Francia. Suo padre è un medico fin troppo originale: visita ogni mese la figlia, che si agita ogni volta, e crede che sia malata di cuore. La madre, uscita dalla chiesa, viene schiacciata da una suicida. Più grande la ragazza va a Parigi. Fa la cameriera e incontra tanta gente. Il 31 agosto 1997 è il giorno decisivo della sua vita: vede in tv il servizio dulla morte di lady Diana, le cade di mano un tappo di bottiglia che finisce sotto una piastrella, dove Amélie trova una vecchia scatola di cianfrusaglie (figurine, la foto di un calciatore, un ciclista di ",
       "motivi": [
-        "mistero: tra i più votati"
+        "commedia: tra i più votati"
       ],
-      "impronta": "Decision to Leave|247|Park Chan-wook"
+      "impronta": "Il favoloso mondo di Amélie|600|Jean-Pierre Jeunet"
     }
   ]
 }
