@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-19T00:52:31.595Z",
+  "preparato": "2026-12-19T10:32:26.120Z",
   "film": [
     {
       "id": "tmdb-806704",
@@ -70,13 +70,11 @@
       "titolo": "Artificial",
       "titoloOriginale": null,
       "anno": "2027",
-      "uscitaItalia": "2027-01-20",
+      "uscitaItalia": "2027-02-03",
       "regia": "Luca Guadagnino",
       "generi": [
-        "Storia",
         "Dramma",
-        "Commedia",
-        "Thriller"
+        "Commedia"
       ],
       "paesi": [
         "Italia",
@@ -84,7 +82,7 @@
         "United States"
       ],
       "durata": 140,
-      "tagline": "Save. Delete.",
+      "tagline": "Trust us.",
       "cast": [
         "Andrew Garfield (Sam Altman)",
         "Jura Borisov (Ilya Sutskever)",
@@ -108,7 +106,8 @@
       "uscitaItalia": "2027-01-01",
       "regia": "Robert Eggers",
       "generi": [
-        "Horror"
+        "Horror",
+        "Fantasy"
       ],
       "paesi": [
         "Gran Bretagna",
