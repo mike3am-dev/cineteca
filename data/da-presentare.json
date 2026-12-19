@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-18T15:56:24.101Z",
+  "preparato": "2026-12-19T00:52:43.410Z",
   "film": [
     {
       "id": "tmdb-1421967",
@@ -98,351 +98,348 @@
       "impronta": "Dune - Parte tre|419|Denis Villeneuve"
     },
     {
-      "id": "tmdb-686",
-      "tmdbId": 686,
-      "imdbId": "tt0118884",
+      "id": "tmdb-561",
+      "tmdbId": 561,
+      "imdbId": "tt0360486",
       "origine": "scoperta",
-      "titolo": "Contact",
-      "titoloOriginale": "Contact",
-      "anno": "1997",
-      "uscitaItalia": "1997-11-26",
-      "regia": "Robert Zemeckis",
+      "titolo": "Constantine",
+      "titoloOriginale": "Constantine",
+      "anno": "2005",
+      "uscitaItalia": "2005-02-25",
+      "regia": "Francis Lawrence",
       "generi": [
-        "Dramma",
-        "Fantascienza",
-        "Mistero"
+        "Fantasy",
+        "Azione",
+        "Horror"
       ],
       "paesi": [
+        "Germania",
         "USA"
       ],
-      "durata": 150,
-      "tagline": "Un messaggio dallo spazio profondo. Chi sarà il primo ad andare? Un viaggio al centro dell'universo.",
+      "durata": 121,
+      "tagline": "La sfida tra Inferno e Paradiso si decide sulla Terra",
       "cast": [
-        "Jodie Foster (Ellie Arroway)",
-        "Matthew McConaughey (Palmer Joss)",
-        "James Woods (Michael Kitz)",
-        "John Hurt (S. R. Hadden)",
-        "Tom Skerritt (David Drumlin)",
-        "William Fichtner (Kent)"
+        "Keanu Reeves (John Constantine)",
+        "Rachel Weisz (Angela Dodson / Isabel Dodson)",
+        "Shia LaBeouf (Chas Kramer)",
+        "Djimon Hounsou (Midnite)",
+        "Max Baker (Beeman)",
+        "Pruitt Taylor Vince (Father Hennessy)"
       ],
-      "tramaTmdb": "Ellie Arroway, cerca nella scienza la risposta a quesiti che da sempre la tormentano. Chi siamo? Perchè siamo qui? C'è qualcun altro nell'universo? Specializzata nella ricerca di segnali inviati da esseri extraterrestri, una mattina riesce a captare un messaggio proveniente dalla lontana stella Vega, contenente il progetto di una macchina spaziale capace di proiettare un passeggero nell'iperspazio. Ellie dovrà battersi per essere la prescelta per questo incredibile viaggio.",
+      "tramaTmdb": "John Constantine è un insolente detective del soprannaturale che è stato letteralmente all'inferno e poi tornato sulla terra. Quando Constantine inizia a collaborare con la poliziotta Angela Dodson per risolvere il misterioso suicidio della sorella gemella, le indagini li portano in un mondo di demoni ed angeli che esiste dietro la facciata della Los Angeles contemporanea. Coinvolti in una catastrofica serie di eventi soprannaturali, i due si legano l'un l'altra nella ricerca della pace ad ogni costo.",
       "motivi": [
-        "mistero: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Contact|478|Robert Zemeckis"
+      "impronta": "Constantine|506|Francis Lawrence"
     },
     {
-      "id": "tmdb-1423191",
-      "tmdbId": 1423191,
-      "imdbId": "tt35538033",
+      "id": "tmdb-2252",
+      "tmdbId": 2252,
+      "imdbId": "tt0765443",
       "origine": "scoperta",
-      "titolo": "Resident Evil",
-      "titoloOriginale": "Resident Evil",
-      "anno": "2026",
-      "uscitaItalia": "2026-09-17",
-      "regia": "Zach Cregger",
+      "titolo": "La promessa dell'assassino",
+      "titoloOriginale": "Eastern Promises",
+      "anno": "2007",
+      "uscitaItalia": "2007-12-14",
+      "regia": "David Cronenberg",
       "generi": [
-        "Horror",
-        "Fantascienza",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA",
-        "Germania",
-        "Francia"
-      ],
-      "durata": 94,
-      "tagline": "Una nuova era del male.",
-      "cast": [
-        "Austin Abrams (Bryan)",
-        "Zach Cherry (Carl)",
-        "Kali Reis (Maxine)",
-        "Paul Walter Hauser (Paul)",
-        "Will Merrick (Dave)",
-        "Andrea Miltner (Pedestrian)"
-      ],
-      "tramaTmdb": "Bryan, un corriere medico, si ritrova involontariamente coinvolto in una frenetica sfida contro il tempo per sopravvivere, mentre una notte sconvolgente e orribile sprofonda nel caos intorno a lui.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Resident Evil|197|Zach Cregger"
-    },
-    {
-      "id": "tmdb-345",
-      "tmdbId": 345,
-      "imdbId": "tt0120663",
-      "origine": "scoperta",
-      "titolo": "Eyes Wide Shut",
-      "titoloOriginale": "Eyes Wide Shut",
-      "anno": "1999",
-      "uscitaItalia": "1999-10-01",
-      "regia": "Stanley Kubrick",
-      "generi": [
-        "Dramma",
         "Thriller",
+        "Crime",
         "Mistero"
       ],
       "paesi": [
+        "Canada",
         "Regno Unito",
         "USA"
       ],
-      "durata": 160,
-      "tagline": null,
+      "durata": 100,
+      "tagline": "Ogni peccato  è macchiato col sangue",
       "cast": [
-        "Tom Cruise (Dr. William Harford)",
-        "Nicole Kidman (Alice Harford)",
-        "Sydney Pollack (Victor Ziegler)",
-        "Marie Richardson (Marion)",
-        "Rade Šerbedžija (Milich)",
-        "Todd Field (Nick Nightingale)"
+        "Viggo Mortensen (Nikolai Luzhin)",
+        "Naomi Watts (Anna Ivanovna Khitrova)",
+        "Vincent Cassel (Kirill)",
+        "Armin Mueller-Stahl (Semyon)",
+        "Sinéad Cusack (Helen)",
+        "Donald Sumpter (Yuri)"
       ],
-      "tramaTmdb": "Belli, ricchi e apparentemente felici, William e Alice Hartford sono ad un veglione a casa di amici; lei balla con un uomo che le fa una corte discreta ma serrata, lui flirta con alcune ragazze. Ancora sotto l'effetto della festa, alcuni giorni dopo Alice e William cominciano un pericoloso gioco della verità. Scioccato dalle rivelazioni di Alice, William esce ed inizia una peregrinazione per la città che lo porterà a scoprire nuovi mondi, persone insolite e soprattutto qualcosa di sé... e di Alice.",
+      "tramaTmdb": "Il misterioso e ruvido Nikolai è legato ad una delle più note famiglie criminali di Londra. Nikolai gestisce la sua vita in maniera attenta e metodica; tutto questo viene però sconvolto quando sulla strada di Nikolai appare Anna, un'ostetrica che vuole indagare sulla mistero che circonda una sua paziente, una prostituta morta durante il parto. Nel corso delle sue ricerche Anna scopre accidentalmente delle prove compromettenti per la famiglia cui Nikolai è legato. L’incontro con Anna scatenerà una serie di delitti, menzogne e ricompense, con Nikolai a fare da perno a tutti gli avvenimenti.",
       "motivi": [
         "mistero: tra i più votati"
       ],
-      "impronta": "Eyes Wide Shut|503|Stanley Kubrick"
+      "impronta": "La promessa dell'assassino|595|David Cronenberg"
     },
     {
-      "id": "tmdb-1923",
-      "tmdbId": 1923,
-      "imdbId": "tt0105665",
+      "id": "tmdb-346364",
+      "tmdbId": 346364,
+      "imdbId": "tt1396484",
       "origine": "scoperta",
-      "titolo": "Twin Peaks: Fuoco cammina con me",
-      "titoloOriginale": "Twin Peaks: Fire Walk with Me",
-      "anno": "1993",
-      "uscitaItalia": "1993-02-05",
-      "regia": "David Lynch",
+      "titolo": "It - Capitolo uno",
+      "titoloOriginale": "IT",
+      "anno": "2017",
+      "uscitaItalia": "2017-10-19",
+      "regia": "Andy Muschietti",
       "generi": [
-        "Dramma",
-        "Mistero",
-        "Horror"
+        "Horror",
+        "Thriller",
+        "Dramma"
       ],
       "paesi": [
         "USA"
       ],
       "durata": 135,
-      "tagline": null,
+      "tagline": "Anche voi galleggerete.",
       "cast": [
-        "Sheryl Lee (Laura Palmer)",
-        "Ray Wise (Leland Palmer)",
-        "Mädchen Amick (Shelly Johnson)",
-        "Dana Ashbrook (Bobby Briggs)",
-        "Phoebe Augustine (Ronette Pulaski)",
-        "David Bowie (Phillip Jeffries)"
+        "Jaeden Martell (Bill Denbrough)",
+        "Sophia Lillis (Beverly Marsh)",
+        "Finn Wolfhard (Richie Tozier)",
+        "Jeremy Ray Taylor (Ben Hanscom)",
+        "Jack Dylan Grazer (Eddie Kaspbrak)",
+        "Chosen Jacobs (Mike Hanlon)"
       ],
-      "tramaTmdb": "Un agente dell'FBI scompare misteriosamente durante le indagini sulla morte di un'adolescente, Teresa Banks, avvenuto nei dintorni della cittadina di Twin Peaks. L'omicidio sembra essere collegato a quello di Laura Palmer, un'altra ragazza del luogo, invischiata in una serie di torbide vicende di sesso e droga. Il brillante investigatore Dale Cooper tenta di scovare l'assassino attraverso una serie di indizi che gli appaiono in sogno.",
+      "tramaTmdb": "Ottobre 1988, nella cittadina di Derry. Il piccolo Georgie esce di casa nella pioggia per far navigare la barchetta di carta preparatagli dal fratello maggiore Billy, costretto a casa dall'influenza. La barchetta scorre per i rivoli lungo i marciapiedi, ma finisce in uno scolo che conduce alla rete fognaria. Georgie, contrariato, si china a guardare nella feritoia e incontra lo sguardo del bizzarro clown che abita nelle fogne, Pennywise. Per quanto strano sia trovare un clown in quel luogo, Georgie si intrattiene con lui sin quando il clown non lo addenta e lo cattura portandolo giù con sé. Gi",
       "motivi": [
-        "mistero: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Twin Peaks: Fuoco cammina con me|438|David Lynch"
+      "impronta": "It - Capitolo uno|600|Andy Muschietti"
     },
     {
-      "id": "tmdb-529216",
-      "tmdbId": 529216,
-      "imdbId": "tt6908274",
+      "id": "tmdb-10925",
+      "tmdbId": 10925,
+      "imdbId": "tt0089907",
       "origine": "scoperta",
-      "titolo": "Durante la tormenta",
-      "titoloOriginale": "Durante la tormenta",
-      "anno": "2018",
-      "uscitaItalia": "2018-11-30",
-      "regia": "Oriol Paulo",
+      "titolo": "Il ritorno dei morti viventi",
+      "titoloOriginale": "The Return of the Living Dead",
+      "anno": "1985",
+      "uscitaItalia": "1985-04-25",
+      "regia": "Dan O'Bannon",
       "generi": [
-        "Thriller",
-        "Dramma",
-        "Mistero",
-        "Fantasy"
+        "Commedia",
+        "Horror",
+        "Fantascienza"
       ],
       "paesi": [
-        "Spagna"
+        "USA"
       ],
-      "durata": 129,
-      "tagline": "Per chi fermeresti il ​​tempo?",
+      "durata": 91,
+      "tagline": "Sono tornati dalla tomba e pronti per la festa!",
       "cast": [
-        "Adriana Ugarte (Vera Roy)",
-        "Chino Darín (Inspector Leira)",
-        "Javier Gutiérrez (Ángel Prieto)",
-        "Álvaro Morte (David Ortiz)",
-        "Nora Navas (Clara Medina)",
-        "Miquel Fernández (Aitor Medina)"
+        "Clu Gulager (Burt)",
+        "James Karen (Frank)",
+        "Don Calfa (Ernie)",
+        "Thom Mathews (Freddy)",
+        "Miguel A. Núñez Jr. (Spider)",
+        "Brian Peck (Scuz)"
       ],
-      "tramaTmdb": "Un'interferenza temporale fa sì che Vera, una donna felicemente sposata con una figlia, salvi la vita di un ragazzo che viveva nella sua casa 25 anni prima. Il gesto però fa sì che lei torni poi in una realtà in cui sua figlia non è ancora nata e suo marito non la conosce nemmeno. Dovrà allora cercare di capire cosa è successo quando ha salvato il giovane, scoprendo a poco a poco che la sua vita non era altro che un miraggio.",
+      "tramaTmdb": "Il giovane Freddy viene assunto dalla Uneeda, una società scientifica che si occupa di esportare in tutto il paese cadaveri per le università, scheletri per le facoltà di medicina e modelli finti per studi farmacologici. Il suo primo giorno di lavoro, a Freddy viene fatto visitare il magazzino da parte del reggente Frank (James Karen). Tra le tante cose da cui rimane stupito Freddy v'è una stanza con cadaveri, che vengono mandati ai distretti di medicina di tutta la regione.",
       "motivi": [
-        "mistero: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Durante la tormenta|429|Oriol Paulo"
+      "impronta": "Il ritorno dei morti viventi|479|Dan O'Bannon"
     },
     {
-      "id": "tmdb-475557",
-      "tmdbId": 475557,
-      "imdbId": "tt7286456",
+      "id": "tmdb-663260",
+      "tmdbId": 663260,
+      "imdbId": "tt10341034",
       "origine": "scoperta",
-      "titolo": "Joker",
-      "titoloOriginale": "Joker",
-      "anno": "2019",
-      "uscitaItalia": "2019-10-03",
-      "regia": "Todd Phillips",
+      "titolo": "Black Box - La scatola nera",
+      "titoloOriginale": "Boîte noire",
+      "anno": "2021",
+      "uscitaItalia": "2021-09-08",
+      "regia": "Yann Gozlan",
       "generi": [
-        "Crime",
+        "Mistero",
         "Thriller",
         "Dramma"
       ],
       "paesi": [
-        "Canada",
-        "USA"
-      ],
-      "durata": 122,
-      "tagline": "Fai un bel sorriso.",
-      "cast": [
-        "Joaquin Phoenix (Arthur Fleck)",
-        "Robert De Niro (Murray Franklin)",
-        "Zazie Beetz (Sophie Dumond)",
-        "Frances Conroy (Penny Fleck)",
-        "Brett Cullen (Thomas Wayne)",
-        "Shea Whigham (Detective Burke)"
-      ],
-      "tramaTmdb": "Arthur Fleck vive con l'anziana madre in un palazzone fatiscente e sbarca il lunario facendo pubblicità per la strada travestito da clown, in attesa di avere il giusto materiale per realizzare il desiderio di fare il comico. La sua vita, però, è una tragedia: ignorato, calpestato, bullizzato, preso in giro da da chiunque, ha sviluppato un tic nervoso che lo fa ridere a sproposito incontrollabilmente, rendendolo inquietante e allontanando ulteriormente da lui ogni possibile relazione sociale. Ma un giorno Arthur non ce la fa più e reagisce violentemente, pistola alla mano. Mentre la polizia di ",
-      "motivi": [
-        "un classico"
-      ],
-      "impronta": "Joker|600|Todd Phillips"
-    },
-    {
-      "id": "tmdb-395834",
-      "tmdbId": 395834,
-      "imdbId": "tt5362988",
-      "origine": "scoperta",
-      "titolo": "I segreti di Wind River",
-      "titoloOriginale": "Wind River",
-      "anno": "2018",
-      "uscitaItalia": "2018-04-05",
-      "regia": "Taylor Sheridan",
-      "generi": [
-        "Crime",
-        "Mistero",
-        "Thriller"
-      ],
-      "paesi": [
         "Francia",
-        "Regno Unito",
-        "USA"
+        "Belgio"
       ],
-      "durata": 111,
-      "tagline": "Se ti concentri sugli indizi ti sfuggono le tracce",
+      "durata": 130,
+      "tagline": null,
       "cast": [
-        "Jeremy Renner (Cory Lambert)",
-        "Elizabeth Olsen (Jane Banner)",
-        "Gil Birmingham (Martin Hanson)",
-        "Graham Greene (Ben)",
-        "Jon Bernthal (Matt Rayburn)",
-        "Kelsey Asbille (Natalie Hanson)"
+        "Pierre Niney (Mathieu Vasseur)",
+        "Lou de Laâge (Noémie Vasseur)",
+        "André Dussollier (Philippe Rénier)",
+        "Sébastien Pouderoux (Xavier Renaud)",
+        "Olivier Rabourdin (Victor Pollock)",
+        "Guillaume Marquet (Antoine Balsan)"
       ],
-      "tramaTmdb": "Cory Lambert, esperto inseguitore e cacciatore, scopre il corpo congelato di una ragazza adolescente. Fa allora squadra con Jane Banner, nuova agente dell'Fbi, per capire cosa sia accaduto alla giovane e chi sia il responsabile di un così macabro crimine. Man mano che l'indagine si approfondisce, la vita dei due investigatori è sempre più a rischio.",
+      "tramaTmdb": "Matthieu è un giovane e talentuoso analista della scatola nera in missione per risolvere la ragione dietro lo schianto mortale di un aereo nuovo di zecca. Tuttavia, quando il caso viene chiuso dalle autorità, Matthieu non può fare a meno di sentire che c'è qualcosa di sbagliato nelle prove. Mentre riascolta le tracce, inizia a rilevare alcuni dettagli davvero inquietanti. Il nastro potrebbe essere stato modificato? Andando contro gli ordini del suo capo, Matthieu inizia la sua indagine personale - una ricerca ossessiva e pericolosa della verità che minaccerà ben più della sua carriera...",
       "motivi": [
         "mistero: tra i più votati"
       ],
-      "impronta": "I segreti di Wind River|351|Taylor Sheridan"
+      "impronta": "Black Box - La scatola nera|594|Yann Gozlan"
     },
     {
-      "id": "tmdb-1592",
-      "tmdbId": 1592,
-      "imdbId": "tt0117381",
+      "id": "tmdb-45612",
+      "tmdbId": 45612,
+      "imdbId": "tt0945513",
       "origine": "scoperta",
-      "titolo": "Schegge di paura",
-      "titoloOriginale": "Primal Fear",
-      "anno": "1996",
-      "uscitaItalia": "1996-05-17",
-      "regia": "Gregory Hoblit",
+      "titolo": "Source Code",
+      "titoloOriginale": "Source Code",
+      "anno": "2011",
+      "uscitaItalia": "2011-04-29",
+      "regia": "Duncan Jones",
       "generi": [
-        "Crime",
+        "Thriller",
+        "Fantascienza",
+        "Mistero"
+      ],
+      "paesi": [
+        "USA",
+        "Francia"
+      ],
+      "durata": 93,
+      "tagline": "Cambia il passato. Salva il futuro.",
+      "cast": [
+        "Jake Gyllenhaal (Colter Stevens)",
+        "Michelle Monaghan (Christina Warren)",
+        "Vera Farmiga (Colleen Goodwin)",
+        "Jeffrey Wright (Dr. Rutledge)",
+        "Michael Arden (Derek Frost)",
+        "Cas Anvar (Hazmi)"
+      ],
+      "tramaTmdb": "Il capitano Colter Stevens, pilota di elicotteri e veterano della guerra in Afghanistan, si risveglia su un treno di pendolari senza avere la minima idea di dove si trovi. Di fronte a lui Christina, una bella ragazza che lo conosce ma che lui non riconosce affatto. In tasca (e nello specchio) l'identità di un giovane insegnante di nome Sean Fentress. Poi l'esplosione, che squarcia il convoglio. Ma Colter non è morto, da un monitor un ufficiale donna lo informa che dovrà tornare sul treno per identificare l'attentatore e prevenire un successivo, più micidiale attacco. Ogni volta che farà ritorn",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "Source Code|600|Duncan Jones"
+    },
+    {
+      "id": "tmdb-6537",
+      "tmdbId": 6537,
+      "imdbId": "tt0464141",
+      "origine": "scoperta",
+      "titolo": "The Orphanage",
+      "titoloOriginale": "El orfanato",
+      "anno": "2008",
+      "uscitaItalia": "2008-11-14",
+      "regia": "J. A. Bayona",
+      "generi": [
+        "Horror",
         "Dramma",
         "Thriller"
       ],
       "paesi": [
-        "USA"
+        "Spagna"
       ],
-      "durata": 125,
-      "tagline": "Presto o tardi un uomo che indossa due facce dimentica qual è quella vera.",
+      "durata": 105,
+      "tagline": "Non bisogna vedere per credere, ma credere per vedere",
       "cast": [
-        "Richard Gere (Martin Vail)",
-        "Laura Linney (Janet Venable)",
-        "Edward Norton (Aaron Stampler / Roy)",
-        "John Mahoney (Shaughnessy)",
-        "Alfre Woodard (Shoat)",
-        "Frances McDormand (Molly)"
+        "Belén Rueda (Laura)",
+        "Fernando Cayo (Carlos)",
+        "Roger Príncep (Simón)",
+        "Mabel Rivera (Pilar)",
+        "Montserrat Carulla (Benigna)",
+        "Andrés Gertrúdix (Enrique)"
       ],
-      "tramaTmdb": "Per l'uccisione dell'arcivescovo di Chicago (79 coltellate) è arrestato un ragazzo (Norton) che fa parte del coro. Indizi schiaccianti. Il più pagato avvocato della città (Gere) ne assume gratis la difesa.",
+      "tramaTmdb": "Dei bambini stanno giocando. Sono gli ospiti di un orfanotrofio e una di loro, Laura, sta per andarsene perché adottata. Divenuta adulta Laura torna in quel luogo con il marito Carlos. Vuole farlo divenire un istituto accogliente per bambini bisognosi di cure come Simon, il piccolo che ha adottato. Il bambino è affetto dall'HIV e non gli resta molto da vivere. Simon ha degli amici immaginari che però lasciano anche impronte sul terreno. Laura cerca di assecondarlo ma non riesce a togliersi di dosso la paura. Finché un giorno giunge un'anziana assistente sociale che consegna un dossier sul picc",
       "motivi": [
-        "crime: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Schegge di paura|205|Gregory Hoblit"
+      "impronta": "The Orphanage|600|J. A. Bayona"
     },
     {
-      "id": "tmdb-1339713",
-      "tmdbId": 1339713,
-      "imdbId": "tt37287335",
+      "id": "tmdb-2654",
+      "tmdbId": 2654,
+      "imdbId": "tt0113409",
       "origine": "scoperta",
-      "titolo": "Obsession",
-      "titoloOriginale": "Obsession",
-      "anno": "2026",
-      "uscitaItalia": "2026-05-14",
-      "regia": "Curry Barker",
+      "titolo": "Il seme della follia",
+      "titoloOriginale": "In the Mouth of Madness",
+      "anno": "1995",
+      "uscitaItalia": "1995-05-04",
+      "regia": "John Carpenter",
       "generi": [
         "Horror",
-        "Thriller"
+        "Mistero"
       ],
       "paesi": [
-        "USA",
-        "Regno Unito"
+        "USA"
       ],
-      "durata": 110,
-      "tagline": "Attenzione a ciò che desideri...",
+      "durata": 95,
+      "tagline": null,
       "cast": [
-        "Michael Johnston (Bear)",
-        "Inde Navarrette (Nikki)",
-        "Cooper Tomlinson (Ian)",
-        "Megan Lawless (Sarah)",
-        "Andy Richter (Carter)",
-        "Haley Fitzgerald (Viola)"
+        "Sam Neill (John Trent)",
+        "Julie Carmen (Linda Styles)",
+        "Jürgen Prochnow (Sutter Cane)",
+        "David Warner (Dr. Wrenn)",
+        "John Glover (Saperstein)",
+        "Bernie Casey (Robinson)"
       ],
-      "tramaTmdb": "Dopo aver spezzato il misterioso bastoncino del desiderio per conquistare il cuore della ragazza che ama un romantico senza speranza ottiene esattamente ciò che ha chiesto ma presto scopre che alcuni desideri hanno un prezzo sinistro e pericoloso.",
+      "tramaTmdb": "Trent viene ingaggiato dall'editore Harglow per ritrovare Sutter Cane, scrittore di libri horror di successo. Tuttavia Trent è convinto che la presunta scomparsa dello scrittore possa essere una trovata pubblicitaria per lanciare l'uscita del nuovo libro. Prima di partire alla ricerca di Cane, Trent legge i suoi libri (che in qualche modo lo colpiscono) e, ricomponendo le relative copertine, scopre che Cane dovrebbe trovarsi in una remota cittadina del New England, Hobb's End, che si credeva essere solo un luogo di finzione dei suoi romanzi. Trent e l'assistente di Harglow raggiungono Hobb's E",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Il seme della follia|600|John Carpenter"
+    },
+    {
+      "id": "tmdb-617126",
+      "tmdbId": 617126,
+      "imdbId": "tt10676052",
+      "origine": "scoperta",
+      "titolo": "I Fantastici 4 - Gli inizi",
+      "titoloOriginale": "The Fantastic 4: First Steps",
+      "anno": "2025",
+      "uscitaItalia": "2025-07-23",
+      "regia": "Matt Shakman",
+      "generi": [
+        "Fantascienza",
+        "Avventura",
+        "Azione"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 130,
+      "tagline": "Benvenuti in famiglia",
+      "cast": [
+        "Pedro Pascal (Reed Richards / Mister Fantastic)",
+        "Vanessa Kirby (Sue Storm / Invisible Woman)",
+        "Ebon Moss-Bachrach (Ben Grimm / The Thing)",
+        "Joseph Quinn (Johnny Storm / Human Torch)",
+        "Ralph Ineson (Galactus)",
+        "Julia Garner (Shalla-Bal / Silver Surfer)"
+      ],
+      "tramaTmdb": "Sullo sfondo di un vivace mondo retro-futuristico ispirato agli anni ’60, ecco la Prima Famiglia Marvel composta da Reed Richards/Mister Fantastic, Sue Storm/Donna Invisibile, Johnny Storm/Torcia Umana e Ben Grimm/la Cosa alle prese con la sfida più difficile mai affrontata. Costretti a bilanciare il loro ruolo di eroi con la forza del loro legame familiare, i protagonisti devono difendere la Terra da una vorace divinità spaziale chiamata Galactus e dal suo enigmatico Araldo, Silver Surfer. E se il piano di Galactus di divorare l'intero pianeta e tutti i suoi abitanti non fosse già abbastanza ",
       "motivi": [
         "se ne parla adesso"
       ],
-      "impronta": "Obsession|247|Curry Barker"
+      "impronta": "I Fantastici 4 - Gli inizi|600|Matt Shakman"
     },
     {
-      "id": "tmdb-522627",
-      "tmdbId": 522627,
-      "imdbId": "tt8367814",
+      "id": "tmdb-705996",
+      "tmdbId": 705996,
+      "imdbId": "tt12477480",
       "origine": "scoperta",
-      "titolo": "The Gentlemen",
-      "titoloOriginale": "The Gentlemen",
-      "anno": "2020",
-      "uscitaItalia": "2020-05-07",
-      "regia": "Guy Ritchie",
+      "titolo": "Decision to Leave",
+      "titoloOriginale": "헤어질 결심",
+      "anno": "2023",
+      "uscitaItalia": "2023-02-02",
+      "regia": "Park Chan-wook",
       "generi": [
-        "Commedia",
-        "Crime"
+        "Thriller",
+        "Mistero",
+        "Romance"
       ],
       "paesi": [
-        "Regno Unito",
-        "USA"
+        "Corea del Sud"
       ],
-      "durata": 113,
-      "tagline": "Criminale con classe.",
+      "durata": 138,
+      "tagline": "Più osservi da vicino, più rischi di perderti",
       "cast": [
-        "Matthew McConaughey (Michael Pearson)",
-        "Charlie Hunnam (Ray)",
-        "Michelle Dockery (Rosalind Pearson)",
-        "Jeremy Strong (Matthew)",
-        "Lyne Renee (Jackie)",
-        "Colin Farrell (Coach)"
+        "汤唯 (Song Seo-rae)",
+        "박해일 (Jang Hae-joon)",
+        "이정현 (Jeong-ahn)",
+        "고경표 (Soo-wan)",
+        "박용우 (Lim Ho-shin)",
+        "김신영 (Yeon-su)"
       ],
-      "tramaTmdb": "Mickey Pearson, un espatriato statunitense, ha costruito il suo impero criminale, basato sulla marijuana e altamente redditizio, a Londra, nella capitale inglese. Quando viene fuori la notizia che sta cercando di tirarsi fuori per sempre dall'attività, si innescano complotti, piani machiavellici, atti di corruzione e ricatti, nel tentativo di prendere il suo posto.",
+      "tramaTmdb": "Un austero detective deve indagare su un possibile caso di omicidio in una zona rurale limitrofa. Non ci vorrà molto, però, prima che i suoi sospetti ricadano sulla moglie della vittima, per la quale il detective comincia anche a provare qualcosa.",
       "motivi": [
-        "crime: tra i più votati"
+        "mistero: tra i più votati"
       ],
-      "impronta": "The Gentlemen|367|Guy Ritchie"
+      "impronta": "Decision to Leave|247|Park Chan-wook"
     }
   ]
 }
