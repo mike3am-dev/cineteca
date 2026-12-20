@@ -1,6 +1,38 @@
 {
-  "preparato": "2026-12-19T23:59:30.453Z",
+  "preparato": "2026-12-20T10:40:04.235Z",
   "film": [
+    {
+      "id": "tmdb-1170608",
+      "tmdbId": 1170608,
+      "imdbId": "tt31378509",
+      "origine": "trailer",
+      "titolo": "Dune - Parte tre",
+      "titoloOriginale": "Dune: Part Three",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-16",
+      "regia": "Denis Villeneuve",
+      "generi": [
+        "Fantascienza",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA",
+        "United Arab Emirates"
+      ],
+      "durata": 150,
+      "tagline": "L'epica conclusione.",
+      "cast": [
+        "Timothée Chalamet (Paul Atreides)",
+        "Zendaya (Chani)",
+        "Jason Momoa (Hayt / Duncan Idaho)",
+        "Florence Pugh (Princess Irulan)",
+        "Rebecca Ferguson (Lady Jessica)",
+        "Isaach de Bankolé (Farok)"
+      ],
+      "tramaTmdb": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "motivi": [],
+      "impronta": "Dune - Parte tre|419|Denis Villeneuve"
+    },
     {
       "id": "tmdb-1421967",
       "tmdbId": 1421967,
