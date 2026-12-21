@@ -1,826 +1,830 @@
 {
-  "aggiornato": "2026-12-20T19:34:12.797Z",
-  "giorno": "2026-12-20",
+  "aggiornato": "2026-12-21T00:42:06.267Z",
+  "giorno": "2026-12-21",
   "film": [
     {
-      "tmdbId": 13398,
-      "imdbId": "tt0388473",
-      "title": "Tokyo Godfathers",
-      "originalTitle": "東京ゴッドファーザーズ",
-      "release": "2005-02-04",
+      "tmdbId": 1578,
+      "imdbId": "tt0081398",
+      "title": "Toro scatenato",
+      "originalTitle": "Raging Bull",
+      "release": "1981-02-12",
       "releaseFonte": "IT",
       "genres": [
-        "Animazione",
         "Dramma",
-        "Commedia"
-      ],
-      "countries": [
-        "Giappone"
-      ],
-      "runtime": 91,
-      "plot": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
-      "tagline": "Incontra l'ultima famiglia disfunzionale.",
-      "poster": "/dSJ7jHhmfnrcNrEJVmH6uW9TdLz.jpg",
-      "backdrop": "/mnppPdfdtKPNoRemzIZDwOKpgfv.jpg",
-      "director": "Satoshi Kon",
-      "cast": [
-        "岡本綾",
-        "梅垣義明",
-        "江守徹",
-        "Satomi Kōrogi",
-        "Mamiko Noto"
-      ],
-      "castDetail": [
-        {
-          "name": "岡本綾",
-          "character": "Miyuki (voice)",
-          "profile": "/fRyDwNLmUCxdsu54kdbtSWghCUC.jpg"
-        },
-        {
-          "name": "梅垣義明",
-          "character": "Hana (voice)",
-          "profile": "/qlSGkSgrs18ZMUWplD1703HDxVr.jpg"
-        },
-        {
-          "name": "江守徹",
-          "character": "Gin (voice)",
-          "profile": "/Qdzjq7UANUZfko03sCsebTniVL.jpg"
-        },
-        {
-          "name": "Satomi Kōrogi",
-          "character": "Kiyoko (voice)",
-          "profile": "/zNJyGVOJQULuyO0isN8sTVwPaX0.jpg"
-        },
-        {
-          "name": "Mamiko Noto",
-          "character": "Kiyoko, Gin's daughter (voice)",
-          "profile": "/wCSD7Umgzc66p8VGXrrMZtSLSuS.jpg"
-        },
-        {
-          "name": "槐柳二",
-          "character": "Roujin (voice)",
-          "profile": "/fGCuIdYNTiP7U6jqfPEUaPn8FXi.jpg"
-        },
-        {
-          "name": "寺瀬今日子",
-          "character": "Sachiko (voice)",
-          "profile": "/z6vPr939Frh589X3AhHXxwZNuP1.jpg"
-        },
-        {
-          "name": "Rikiya Koyama",
-          "character": "Shinrou (voice)",
-          "profile": "/hsZm87BORLpzhaycBaWOD5xpjVC.jpg"
-        }
-      ],
-      "tmdbRating": 7.926,
-      "tmdbVotes": 1627,
-      "popularity": 10.8679,
-      "trailer": "https://www.youtube.com/watch?v=exwX-3CNYOw",
-      "fonte": "commedia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "commedia: tra i più votati",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "proposto": "2026-12-20"
-    },
-    {
-      "tmdbId": 693134,
-      "imdbId": "tt15239678",
-      "title": "Dune - Parte due",
-      "originalTitle": "Dune: Part Two",
-      "release": "2024-02-28",
-      "releaseFonte": "IT",
-      "genres": [
-        "Fantascienza",
-        "Avventura"
+        "Storia"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 167,
-      "plot": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
-      "tagline": "Lunga vita ai combattenti",
-      "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
-      "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "director": "Denis Villeneuve",
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin"
-      ],
-      "castDetail": [
-        {
-          "name": "Timothée Chalamet",
-          "character": "Paul Atreides",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-        },
-        {
-          "name": "Zendaya",
-          "character": "Chani",
-          "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
-        },
-        {
-          "name": "Rebecca Ferguson",
-          "character": "Jessica",
-          "profile": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
-        },
-        {
-          "name": "Javier Bardem",
-          "character": "Stilgar",
-          "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
-        },
-        {
-          "name": "Josh Brolin",
-          "character": "Gurney Halleck",
-          "profile": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
-        },
-        {
-          "name": "Austin Butler",
-          "character": "Feyd-Rautha",
-          "profile": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
-        },
-        {
-          "name": "Florence Pugh",
-          "character": "Princess Irulan",
-          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
-        },
-        {
-          "name": "Dave Bautista",
-          "character": "Beast Rabban",
-          "profile": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
-        }
-      ],
-      "tmdbRating": 8.1,
-      "tmdbVotes": 9343,
-      "popularity": 116.3978,
-      "trailer": "https://www.youtube.com/watch?v=Q9LIrwAFLeA",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "proposto": "2026-12-20"
-    },
-    {
-      "tmdbId": 862,
-      "imdbId": "tt0114709",
-      "title": "Toy Story - Il mondo dei giocattoli",
-      "originalTitle": "Toy Story",
-      "release": "1996-03-22",
-      "releaseFonte": "IT",
-      "genres": [
-        "Famiglia",
-        "Commedia",
-        "Animazione",
-        "Avventura"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 81,
-      "plot": "Guidati da Woody, i giocattoli di Andy vivono felici nella sua stanza fino al compleanno di Andy che porta Buzz Lightyear sulla scena. Temendo di perdere il suo posto nel cuore di Andy, Woody trama contro Buzz. Ma quando le circostanze separano Buzz e Woody dal loro proprietario, la coppia alla fine impara a mettere da parte le loro differenze.",
+      "runtime": 129,
+      "plot": "1941 - Jack La Motta inizia a tirare i primi pugni a New York, ma non riesce a sfondare perchè non vuole sottostare alle regole della malavita che controlla la boxe. Jack però é così bravo che riesce comunque a vincere il titolo della sua categoria. Ma gli anni dei trionfi passano ed arriva anche la crisi.",
       "tagline": null,
-      "poster": "/9E1UvfLS9PIO9c8TJEOQ7kfFq3Z.jpg",
-      "backdrop": "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
-      "director": "John Lasseter",
+      "poster": "/ier8B7zChS9iX5ODtx996OFfuBM.jpg",
+      "backdrop": "/tvNuhRlpRozDgsX1zR9gQ2aHv1X.jpg",
+      "director": "Martin Scorsese",
       "cast": [
-        "Tom Hanks",
-        "Tim Allen",
-        "Don Rickles",
-        "Jim Varney",
-        "Wallace Shawn"
+        "Robert De Niro",
+        "Cathy Moriarty",
+        "Joe Pesci",
+        "Frank Vincent",
+        "Nicholas Colasanto"
       ],
       "castDetail": [
         {
-          "name": "Tom Hanks",
-          "character": "Woody (voice)",
-          "profile": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+          "name": "Robert De Niro",
+          "character": "Jake LaMotta",
+          "profile": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
         },
         {
-          "name": "Tim Allen",
-          "character": "Buzz Lightyear (voice)",
-          "profile": "/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
+          "name": "Cathy Moriarty",
+          "character": "Vickie LaMotta",
+          "profile": "/5Ja7K0QtvgUnImSSfRqe8hQeoqr.jpg"
         },
         {
-          "name": "Don Rickles",
-          "character": "Mr. Potato Head (voice)",
-          "profile": "/iGMOVxIQoTPepRvqSCtRulfpx7u.jpg"
+          "name": "Joe Pesci",
+          "character": "Joey LaMotta",
+          "profile": "/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
         },
         {
-          "name": "Jim Varney",
-          "character": "Slinky Dog (voice)",
-          "profile": "/zvBFmvKUrPvE6FW35O3RP4i1ZPp.jpg"
+          "name": "Frank Vincent",
+          "character": "Salvy Batts",
+          "profile": "/fa1gikNsPKvX1roWUo2bBmixnvp.jpg"
         },
         {
-          "name": "Wallace Shawn",
-          "character": "Rex (voice)",
-          "profile": "/wVaM1WlFKDce4esThwL4XtNLhOe.jpg"
+          "name": "Nicholas Colasanto",
+          "character": "Tommy Como",
+          "profile": "/xxLH9OyleTGlhAqSPavcYoSMpQB.jpg"
         },
         {
-          "name": "John Ratzenberger",
-          "character": "Hamm (voice)",
-          "profile": "/oRtDEOuIO1yDhTz5dORBdxXuLMO.jpg"
+          "name": "Theresa Saldana",
+          "character": "Lenore",
+          "profile": "/VWTUbbQQX1Sq1b8AIwbXDuT93u.jpg"
         },
         {
-          "name": "Annie Potts",
-          "character": "Bo Peep (voice)",
-          "profile": "/nugPVN28qOhOIoHawrDJ6fIfrxR.jpg"
+          "name": "Mario Gallo",
+          "character": "Mario",
+          "profile": "/rogY5uQfrQHI0rr68q3AMmMOvay.jpg"
         },
         {
-          "name": "John Morris",
-          "character": "Andy (voice)",
-          "profile": "/lSdNMhN3DoXEQJ37IeOD5mTMUQK.jpg"
+          "name": "Frank Adonis",
+          "character": "Patsy",
+          "profile": "/kp5HFPwnh00HFcrov50dfnTOeIo.jpg"
         }
       ],
-      "tmdbRating": 7.991,
-      "tmdbVotes": 21009,
-      "popularity": 26.325,
-      "trailer": "https://www.youtube.com/watch?v=uK6DdQmdp7s",
-      "fonte": "famiglia: tra i più votati",
+      "tmdbRating": 7.887,
+      "tmdbVotes": 5070,
+      "popularity": 7.3184,
+      "trailer": "https://www.youtube.com/watch?v=5dyAW5Q2LwM",
+      "fonte": "storia: tra i più votati",
       "categoria": "per genere",
-      "perche": "famiglia: tra i più votati",
+      "perche": "storia: tra i più votati",
       "motivi": [
-        "famiglia: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "proposto": "2026-12-20"
+      "proposto": "2026-12-21"
     },
     {
-      "tmdbId": 810693,
-      "imdbId": "tt14331144",
-      "title": "Jujutsu Kaisen 0 - Il film",
-      "originalTitle": "劇場版 呪術廻戦 0",
-      "release": "2022-06-09",
+      "tmdbId": 197,
+      "imdbId": "tt0112573",
+      "title": "Braveheart - Cuore impavido",
+      "originalTitle": "Braveheart",
+      "release": "1995-12-01",
       "releaseFonte": "IT",
       "genres": [
-        "Animazione",
+        "Storia",
+        "Dramma",
+        "Guerra",
+        "Azione"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 177,
+      "plot": "Nell'anno 1280 la Scozia rimane senza eredi al trono e il re d'Inghilterra, Edoardo I, mette in atto un piano per estendere i propri domini. Fa uccidere molti nobili scozzesi pretendenti al trono e scatena gli eserciti contro le popolazioni rurali. Rimasto orfano per queste rappresaglie, il giovane William Wallace viene messo sotto la tutela dello zio Argyle. Molti anni dopo, William fa ritorno al proprio villaggio, ritrovando gli amici d'infanzia e la bella Murron. Le intenzioni di vivere in pace nella dimora di famiglia vengono meno quando, dopo aver sposato Murron in segreto, questa viene u",
+      "tagline": "L'uomo che osò sfidare il suo re",
+      "poster": "/gZvvrgehgqYNy12Z2sP333nn5Nw.jpg",
+      "backdrop": "/vXhTr0cN54R0TbSD9iG5cuAEWcT.jpg",
+      "director": "Mel Gibson",
+      "cast": [
+        "Mel Gibson",
+        "Catherine McCormack",
+        "Sophie Marceau",
+        "Patrick McGoohan",
+        "Angus Macfadyen"
+      ],
+      "castDetail": [
+        {
+          "name": "Mel Gibson",
+          "character": "William Wallace",
+          "profile": "/jnqHMaOslt8cef2atSmOpGRvNla.jpg"
+        },
+        {
+          "name": "Catherine McCormack",
+          "character": "Murron MacClannough",
+          "profile": "/vYyMCGKeIUTZMdEgVwQCgX7q1T3.jpg"
+        },
+        {
+          "name": "Sophie Marceau",
+          "character": "Princess Isabelle",
+          "profile": "/b56TRCVVMZ2LMZqzXg0FxeGMd0u.jpg"
+        },
+        {
+          "name": "Patrick McGoohan",
+          "character": "King Edward",
+          "profile": "/xtUMgFYGF7KmJg1KqiYQuwYTTe3.jpg"
+        },
+        {
+          "name": "Angus Macfadyen",
+          "character": "Robert the Bruce",
+          "profile": "/yUuA7U3lw6yM0Eb6mD83qYeevH2.jpg"
+        },
+        {
+          "name": "Brendan Gleeson",
+          "character": "Hamish Campbell",
+          "profile": "/ctPPJu5ZYDZr1IPmzoNpezczrm0.jpg"
+        },
+        {
+          "name": "James Robinson",
+          "character": "Young William Wallace",
+          "profile": "/zESqY8KKwkTsuEx75n7Jaumn8ho.jpg"
+        },
+        {
+          "name": "James Cosmo",
+          "character": "Campbell",
+          "profile": "/4QZnZ3wyGALVuwZ70HdXZk4O14W.jpg"
+        }
+      ],
+      "tmdbRating": 7.946,
+      "tmdbVotes": 11761,
+      "popularity": 13.9496,
+      "trailer": "https://www.youtube.com/watch?v=MA4vrdOpeEU",
+      "fonte": "storia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "storia: tra i più votati",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "proposto": "2026-12-21"
+    },
+    {
+      "tmdbId": 361743,
+      "imdbId": "tt1745960",
+      "title": "Top Gun: Maverick",
+      "originalTitle": "Top Gun: Maverick",
+      "release": "2022-05-25",
+      "releaseFonte": "IT",
+      "genres": [
         "Azione",
-        "Fantasy"
-      ],
-      "countries": [
-        "Giappone"
-      ],
-      "runtime": 105,
-      "plot": "Yuta Okkotsu è uno studente liceale nervoso che soffre di un problema serio: la sua amica d'infanzia Rika si è trasformata in una maledizione e non lo lascerà in pace. Dal momento che Rika non è una maledizione ordinaria, la sua situazione viene notata da Satoru Gojo, un insegnante del liceo Jujutsu, una scuola in cui gli esorcisti alle prime armi imparano a combattere le maledizioni. Gojo convince Yuta ad iscriversi, ma riuscirà a imparare abbastanza in tempo per affrontare la maledizione che lo perseguita?",
-      "tagline": null,
-      "poster": "/54e5HWCetLZCbgXSDB83ykr0twJ.jpg",
-      "backdrop": "/rcEDPOOOUTLFxLLQJggfLffbofe.jpg",
-      "director": "박성후",
-      "cast": [
-        "緒方恵美",
-        "Kana Hanazawa",
-        "Yuichi Nakamura",
-        "Takahiro Sakurai",
-        "Mikako Komatsu"
-      ],
-      "castDetail": [
-        {
-          "name": "緒方恵美",
-          "character": "Yuta Okkotsu (voice)",
-          "profile": "/eNdfMUyZgG5P4TNIZpbTAu8gBs9.jpg"
-        },
-        {
-          "name": "Kana Hanazawa",
-          "character": "Rika Orimoto (voice)",
-          "profile": "/mXdG6dBVQPJE7c1bnN72DHigP6F.jpg"
-        },
-        {
-          "name": "Yuichi Nakamura",
-          "character": "Satoru Gojo (voice)",
-          "profile": "/wb8behVKjBHX9XXrEydvNINCYwH.jpg"
-        },
-        {
-          "name": "Takahiro Sakurai",
-          "character": "Suguru Geto (voice)",
-          "profile": "/8s8owcKmpRAuhzEGjSdRpztthUg.jpg"
-        },
-        {
-          "name": "Mikako Komatsu",
-          "character": "Maki Zen'in (voice)",
-          "profile": "/13tQEZ1tLdOmi7oGoRJ4xep1ODQ.jpg"
-        },
-        {
-          "name": "Kōki Uchiyama",
-          "character": "Toge Inumaki (voice)",
-          "profile": "/sllSm3iZZWVLTBrDZQRtWrZUfEj.jpg"
-        },
-        {
-          "name": "Tomokazu Seki",
-          "character": "Panda (voice)",
-          "profile": "/jGQC9KkfNMh2wBgizw81GLX2KN2.jpg"
-        },
-        {
-          "name": "Mitsuo Iwata",
-          "character": "Kiyotaka Ijichi (voice)",
-          "profile": "/xCAsuzc5OBQZWhG5WSZIyhBZ7xj.jpg"
-        }
-      ],
-      "tmdbRating": 8.094,
-      "tmdbVotes": 1927,
-      "popularity": 9.5161,
-      "trailer": "https://www.youtube.com/watch?v=Ac7OCuwHrpM",
-      "fonte": "animazione: tra i più votati",
-      "categoria": "per genere",
-      "perche": "animazione: tra i più votati",
-      "motivi": [
-        "animazione: tra i più votati"
-      ],
-      "proposto": "2026-12-20"
-    },
-    {
-      "tmdbId": 930094,
-      "imdbId": "tt10172266",
-      "title": "Rosso, bianco & sangue blu",
-      "originalTitle": "Red, White & Royal Blue",
-      "release": "2023-07-27",
-      "releaseFonte": "globale",
-      "genres": [
-        "Commedia",
-        "Romance"
+        "Dramma"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 118,
-      "plot": "Il messicano-americano Alex Claremont-Diaz, quando sua madre viene eletta Presidente, diventa l’equivalente americano di un giovane membro della famiglia reale. Bello, carismatico, brillante, la sua immagine è oro puro per il marketing della Casa Bianca. C’è solo un problema: Alex è da sempre in lotta con il suo omologo d’oltreoceano, il Principe Henry. E quando i tabloid entrano in possesso di una foto che li vede coinvolti in una rissa, le relazioni tra Stati Uniti e Regno Unito subiscono un brusco cambio di rotta. I capo famiglia, lo Stato e altri addetti governativi creano un piano per lim",
+      "runtime": 131,
+      "plot": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, ",
       "tagline": null,
-      "poster": "/ogTKZvuC9TL4evwKbPj0ZYELmRN.jpg",
-      "backdrop": "/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg",
-      "director": "Matthew López",
+      "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
+      "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
+      "director": "Joseph Kosinski",
       "cast": [
-        "Taylor Zakhar Perez",
-        "Nicholas Galitzine",
-        "Uma Thurman",
-        "Clifton Collins Jr.",
-        "Rachel Hilson"
+        "Tom Cruise",
+        "Miles Teller",
+        "Jennifer Connelly",
+        "Bashir Salahuddin",
+        "Jon Hamm"
       ],
       "castDetail": [
         {
-          "name": "Taylor Zakhar Perez",
-          "character": "Alex Claremont-Diaz",
-          "profile": "/hLJo1a0Ca49QRQjUvq2c07wSVTN.jpg"
+          "name": "Tom Cruise",
+          "character": "Capt. Pete 'Maverick' Mitchell",
+          "profile": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
         },
         {
-          "name": "Nicholas Galitzine",
-          "character": "Henry Hanover-Stuart Fox",
-          "profile": "/hG4rH7eBMs117746bBOd8fUa4PA.jpg"
+          "name": "Miles Teller",
+          "character": "Lt. Bradley 'Rooster' Bradshaw",
+          "profile": "/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg"
         },
         {
-          "name": "Uma Thurman",
-          "character": "Ellen Claremont",
-          "profile": "/sBgAZWi3o4FsnaTvnTNtK6jpQcF.jpg"
+          "name": "Jennifer Connelly",
+          "character": "Penny Benjamin",
+          "profile": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
         },
         {
-          "name": "Clifton Collins Jr.",
-          "character": "Oscar Diaz",
-          "profile": "/xfD0scqaPvAxKCPHYLo8553Le5g.jpg"
+          "name": "Bashir Salahuddin",
+          "character": "Wo-1. Bernie 'Hondo' Coleman",
+          "profile": "/ZL5MRzjd6kWkvQXqh5mgPY1CKP.jpg"
         },
         {
-          "name": "Rachel Hilson",
-          "character": "Nora Holleran",
-          "profile": "/nweHoDB305tViP7998kI14QjCK3.jpg"
+          "name": "Jon Hamm",
+          "character": "Adm. Beau 'Cyclone' Simpson",
+          "profile": "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
         },
         {
-          "name": "Sarah Shahi",
-          "character": "Zahra Bankston",
-          "profile": "/shiLCJNyvi9xlUZw4bTuRkhrKpm.jpg"
+          "name": "Charles Parnell",
+          "character": "Adm. Solomon 'Warlock' Bates",
+          "profile": "/wLywO5xtR97YKtkYb57hXEFpL7j.jpg"
         },
         {
-          "name": "Ellie Bamber",
-          "character": "Beatrice Hanover-Stuart Fox",
-          "profile": "/9j6D1LH5C0CLtKXfmKo34T6G63.jpg"
+          "name": "Monica Barbaro",
+          "character": "Lt. Natasha 'Phoenix' Trace",
+          "profile": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
         },
         {
-          "name": "Thomas Flynn",
-          "character": "Philip Hanover-Stuart Fox",
-          "profile": "/neN8aknq1f8oYcWeDuNhNyHF9IZ.jpg"
+          "name": "Lewis Pullman",
+          "character": "Lt. Robert 'Bob' Floyd",
+          "profile": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
         }
       ],
-      "tmdbRating": 7.9,
-      "tmdbVotes": 1689,
-      "popularity": 11.0905,
-      "trailer": "https://www.youtube.com/watch?v=RH0coxDLqnE",
-      "fonte": "commedia: tra i più votati",
+      "tmdbRating": 8.152,
+      "tmdbVotes": 12084,
+      "popularity": 25.769,
+      "trailer": "https://www.youtube.com/watch?v=95j_EVjYI_M",
+      "fonte": "azione: tra i più votati",
       "categoria": "per genere",
-      "perche": "commedia: tra i più votati",
+      "perche": "azione: tra i più votati",
       "motivi": [
-        "commedia: tra i più votati"
+        "azione: tra i più votati"
       ],
-      "proposto": "2026-12-20"
+      "proposto": "2026-12-21"
     },
     {
-      "tmdbId": 1400940,
-      "imdbId": "tt34890576",
-      "title": "Clayface",
-      "originalTitle": "Clayface",
+      "tmdbId": 791523,
+      "imdbId": "tt2056785",
+      "title": "Wildwood - I segreti del bosco proibito",
+      "originalTitle": "Wildwood",
       "release": "2026-10-22",
       "releaseFonte": "IT",
       "genres": [
-        "Horror",
-        "Thriller",
-        "Fantascienza"
+        "Animazione",
+        "Fantasy",
+        "Avventura"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 109,
-      "plot": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
-      "tagline": "Guarda la paura in faccia",
-      "poster": "/t6snh7pOxNjqs5rwP28TZmTQ0Ul.jpg",
-      "backdrop": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "director": "James Watkins",
+      "runtime": 132,
+      "plot": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
+      "tagline": null,
+      "poster": "/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
+      "backdrop": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "director": "Travis Knight",
       "cast": [
-        "Tom Rhys Harries",
-        "Naomi Ackie",
-        "Eddie Marsan",
-        "Max Minghella",
-        "David Dencik"
+        "Peyton Elizabeth Lee",
+        "Jacob Tremblay",
+        "Carey Mulligan",
+        "Mahershala Ali",
+        "Richard E. Grant"
       ],
       "castDetail": [
         {
-          "name": "Tom Rhys Harries",
-          "character": "Matt Hagen",
-          "profile": "/rSmdo0YnGHUL5sua6jg3YlWWGL4.jpg"
+          "name": "Peyton Elizabeth Lee",
+          "character": "Prue McKeel (voice)",
+          "profile": "/ligDkFcgi5dE5SQpiaPX67FU1wy.jpg"
         },
         {
-          "name": "Naomi Ackie",
-          "character": "Caitlyn Corr",
-          "profile": "/1MhRVn6xlShHhftRdK24HuO3TNR.jpg"
+          "name": "Jacob Tremblay",
+          "character": "Curtis Mehlberg (voice)",
+          "profile": "/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg"
         },
         {
-          "name": "Eddie Marsan",
-          "character": "Frank Fitzpatrick",
-          "profile": "/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
+          "name": "Carey Mulligan",
+          "character": "Alexandra (voice)",
+          "profile": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
         },
         {
-          "name": "Max Minghella",
-          "character": "John Borrelli",
-          "profile": "/AhVDxsOOoAnwwVBL7ZY8W0mGsYJ.jpg"
+          "name": "Mahershala Ali",
+          "character": "Brenden (voice)",
+          "profile": "/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
         },
         {
-          "name": "David Dencik",
-          "character": "Markos Szabo",
-          "profile": "/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
+          "name": "Richard E. Grant",
+          "character": "Owl Rex (voice)",
+          "profile": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
         },
         {
-          "name": "Tim Faraday",
-          "character": "Limo Driver",
-          "profile": "/rsvGQ50FcCJg2yfcZV3mTbgXoYL.jpg"
+          "name": "Angela Bassett",
+          "character": "The General (voice)",
+          "profile": "/tKnuviliyeKNGlo26IU5gIrJAtd.jpg"
         },
         {
-          "name": "Naomi Joy Todd",
-          "character": "Dialogue Coach",
-          "profile": "/A2u5l32wi29OHh4htJL7tbDN8C3.jpg"
+          "name": "Awkwafina",
+          "character": "Septima (voice)",
+          "profile": "/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
         },
         {
-          "name": "Melanie-Joyce Bermudez",
-          "character": "Makeup Artist",
-          "profile": "/1oqOgAxWmrCVKi72fyBOQFsSoWg.jpg"
+          "name": "Amandla Stenberg",
+          "character": "Niamh (voice)",
+          "profile": "/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
         }
       ],
-      "tmdbRating": 7.7,
-      "tmdbVotes": 1173,
-      "popularity": 134.7982,
-      "trailer": "https://www.youtube.com/watch?v=PiqMoq2gmBs",
+      "tmdbRating": 8.267,
+      "tmdbVotes": 534,
+      "popularity": 68.6935,
+      "trailer": "https://www.youtube.com/watch?v=7rQ_JSUt_bs",
       "fonte": "se ne parla adesso",
       "categoria": "di tendenza",
       "perche": "se ne parla adesso",
       "motivi": [
         "se ne parla adesso"
       ],
-      "proposto": "2026-12-20"
+      "proposto": "2026-12-21"
     },
     {
-      "tmdbId": 8290,
-      "imdbId": "tt0060474",
-      "title": "Tre uomini in fuga",
-      "originalTitle": "La Grande Vadrouille",
-      "release": "1966-12-08",
-      "releaseFonte": "globale",
+      "tmdbId": 391,
+      "imdbId": "tt0058461",
+      "title": "Per un pugno di dollari",
+      "originalTitle": "Per un pugno di dollari",
+      "release": "1964-09-12",
+      "releaseFonte": "IT",
       "genres": [
-        "Commedia",
-        "Guerra"
+        "Western"
       ],
       "countries": [
-        "Francia",
-        "Regno Unito"
+        "Germania",
+        "Italia",
+        "Spagna"
       ],
-      "runtime": 132,
-      "plot": "Tre aviatori inglesi, atterrati in Francia nel 1942 col paracadute, sfuggono ai tedeschi grazie all'aiuto dei francesi e a una forte dose di fortuna. Film d'inseguimento in cadenze di farsa, condotto a ritmo forsennato, con una bella squadra di comici tra cui spicca l'esagitato L. de Funès. Record d'incassi in Francia tra i film sull'occupazione anche se _ o proprio perché _ ribadisce il falso mito e gli stereotipi della Francia unita contro i tedeschi. Scritto da Oury con M. Jullian e, per la prima volta, da sua figlia Danièle Thompson.",
-      "tagline": null,
-      "poster": "/dYGswtwBaofkpXifFnA5MyYkT8V.jpg",
-      "backdrop": "/7db8Z5jgPbTErb0bdezzxhI8qg7.jpg",
-      "director": "Gérard Oury",
+      "runtime": 101,
+      "plot": "Un pistolero senza nome giunge in una cittadina al confine tra Stati Uniti e Messico. Questo luogo è dominato da due famiglie rivali che si fronteggiano seminando il terrore tra la popolazione. Il pistolero, giocando d'astuzia, le farà sterminare a vicenda.",
+      "tagline": "A suo modo è forse l'uomo più pericoloso che sia mai vissuto!",
+      "poster": "/zLt3exr82F2D3i3tDNvI6QGHFI5.jpg",
+      "backdrop": "/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
+      "director": "Sergio Leone",
       "cast": [
-        "Bourvil",
-        "Louis de Funès",
-        "Terry-Thomas",
-        "Claudio Brook",
-        "Mike Marshall"
+        "Clint Eastwood",
+        "Marianne Koch",
+        "Gian Maria Volonté",
+        "Wolfgang Lukschy",
+        "Sieghardt Rupp"
       ],
       "castDetail": [
         {
-          "name": "Bourvil",
-          "character": "Augustin Bouvet",
-          "profile": "/h9eYqmgnBhRoccnTFKo0Y05dI8b.jpg"
+          "name": "Clint Eastwood",
+          "character": "Joe",
+          "profile": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg"
         },
         {
-          "name": "Louis de Funès",
-          "character": "Stanislas Lefort",
-          "profile": "/8R8WVggSEKxxT4n2HRKHjxHrIQZ.jpg"
+          "name": "Marianne Koch",
+          "character": "Marisol",
+          "profile": "/nwCYARNCREgUqY1tYio34nEWF4X.jpg"
         },
         {
-          "name": "Terry-Thomas",
-          "character": "Reginald Brook",
-          "profile": "/NKPVvPZy9NNYES1fhwuhLquHhI.jpg"
+          "name": "Gian Maria Volonté",
+          "character": "Ramón Rojo",
+          "profile": "/xPwxiUgSnvqMvPTm2TlqTUskOJ.jpg"
         },
         {
-          "name": "Claudio Brook",
-          "character": "Peter Cunningham",
-          "profile": "/k0WhSM75jPNlflgvAd928npRfAi.jpg"
+          "name": "Wolfgang Lukschy",
+          "character": "John Baxter",
+          "profile": "/mYKzLH0RF922ZRVp65ZhAndBcFI.jpg"
         },
         {
-          "name": "Mike Marshall",
-          "character": "Alan MacIntosh",
-          "profile": "/lfQlTpasMJZQaAht6IE21dvAeuv.jpg"
+          "name": "Sieghardt Rupp",
+          "character": "Esteban Rojo",
+          "profile": "/vXyYnA0v2mB5BGHBuOuNLVF8yrk.jpg"
         },
         {
-          "name": "Marie Dubois",
-          "character": "Juliette",
-          "profile": "/dBReb1CqLpGmZYG2pHJzxoFgFts.jpg"
+          "name": "Joseph Egger",
+          "character": "Piripero",
+          "profile": "/qbYagO1s87kPadJLBCYTuihO2CV.jpg"
         },
         {
-          "name": "Pierre Bertin",
-          "character": "Juliette's Grandfather",
-          "profile": "/q384IH4ZAVYabUd9ynR3NE8Jmkd.jpg"
+          "name": "Antonio Prieto",
+          "character": "Don Benito Rojo / Don Miguel Rojo",
+          "profile": "/yE1Pfjm5HKPlZ5RhGkH0umgKJN0.jpg"
         },
         {
-          "name": "Andréa Parisy",
-          "character": "Marie-Odile",
-          "profile": "/5ogiMX0QQkhf5dioenRY6YHgXUb.jpg"
+          "name": "José Calvo",
+          "character": "Silvanito",
+          "profile": "/qsz2KKV8JYUWIo6qpU7ExnYkXWd.jpg"
         }
       ],
-      "tmdbRating": 7.9,
-      "tmdbVotes": 1535,
-      "popularity": 4.9623,
-      "trailer": "https://www.youtube.com/watch?v=ZmWcxvB1j_E",
-      "fonte": "commedia: tra i più votati",
+      "tmdbRating": 7.818,
+      "tmdbVotes": 5027,
+      "popularity": 9.3772,
+      "trailer": "https://www.youtube.com/watch?v=9mrKgY2XrY4",
+      "fonte": "western: tra i più votati",
       "categoria": "per genere",
-      "perche": "commedia: tra i più votati",
+      "perche": "western: tra i più votati",
       "motivi": [
-        "commedia: tra i più votati"
+        "western: tra i più votati"
       ],
-      "proposto": "2026-12-20"
+      "proposto": "2026-12-21"
     },
     {
-      "tmdbId": 28178,
-      "imdbId": "tt1028532",
-      "title": "Hachiko - Il tuo migliore amico",
-      "originalTitle": "Hachi: A Dog's Tale",
-      "release": "2009-12-30",
+      "tmdbId": 826,
+      "imdbId": "tt0050212",
+      "title": "Il ponte sul fiume Kwai",
+      "originalTitle": "The Bridge on the River Kwai",
+      "release": "1958-01-30",
       "releaseFonte": "IT",
       "genres": [
         "Dramma",
-        "Famiglia"
+        "Storia",
+        "Guerra"
+      ],
+      "countries": [
+        "Regno Unito"
+      ],
+      "runtime": 161,
+      "plot": "Nella giungla birmana alcuni ufficiali e soldati inglesi sono prigionieri dei giapponesi. Questi ultimi impongono agli inglesi di costruire un ponte, essenziale per i loro trasporti di guerra. I prigionieri si rifiutano di farlo. Ma in un secondo tempo, il colonnello comandante degli inglesi Nicholson, per dimostrare la propria superiorità, si dedica con i suoi alla costruzione di un ponte imponente, mettendosi per così dire in competizione con gli avversari in una specie di paradossale fanatismo patriottico.",
+      "tagline": "Si estende su un intero nuovo mondo di intrattenimento!",
+      "poster": "/bLEPPodU8yIOKfJCQxJItQ0jDZU.jpg",
+      "backdrop": "/cGi9obHiooPoNR4JX72L9RooeOY.jpg",
+      "director": "David Lean",
+      "cast": [
+        "William Holden",
+        "Alec Guinness",
+        "Jack Hawkins",
+        "Sessue Hayakawa",
+        "James Donald"
+      ],
+      "castDetail": [
+        {
+          "name": "William Holden",
+          "character": "Cmdr. Shears",
+          "profile": "/eMdXRtJVvescfdxHAINVf7dcpAV.jpg"
+        },
+        {
+          "name": "Alec Guinness",
+          "character": "Col. Nicholson",
+          "profile": "/qaN3cZdd2pvKaOXIIJ5BXnbjPp3.jpg"
+        },
+        {
+          "name": "Jack Hawkins",
+          "character": "Maj. Warden",
+          "profile": "/pfpe9NQrcrTrxMeU0xGsh1XRBOK.jpg"
+        },
+        {
+          "name": "Sessue Hayakawa",
+          "character": "Col. Saito",
+          "profile": "/juDoFtoIEMaKZMRL9Ipexkgqw81.jpg"
+        },
+        {
+          "name": "James Donald",
+          "character": "Maj. Clipton",
+          "profile": "/c1Uc1I8jRw1tdJk1gRG49XY5xKF.jpg"
+        },
+        {
+          "name": "Geoffrey Horne",
+          "character": "Lt. Joyce",
+          "profile": "/fhFnWrevffCyaOGUCTgdjVTY3ac.jpg"
+        },
+        {
+          "name": "André Morell",
+          "character": "Col. Green",
+          "profile": "/nY3VaLwWhGNfxQx63Y6TXEe8GFL.jpg"
+        },
+        {
+          "name": "Peter Williams",
+          "character": "Capt. Reeves",
+          "profile": "/rTJmPemUPuj7zVab9GpwqJzlLpd.jpg"
+        }
+      ],
+      "tmdbRating": 7.823,
+      "tmdbVotes": 2574,
+      "popularity": 6.5995,
+      "trailer": "https://www.youtube.com/watch?v=B0FkqP8ipNY",
+      "fonte": "storia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "storia: tra i più votati",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "proposto": "2026-12-21"
+    },
+    {
+      "tmdbId": 76203,
+      "imdbId": "tt2024544",
+      "title": "12 anni schiavo",
+      "originalTitle": "12 Years a Slave",
+      "release": "2014-01-23",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Storia"
       ],
       "countries": [
         "Regno Unito",
         "USA"
       ],
-      "runtime": 94,
-      "plot": "Hachi è un cucciolo di razza Akita perduto sulla banchina di una stazione da un facchino sbadato. Approdato in America dal lontano Tibet, Hachi è raccolto dall'abbraccio amorevole di Parker Wilson, insegnante di musica ispirato, marito e padre esemplare. Vincendo le resistenze della moglie, Parker lo accoglie nella sua casa e nella sua vita, scandita dai treni, quello delle otto e quello delle cinque. Hachi, deciso a non perdersi un respiro del suo padrone, lo accompagna ogni mattina al binario e lo attende ogni sera nel piazzale della stazione. Tra una partita degli Yankees e una pallina da b",
-      "tagline": "La vera storia di una grande amicizia",
-      "poster": "/ag59RClKGBa60Ymbcucr73394yV.jpg",
-      "backdrop": "/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
-      "director": "Lasse Hallström",
+      "runtime": 134,
+      "plot": "Il film è basato sull'autobiografia del 1853 di Solomon Northup, un uomo di colore libero che è stato costretto alla schiavitù. L'uomo, istruito, sposato e cittadino di New York, venne attirato a Washington con una offerta di lavoro, per poi essere rapito e ridotto in schiavitù per anni sotto vari padroni. Tornò libero quando un carpentiere canadese e anti-schiavista riuscì a ottenere, assieme alla moglie di Northup, la sua liberazione.",
+      "tagline": "La straordinaria storia vera di Solomon Northup",
+      "poster": "/8ppARMwWA8VOHuNbZWCp1lMNRYk.jpg",
+      "backdrop": "/4Bb1kMIfrT2tYRZ9M6Jhqy6gkeF.jpg",
+      "director": "Steve McQueen",
       "cast": [
-        "Richard Gere",
-        "Joan Allen",
-        "Sarah Roemer",
-        "Cary-Hiroyuki Tagawa",
-        "Erick Avari"
+        "Chiwetel Ejiofor",
+        "Michael Fassbender",
+        "Lupita Nyong'o",
+        "Benedict Cumberbatch",
+        "Paul Dano"
       ],
       "castDetail": [
         {
-          "name": "Richard Gere",
-          "character": "Parker Wilson",
-          "profile": "/i7wcBNmFldh2E4QInCvmv7CPSIR.jpg"
+          "name": "Chiwetel Ejiofor",
+          "character": "Solomon Northup",
+          "profile": "/kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg"
         },
         {
-          "name": "Joan Allen",
-          "character": "Cate Wilson",
-          "profile": "/aLYQFv11lb8hyBuP7ewkuxWbK8q.jpg"
+          "name": "Michael Fassbender",
+          "character": "Edwin Epps",
+          "profile": "/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg"
         },
         {
-          "name": "Sarah Roemer",
-          "character": "Andy",
-          "profile": "/cD3bfcFmxoUC5U0ADMd9uHlDyFY.jpg"
+          "name": "Lupita Nyong'o",
+          "character": "Patsey",
+          "profile": "/y40Wu1T742kynOqtwXASc5Qgm49.jpg"
         },
         {
-          "name": "Cary-Hiroyuki Tagawa",
-          "character": "Ken",
-          "profile": "/5F8MQ4J4qIqUwGIfcWN4osrTUtP.jpg"
+          "name": "Benedict Cumberbatch",
+          "character": "William Ford",
+          "profile": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
         },
         {
-          "name": "Erick Avari",
-          "character": "Jasjeet",
-          "profile": "/aO53uKgLUCID9rCI0SRAIEdsIex.jpg"
+          "name": "Paul Dano",
+          "character": "John Tibeats",
+          "profile": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
         },
         {
-          "name": "Robbie Sublett",
-          "character": "Michael",
-          "profile": "/ov3esoHRD0wSxg9SoPqJi4U1vva.jpg"
+          "name": "Sarah Paulson",
+          "character": "Mary Epps",
+          "profile": "/tJnhBV516yrekR3hTDUw15UMbxS.jpg"
         },
         {
-          "name": "Davenia McFadden",
-          "character": "Mary Anne",
-          "profile": "/edoxqYrRPUHb7YJ3b5Ijwwn0Yan.jpg"
+          "name": "Adepero Oduye",
+          "character": "Eliza",
+          "profile": "/w9axk9dSTVpZPnoDH08iClklmF4.jpg"
         },
         {
-          "name": "Jason Alexander",
-          "character": "Carl",
-          "profile": "/qRezZ2yhM2bmBERt7jVcxo8RVSA.jpg"
+          "name": "Scoot McNairy",
+          "character": "Brown",
+          "profile": "/oP2LJEqupxVZ2XdEW1lN5Q5LF3M.jpg"
         }
       ],
-      "tmdbRating": 8.008,
-      "tmdbVotes": 7458,
-      "popularity": 10.1362,
-      "trailer": "https://www.youtube.com/watch?v=ROzV-JUbKb4",
-      "fonte": "famiglia: tra i più votati",
+      "tmdbRating": 7.927,
+      "tmdbVotes": 12467,
+      "popularity": 10.6109,
+      "trailer": "https://www.youtube.com/watch?v=8PQYQ_Cfz0U",
+      "fonte": "storia: tra i più votati",
       "categoria": "per genere",
-      "perche": "famiglia: tra i più votati",
+      "perche": "storia: tra i più votati",
       "motivi": [
-        "famiglia: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "proposto": "2026-12-20"
+      "proposto": "2026-12-21"
     },
     {
-      "tmdbId": 1084244,
-      "imdbId": "tt29355505",
-      "title": "Toy Story 5",
-      "originalTitle": "Toy Story 5",
-      "release": "2026-06-18",
+      "tmdbId": 613,
+      "imdbId": "tt0363163",
+      "title": "La caduta - Gli ultimi giorni di Hitler",
+      "originalTitle": "Der Untergang",
+      "release": "2005-04-29",
       "releaseFonte": "IT",
       "genres": [
+        "Dramma",
+        "Storia",
+        "Guerra"
+      ],
+      "countries": [
+        "Austria",
+        "Germania",
+        "Italia"
+      ],
+      "runtime": 156,
+      "plot": "L'orribile parabola del nazismo racchiusa negli ultimi dodici giorni di Hitler, vissuti nel fondo di un bunker. La storia è narrata dalla sua giovane segretaria, Traudl Junge, che visse quei giorni col Fuhrer e i suoi fedelissimi. L'esercito russo sta ormai circondando Berlino, la capitale è un cumulo di macerie e la sconfitta della Germania è inevitabile. All'interno del bunker, durante i festeggiamenti per il 56° compleanno del Fürhrer, in molti, fra cui il Ministro degli Interni Himmler, pregano Hitler affinché lasci Berlino per un luogo più sicuro. Nel frattempo, in superficie, alcuni raga",
+      "tagline": "Aprile 1945, una nazione attende la sua... Caduta",
+      "poster": "/9lXJKuQgmGmk6CpUzPUdGzUaDIc.jpg",
+      "backdrop": "/xgAEfHByamMdRCA31oERQrsiutF.jpg",
+      "director": "Oliver Hirschbiegel",
+      "cast": [
+        "Bruno Ganz",
+        "Alexandra Maria Lara",
+        "Corinna Harfouch",
+        "Ulrich Matthes",
+        "Juliane Köhler"
+      ],
+      "castDetail": [
+        {
+          "name": "Bruno Ganz",
+          "character": "Adolf Hitler",
+          "profile": "/8bhS1PObqe8OOVcyIRxV5Rcdufd.jpg"
+        },
+        {
+          "name": "Alexandra Maria Lara",
+          "character": "Traudl Junge",
+          "profile": "/68YNY2TfvsE9T3tcCeHDVXbnzyB.jpg"
+        },
+        {
+          "name": "Corinna Harfouch",
+          "character": "Magda Goebbels",
+          "profile": "/vPs5o94S0as2VSnj4JSATnNTmZa.jpg"
+        },
+        {
+          "name": "Ulrich Matthes",
+          "character": "Joseph Goebbels",
+          "profile": "/wghkMqyMfaK1yWzwi142LJiJnBM.jpg"
+        },
+        {
+          "name": "Juliane Köhler",
+          "character": "Eva Braun",
+          "profile": "/v2eHSiEdAhu2mJWxEwa3Sqxtgg1.jpg"
+        },
+        {
+          "name": "Heino Ferch",
+          "character": "Albert Speer",
+          "profile": "/orqYafNbzIezRcRDSE8gdxOUGqk.jpg"
+        },
+        {
+          "name": "Christian Berkel",
+          "character": "Prof. Dr. Ernst-Günter Schenck",
+          "profile": "/aKaYqMWK99nVg4CetvZWImK63oC.jpg"
+        },
+        {
+          "name": "Thomas Kretschmann",
+          "character": "SS-Gruppenführer Hermann Fegelein",
+          "profile": "/7M0P39a3CVA22dJyv5YQEkTThU7.jpg"
+        }
+      ],
+      "tmdbRating": 7.869,
+      "tmdbVotes": 4601,
+      "popularity": 5.4665,
+      "trailer": "https://www.youtube.com/watch?v=yZQQHwOtS9c",
+      "fonte": "storia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "storia: tra i più votati",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "proposto": "2026-12-21"
+    },
+    {
+      "tmdbId": 491480,
+      "imdbId": "tt7533152",
+      "title": "Il ragazzo che catturò il vento",
+      "originalTitle": "The Boy Who Harnessed the Wind",
+      "release": "2019-02-14",
+      "releaseFonte": "globale",
+      "genres": [
+        "Dramma",
+        "Storia"
+      ],
+      "countries": [
+        "Malawi",
+        "Regno Unito",
+        "USA"
+      ],
+      "runtime": 113,
+      "plot": "Contro tutte le difficoltà, un ragazzo di tredici anni in Malawi realizza le sue idee per salvare la sua famiglia e il suo villaggio dalla carestia.",
+      "tagline": null,
+      "poster": "/tUH0rJHOY3w2wMtNdIRAWyxsyCY.jpg",
+      "backdrop": "/lB8mrGjgOxVuiGzBNbHfUrFw02d.jpg",
+      "director": "Chiwetel Ejiofor",
+      "cast": [
+        "Maxwell Simba",
+        "Chiwetel Ejiofor",
+        "Aïssa Maïga",
+        "Lily Banda",
+        "Joseph Marcell"
+      ],
+      "castDetail": [
+        {
+          "name": "Maxwell Simba",
+          "character": "William Kamkwamba",
+          "profile": "/1JTEDVhADvVAJF2L36q6zckk7yf.jpg"
+        },
+        {
+          "name": "Chiwetel Ejiofor",
+          "character": "Trywell Kamkwamba",
+          "profile": "/kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg"
+        },
+        {
+          "name": "Aïssa Maïga",
+          "character": "Agnes Kamkwamba",
+          "profile": "/9FF3z5T9W9FsSNJ367YlwpfGiqM.jpg"
+        },
+        {
+          "name": "Lily Banda",
+          "character": "Annie Kamkwamba",
+          "profile": "/hTgKVcLDIojrBEK1Jn6vDjcIwEB.jpg"
+        },
+        {
+          "name": "Joseph Marcell",
+          "character": "Chief Wembe",
+          "profile": "/mbjY5qqeT9aV7weLzvbN1ikPq0M.jpg"
+        },
+        {
+          "name": "Lemogang Tsipa",
+          "character": "Mike Kachigunda",
+          "profile": "/tQcrjy2PdKYvzPAQEz0eTBgQ5Xi.jpg"
+        },
+        {
+          "name": "Philbert Falakeza",
+          "character": "Gilbert Wimbe",
+          "profile": null
+        },
+        {
+          "name": "Noma Dumezweni",
+          "character": "Edith Sikelo",
+          "profile": "/fDEOIZfAQoOZKH1o4xn7qgOoTyM.jpg"
+        }
+      ],
+      "tmdbRating": 7.882,
+      "tmdbVotes": 1965,
+      "popularity": 4.8778,
+      "trailer": "https://www.youtube.com/watch?v=nPkr9HmglG0",
+      "fonte": "storia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "storia: tra i più votati",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "proposto": "2026-12-21"
+    },
+    {
+      "tmdbId": 9023,
+      "imdbId": "tt0166813",
+      "title": "Spirit - Cavallo selvaggio",
+      "originalTitle": "Spirit: Stallion of the Cimarron",
+      "release": "2002-12-19",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
         "Animazione",
+        "Dramma",
         "Famiglia",
-        "Commedia",
-        "Avventura"
+        "Western"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 102,
-      "plot": "Quando Bonnie riceve in regalo un tablet Lilypad e ne diventa ossessionata, per Buzz, Woody, Jessie e il resto della banda, il lavoro si complica enormemente: dovranno affrontare una nuova, temibile minaccia al mondo del gioco.",
-      "tagline": "Ciao! Giochiamo!",
-      "poster": "/i7eQGriXCmNpScSVzepNHn9nMPM.jpg",
-      "backdrop": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "director": "Andrew Stanton",
+      "runtime": 83,
+      "plot": "Spirit è la storia di un mustang, un cavallo selvaggio, e del suo viaggio nel vecchio west, del suo primo e poco felice incontro con l'uomo, della sua capacità di non essere domato e restare selvaggio, nonostante il rapporto di rispetto creato con il pellerossa Little Creek.",
+      "tagline": "Capo. Eroe. Leggenda.",
+      "poster": "/6Jcpx1BOJ6LXjTFQq1fZBh5kWMe.jpg",
+      "backdrop": "/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
+      "director": "Kelly Asbury",
       "cast": [
-        "Joan Cusack",
-        "Tom Hanks",
-        "Tim Allen",
-        "Conan O'Brien",
-        "Scarlett Spears"
+        "Matt Damon",
+        "James Cromwell",
+        "Daniel Studi",
+        "Chopper Bernet",
+        "Jeff LeBeau"
       ],
       "castDetail": [
         {
-          "name": "Joan Cusack",
-          "character": "Jessie (voice)",
-          "profile": "/59UIeHZFYrKyP20lXqijtfTXglO.jpg"
+          "name": "Matt Damon",
+          "character": "Spirit (voice)",
+          "profile": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
         },
         {
-          "name": "Tom Hanks",
-          "character": "Woody (voice)",
-          "profile": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+          "name": "James Cromwell",
+          "character": "The Colonel (voice)",
+          "profile": "/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
         },
         {
-          "name": "Tim Allen",
-          "character": "Buzz Lightyear (voice)",
-          "profile": "/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
+          "name": "Daniel Studi",
+          "character": "Little Creek (voice)",
+          "profile": "/5Ycuiy54DqSZiUWb8CvlZBZcZO5.jpg"
         },
         {
-          "name": "Conan O'Brien",
-          "character": "Smarty Pants (voice)",
-          "profile": "/deRbViPut0t80miscBpP2DhBJU5.jpg"
+          "name": "Chopper Bernet",
+          "character": "Sgt. Adams (voice)",
+          "profile": "/jNmwdVV7Q34iuzpGNElCIsdVeWO.jpg"
         },
         {
-          "name": "Scarlett Spears",
-          "character": "Bonnie (voice)",
-          "profile": "/h0loJ4v3wbUfUA6dxUYv7B6fET1.jpg"
+          "name": "Jeff LeBeau",
+          "character": "Murphy / Railroad Foreman (voice)",
+          "profile": "/cm2mHWblcKbblJ0NIPR7ZihmWa6.jpg"
         },
         {
-          "name": "Greta Lee",
-          "character": "Lilypad (voice)",
-          "profile": "/6SydTis4XUcovlwIGskT59JowLX.jpg"
+          "name": "John Rubano",
+          "character": "Soldier (voice)",
+          "profile": null
         },
         {
-          "name": "Shelby Rabara",
-          "character": "Snappy (voice)",
-          "profile": "/ouMiEKlhCj2LFKEQtI6fGRMDemF.jpg"
+          "name": "Richard McGonagle",
+          "character": "Bill (voice)",
+          "profile": "/eso1WgiZiqwOb1vp2sOF6uJyJn1.jpg"
         },
         {
-          "name": "Mykal-Michelle Harris",
-          "character": "Blaze (voice)",
-          "profile": "/4TvVJYo8gEks8cegfNoZogXJgp2.jpg"
+          "name": "Matt Levin",
+          "character": "Joe (voice)",
+          "profile": "/tqlNtLMiIwFp59EpCnGeTCV4xiS.jpg"
         }
       ],
-      "tmdbRating": 8.204,
-      "tmdbVotes": 3033,
-      "popularity": 33.5985,
-      "trailer": "https://www.youtube.com/watch?v=52hxgmyUzQY",
-      "fonte": "animazione: tra i più votati",
+      "tmdbRating": 7.711,
+      "tmdbVotes": 5121,
+      "popularity": 8.2422,
+      "trailer": "https://www.youtube.com/watch?v=TPJZ4ehIcyc",
+      "fonte": "western: tra i più votati",
       "categoria": "per genere",
-      "perche": "animazione: tra i più votati",
+      "perche": "western: tra i più votati",
       "motivi": [
-        "animazione: tra i più votati"
+        "western: tra i più votati"
       ],
-      "proposto": "2026-12-20"
-    },
-    {
-      "tmdbId": 194,
-      "imdbId": "tt0211915",
-      "title": "Il favoloso mondo di Amélie",
-      "originalTitle": "Le Fabuleux Destin d'Amélie Poulain",
-      "release": "2002-01-25",
-      "releaseFonte": "IT",
-      "genres": [
-        "Commedia",
-        "Romance"
-      ],
-      "countries": [
-        "Francia",
-        "Germania"
-      ],
-      "runtime": 122,
-      "plot": "Amélie cresce in provincia, siamo in Francia. Suo padre è un medico fin troppo originale: visita ogni mese la figlia, che si agita ogni volta, e crede che sia malata di cuore. La madre, uscita dalla chiesa, viene schiacciata da una suicida. Più grande la ragazza va a Parigi. Fa la cameriera e incontra tanta gente. Il 31 agosto 1997 è il giorno decisivo della sua vita: vede in tv il servizio dulla morte di lady Diana, le cade di mano un tappo di bottiglia che finisce sotto una piastrella, dove Amélie trova una vecchia scatola di cianfrusaglie (figurine, la foto di un calciatore, un ciclista di ",
-      "tagline": null,
-      "poster": "/ugVnbzXJugaI83XHIvBNMsXnC35.jpg",
-      "backdrop": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
-      "director": "Jean-Pierre Jeunet",
-      "cast": [
-        "Audrey Tautou",
-        "Mathieu Kassovitz",
-        "Rufus",
-        "Serge Merlin",
-        "Jamel Debbouze"
-      ],
-      "castDetail": [
-        {
-          "name": "Audrey Tautou",
-          "character": "Amélie Poulain",
-          "profile": "/d1HVrV8zXy1FJVptmOCkHWG8Jf2.jpg"
-        },
-        {
-          "name": "Mathieu Kassovitz",
-          "character": "Nino Quincampoix",
-          "profile": "/3FRBEdKKlxhvPWPt0jzgmSjeHwn.jpg"
-        },
-        {
-          "name": "Rufus",
-          "character": "Raphaël Poulain",
-          "profile": "/aC6rEJrBgCNjeG6vetJPBdgj5h3.jpg"
-        },
-        {
-          "name": "Serge Merlin",
-          "character": "Raymond Dufayel",
-          "profile": "/90Kwb8hfORDXcEeA1lzikAubcQe.jpg"
-        },
-        {
-          "name": "Jamel Debbouze",
-          "character": "Lucien",
-          "profile": "/aiqWSWbRJ6rrjxxVE6y2Xb3KdSp.jpg"
-        },
-        {
-          "name": "Clotilde Mollet",
-          "character": "Gina",
-          "profile": "/pu1sHxq0mvv61gTJGRhYGfMbZ18.jpg"
-        },
-        {
-          "name": "Claire Maurier",
-          "character": "Suzanne",
-          "profile": "/rlMYKpiTIzZCw2ee3YGENJZQKPC.jpg"
-        },
-        {
-          "name": "Isabelle Nanty",
-          "character": "Georgette",
-          "profile": "/9EQOZfhnqTL8enSFGFHMVU99q2P.jpg"
-        }
-      ],
-      "tmdbRating": 7.922,
-      "tmdbVotes": 12942,
-      "popularity": 17.9512,
-      "trailer": "https://www.youtube.com/watch?v=go8KLBPndOs",
-      "fonte": "commedia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "commedia: tra i più votati",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "proposto": "2026-12-20"
+      "proposto": "2026-12-21"
     }
   ],
   "storico": {
@@ -858,6 +862,7 @@
     "165": "2026-09-28",
     "185": "2026-10-23",
     "194": "2026-12-20",
+    "197": "2026-12-21",
     "207": "2026-09-29",
     "213": "2026-10-04",
     "218": "2026-09-15",
@@ -881,6 +886,7 @@
     "350": "2026-09-13",
     "387": "2026-11-14",
     "389": "2026-09-20",
+    "391": "2026-12-21",
     "393": "2026-10-07",
     "404": "2026-09-23",
     "406": "2026-11-07",
@@ -907,6 +913,7 @@
     "599": "2026-10-03",
     "600": "2026-09-24",
     "603": "2026-09-13",
+    "613": "2026-12-21",
     "629": "2026-09-14",
     "637": "2026-10-06",
     "665": "2026-11-25",
@@ -926,6 +933,7 @@
     "805": "2026-10-15",
     "807": "2026-09-27",
     "808": "2026-09-19",
+    "826": "2026-12-21",
     "829": "2026-09-26",
     "832": "2026-09-21",
     "843": "2026-10-07",
@@ -947,6 +955,7 @@
     "1398": "2026-10-06",
     "1422": "2026-09-30",
     "1538": "2026-09-23",
+    "1578": "2026-12-21",
     "1580": "2026-09-22",
     "1585": "2026-10-03",
     "1592": "2026-12-18",
@@ -972,6 +981,7 @@
     "8587": "2026-10-03",
     "8871": "2026-09-28",
     "9016": "2026-10-08",
+    "9023": "2026-12-21",
     "9479": "2026-10-19",
     "9702": "2026-10-04",
     "9806": "2026-10-22",
@@ -1035,6 +1045,7 @@
     "70160": "2026-11-27",
     "73937": "2026-09-18",
     "75612": "2026-09-24",
+    "76203": "2026-12-21",
     "76341": "2026-09-26",
     "77338": "2026-09-15",
     "82696": "2026-09-13",
@@ -1091,6 +1102,7 @@
     "345920": "2026-09-19",
     "346364": "2026-12-19",
     "354912": "2026-09-26",
+    "361743": "2026-12-21",
     "372058": "2026-09-16",
     "374720": "2026-09-23",
     "378064": "2026-10-02",
@@ -1117,6 +1129,7 @@
     "475557": "2026-12-18",
     "482321": "2026-09-20",
     "490132": "2026-09-22",
+    "491480": "2026-12-21",
     "496243": "2026-09-23",
     "503314": "2026-10-23",
     "504253": "2026-10-16",
@@ -1170,6 +1183,7 @@
     "760245": "2026-09-22",
     "766507": "2026-10-01",
     "791373": "2026-09-30",
+    "791523": "2026-12-21",
     "792307": "2026-09-15",
     "810693": "2026-12-20",
     "823219": "2026-10-03",

@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-20T19:34:12.798Z",
+  "preparato": "2026-12-21T00:42:06.269Z",
   "film": [
     {
       "id": "tmdb-1170608",
@@ -98,344 +98,348 @@
       "impronta": "The Debut - La grande occasione|380|Jesse Eisenberg"
     },
     {
-      "id": "tmdb-13398",
-      "tmdbId": 13398,
-      "imdbId": "tt0388473",
+      "id": "tmdb-1578",
+      "tmdbId": 1578,
+      "imdbId": "tt0081398",
       "origine": "scoperta",
-      "titolo": "Tokyo Godfathers",
-      "titoloOriginale": "東京ゴッドファーザーズ",
-      "anno": "2005",
-      "uscitaItalia": "2005-02-04",
-      "regia": "Satoshi Kon",
+      "titolo": "Toro scatenato",
+      "titoloOriginale": "Raging Bull",
+      "anno": "1981",
+      "uscitaItalia": "1981-02-12",
+      "regia": "Martin Scorsese",
       "generi": [
-        "Animazione",
         "Dramma",
-        "Commedia"
-      ],
-      "paesi": [
-        "Giappone"
-      ],
-      "durata": 91,
-      "tagline": "Incontra l'ultima famiglia disfunzionale.",
-      "cast": [
-        "岡本綾 (Miyuki (voice))",
-        "梅垣義明 (Hana (voice))",
-        "江守徹 (Gin (voice))",
-        "Satomi Kōrogi (Kiyoko (voice))",
-        "Mamiko Noto (Kiyoko, Gin's daughter (voice))",
-        "槐柳二 (Roujin (voice))"
-      ],
-      "tramaTmdb": "Tre senzatetto trovano una neonata abbandonata la vigilia di Natale e partono alla ricerca dei genitori, incontrando lungo la via una sfilza di strani personaggi.",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "impronta": "Tokyo Godfathers|162|Satoshi Kon"
-    },
-    {
-      "id": "tmdb-693134",
-      "tmdbId": 693134,
-      "imdbId": "tt15239678",
-      "origine": "scoperta",
-      "titolo": "Dune - Parte due",
-      "titoloOriginale": "Dune: Part Two",
-      "anno": "2024",
-      "uscitaItalia": "2024-02-28",
-      "regia": "Denis Villeneuve",
-      "generi": [
-        "Fantascienza",
-        "Avventura"
+        "Storia"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 167,
-      "tagline": "Lunga vita ai combattenti",
-      "cast": [
-        "Timothée Chalamet (Paul Atreides)",
-        "Zendaya (Chani)",
-        "Rebecca Ferguson (Jessica)",
-        "Javier Bardem (Stilgar)",
-        "Josh Brolin (Gurney Halleck)",
-        "Austin Butler (Feyd-Rautha)"
-      ],
-      "tramaTmdb": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Dune - Parte due|309|Denis Villeneuve"
-    },
-    {
-      "id": "tmdb-862",
-      "tmdbId": 862,
-      "imdbId": "tt0114709",
-      "origine": "scoperta",
-      "titolo": "Toy Story - Il mondo dei giocattoli",
-      "titoloOriginale": "Toy Story",
-      "anno": "1996",
-      "uscitaItalia": "1996-03-22",
-      "regia": "John Lasseter",
-      "generi": [
-        "Famiglia",
-        "Commedia",
-        "Animazione",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 81,
+      "durata": 129,
       "tagline": null,
       "cast": [
-        "Tom Hanks (Woody (voice))",
-        "Tim Allen (Buzz Lightyear (voice))",
-        "Don Rickles (Mr. Potato Head (voice))",
-        "Jim Varney (Slinky Dog (voice))",
-        "Wallace Shawn (Rex (voice))",
-        "John Ratzenberger (Hamm (voice))"
+        "Robert De Niro (Jake LaMotta)",
+        "Cathy Moriarty (Vickie LaMotta)",
+        "Joe Pesci (Joey LaMotta)",
+        "Frank Vincent (Salvy Batts)",
+        "Nicholas Colasanto (Tommy Como)",
+        "Theresa Saldana (Lenore)"
       ],
-      "tramaTmdb": "Guidati da Woody, i giocattoli di Andy vivono felici nella sua stanza fino al compleanno di Andy che porta Buzz Lightyear sulla scena. Temendo di perdere il suo posto nel cuore di Andy, Woody trama contro Buzz. Ma quando le circostanze separano Buzz e Woody dal loro proprietario, la coppia alla fine impara a mettere da parte le loro differenze.",
+      "tramaTmdb": "1941 - Jack La Motta inizia a tirare i primi pugni a New York, ma non riesce a sfondare perchè non vuole sottostare alle regole della malavita che controlla la boxe. Jack però é così bravo che riesce comunque a vincere il titolo della sua categoria. Ma gli anni dei trionfi passano ed arriva anche la crisi.",
       "motivi": [
-        "famiglia: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "impronta": "Toy Story - Il mondo dei giocattoli|346|John Lasseter"
+      "impronta": "Toro scatenato|307|Martin Scorsese"
     },
     {
-      "id": "tmdb-810693",
-      "tmdbId": 810693,
-      "imdbId": "tt14331144",
+      "id": "tmdb-197",
+      "tmdbId": 197,
+      "imdbId": "tt0112573",
       "origine": "scoperta",
-      "titolo": "Jujutsu Kaisen 0 - Il film",
-      "titoloOriginale": "劇場版 呪術廻戦 0",
+      "titolo": "Braveheart - Cuore impavido",
+      "titoloOriginale": "Braveheart",
+      "anno": "1995",
+      "uscitaItalia": "1995-12-01",
+      "regia": "Mel Gibson",
+      "generi": [
+        "Storia",
+        "Dramma",
+        "Guerra",
+        "Azione"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 177,
+      "tagline": "L'uomo che osò sfidare il suo re",
+      "cast": [
+        "Mel Gibson (William Wallace)",
+        "Catherine McCormack (Murron MacClannough)",
+        "Sophie Marceau (Princess Isabelle)",
+        "Patrick McGoohan (King Edward)",
+        "Angus Macfadyen (Robert the Bruce)",
+        "Brendan Gleeson (Hamish Campbell)"
+      ],
+      "tramaTmdb": "Nell'anno 1280 la Scozia rimane senza eredi al trono e il re d'Inghilterra, Edoardo I, mette in atto un piano per estendere i propri domini. Fa uccidere molti nobili scozzesi pretendenti al trono e scatena gli eserciti contro le popolazioni rurali. Rimasto orfano per queste rappresaglie, il giovane William Wallace viene messo sotto la tutela dello zio Argyle. Molti anni dopo, William fa ritorno al proprio villaggio, ritrovando gli amici d'infanzia e la bella Murron. Le intenzioni di vivere in pace nella dimora di famiglia vengono meno quando, dopo aver sposato Murron in segreto, questa viene u",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "Braveheart - Cuore impavido|600|Mel Gibson"
+    },
+    {
+      "id": "tmdb-361743",
+      "tmdbId": 361743,
+      "imdbId": "tt1745960",
+      "origine": "scoperta",
+      "titolo": "Top Gun: Maverick",
+      "titoloOriginale": "Top Gun: Maverick",
       "anno": "2022",
-      "uscitaItalia": "2022-06-09",
-      "regia": "박성후",
+      "uscitaItalia": "2022-05-25",
+      "regia": "Joseph Kosinski",
       "generi": [
-        "Animazione",
         "Azione",
-        "Fantasy"
-      ],
-      "paesi": [
-        "Giappone"
-      ],
-      "durata": 105,
-      "tagline": null,
-      "cast": [
-        "緒方恵美 (Yuta Okkotsu (voice))",
-        "Kana Hanazawa (Rika Orimoto (voice))",
-        "Yuichi Nakamura (Satoru Gojo (voice))",
-        "Takahiro Sakurai (Suguru Geto (voice))",
-        "Mikako Komatsu (Maki Zen'in (voice))",
-        "Kōki Uchiyama (Toge Inumaki (voice))"
-      ],
-      "tramaTmdb": "Yuta Okkotsu è uno studente liceale nervoso che soffre di un problema serio: la sua amica d'infanzia Rika si è trasformata in una maledizione e non lo lascerà in pace. Dal momento che Rika non è una maledizione ordinaria, la sua situazione viene notata da Satoru Gojo, un insegnante del liceo Jujutsu, una scuola in cui gli esorcisti alle prime armi imparano a combattere le maledizioni. Gojo convince Yuta ad iscriversi, ma riuscirà a imparare abbastanza in tempo per affrontare la maledizione che lo perseguita?",
-      "motivi": [
-        "animazione: tra i più votati"
-      ],
-      "impronta": "Jujutsu Kaisen 0 - Il film|513|박성후"
-    },
-    {
-      "id": "tmdb-930094",
-      "tmdbId": 930094,
-      "imdbId": "tt10172266",
-      "origine": "scoperta",
-      "titolo": "Rosso, bianco & sangue blu",
-      "titoloOriginale": "Red, White & Royal Blue",
-      "anno": "2023",
-      "uscitaItalia": "2023-07-27",
-      "regia": "Matthew López",
-      "generi": [
-        "Commedia",
-        "Romance"
+        "Dramma"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 118,
+      "durata": 131,
       "tagline": null,
       "cast": [
-        "Taylor Zakhar Perez (Alex Claremont-Diaz)",
-        "Nicholas Galitzine (Henry Hanover-Stuart Fox)",
-        "Uma Thurman (Ellen Claremont)",
-        "Clifton Collins Jr. (Oscar Diaz)",
-        "Rachel Hilson (Nora Holleran)",
-        "Sarah Shahi (Zahra Bankston)"
+        "Tom Cruise (Capt. Pete 'Maverick' Mitchell)",
+        "Miles Teller (Lt. Bradley 'Rooster' Bradshaw)",
+        "Jennifer Connelly (Penny Benjamin)",
+        "Bashir Salahuddin (Wo-1. Bernie 'Hondo' Coleman)",
+        "Jon Hamm (Adm. Beau 'Cyclone' Simpson)",
+        "Charles Parnell (Adm. Solomon 'Warlock' Bates)"
       ],
-      "tramaTmdb": "Il messicano-americano Alex Claremont-Diaz, quando sua madre viene eletta Presidente, diventa l’equivalente americano di un giovane membro della famiglia reale. Bello, carismatico, brillante, la sua immagine è oro puro per il marketing della Casa Bianca. C’è solo un problema: Alex è da sempre in lotta con il suo omologo d’oltreoceano, il Principe Henry. E quando i tabloid entrano in possesso di una foto che li vede coinvolti in una rissa, le relazioni tra Stati Uniti e Regno Unito subiscono un brusco cambio di rotta. I capo famiglia, lo Stato e altri addetti governativi creano un piano per lim",
+      "tramaTmdb": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, ",
       "motivi": [
-        "commedia: tra i più votati"
+        "azione: tra i più votati"
       ],
-      "impronta": "Rosso, bianco & sangue blu|600|Matthew López"
+      "impronta": "Top Gun: Maverick|600|Joseph Kosinski"
     },
     {
-      "id": "tmdb-1400940",
-      "tmdbId": 1400940,
-      "imdbId": "tt34890576",
+      "id": "tmdb-791523",
+      "tmdbId": 791523,
+      "imdbId": "tt2056785",
       "origine": "scoperta",
-      "titolo": "Clayface",
-      "titoloOriginale": "Clayface",
+      "titolo": "Wildwood - I segreti del bosco proibito",
+      "titoloOriginale": "Wildwood",
       "anno": "2026",
       "uscitaItalia": "2026-10-22",
-      "regia": "James Watkins",
+      "regia": "Travis Knight",
       "generi": [
-        "Horror",
-        "Thriller",
-        "Fantascienza"
+        "Animazione",
+        "Fantasy",
+        "Avventura"
       ],
       "paesi": [
         "USA"
-      ],
-      "durata": 109,
-      "tagline": "Guarda la paura in faccia",
-      "cast": [
-        "Tom Rhys Harries (Matt Hagen)",
-        "Naomi Ackie (Caitlyn Corr)",
-        "Eddie Marsan (Frank Fitzpatrick)",
-        "Max Minghella (John Borrelli)",
-        "David Dencik (Markos Szabo)",
-        "Tim Faraday (Limo Driver)"
-      ],
-      "tramaTmdb": "La terrificante discesa di un uomo, da astro nascente di Hollywood a mostro assetato di vendetta, in una storia che esplora la perdita di identità e umanità, l’amore corrosivo e il lato oscuro dell’ambizione scientifica.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Clayface|220|James Watkins"
-    },
-    {
-      "id": "tmdb-8290",
-      "tmdbId": 8290,
-      "imdbId": "tt0060474",
-      "origine": "scoperta",
-      "titolo": "Tre uomini in fuga",
-      "titoloOriginale": "La Grande Vadrouille",
-      "anno": "1966",
-      "uscitaItalia": "1966-12-08",
-      "regia": "Gérard Oury",
-      "generi": [
-        "Commedia",
-        "Guerra"
-      ],
-      "paesi": [
-        "Francia",
-        "Regno Unito"
       ],
       "durata": 132,
       "tagline": null,
       "cast": [
-        "Bourvil (Augustin Bouvet)",
-        "Louis de Funès (Stanislas Lefort)",
-        "Terry-Thomas (Reginald Brook)",
-        "Claudio Brook (Peter Cunningham)",
-        "Mike Marshall (Alan MacIntosh)",
-        "Marie Dubois (Juliette)"
+        "Peyton Elizabeth Lee (Prue McKeel (voice))",
+        "Jacob Tremblay (Curtis Mehlberg (voice))",
+        "Carey Mulligan (Alexandra (voice))",
+        "Mahershala Ali (Brenden (voice))",
+        "Richard E. Grant (Owl Rex (voice))",
+        "Angela Bassett (The General (voice))"
       ],
-      "tramaTmdb": "Tre aviatori inglesi, atterrati in Francia nel 1942 col paracadute, sfuggono ai tedeschi grazie all'aiuto dei francesi e a una forte dose di fortuna. Film d'inseguimento in cadenze di farsa, condotto a ritmo forsennato, con una bella squadra di comici tra cui spicca l'esagitato L. de Funès. Record d'incassi in Francia tra i film sull'occupazione anche se _ o proprio perché _ ribadisce il falso mito e gli stereotipi della Francia unita contro i tedeschi. Scritto da Oury con M. Jullian e, per la prima volta, da sua figlia Danièle Thompson.",
+      "tramaTmdb": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
       "motivi": [
-        "commedia: tra i più votati"
+        "se ne parla adesso"
       ],
-      "impronta": "Tre uomini in fuga|543|Gérard Oury"
+      "impronta": "Wildwood - I segreti del bosco proibito|404|Travis Knight"
     },
     {
-      "id": "tmdb-28178",
-      "tmdbId": 28178,
-      "imdbId": "tt1028532",
+      "id": "tmdb-391",
+      "tmdbId": 391,
+      "imdbId": "tt0058461",
       "origine": "scoperta",
-      "titolo": "Hachiko - Il tuo migliore amico",
-      "titoloOriginale": "Hachi: A Dog's Tale",
-      "anno": "2009",
-      "uscitaItalia": "2009-12-30",
-      "regia": "Lasse Hallström",
+      "titolo": "Per un pugno di dollari",
+      "titoloOriginale": "Per un pugno di dollari",
+      "anno": "1964",
+      "uscitaItalia": "1964-09-12",
+      "regia": "Sergio Leone",
+      "generi": [
+        "Western"
+      ],
+      "paesi": [
+        "Germania",
+        "Italia",
+        "Spagna"
+      ],
+      "durata": 101,
+      "tagline": "A suo modo è forse l'uomo più pericoloso che sia mai vissuto!",
+      "cast": [
+        "Clint Eastwood (Joe)",
+        "Marianne Koch (Marisol)",
+        "Gian Maria Volonté (Ramón Rojo)",
+        "Wolfgang Lukschy (John Baxter)",
+        "Sieghardt Rupp (Esteban Rojo)",
+        "Joseph Egger (Piripero)"
+      ],
+      "tramaTmdb": "Un pistolero senza nome giunge in una cittadina al confine tra Stati Uniti e Messico. Questo luogo è dominato da due famiglie rivali che si fronteggiano seminando il terrore tra la popolazione. Il pistolero, giocando d'astuzia, le farà sterminare a vicenda.",
+      "motivi": [
+        "western: tra i più votati"
+      ],
+      "impronta": "Per un pugno di dollari|257|Sergio Leone"
+    },
+    {
+      "id": "tmdb-826",
+      "tmdbId": 826,
+      "imdbId": "tt0050212",
+      "origine": "scoperta",
+      "titolo": "Il ponte sul fiume Kwai",
+      "titoloOriginale": "The Bridge on the River Kwai",
+      "anno": "1958",
+      "uscitaItalia": "1958-01-30",
+      "regia": "David Lean",
       "generi": [
         "Dramma",
-        "Famiglia"
+        "Storia",
+        "Guerra"
+      ],
+      "paesi": [
+        "Regno Unito"
+      ],
+      "durata": 161,
+      "tagline": "Si estende su un intero nuovo mondo di intrattenimento!",
+      "cast": [
+        "William Holden (Cmdr. Shears)",
+        "Alec Guinness (Col. Nicholson)",
+        "Jack Hawkins (Maj. Warden)",
+        "Sessue Hayakawa (Col. Saito)",
+        "James Donald (Maj. Clipton)",
+        "Geoffrey Horne (Lt. Joyce)"
+      ],
+      "tramaTmdb": "Nella giungla birmana alcuni ufficiali e soldati inglesi sono prigionieri dei giapponesi. Questi ultimi impongono agli inglesi di costruire un ponte, essenziale per i loro trasporti di guerra. I prigionieri si rifiutano di farlo. Ma in un secondo tempo, il colonnello comandante degli inglesi Nicholson, per dimostrare la propria superiorità, si dedica con i suoi alla costruzione di un ponte imponente, mettendosi per così dire in competizione con gli avversari in una specie di paradossale fanatismo patriottico.",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "Il ponte sul fiume Kwai|514|David Lean"
+    },
+    {
+      "id": "tmdb-76203",
+      "tmdbId": 76203,
+      "imdbId": "tt2024544",
+      "origine": "scoperta",
+      "titolo": "12 anni schiavo",
+      "titoloOriginale": "12 Years a Slave",
+      "anno": "2014",
+      "uscitaItalia": "2014-01-23",
+      "regia": "Steve McQueen",
+      "generi": [
+        "Dramma",
+        "Storia"
       ],
       "paesi": [
         "Regno Unito",
         "USA"
       ],
-      "durata": 94,
-      "tagline": "La vera storia di una grande amicizia",
+      "durata": 134,
+      "tagline": "La straordinaria storia vera di Solomon Northup",
       "cast": [
-        "Richard Gere (Parker Wilson)",
-        "Joan Allen (Cate Wilson)",
-        "Sarah Roemer (Andy)",
-        "Cary-Hiroyuki Tagawa (Ken)",
-        "Erick Avari (Jasjeet)",
-        "Robbie Sublett (Michael)"
+        "Chiwetel Ejiofor (Solomon Northup)",
+        "Michael Fassbender (Edwin Epps)",
+        "Lupita Nyong'o (Patsey)",
+        "Benedict Cumberbatch (William Ford)",
+        "Paul Dano (John Tibeats)",
+        "Sarah Paulson (Mary Epps)"
       ],
-      "tramaTmdb": "Hachi è un cucciolo di razza Akita perduto sulla banchina di una stazione da un facchino sbadato. Approdato in America dal lontano Tibet, Hachi è raccolto dall'abbraccio amorevole di Parker Wilson, insegnante di musica ispirato, marito e padre esemplare. Vincendo le resistenze della moglie, Parker lo accoglie nella sua casa e nella sua vita, scandita dai treni, quello delle otto e quello delle cinque. Hachi, deciso a non perdersi un respiro del suo padrone, lo accompagna ogni mattina al binario e lo attende ogni sera nel piazzale della stazione. Tra una partita degli Yankees e una pallina da b",
+      "tramaTmdb": "Il film è basato sull'autobiografia del 1853 di Solomon Northup, un uomo di colore libero che è stato costretto alla schiavitù. L'uomo, istruito, sposato e cittadino di New York, venne attirato a Washington con una offerta di lavoro, per poi essere rapito e ridotto in schiavitù per anni sotto vari padroni. Tornò libero quando un carpentiere canadese e anti-schiavista riuscì a ottenere, assieme alla moglie di Northup, la sua liberazione.",
       "motivi": [
-        "famiglia: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "impronta": "Hachiko - Il tuo migliore amico|600|Lasse Hallström"
+      "impronta": "12 anni schiavo|440|Steve McQueen"
     },
     {
-      "id": "tmdb-1084244",
-      "tmdbId": 1084244,
-      "imdbId": "tt29355505",
+      "id": "tmdb-613",
+      "tmdbId": 613,
+      "imdbId": "tt0363163",
       "origine": "scoperta",
-      "titolo": "Toy Story 5",
-      "titoloOriginale": "Toy Story 5",
-      "anno": "2026",
-      "uscitaItalia": "2026-06-18",
-      "regia": "Andrew Stanton",
+      "titolo": "La caduta - Gli ultimi giorni di Hitler",
+      "titoloOriginale": "Der Untergang",
+      "anno": "2005",
+      "uscitaItalia": "2005-04-29",
+      "regia": "Oliver Hirschbiegel",
       "generi": [
+        "Dramma",
+        "Storia",
+        "Guerra"
+      ],
+      "paesi": [
+        "Austria",
+        "Germania",
+        "Italia"
+      ],
+      "durata": 156,
+      "tagline": "Aprile 1945, una nazione attende la sua... Caduta",
+      "cast": [
+        "Bruno Ganz (Adolf Hitler)",
+        "Alexandra Maria Lara (Traudl Junge)",
+        "Corinna Harfouch (Magda Goebbels)",
+        "Ulrich Matthes (Joseph Goebbels)",
+        "Juliane Köhler (Eva Braun)",
+        "Heino Ferch (Albert Speer)"
+      ],
+      "tramaTmdb": "L'orribile parabola del nazismo racchiusa negli ultimi dodici giorni di Hitler, vissuti nel fondo di un bunker. La storia è narrata dalla sua giovane segretaria, Traudl Junge, che visse quei giorni col Fuhrer e i suoi fedelissimi. L'esercito russo sta ormai circondando Berlino, la capitale è un cumulo di macerie e la sconfitta della Germania è inevitabile. All'interno del bunker, durante i festeggiamenti per il 56° compleanno del Fürhrer, in molti, fra cui il Ministro degli Interni Himmler, pregano Hitler affinché lasci Berlino per un luogo più sicuro. Nel frattempo, in superficie, alcuni raga",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "La caduta - Gli ultimi giorni di Hitler|600|Oliver Hirschbiegel"
+    },
+    {
+      "id": "tmdb-491480",
+      "tmdbId": 491480,
+      "imdbId": "tt7533152",
+      "origine": "scoperta",
+      "titolo": "Il ragazzo che catturò il vento",
+      "titoloOriginale": "The Boy Who Harnessed the Wind",
+      "anno": "2019",
+      "uscitaItalia": "2019-02-14",
+      "regia": "Chiwetel Ejiofor",
+      "generi": [
+        "Dramma",
+        "Storia"
+      ],
+      "paesi": [
+        "Malawi",
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 113,
+      "tagline": null,
+      "cast": [
+        "Maxwell Simba (William Kamkwamba)",
+        "Chiwetel Ejiofor (Trywell Kamkwamba)",
+        "Aïssa Maïga (Agnes Kamkwamba)",
+        "Lily Banda (Annie Kamkwamba)",
+        "Joseph Marcell (Chief Wembe)",
+        "Lemogang Tsipa (Mike Kachigunda)"
+      ],
+      "tramaTmdb": "Contro tutte le difficoltà, un ragazzo di tredici anni in Malawi realizza le sue idee per salvare la sua famiglia e il suo villaggio dalla carestia.",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "Il ragazzo che catturò il vento|148|Chiwetel Ejiofor"
+    },
+    {
+      "id": "tmdb-9023",
+      "tmdbId": 9023,
+      "imdbId": "tt0166813",
+      "origine": "scoperta",
+      "titolo": "Spirit - Cavallo selvaggio",
+      "titoloOriginale": "Spirit: Stallion of the Cimarron",
+      "anno": "2002",
+      "uscitaItalia": "2002-12-19",
+      "regia": "Kelly Asbury",
+      "generi": [
+        "Avventura",
         "Animazione",
+        "Dramma",
         "Famiglia",
-        "Commedia",
-        "Avventura"
+        "Western"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 102,
-      "tagline": "Ciao! Giochiamo!",
+      "durata": 83,
+      "tagline": "Capo. Eroe. Leggenda.",
       "cast": [
-        "Joan Cusack (Jessie (voice))",
-        "Tom Hanks (Woody (voice))",
-        "Tim Allen (Buzz Lightyear (voice))",
-        "Conan O'Brien (Smarty Pants (voice))",
-        "Scarlett Spears (Bonnie (voice))",
-        "Greta Lee (Lilypad (voice))"
+        "Matt Damon (Spirit (voice))",
+        "James Cromwell (The Colonel (voice))",
+        "Daniel Studi (Little Creek (voice))",
+        "Chopper Bernet (Sgt. Adams (voice))",
+        "Jeff LeBeau (Murphy / Railroad Foreman (voice))",
+        "John Rubano (Soldier (voice))"
       ],
-      "tramaTmdb": "Quando Bonnie riceve in regalo un tablet Lilypad e ne diventa ossessionata, per Buzz, Woody, Jessie e il resto della banda, il lavoro si complica enormemente: dovranno affrontare una nuova, temibile minaccia al mondo del gioco.",
+      "tramaTmdb": "Spirit è la storia di un mustang, un cavallo selvaggio, e del suo viaggio nel vecchio west, del suo primo e poco felice incontro con l'uomo, della sua capacità di non essere domato e restare selvaggio, nonostante il rapporto di rispetto creato con il pellerossa Little Creek.",
       "motivi": [
-        "animazione: tra i più votati"
+        "western: tra i più votati"
       ],
-      "impronta": "Toy Story 5|227|Andrew Stanton"
-    },
-    {
-      "id": "tmdb-194",
-      "tmdbId": 194,
-      "imdbId": "tt0211915",
-      "origine": "scoperta",
-      "titolo": "Il favoloso mondo di Amélie",
-      "titoloOriginale": "Le Fabuleux Destin d'Amélie Poulain",
-      "anno": "2002",
-      "uscitaItalia": "2002-01-25",
-      "regia": "Jean-Pierre Jeunet",
-      "generi": [
-        "Commedia",
-        "Romance"
-      ],
-      "paesi": [
-        "Francia",
-        "Germania"
-      ],
-      "durata": 122,
-      "tagline": null,
-      "cast": [
-        "Audrey Tautou (Amélie Poulain)",
-        "Mathieu Kassovitz (Nino Quincampoix)",
-        "Rufus (Raphaël Poulain)",
-        "Serge Merlin (Raymond Dufayel)",
-        "Jamel Debbouze (Lucien)",
-        "Clotilde Mollet (Gina)"
-      ],
-      "tramaTmdb": "Amélie cresce in provincia, siamo in Francia. Suo padre è un medico fin troppo originale: visita ogni mese la figlia, che si agita ogni volta, e crede che sia malata di cuore. La madre, uscita dalla chiesa, viene schiacciata da una suicida. Più grande la ragazza va a Parigi. Fa la cameriera e incontra tanta gente. Il 31 agosto 1997 è il giorno decisivo della sua vita: vede in tv il servizio dulla morte di lady Diana, le cade di mano un tappo di bottiglia che finisce sotto una piastrella, dove Amélie trova una vecchia scatola di cianfrusaglie (figurine, la foto di un calciatore, un ciclista di ",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "impronta": "Il favoloso mondo di Amélie|600|Jean-Pierre Jeunet"
+      "impronta": "Spirit - Cavallo selvaggio|275|Kelly Asbury"
     }
   ]
 }
