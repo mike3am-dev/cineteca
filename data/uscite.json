@@ -75,233 +75,80 @@
     "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs"
   },
   {
-    "tmdbId": 361743,
-    "title": "Top Gun: Maverick",
-    "originalTitle": "Top Gun: Maverick",
-    "release": "2022-05-25",
+    "tmdbId": 414906,
+    "title": "The Batman",
+    "originalTitle": "The Batman",
+    "release": "2022-03-03",
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
       "USA"
     ],
     "fonteIt": null,
-    "saga": "Top Gun - Collezione",
-    "director": "Joseph Kosinski",
+    "saga": "The Batman - Collezione",
+    "director": "Matt Reeves",
     "genres": [
-      "Azione",
-      "Dramma"
-    ],
-    "cast": [
-      "Tom Cruise",
-      "Miles Teller",
-      "Jennifer Connelly",
-      "Bashir Salahuddin",
-      "Jon Hamm",
-      "Charles Parnell",
-      "Monica Barbaro",
-      "Lewis Pullman"
-    ],
-    "castDetail": [
-      {
-        "name": "Tom Cruise",
-        "character": "Capt. Pete 'Maverick' Mitchell",
-        "profile": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
-      },
-      {
-        "name": "Miles Teller",
-        "character": "Lt. Bradley 'Rooster' Bradshaw",
-        "profile": "/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg"
-      },
-      {
-        "name": "Jennifer Connelly",
-        "character": "Penny Benjamin",
-        "profile": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
-      },
-      {
-        "name": "Bashir Salahuddin",
-        "character": "Wo-1. Bernie 'Hondo' Coleman",
-        "profile": "/ZL5MRzjd6kWkvQXqh5mgPY1CKP.jpg"
-      },
-      {
-        "name": "Jon Hamm",
-        "character": "Adm. Beau 'Cyclone' Simpson",
-        "profile": "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
-      },
-      {
-        "name": "Charles Parnell",
-        "character": "Adm. Solomon 'Warlock' Bates",
-        "profile": "/wLywO5xtR97YKtkYb57hXEFpL7j.jpg"
-      },
-      {
-        "name": "Monica Barbaro",
-        "character": "Lt. Natasha 'Phoenix' Trace",
-        "profile": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
-      },
-      {
-        "name": "Lewis Pullman",
-        "character": "Lt. Robert 'Bob' Floyd",
-        "profile": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
-      }
-    ],
-    "runtime": 131,
-    "plot": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, fino alla missione che richiederà il sacrificio ultimo di quelli che sceglieranno di parteciparvi.",
-    "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
-    "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-    "trailer": "https://www.youtube.com/watch?v=95j_EVjYI_M"
-  },
-  {
-    "tmdbId": 1317288,
-    "title": "Marty Supreme",
-    "originalTitle": "Marty Supreme",
-    "release": "2026-01-22",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Josh Safdie",
-    "genres": [
-      "Dramma",
+      "Crime",
+      "Mistero",
       "Thriller"
     ],
     "cast": [
-      "Timothée Chalamet",
-      "Gwyneth Paltrow",
-      "Odessa A'zion",
-      "Kevin O'Leary",
-      "Tyler, The Creator",
-      "Fran Drescher",
-      "Abel Ferrara",
-      "Emory Cohen"
+      "Robert Pattinson",
+      "Zoë Kravitz",
+      "Jeffrey Wright",
+      "Colin Farrell",
+      "Paul Dano",
+      "John Turturro",
+      "Andy Serkis",
+      "Peter Sarsgaard"
     ],
     "castDetail": [
       {
-        "name": "Timothée Chalamet",
-        "character": "Marty Mauser",
-        "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        "name": "Robert Pattinson",
+        "character": "Bruce Wayne / The Batman",
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
       },
       {
-        "name": "Gwyneth Paltrow",
-        "character": "Kay Stone",
-        "profile": "/r4wbWWEEjmtRFZ0GU10XbLTgp47.jpg"
+        "name": "Zoë Kravitz",
+        "character": "Selina Kyle",
+        "profile": "/n0mhAgmY6eJQmA7kaugsTZEJgHo.jpg"
       },
       {
-        "name": "Odessa A'zion",
-        "character": "Rachel Mizler",
-        "profile": "/5Q0Z5O3nkZH5JvueTyc2q0anw2B.jpg"
+        "name": "Jeffrey Wright",
+        "character": "Lt. James Gordon",
+        "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
       },
       {
-        "name": "Kevin O'Leary",
-        "character": "Milton Rockwell",
-        "profile": "/eUDfTddvXHOAZR5Sh1hs3IVF5mb.jpg"
+        "name": "Colin Farrell",
+        "character": "Oz / The Penguin",
+        "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
       },
       {
-        "name": "Tyler, The Creator",
-        "character": "Wally",
-        "profile": "/xZj0YBXwS5qYhDqA3pG8oQYsn6j.jpg"
+        "name": "Paul Dano",
+        "character": "The Riddler",
+        "profile": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
       },
       {
-        "name": "Fran Drescher",
-        "character": "Rebecca Mauser",
-        "profile": "/6IQlygYDyxuIRD5j9lPluknYoJp.jpg"
+        "name": "John Turturro",
+        "character": "Carmine Falcone",
+        "profile": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
       },
       {
-        "name": "Abel Ferrara",
-        "character": "Ezra Mishkin",
-        "profile": "/wdOxXWyxE3HjrtdeOJvc9xB5eUv.jpg"
+        "name": "Andy Serkis",
+        "character": "Alfred",
+        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
       },
       {
-        "name": "Emory Cohen",
-        "character": "Ira Mizler",
-        "profile": "/mtummZcNxmcJQ1JIoQUcV3Fwb3.jpg"
+        "name": "Peter Sarsgaard",
+        "character": "District Attorney Gil Colson",
+        "profile": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
       }
     ],
-    "runtime": 149,
-    "plot": "Marty Mauser (Timothée Chalamet) è un venditore di scarpe con un’irrefrenabile ossessione per il ping pong che si muove nella New York degli anni ’50 fra truffe, scommesse, passioni proibite e sogni di gloria. Un’esistenza rocambolesca per un personaggio larger than life, eccentrico e ambiziosissimo, smodato e leggendario.",
-    "poster": "/et9WEOYIel2xTEPL1xwBkifgO2V.jpg",
-    "backdrop": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-    "trailer": "https://www.youtube.com/watch?v=nEZq1gcyoD0"
-  },
-  {
-    "tmdbId": 1226863,
-    "title": "Super Mario Galaxy - Il film",
-    "originalTitle": "The Super Mario Galaxy Movie",
-    "release": "2026-04-01",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Giappone",
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "Super Mario - Collezione",
-    "director": "Michael Jelenic",
-    "genres": [
-      "Famiglia",
-      "Commedia",
-      "Avventura",
-      "Fantasy",
-      "Animazione"
-    ],
-    "cast": [
-      "Chris Pratt",
-      "Charlie Day",
-      "Anya Taylor-Joy",
-      "Jack Black",
-      "Keegan-Michael Key",
-      "Benny Safdie",
-      "Donald Glover",
-      "Glen Powell"
-    ],
-    "castDetail": [
-      {
-        "name": "Chris Pratt",
-        "character": "Mario (voice)",
-        "profile": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg"
-      },
-      {
-        "name": "Charlie Day",
-        "character": "Luigi (voice)",
-        "profile": "/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg"
-      },
-      {
-        "name": "Anya Taylor-Joy",
-        "character": "Princess Peach (voice)",
-        "profile": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
-      },
-      {
-        "name": "Jack Black",
-        "character": "Bowser (voice)",
-        "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-      },
-      {
-        "name": "Keegan-Michael Key",
-        "character": "Toad (voice)",
-        "profile": "/xmdzYXP9j87a43FSiL138nLesuS.jpg"
-      },
-      {
-        "name": "Benny Safdie",
-        "character": "Bowser Jr. (voice)",
-        "profile": "/u10A5DpUYRB1zMF7YoGYcyvhois.jpg"
-      },
-      {
-        "name": "Donald Glover",
-        "character": "Yoshi (voice)",
-        "profile": "/jqVkQfeeEmdga1G0jpBwwXXwwSK.jpg"
-      },
-      {
-        "name": "Glen Powell",
-        "character": "Fox McCloud (voice)",
-        "profile": "/7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg"
-      }
-    ],
-    "runtime": 105,
-    "plot": "Mario e Luigi, i gemelli idraulici, applicano il loro motto \"Let's-a-go\" per risolvere i problemi di ogni giorno nella loro nuova casa del Regno dei Funghi. Mentre sono impegnati ad aiutare la Principessa Peach e a riportare sulla retta via Bowser, rimpicciolito e imprigionato, incontrano un nuovo compagno: Yoshi. La festa di compleanno della Principessa Peach dà luogo a un'avventura galattica, che vede i due fratelli lanciarsi nello spazio per fermare i loschi piani di Bowser Jr. e salvare la principessa Rosalinda.",
-    "poster": "/pxH7Hqg8dSROSunEQyUPLtTeEQy.jpg",
-    "backdrop": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-    "trailer": "https://www.youtube.com/watch?v=9BqzYJ1rHbw"
+    "runtime": 176,
+    "plot": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carmine Falcone e Edward Nashton alias l’Enigmista. Mentre le prove iniziano a condurlo più vicino alla soluzione e la portata dei piani del malfattore diventa chiara, Batman deve stringere nuove alleanze, smascherare il colpevole e rendere giustizia all’abuso di potere e alla corruzione che da tempo affliggono Gotham City.",
+    "poster": "/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
+    "backdrop": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+    "trailer": "https://www.youtube.com/watch?v=JKjSqs5czLA"
   },
   {
     "tmdbId": 1325734,
@@ -335,7 +182,7 @@
       {
         "name": "Zendaya",
         "character": "Emma",
-        "profile": "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
       },
       {
         "name": "Robert Pattinson",
@@ -453,84 +300,8 @@
     "runtime": 173,
     "plot": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
     "poster": "/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
-    "backdrop": "/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+    "backdrop": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
     "trailer": "https://www.youtube.com/watch?v=A7OOx5-0iq8"
-  },
-  {
-    "tmdbId": 969681,
-    "title": "Spider-Man: Brand New Day",
-    "originalTitle": "Spider-Man: Brand New Day",
-    "release": "2026-07-29",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": "Spider-Man (MCU) - Collezione",
-    "director": "Destin Daniel Cretton",
-    "genres": [
-      "Fantascienza",
-      "Azione",
-      "Avventura"
-    ],
-    "cast": [
-      "Tom Holland",
-      "Sadie Sink",
-      "Tramell Tillman",
-      "Zendaya",
-      "Jacob Batalon",
-      "Jon Bernthal",
-      "Mark Ruffalo",
-      "Florence Pugh"
-    ],
-    "castDetail": [
-      {
-        "name": "Tom Holland",
-        "character": "Peter Parker / Spider-Man",
-        "profile": "/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
-      },
-      {
-        "name": "Sadie Sink",
-        "character": "Jean Grey",
-        "profile": "/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg"
-      },
-      {
-        "name": "Tramell Tillman",
-        "character": "William 'Bill' Metzger",
-        "profile": "/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
-      },
-      {
-        "name": "Zendaya",
-        "character": "MJ",
-        "profile": "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
-      },
-      {
-        "name": "Jacob Batalon",
-        "character": "Ned Leeds",
-        "profile": "/53YhaL4xw4Sb1ssoHkeSSBaO29c.jpg"
-      },
-      {
-        "name": "Jon Bernthal",
-        "character": "Frank Castle / Punisher",
-        "profile": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg"
-      },
-      {
-        "name": "Mark Ruffalo",
-        "character": "Bruce Banner / Hulk",
-        "profile": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg"
-      },
-      {
-        "name": "Florence Pugh",
-        "character": "Yelena Belova / Black Widow",
-        "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
-      }
-    ],
-    "runtime": 144,
-    "plot": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
-    "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-    "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-    "trailer": "https://www.youtube.com/watch?v=W2OheZ8Pj74"
   },
   {
     "tmdbId": 1101383,
@@ -902,6 +673,81 @@
     "trailer": "https://www.youtube.com/watch?v=M4T73uO9VxQ"
   },
   {
+    "tmdbId": 1154730,
+    "title": "La Gradiva",
+    "originalTitle": "La Gradiva",
+    "release": "2026-11-12",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Francia",
+      "Italia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Marine Atlan",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Colas Quignard",
+      "Antonia Buresi",
+      "Mitia Capellier-Audat",
+      "Suzanne Gerin",
+      "Hadya Fofana",
+      "Rouge Isaac",
+      "Lou-Ann Le Glorennec",
+      "Chamathka Warahena"
+    ],
+    "castDetail": [
+      {
+        "name": "Colas Quignard",
+        "character": "Toni",
+        "profile": "/vIY4CJLEWSXUfY6cToAN1ksjCV3.jpg"
+      },
+      {
+        "name": "Antonia Buresi",
+        "character": "Madame Mercier",
+        "profile": "/6lVl1wqOXHxlCkmcn0hyuqQsnb6.jpg"
+      },
+      {
+        "name": "Mitia Capellier-Audat",
+        "character": "James",
+        "profile": "/x4eF5Bc3MxbGegigdl3aoa2cq4N.jpg"
+      },
+      {
+        "name": "Suzanne Gerin",
+        "character": "Suzanne",
+        "profile": "/pizIn0UyhS4W1Yyv9dgalXyhlhl.jpg"
+      },
+      {
+        "name": "Hadya Fofana",
+        "character": "Angela",
+        "profile": null
+      },
+      {
+        "name": "Rouge Isaac",
+        "character": "Amaury",
+        "profile": null
+      },
+      {
+        "name": "Lou-Ann Le Glorennec",
+        "character": "Constance",
+        "profile": null
+      },
+      {
+        "name": "Chamathka Warahena",
+        "character": "Chamathka",
+        "profile": null
+      }
+    ],
+    "runtime": 145,
+    "plot": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
+    "poster": "/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
+    "backdrop": "/afIh0heLLZ9Yne6zaxP8haQ9CRl.jpg",
+    "trailer": "https://www.youtube.com/watch?v=9vD0Euyk0a4"
+  },
+  {
     "tmdbId": 1567605,
     "title": "Scrooge e gli spiriti del Natale",
     "originalTitle": "Ebenezer",
@@ -1051,7 +897,7 @@
     "runtime": 159,
     "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
     "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
-    "backdrop": "/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+    "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
     "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo"
   },
   {
@@ -1318,7 +1164,7 @@
       {
         "name": "Reggie Absolom",
         "character": "Arlo Baker",
-        "profile": "/xm5tTBhdtljTh4hugT4ap0HX3Rd.jpg"
+        "profile": "/w6sVPpoxQ6veVEzWCPV96nFRHm4.jpg"
       },
       {
         "name": "Cara Delevingne",
@@ -1694,7 +1540,7 @@
     "castDetail": [
       {
         "name": "Robert Downey Jr.",
-        "character": "Victor von Doom  / Doctor Doom",
+        "character": "Victor von Doom",
         "profile": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
       },
       {
@@ -1709,7 +1555,7 @@
       },
       {
         "name": "Pedro Pascal",
-        "character": "Reed Richards / Mister Fantastic",
+        "character": "Reed Richards / Mr. Fantastic",
         "profile": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
       },
       {
@@ -1755,7 +1601,7 @@
     "director": "Denis Villeneuve",
     "genres": [
       "Fantascienza",
-      "Avventura"
+      "Dramma"
     ],
     "cast": [
       "Timothée Chalamet",
@@ -1776,7 +1622,7 @@
       {
         "name": "Zendaya",
         "character": "Chani",
-        "profile": "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
       },
       {
         "name": "Jason Momoa",
@@ -1836,10 +1682,10 @@
       "Sabrina Ferilli",
       "Luca Argentero",
       "Miguel Ángel Silvestre",
-      "Mara Venier",
       "Geppi Cucciari",
-      "Liliana Bottone",
-      "Erik Tonelli"
+      "Mara Venier",
+      "Amanda Lear",
+      "Milena Vukotić"
     ],
     "castDetail": [
       {
@@ -1849,38 +1695,38 @@
       },
       {
         "name": "Sabrina Ferilli",
-        "character": "",
+        "character": "Laura",
         "profile": "/qb6NEkjxcO9JeApIphcQPevm5SL.jpg"
       },
       {
         "name": "Luca Argentero",
-        "character": "",
+        "character": "Giancarlo",
         "profile": "/m0vXuiMCBxSmDOfYuM1oFGI4qrv.jpg"
       },
       {
         "name": "Miguel Ángel Silvestre",
-        "character": "",
+        "character": "Leon",
         "profile": "/ft14HqAFsvk0o2m5rOXrfYUI4KA.jpg"
       },
       {
-        "name": "Mara Venier",
-        "character": "",
-        "profile": "/offh2VeyKKGPBRhRVkehVT2e5Hv.jpg"
-      },
-      {
         "name": "Geppi Cucciari",
-        "character": "",
+        "character": "Mariella",
         "profile": "/aDU8qjYqrdYSyrHEusBAwmypIGI.jpg"
       },
       {
-        "name": "Liliana Bottone",
-        "character": "",
-        "profile": "/sVAf55E4wRnw7s30VNijWibcVTF.jpg"
+        "name": "Mara Venier",
+        "character": "Gilda",
+        "profile": "/offh2VeyKKGPBRhRVkehVT2e5Hv.jpg"
       },
       {
-        "name": "Erik Tonelli",
-        "character": "",
-        "profile": "/wyFJKe1b9oUdPsTwBXAUeyHUmFK.jpg"
+        "name": "Amanda Lear",
+        "character": "Sig.ra Cardini",
+        "profile": "/6rgnu2KQVpjMmHpF2ShUUOagrCi.jpg"
+      },
+      {
+        "name": "Milena Vukotić",
+        "character": "Monica",
+        "profile": "/k4dsiarmq3s5kryz7MxSIQcrPRR.jpg"
       }
     ],
     "runtime": 136,
@@ -2002,7 +1848,7 @@
       {
         "name": "Andrew Scott",
         "character": "Ian Charleson",
-        "profile": "/akbGBP3RI4siNLPr8Pa6YcD2NJt.jpg"
+        "profile": "/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
       },
       {
         "name": "Olivia Colman",
@@ -3429,7 +3275,7 @@
       {
         "name": "Milo Quifes",
         "character": "Carlos",
-        "profile": "/vniYP6wozDkntBQImES2kJrBSOW.jpg"
+        "profile": "/cdRaJG0WZklQSPmTMkUnKMkJGqj.jpg"
       },
       {
         "name": "Lola Dueñas",
@@ -3763,7 +3609,7 @@
     "runtime": 83,
     "plot": "Tokyo, 2029. Le reti telematiche controllano tutti i meccanismi economici e di produzione, i creatori di software sono una delle risorse indispensabili delle grandi potenze mondiali, e gli Hackers informatici rappresentano una risorsa fondamentale per le grandi organizzazioni criminali, adattatesi alla rivoluzione digitale che ha invaso il mondo. In questo mondo, i cyborgs sono stati in grado di infrangere i limiti degli esseri umani e si sono imposti, grazie ai loro impianti bionici, in ogni settore della vita quotidiana, superiori a semplici androidi, perchè mantengono ancora l'essenza (lo spirito) della razza umana.",
     "poster": "/z9S9V4vtVJqyHxFfI8HFWCobdrH.jpg",
-    "backdrop": "/jIpagj2Dud9g3ZVJFvaWikEWsYz.jpg",
+    "backdrop": "/gTRXgigmgKpeJjW07iq686HZyBD.jpg",
     "trailer": "https://www.youtube.com/watch?v=juwBckiYNFE"
   },
   {
@@ -4155,7 +4001,7 @@
       {
         "name": "Andrew Garfield",
         "character": "Sam Altman",
-        "profile": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg"
+        "profile": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
       },
       {
         "name": "Jura Borisov",
@@ -4507,7 +4353,7 @@
     "runtime": 115,
     "plot": "New York, Queens, 1986. Gary e Irwin Pearl sono fratelli che tutto oppone. Il primo senza famiglia, una carriera nella polizia alle spalle e un futuro di guai contro la mafia russa, il secondo sposato con prole, una vita modesta e un futuro sognato per i suoi figli. Forse per questo si lascia trascinare da Gary in un'impresa potenzialmente redditizia di pulizia del canale di Gowanus a Brooklyn. Un gioco da ragazzi ma un semplice malinteso con la mafia russa innesca una terribile catena di eventi. Il terrore si installa in seno alla famiglia Pearl e Gary promette di rimettere le cose a posto.",
     "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-    "backdrop": "/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+    "backdrop": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
     "trailer": "https://www.youtube.com/watch?v=FrK2Zv8QKXA"
   },
   {
@@ -4617,7 +4463,7 @@
       {
         "name": "Sandra Hüller",
         "character": "Rose",
-        "profile": "/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg"
+        "profile": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
       },
       {
         "name": "Caro Braun",
@@ -4930,7 +4776,7 @@
       {
         "name": "Jacob Elordi",
         "character": "The Creature",
-        "profile": "/9FGS8AGjVNtpWuUeoipYWR23sRZ.jpg"
+        "profile": "/mt0Nl8IdUEuDf0Du9aT4fGWxkFp.jpg"
       },
       {
         "name": "Christoph Waltz",
@@ -4968,84 +4814,6 @@
     "poster": "/73Lhoexx9xTjTBVsb5UUqqOzmH3.jpg",
     "backdrop": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
     "trailer": "https://www.youtube.com/watch?v=tbo4UP9HlNY"
-  },
-  {
-    "tmdbId": 1090869,
-    "title": "Il Signore degli Anelli - La caccia a Gollum",
-    "originalTitle": "The Lord of the Rings: The Hunt for Gollum",
-    "release": null,
-    "releaseFonte": null,
-    "suggeribile": false,
-    "countries": [
-      "New Zealand",
-      "Regno Unito",
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Andy Serkis",
-    "genres": [
-      "Fantasy",
-      "Avventura",
-      "Azione"
-    ],
-    "cast": [
-      "Andy Serkis",
-      "Ian McKellen",
-      "Kate Winslet",
-      "Jamie Dornan",
-      "Leo Woodall",
-      "Lee Pace",
-      "Elijah Wood",
-      "Anya Taylor-Joy"
-    ],
-    "castDetail": [
-      {
-        "name": "Andy Serkis",
-        "character": "Gollum / Sméagol",
-        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
-      },
-      {
-        "name": "Ian McKellen",
-        "character": "Gandalf",
-        "profile": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
-      },
-      {
-        "name": "Kate Winslet",
-        "character": "Marigol",
-        "profile": "/cPRq7uH3PIFcHilP15BrMKunink.jpg"
-      },
-      {
-        "name": "Jamie Dornan",
-        "character": "Strider",
-        "profile": "/qmTiAm3LII5moykSriVkJCeysKC.jpg"
-      },
-      {
-        "name": "Leo Woodall",
-        "character": "Halvard",
-        "profile": "/aurLg09FobKlhY3fNLg2xyiNBaZ.jpg"
-      },
-      {
-        "name": "Lee Pace",
-        "character": "Thranduil",
-        "profile": "/eeTc0d2AX1vFYVxZ6Qw7qZpg4Tz.jpg"
-      },
-      {
-        "name": "Elijah Wood",
-        "character": "Frodo Baggins",
-        "profile": "/7UKRbJBNG7mxBl2QQc5XsAh6F8B.jpg"
-      },
-      {
-        "name": "Anya Taylor-Joy",
-        "character": "Seren",
-        "profile": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
-      }
-    ],
-    "runtime": 0,
-    "plot": "Ambientata tra gli eventi de Lo Hobbit e quelli de Il Signore degli Anelli, la storia segue Gandalf e Aragorn nella ricerca di Gollum, nella speranza di scoprire ciò che sa sull'Anello trovato da Bilbo Baggins.",
-    "poster": "/wTOA3zswx4wBZpdqOBE17tFA53F.jpg",
-    "backdrop": "/utOHI8ahsSHVj4iDSTkfqUz4CMI.jpg",
-    "trailer": "https://www.youtube.com/watch?v=xzusELQ8lJU"
   },
   {
     "tmdbId": 940009,
@@ -5122,7 +4890,160 @@
     "runtime": 120,
     "plot": "A Metropia, una gigantesca città in un futuro alternativo vista dal 1939, l'investigatore privato Raymond Gunn viene coinvolto in un caso che coinvolge alieni, omicidio e una star multimediale di nome Venus Nova.",
     "poster": "/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
-    "backdrop": "/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+    "backdrop": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
     "trailer": "https://www.youtube.com/watch?v=JqMGVVAVYsk"
+  },
+  {
+    "tmdbId": 1370191,
+    "title": "Tender Loving Care",
+    "originalTitle": "Tender Loving Care",
+    "release": null,
+    "releaseFonte": null,
+    "suggeribile": false,
+    "countries": [
+      "Regno Unito",
+      "USA",
+      "Singapore"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Mike Leigh",
+    "genres": [
+      "Dramma",
+      "Commedia"
+    ],
+    "cast": [
+      "Marion Bailey",
+      "Paul Jesson",
+      "Kate O'Flynn",
+      "Alice Bailey Johnson",
+      "Tilly Vosburgh",
+      "Alan Williams",
+      "Diveen Henry",
+      "Kaedon Skerritt"
+    ],
+    "castDetail": [
+      {
+        "name": "Marion Bailey",
+        "character": "Birdie",
+        "profile": "/iyPvGc96bD8IfdIPPESYcWrF97g.jpg"
+      },
+      {
+        "name": "Paul Jesson",
+        "character": "Geoff",
+        "profile": "/zh8toYAO0B3e5tgSOxak6qbMIua.jpg"
+      },
+      {
+        "name": "Kate O'Flynn",
+        "character": "Amy",
+        "profile": "/xgQteVK9coyTuXc40WJIyx3TxfU.jpg"
+      },
+      {
+        "name": "Alice Bailey Johnson",
+        "character": "Rosie",
+        "profile": "/9VREBnqElC2J0sIvcoB4NncVncQ.jpg"
+      },
+      {
+        "name": "Tilly Vosburgh",
+        "character": "Josie",
+        "profile": "/hWMYSUVwj8VtjlCvsMLFMzCey6v.jpg"
+      },
+      {
+        "name": "Alan Williams",
+        "character": "George",
+        "profile": "/hvfjcPUtKkbBewvJdJ6uGutwS51.jpg"
+      },
+      {
+        "name": "Diveen Henry",
+        "character": "Nurse",
+        "profile": "/qZTtfvexoz9FceMoi19J8ESDMbH.jpg"
+      },
+      {
+        "name": "Kaedon Skerritt",
+        "character": "Kadim",
+        "profile": null
+      }
+    ],
+    "runtime": 108,
+    "plot": "",
+    "poster": "/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
+    "backdrop": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+    "trailer": "https://www.youtube.com/watch?v=t-yPlxz2i3Y"
+  },
+  {
+    "tmdbId": 806704,
+    "title": "The Batman: Part II",
+    "originalTitle": "The Batman: Part II",
+    "release": null,
+    "releaseFonte": null,
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "The Batman - Collezione",
+    "director": "Matt Reeves",
+    "genres": [
+      "Mistero",
+      "Dramma",
+      "Crime"
+    ],
+    "cast": [
+      "Robert Pattinson",
+      "Jeffrey Wright",
+      "Andy Serkis",
+      "Colin Farrell",
+      "Jayme Lawson",
+      "Gil Perez-Abraham",
+      "Scarlett Johansson",
+      "Sebastian Stan"
+    ],
+    "castDetail": [
+      {
+        "name": "Robert Pattinson",
+        "character": "Bruce Wayne / The Batman",
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+      },
+      {
+        "name": "Jeffrey Wright",
+        "character": "Lt. James Gordon",
+        "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
+      },
+      {
+        "name": "Andy Serkis",
+        "character": "Alfred",
+        "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
+      },
+      {
+        "name": "Colin Farrell",
+        "character": "Oz / The Penguin",
+        "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
+      },
+      {
+        "name": "Jayme Lawson",
+        "character": "Bella Reál",
+        "profile": "/1PQmquJ3LRnTnUnut0UZBLZuBuO.jpg"
+      },
+      {
+        "name": "Gil Perez-Abraham",
+        "character": "Officer Martinez",
+        "profile": "/qHSIqXt9uZtrHLv7vhAnQpxcLrw.jpg"
+      },
+      {
+        "name": "Scarlett Johansson",
+        "character": "Gilda Dent",
+        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+      },
+      {
+        "name": "Sebastian Stan",
+        "character": "Harvey Dent",
+        "profile": "/v20RLWst39klatsqUgSrwHxhwee.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "",
+    "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
+    "backdrop": "/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg",
+    "trailer": null
   }
 ]
