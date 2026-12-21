@@ -1,4 +1,69 @@
 {
-  "preparato": "2026-12-21T12:46:03.160Z",
-  "film": []
+  "preparato": "2026-12-21T19:25:07.932Z",
+  "film": [
+    {
+      "id": "tmdb-1421903",
+      "tmdbId": 1421903,
+      "imdbId": "tt35514120",
+      "origine": "trailer",
+      "titolo": "Werwulf",
+      "titoloOriginale": "Werwulf",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-01",
+      "regia": "Robert Eggers",
+      "generi": [
+        "Horror",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 120,
+      "tagline": null,
+      "cast": [
+        "Aaron Taylor-Johnson (Man)",
+        "Lily-Rose Depp (Woman)",
+        "Willem Dafoe (Old Hunter)",
+        "Vidal Arzoni (Young Man)",
+        "Bodhi Rae Breathnach (Girl)",
+        "Ralph Ineson (Tall Hunter)"
+      ],
+      "tramaTmdb": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
+      "motivi": [],
+      "impronta": "Werwulf|229|Robert Eggers"
+    },
+    {
+      "id": "tmdb-1422041",
+      "tmdbId": 1422041,
+      "imdbId": "tt35511966",
+      "origine": "trailer",
+      "titolo": "La bola negra",
+      "titoloOriginale": "La bola negra",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Javier Ambrossi",
+      "generi": [
+        "Dramma",
+        "Guerra"
+      ],
+      "paesi": [
+        "Spagna",
+        "Francia"
+      ],
+      "durata": 159,
+      "tagline": null,
+      "cast": [
+        "Guitarricadelafuente (Sebastián)",
+        "Miguel Bernardeau (Rafael)",
+        "Carlos González (Alberto)",
+        "Milo Quifes (Carlos)",
+        "Lola Dueñas (Teresa)",
+        "Penélope Cruz (Nené Romero)"
+      ],
+      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "motivi": [],
+      "impronta": "La bola negra|173|Javier Ambrossi"
+    }
+  ]
 }
