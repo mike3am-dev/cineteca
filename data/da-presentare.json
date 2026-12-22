@@ -1,6 +1,39 @@
 {
-  "preparato": "2026-12-22T12:29:49.573Z",
+  "preparato": "2026-12-22T17:12:19.536Z",
   "film": [
+    {
+      "id": "tmdb-1177369",
+      "tmdbId": 1177369,
+      "imdbId": "tt29873948",
+      "origine": "trailer",
+      "titolo": "The Legend of Zelda",
+      "titoloOriginale": "The Legend of Zelda",
+      "anno": "2027",
+      "uscitaItalia": "2027-04-29",
+      "regia": "Wes Ball",
+      "generi": [
+        "Azione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Giappone",
+        "USA"
+      ],
+      "durata": null,
+      "tagline": null,
+      "cast": [
+        "Benjamin Evan Ainsworth (Link)",
+        "Bo Bragason (Princess Zelda)",
+        "Uli Latukefu (Ganondorf)",
+        "Dichen Lachman (Impa)",
+        "Sam Neill (King Rhoam)",
+        "Yvonne Strahovski"
+      ],
+      "tramaTmdb": null,
+      "motivi": [],
+      "impronta": "The Legend of Zelda|0|Wes Ball"
+    },
     {
       "id": "tmdb-1421903",
       "tmdbId": 1421903,
