@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-21T19:25:07.932Z",
+  "preparato": "2026-12-22T02:51:28.088Z",
   "film": [
     {
       "id": "tmdb-1421903",
@@ -12,8 +12,7 @@
       "uscitaItalia": "2027-01-01",
       "regia": "Robert Eggers",
       "generi": [
-        "Horror",
-        "Fantasy"
+        "Horror"
       ],
       "paesi": [
         "Regno Unito",
@@ -34,36 +33,381 @@
       "impronta": "Werwulf|229|Robert Eggers"
     },
     {
-      "id": "tmdb-1422041",
-      "tmdbId": 1422041,
-      "imdbId": "tt35511966",
+      "id": "tmdb-1078446",
+      "tmdbId": 1078446,
+      "imdbId": "tt32432428",
       "origine": "trailer",
-      "titolo": "La bola negra",
-      "titoloOriginale": "La bola negra",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-14",
-      "regia": "Javier Ambrossi",
+      "titolo": "Un'altra notte violenta e silenziosa",
+      "titoloOriginale": "Violent Night 2",
+      "anno": "2026",
+      "uscitaItalia": "2026-12-03",
+      "regia": "Tommy Wirkola",
       "generi": [
-        "Dramma",
-        "Guerra"
+        "Azione",
+        "Commedia"
       ],
       "paesi": [
-        "Spagna",
-        "Francia"
+        "USA"
       ],
-      "durata": 159,
+      "durata": 110,
+      "tagline": "Babbo Natale è tornato",
+      "cast": [
+        "David Harbour (Santa Claus)",
+        "Jared Harris (Mason)",
+        "Daniela Melchior (Erica)",
+        "Kristen Bell (Mrs. Claus)",
+        "Joe Pantoliano (Hartman)",
+        "Maxwell Jacob Friedman (Denny)"
+      ],
+      "tramaTmdb": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell",
+      "motivi": [],
+      "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
+    },
+    {
+      "id": "tmdb-186",
+      "tmdbId": 186,
+      "imdbId": "tt0425210",
+      "origine": "scoperta",
+      "titolo": "Slevin - Patto criminale",
+      "titoloOriginale": "Lucky Number Slevin",
+      "anno": "2006",
+      "uscitaItalia": "2006-08-25",
+      "regia": "Paul McGuigan",
+      "generi": [
+        "Dramma",
+        "Thriller",
+        "Crime",
+        "Mistero"
+      ],
+      "paesi": [
+        "Canada",
+        "Germania",
+        "Regno Unito"
+      ],
+      "durata": 110,
+      "tagline": "Il momento, il luogo, il numero sbagliato.",
+      "cast": [
+        "Josh Hartnett (Slevin)",
+        "Morgan Freeman (The Boss)",
+        "Ben Kingsley (The Rabbi)",
+        "Lucy Liu (Lindsey)",
+        "Bruce Willis (Mr. Goodkat)",
+        "Stanley Tucci (Det. Brikowski)"
+      ],
+      "tramaTmdb": "New York. A causa di uno scambio di identità Slevin rimane coinvolto nella guerra ordita da due capi criminali acerrimi nemici: Il Rabbino e Il Boss. Slevin è costantemente sorvegliato dall'inflessibile Detective Brikowski e dallo scellerato assassino Goodkat. Per riuscire ad uscirne vivo Slevin dovrà tramare un'ingegnosa congiura...",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "Slevin - Patto criminale|335|Paul McGuigan"
+    },
+    {
+      "id": "tmdb-11906",
+      "tmdbId": 11906,
+      "imdbId": "tt0076786",
+      "origine": "scoperta",
+      "titolo": "Suspiria",
+      "titoloOriginale": "Suspiria",
+      "anno": "1977",
+      "uscitaItalia": "1977-02-01",
+      "regia": "Dario Argento",
+      "generi": [
+        "Horror",
+        "Mistero"
+      ],
+      "paesi": [
+        "Italia"
+      ],
+      "durata": 98,
       "tagline": null,
       "cast": [
-        "Guitarricadelafuente (Sebastián)",
-        "Miguel Bernardeau (Rafael)",
-        "Carlos González (Alberto)",
-        "Milo Quifes (Carlos)",
-        "Lola Dueñas (Teresa)",
-        "Penélope Cruz (Nené Romero)"
+        "Jessica Harper (Suzy Bannion)",
+        "Stefania Casini (Sara Simms)",
+        "Flavio Bucci (Daniel)",
+        "Miguel Bosé (Mark)",
+        "Barbara Magnolfi (Olga Ivanova)",
+        "Susanna Javicoli (Sonia)"
       ],
-      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
-      "motivi": [],
-      "impronta": "La bola negra|173|Javier Ambrossi"
+      "tramaTmdb": "Susy va a Friburgo per iscriversi a un'accademia di danza, ma un paio di compagne vengono massacrate in maniera orripilante. Sull'edificio che ospita la scuola, una vecchia costruzione isolata e immersa in un bosco, grava un'antica maledizione e la direttrice sembra essere in comunicazione con l'aldilà. O meglio, con una strega dura a morire...",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Suspiria|346|Dario Argento"
+    },
+    {
+      "id": "tmdb-36685",
+      "tmdbId": 36685,
+      "imdbId": "tt0073629",
+      "origine": "scoperta",
+      "titolo": "The Rocky Horror Picture Show",
+      "titoloOriginale": "The Rocky Horror Picture Show",
+      "anno": "1975",
+      "uscitaItalia": "1975-09-29",
+      "regia": "Jim Sharman",
+      "generi": [
+        "Commedia",
+        "Fantascienza",
+        "Horror"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA",
+        "Netherlands Antilles"
+      ],
+      "durata": 95,
+      "tagline": "Irriverente. Trasgressivo. Sexy.",
+      "cast": [
+        "Tim Curry (Dr. Frank-N-Furter)",
+        "Susan Sarandon (Janet Weiss)",
+        "Barry Bostwick (Brad Majors)",
+        "Richard O'Brien (Riff Raff)",
+        "Patricia Quinn (Magenta)",
+        "Nell Campbell (Columbia)"
+      ],
+      "tramaTmdb": "Janet e Brad, due fidanzati molto pudichi, trovano rifugio da un temporale in un castello inquietante. Il non meno inquietante maggiordomo Riff Raff li introduce al padrone di casa, il Dr. Frank-N-Furter, abbigliato solo di tacchi a spillo, calze a rete, baby doll e guanti di pizzo. Sono capitati in un'occasione molto speciale: la convention dei trans-vestiti della Transilvania, il fatidico momento in cui Frank-N-Furter darà vita a Rocky, la perfetta creatura sessuale. I due fidanzatini sono sconvolti dai bizzarri personaggi che abitano il castello ma sono costretti a rimanere per la notte, ch",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "The Rocky Horror Picture Show|600|Jim Sharman"
+    },
+    {
+      "id": "tmdb-9426",
+      "tmdbId": 9426,
+      "imdbId": "tt0091064",
+      "origine": "scoperta",
+      "titolo": "La mosca",
+      "titoloOriginale": "The Fly",
+      "anno": "1987",
+      "uscitaItalia": "1987-01-08",
+      "regia": "David Cronenberg",
+      "generi": [
+        "Horror",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 100,
+      "tagline": "Abbiate paura. Molta paura.",
+      "cast": [
+        "Jeff Goldblum (Seth Brundle)",
+        "Geena Davis (Veronica Quaife)",
+        "John Getz (Stathis Borans)",
+        "Joy Boushel (Tawny)",
+        "Leslie Carlson (Dr. Cheevers)",
+        "George Chuvalo (Marky)"
+      ],
+      "tramaTmdb": "Lo scienziato Seth Brundle inventa una macchina in grado di teletrasportare la materia e decide di sperimentarla in prima persona, non accorgendosi però, che nella cabina di teletrasporto è entrata anche una mosca. Il teletrasporto funziona alla perfezione, ma qualcosa in Seth sta cambiando.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "La mosca|292|David Cronenberg"
+    },
+    {
+      "id": "tmdb-2503",
+      "tmdbId": 2503,
+      "imdbId": "tt0440963",
+      "origine": "scoperta",
+      "titolo": "The Bourne Ultimatum - Il ritorno dello sciacallo",
+      "titoloOriginale": "The Bourne Ultimatum",
+      "anno": "2007",
+      "uscitaItalia": "2007-11-01",
+      "regia": "Paul Greengrass",
+      "generi": [
+        "Azione",
+        "Dramma",
+        "Mistero",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA",
+        "Regno Unito"
+      ],
+      "durata": 115,
+      "tagline": "Ricorda tutto non dimentica nulla",
+      "cast": [
+        "Matt Damon (Jason Bourne)",
+        "Julia Stiles (Nicky Parsons)",
+        "David Strathairn (Noah Vosen)",
+        "Scott Glenn (CIA Director Ezra Kramer)",
+        "Paddy Considine (Simon Ross)",
+        "Edgar Ramírez (Paz)"
+      ],
+      "tramaTmdb": "Jason Bourne è tornato. La sua angoscia è sempre alimentata dal bisogno di sapere chi e perché lo ha trasformato in una macchina per uccidere cancellandone l'identità. A questo si aggiunge il desiderio di vendicare la morte della sua compagna. Il teatro dell'azione è estremamente vario: da Mosca a Londra, da Torino fino a Tangeri passando per la Spagna fino a un epilogo che dovrebbe essere programmaticamente destinato a chiudere la trilogia.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "The Bourne Ultimatum - Il ritorno dello sciacallo|445|Paul Greengrass"
+    },
+    {
+      "id": "tmdb-176",
+      "tmdbId": 176,
+      "imdbId": "tt0387564",
+      "origine": "scoperta",
+      "titolo": "Saw - L'enigmista",
+      "titoloOriginale": "Saw",
+      "anno": "2005",
+      "uscitaItalia": "2005-01-14",
+      "regia": "James Wan",
+      "generi": [
+        "Horror",
+        "Mistero",
+        "Crime"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 100,
+      "tagline": "Ogni puzzle ha i suoi pezzi",
+      "cast": [
+        "Leigh Whannell (Adam)",
+        "Cary Elwes (Lawrence Gordon)",
+        "Tobin Bell (Jigsaw)",
+        "Danny Glover (David Tapp)",
+        "Ken Leung (Steven Sing)",
+        "Dina Meyer (Kerry)"
+      ],
+      "tramaTmdb": "Due uomini si svegliano imprigionati nel covo di un feroce serial killer e dovranno dar vita ad una lotta all'ultimo sangue contro un vero e proprio genio del male, la cui pericolosità è senza uguali.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Saw - L'enigmista|200|James Wan"
+    },
+    {
+      "id": "tmdb-682507",
+      "tmdbId": 682507,
+      "imdbId": "tt9411972",
+      "origine": "scoperta",
+      "titolo": "La ragazza della palude",
+      "titoloOriginale": "Where the Crawdads Sing",
+      "anno": "2022",
+      "uscitaItalia": "2022-07-14",
+      "regia": "Olivia Newman",
+      "generi": [
+        "Dramma",
+        "Mistero",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 126,
+      "tagline": "Certe verità sono destinate a riemergere",
+      "cast": [
+        "Daisy Edgar-Jones (Kya Clark)",
+        "Taylor John Smith (Tate Walker)",
+        "Harris Dickinson (Chase Andrews)",
+        "David Strathairn (Tom Milton)",
+        "Michael Hyatt (Mabel)",
+        "Sterling Macer Jr. (Jumpin')"
+      ],
+      "tramaTmdb": "Una giovane di nome Kya viene abbandonata dalla sua famiglia e cresce da sola nelle paludi fuori dalla sua piccola città. Tuttavia, quando il suo ex fidanzato viene trovato morto, Kya viene messa sotto i riflettori, immediatamente etichettata dalla gente del posto e dalle forze dell'ordine come la principale sospettata dell'omicidio.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "La ragazza della palude|335|Olivia Newman"
+    },
+    {
+      "id": "tmdb-6114",
+      "tmdbId": 6114,
+      "imdbId": "tt0103874",
+      "origine": "scoperta",
+      "titolo": "Dracula di Bram Stoker",
+      "titoloOriginale": "Bram Stoker's Dracula",
+      "anno": "1993",
+      "uscitaItalia": "1993-01-21",
+      "regia": "Francis Ford Coppola",
+      "generi": [
+        "Romance",
+        "Horror"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 128,
+      "tagline": "L'amore non muore mai",
+      "cast": [
+        "Gary Oldman (Dracula)",
+        "Winona Ryder (Mina Murray / Elisabeta)",
+        "Anthony Hopkins (Professor Abraham Van Helsing)",
+        "Keanu Reeves (Jonathan Harker)",
+        "Sadie Frost (Lucy Westenra)",
+        "Cary Elwes (Lord Arthur Holmwood)"
+      ],
+      "tramaTmdb": "Anno 1462, Costantinopoli era caduta. I musulmani turchi dilagavano in Europa, minacciando tutto il mondo cristiano. Dalla Transilvania si levò a difesa della chiesa un cavaliere rumeno del sacro ordine del Dragone, conosciuto come Draculia. Quando ritornò a casa, scoprì che Elisabeta, principessa romena nonché sua moglie, era morta suicida quando ricevette, dai turchi sconfitti, la falsa notizia della morte dell'amato marito. Alle parole del prete, che sentenziò la dannazione di Elisabeta in quanto suicida, rinnegò Dio e la chiesa, che aveva difeso, e diventò un vampiro.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Dracula di Bram Stoker|578|Francis Ford Coppola"
+    },
+    {
+      "id": "tmdb-63311",
+      "tmdbId": 63311,
+      "imdbId": "tt1189073",
+      "origine": "scoperta",
+      "titolo": "La pelle che abito",
+      "titoloOriginale": "La piel que habito",
+      "anno": "2011",
+      "uscitaItalia": "2011-09-23",
+      "regia": "Pedro Almodóvar",
+      "generi": [
+        "Dramma",
+        "Horror",
+        "Mistero",
+        "Thriller"
+      ],
+      "paesi": [
+        "Spagna"
+      ],
+      "durata": 117,
+      "tagline": null,
+      "cast": [
+        "Antonio Banderas (Dr. Robert Ledgard)",
+        "Elena Anaya (Vera Cruz / Gal)",
+        "Marisa Paredes (Marilia)",
+        "Jan Cornet (Vicente)",
+        "Roberto Álamo (Zeca)",
+        "Eduard Fernández (Fulgencio)"
+      ],
+      "tramaTmdb": "Da quando sua moglie è morta, bruciata in un incidente d'auto, il dottor Robert Ledgard, eminente chirurgo plastico, ha lavorato alla creazione di una nuova pelle con la quale avrebbe potuto salvarla. Dodici anni dopo riesce a coltivarla nel suo laboratorio, una pelle sensibile alle carezze ad insieme un'autentica corazza contro tutte le aggressioni sia esterne che interne delle quali è vittima il nostro organo più esteso. Oltre agli anni di studio e di sperimentazioni Robert aveva bisogno di ...",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "La pelle che abito|501|Pedro Almodóvar"
+    },
+    {
+      "id": "tmdb-1813",
+      "tmdbId": 1813,
+      "imdbId": "tt0118971",
+      "origine": "scoperta",
+      "titolo": "L'avvocato del diavolo",
+      "titoloOriginale": "The Devil's Advocate",
+      "anno": "1997",
+      "uscitaItalia": "1997-12-19",
+      "regia": "Taylor Hackford",
+      "generi": [
+        "Horror",
+        "Dramma",
+        "Mistero"
+      ],
+      "paesi": [
+        "Germania",
+        "USA"
+      ],
+      "durata": 144,
+      "tagline": "Il Male trova sempre una strada",
+      "cast": [
+        "Keanu Reeves (Kevin Lomax)",
+        "Al Pacino (John Milton)",
+        "Charlize Theron (Mary Ann Lomax)",
+        "Jeffrey Jones (Eddie Barzoon)",
+        "Judith Ivey (Mrs. Lomax)",
+        "Connie Nielsen (Christabella)"
+      ],
+      "tramaTmdb": "Kevin Lomax è un giovane avvocato di successo della Florida. Non ha mai perso una causa, benchè talvolta consapevole della colpevolezza dei propri clienti. E' felicemente sposato con Mary Ann e ha un buon rapporto con la madre. L'eco dei suoi successi giunge all'orecchio di John Milton, fondatore e capo di uno degli studi legali più prestigiosi di New York, che gli fa un'offerta a dir poco allettante.",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "impronta": "L'avvocato del diavolo|404|Taylor Hackford"
     }
   ]
 }

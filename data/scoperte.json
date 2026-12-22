@@ -1,830 +1,832 @@
 {
-  "aggiornato": "2026-12-21T19:25:07.931Z",
-  "giorno": "2026-12-21",
+  "aggiornato": "2026-12-22T02:51:28.087Z",
+  "giorno": "2026-12-22",
   "film": [
     {
-      "tmdbId": 1578,
-      "imdbId": "tt0081398",
-      "title": "Toro scatenato",
-      "originalTitle": "Raging Bull",
-      "release": "1981-02-12",
+      "tmdbId": 186,
+      "imdbId": "tt0425210",
+      "title": "Slevin - Patto criminale",
+      "originalTitle": "Lucky Number Slevin",
+      "release": "2006-08-25",
       "releaseFonte": "IT",
       "genres": [
         "Dramma",
-        "Storia"
+        "Thriller",
+        "Crime",
+        "Mistero"
       ],
       "countries": [
-        "USA"
+        "Canada",
+        "Germania",
+        "Regno Unito"
       ],
-      "runtime": 129,
-      "plot": "1941 - Jack La Motta inizia a tirare i primi pugni a New York, ma non riesce a sfondare perchè non vuole sottostare alle regole della malavita che controlla la boxe. Jack però é così bravo che riesce comunque a vincere il titolo della sua categoria. Ma gli anni dei trionfi passano ed arriva anche la crisi.",
+      "runtime": 110,
+      "plot": "New York. A causa di uno scambio di identità Slevin rimane coinvolto nella guerra ordita da due capi criminali acerrimi nemici: Il Rabbino e Il Boss. Slevin è costantemente sorvegliato dall'inflessibile Detective Brikowski e dallo scellerato assassino Goodkat. Per riuscire ad uscirne vivo Slevin dovrà tramare un'ingegnosa congiura...",
+      "tagline": "Il momento, il luogo, il numero sbagliato.",
+      "poster": "/suzTox5mFsrmmrZcLbnJw7GWAXY.jpg",
+      "backdrop": "/ShDHEWiJ4NL6ldn4W2m3bEkIBr.jpg",
+      "director": "Paul McGuigan",
+      "cast": [
+        "Josh Hartnett",
+        "Morgan Freeman",
+        "Ben Kingsley",
+        "Lucy Liu",
+        "Bruce Willis"
+      ],
+      "castDetail": [
+        {
+          "name": "Josh Hartnett",
+          "character": "Slevin",
+          "profile": "/5eMo8D7h1XrSu6ZN4UXhPcS6YNG.jpg"
+        },
+        {
+          "name": "Morgan Freeman",
+          "character": "The Boss",
+          "profile": "/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
+        },
+        {
+          "name": "Ben Kingsley",
+          "character": "The Rabbi",
+          "profile": "/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg"
+        },
+        {
+          "name": "Lucy Liu",
+          "character": "Lindsey",
+          "profile": "/9nbtjqsx3De7hO2XDtrBQ7M9VCH.jpg"
+        },
+        {
+          "name": "Bruce Willis",
+          "character": "Mr. Goodkat",
+          "profile": "/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
+        },
+        {
+          "name": "Stanley Tucci",
+          "character": "Det. Brikowski",
+          "profile": "/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
+        },
+        {
+          "name": "Mykelti Williamson",
+          "character": "Sloe",
+          "profile": "/dR16zD9AjnHWbeN5OVmJWE0vSax.jpg"
+        },
+        {
+          "name": "Peter Outerbridge",
+          "character": "Dumbrowski",
+          "profile": "/kK4OUFJCk2eVmluzpS28uqjKHpk.jpg"
+        }
+      ],
+      "tmdbRating": 7.485,
+      "tmdbVotes": 4777,
+      "popularity": 6.175,
+      "trailer": "https://www.youtube.com/watch?v=pj6f82eYDhs",
+      "fonte": "mistero: tra i più votati",
+      "categoria": "per genere",
+      "perche": "mistero: tra i più votati",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "proposto": "2026-12-22"
+    },
+    {
+      "tmdbId": 11906,
+      "imdbId": "tt0076786",
+      "title": "Suspiria",
+      "originalTitle": "Suspiria",
+      "release": "1977-02-01",
+      "releaseFonte": "IT",
+      "genres": [
+        "Horror",
+        "Mistero"
+      ],
+      "countries": [
+        "Italia"
+      ],
+      "runtime": 98,
+      "plot": "Susy va a Friburgo per iscriversi a un'accademia di danza, ma un paio di compagne vengono massacrate in maniera orripilante. Sull'edificio che ospita la scuola, una vecchia costruzione isolata e immersa in un bosco, grava un'antica maledizione e la direttrice sembra essere in comunicazione con l'aldilà. O meglio, con una strega dura a morire...",
       "tagline": null,
-      "poster": "/ier8B7zChS9iX5ODtx996OFfuBM.jpg",
-      "backdrop": "/tvNuhRlpRozDgsX1zR9gQ2aHv1X.jpg",
-      "director": "Martin Scorsese",
+      "poster": "/5ya8jTbNZTrCFUx9OwpNBjCivXY.jpg",
+      "backdrop": "/9uXGLBPIJkPqmVwiyh3FI0iAe6n.jpg",
+      "director": "Dario Argento",
       "cast": [
-        "Robert De Niro",
-        "Cathy Moriarty",
-        "Joe Pesci",
-        "Frank Vincent",
-        "Nicholas Colasanto"
+        "Jessica Harper",
+        "Stefania Casini",
+        "Flavio Bucci",
+        "Miguel Bosé",
+        "Barbara Magnolfi"
       ],
       "castDetail": [
         {
-          "name": "Robert De Niro",
-          "character": "Jake LaMotta",
-          "profile": "/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
+          "name": "Jessica Harper",
+          "character": "Suzy Bannion",
+          "profile": "/oKwPtsJ8DcESvLXYe6Q05Q18YVB.jpg"
         },
         {
-          "name": "Cathy Moriarty",
-          "character": "Vickie LaMotta",
-          "profile": "/5Ja7K0QtvgUnImSSfRqe8hQeoqr.jpg"
+          "name": "Stefania Casini",
+          "character": "Sara Simms",
+          "profile": "/dB4eGnUgLEUOPV89PAXRdBOxCQa.jpg"
         },
         {
-          "name": "Joe Pesci",
-          "character": "Joey LaMotta",
-          "profile": "/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
+          "name": "Flavio Bucci",
+          "character": "Daniel",
+          "profile": "/lZoYVFD8ebEwM2VQLeVDNg62SJu.jpg"
         },
         {
-          "name": "Frank Vincent",
-          "character": "Salvy Batts",
-          "profile": "/fa1gikNsPKvX1roWUo2bBmixnvp.jpg"
+          "name": "Miguel Bosé",
+          "character": "Mark",
+          "profile": "/9QcXIOoOG38Hxb5FXXq7WqMRK3S.jpg"
         },
         {
-          "name": "Nicholas Colasanto",
-          "character": "Tommy Como",
-          "profile": "/xxLH9OyleTGlhAqSPavcYoSMpQB.jpg"
+          "name": "Barbara Magnolfi",
+          "character": "Olga Ivanova",
+          "profile": "/a8q9HD8UZlR57URpeCnVO11GWdS.jpg"
         },
         {
-          "name": "Theresa Saldana",
-          "character": "Lenore",
-          "profile": "/VWTUbbQQX1Sq1b8AIwbXDuT93u.jpg"
+          "name": "Susanna Javicoli",
+          "character": "Sonia",
+          "profile": "/51eF5PTGWLgxFdLrFtJCDEtPD3l.jpg"
         },
         {
-          "name": "Mario Gallo",
-          "character": "Mario",
-          "profile": "/rogY5uQfrQHI0rr68q3AMmMOvay.jpg"
+          "name": "Eva Axén",
+          "character": "Pat Hingle",
+          "profile": "/pvbjGiCs5GHHgchPXwzvGgi9OXg.jpg"
         },
         {
-          "name": "Frank Adonis",
-          "character": "Patsy",
-          "profile": "/kp5HFPwnh00HFcrov50dfnTOeIo.jpg"
+          "name": "Rudolf Schündler",
+          "character": "Prof. Milius",
+          "profile": "/pCMgzBPLU4CpAVckCiTkAjEM8ca.jpg"
         }
       ],
-      "tmdbRating": 7.887,
-      "tmdbVotes": 5070,
-      "popularity": 7.3184,
-      "trailer": "https://www.youtube.com/watch?v=5dyAW5Q2LwM",
-      "fonte": "storia: tra i più votati",
+      "tmdbRating": 7.438,
+      "tmdbVotes": 3366,
+      "popularity": 5.7548,
+      "trailer": "https://www.youtube.com/watch?v=MVZ8-0qW59Q",
+      "fonte": "horror: tra i più votati",
       "categoria": "per genere",
-      "perche": "storia: tra i più votati",
+      "perche": "horror: tra i più votati",
       "motivi": [
-        "storia: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "proposto": "2026-12-21"
+      "proposto": "2026-12-22"
     },
     {
-      "tmdbId": 197,
-      "imdbId": "tt0112573",
-      "title": "Braveheart - Cuore impavido",
-      "originalTitle": "Braveheart",
-      "release": "1995-12-01",
+      "tmdbId": 36685,
+      "imdbId": "tt0073629",
+      "title": "The Rocky Horror Picture Show",
+      "originalTitle": "The Rocky Horror Picture Show",
+      "release": "1975-09-29",
       "releaseFonte": "IT",
       "genres": [
-        "Storia",
-        "Dramma",
-        "Guerra",
-        "Azione"
+        "Commedia",
+        "Fantascienza",
+        "Horror"
+      ],
+      "countries": [
+        "Regno Unito",
+        "USA",
+        "Netherlands Antilles"
+      ],
+      "runtime": 95,
+      "plot": "Janet e Brad, due fidanzati molto pudichi, trovano rifugio da un temporale in un castello inquietante. Il non meno inquietante maggiordomo Riff Raff li introduce al padrone di casa, il Dr. Frank-N-Furter, abbigliato solo di tacchi a spillo, calze a rete, baby doll e guanti di pizzo. Sono capitati in un'occasione molto speciale: la convention dei trans-vestiti della Transilvania, il fatidico momento in cui Frank-N-Furter darà vita a Rocky, la perfetta creatura sessuale. I due fidanzatini sono sconvolti dai bizzarri personaggi che abitano il castello ma sono costretti a rimanere per la notte, ch",
+      "tagline": "Irriverente. Trasgressivo. Sexy.",
+      "poster": "/5ycpwyUkYBwm2VFoE3TkP3OtuFw.jpg",
+      "backdrop": "/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
+      "director": "Jim Sharman",
+      "cast": [
+        "Tim Curry",
+        "Susan Sarandon",
+        "Barry Bostwick",
+        "Richard O'Brien",
+        "Patricia Quinn"
+      ],
+      "castDetail": [
+        {
+          "name": "Tim Curry",
+          "character": "Dr. Frank-N-Furter",
+          "profile": "/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg"
+        },
+        {
+          "name": "Susan Sarandon",
+          "character": "Janet Weiss",
+          "profile": "/jR6l2EfvvGA8qCzZ7MB5FT9ZLkq.jpg"
+        },
+        {
+          "name": "Barry Bostwick",
+          "character": "Brad Majors",
+          "profile": "/z2jlL5g5PMxelSHMXFF03fTSsLl.jpg"
+        },
+        {
+          "name": "Richard O'Brien",
+          "character": "Riff Raff",
+          "profile": "/9FMfj8IcXuwKrfBvdNRBKv6WPC1.jpg"
+        },
+        {
+          "name": "Patricia Quinn",
+          "character": "Magenta",
+          "profile": "/lSJZF8Ylw2kpyqQH9CTDPVc2W6h.jpg"
+        },
+        {
+          "name": "Nell Campbell",
+          "character": "Columbia",
+          "profile": "/b6OkA7GscpvxF78oZxMPmeoCGlJ.jpg"
+        },
+        {
+          "name": "Jonathan Adams",
+          "character": "Dr. Everett V. Scott",
+          "profile": "/eLiO3JV9k1C2ihyNQyEqT8zSW9K.jpg"
+        },
+        {
+          "name": "Peter Hinwood",
+          "character": "Rocky Horror",
+          "profile": "/iLJgApUfOLtrzGXsIi99jy7YAzY.jpg"
+        }
+      ],
+      "tmdbRating": 7.432,
+      "tmdbVotes": 3379,
+      "popularity": 6.9477,
+      "trailer": "https://www.youtube.com/watch?v=RJbpFGT9RRg",
+      "fonte": "horror: tra i più votati",
+      "categoria": "per genere",
+      "perche": "horror: tra i più votati",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "proposto": "2026-12-22"
+    },
+    {
+      "tmdbId": 9426,
+      "imdbId": "tt0091064",
+      "title": "La mosca",
+      "originalTitle": "The Fly",
+      "release": "1987-01-08",
+      "releaseFonte": "IT",
+      "genres": [
+        "Horror",
+        "Fantascienza"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 177,
-      "plot": "Nell'anno 1280 la Scozia rimane senza eredi al trono e il re d'Inghilterra, Edoardo I, mette in atto un piano per estendere i propri domini. Fa uccidere molti nobili scozzesi pretendenti al trono e scatena gli eserciti contro le popolazioni rurali. Rimasto orfano per queste rappresaglie, il giovane William Wallace viene messo sotto la tutela dello zio Argyle. Molti anni dopo, William fa ritorno al proprio villaggio, ritrovando gli amici d'infanzia e la bella Murron. Le intenzioni di vivere in pace nella dimora di famiglia vengono meno quando, dopo aver sposato Murron in segreto, questa viene u",
-      "tagline": "L'uomo che osò sfidare il suo re",
-      "poster": "/gZvvrgehgqYNy12Z2sP333nn5Nw.jpg",
-      "backdrop": "/vXhTr0cN54R0TbSD9iG5cuAEWcT.jpg",
-      "director": "Mel Gibson",
+      "runtime": 100,
+      "plot": "Lo scienziato Seth Brundle inventa una macchina in grado di teletrasportare la materia e decide di sperimentarla in prima persona, non accorgendosi però, che nella cabina di teletrasporto è entrata anche una mosca. Il teletrasporto funziona alla perfezione, ma qualcosa in Seth sta cambiando.",
+      "tagline": "Abbiate paura. Molta paura.",
+      "poster": "/iIUZPJk6geT25BYm329lO6KvMpl.jpg",
+      "backdrop": "/g1FzhbtWYKk9WMJYi1X26kf2Q4Q.jpg",
+      "director": "David Cronenberg",
       "cast": [
-        "Mel Gibson",
-        "Catherine McCormack",
-        "Sophie Marceau",
-        "Patrick McGoohan",
-        "Angus Macfadyen"
+        "Jeff Goldblum",
+        "Geena Davis",
+        "John Getz",
+        "Joy Boushel",
+        "Leslie Carlson"
       ],
       "castDetail": [
         {
-          "name": "Mel Gibson",
-          "character": "William Wallace",
-          "profile": "/jnqHMaOslt8cef2atSmOpGRvNla.jpg"
+          "name": "Jeff Goldblum",
+          "character": "Seth Brundle",
+          "profile": "/ceSmXnD0FUSTaq2WIrnZu9caL0t.jpg"
         },
         {
-          "name": "Catherine McCormack",
-          "character": "Murron MacClannough",
-          "profile": "/vYyMCGKeIUTZMdEgVwQCgX7q1T3.jpg"
+          "name": "Geena Davis",
+          "character": "Veronica Quaife",
+          "profile": "/jNsZLedzKPuyUmgnvpRpP5oG3Wr.jpg"
         },
         {
-          "name": "Sophie Marceau",
-          "character": "Princess Isabelle",
-          "profile": "/b56TRCVVMZ2LMZqzXg0FxeGMd0u.jpg"
+          "name": "John Getz",
+          "character": "Stathis Borans",
+          "profile": "/NL52y1nH5SZMlJKfKpPBnofoJk.jpg"
         },
         {
-          "name": "Patrick McGoohan",
-          "character": "King Edward",
-          "profile": "/xtUMgFYGF7KmJg1KqiYQuwYTTe3.jpg"
+          "name": "Joy Boushel",
+          "character": "Tawny",
+          "profile": "/8dRLwnJOQvcQRaRaCiN27MEn87T.jpg"
         },
         {
-          "name": "Angus Macfadyen",
-          "character": "Robert the Bruce",
-          "profile": "/yUuA7U3lw6yM0Eb6mD83qYeevH2.jpg"
+          "name": "Leslie Carlson",
+          "character": "Dr. Cheevers",
+          "profile": "/9WEm25ndfB1pzJspHsigUn1y0iX.jpg"
         },
         {
-          "name": "Brendan Gleeson",
-          "character": "Hamish Campbell",
-          "profile": "/ctPPJu5ZYDZr1IPmzoNpezczrm0.jpg"
+          "name": "George Chuvalo",
+          "character": "Marky",
+          "profile": "/fOGvKVGk6ZL1I1LM01fcqL33Tv1.jpg"
         },
         {
-          "name": "James Robinson",
-          "character": "Young William Wallace",
-          "profile": "/zESqY8KKwkTsuEx75n7Jaumn8ho.jpg"
+          "name": "Michael Copeman",
+          "character": "2nd Man in Bar",
+          "profile": "/wfzPhnXabS50dpF23Ybz0CJtmsN.jpg"
         },
         {
-          "name": "James Cosmo",
-          "character": "Campbell",
-          "profile": "/4QZnZ3wyGALVuwZ70HdXZk4O14W.jpg"
+          "name": "David Cronenberg",
+          "character": "Gynecologist",
+          "profile": "/3xh4e2gWHDilMLtucHzDGsmJMuQ.jpg"
         }
       ],
-      "tmdbRating": 7.946,
-      "tmdbVotes": 11761,
-      "popularity": 13.9496,
-      "trailer": "https://www.youtube.com/watch?v=MA4vrdOpeEU",
-      "fonte": "storia: tra i più votati",
+      "tmdbRating": 7.456,
+      "tmdbVotes": 5339,
+      "popularity": 9.7978,
+      "trailer": "https://www.youtube.com/watch?v=GX7yL_rA47Q",
+      "fonte": "horror: tra i più votati",
       "categoria": "per genere",
-      "perche": "storia: tra i più votati",
+      "perche": "horror: tra i più votati",
       "motivi": [
-        "storia: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "proposto": "2026-12-21"
+      "proposto": "2026-12-22"
     },
     {
-      "tmdbId": 361743,
-      "imdbId": "tt1745960",
-      "title": "Top Gun: Maverick",
-      "originalTitle": "Top Gun: Maverick",
-      "release": "2022-05-25",
+      "tmdbId": 2503,
+      "imdbId": "tt0440963",
+      "title": "The Bourne Ultimatum - Il ritorno dello sciacallo",
+      "originalTitle": "The Bourne Ultimatum",
+      "release": "2007-11-01",
       "releaseFonte": "IT",
       "genres": [
         "Azione",
-        "Dramma"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 131,
-      "plot": "Dopo più di trent’anni di servizio nella Marina, il capitano Pete “Maverick” Mitchell si ritrova a essere quello che sognava, un pilota collaudatore che può spingersi oltre ogni limite, schivando l’avanzamento di carriera che metterebbe un freno alla sua libertà. Quando viene richiamato a addestrare i migliori allievi Top Gun per una missione di altissima specializzazione, Maverick incontra il tenente Bradley Bradshaw, nome in codice “Rooster”, figlio del compianto “Goose”. Alle prese con un futuro incerto e con i fantasmi del passato, Maverick deve confrontarsi con le sue paure più profonde, ",
-      "tagline": null,
-      "poster": "/ygjXVgEALlUA5U8Ov5DhSJqJjUe.jpg",
-      "backdrop": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
-      "director": "Joseph Kosinski",
-      "cast": [
-        "Tom Cruise",
-        "Miles Teller",
-        "Jennifer Connelly",
-        "Bashir Salahuddin",
-        "Jon Hamm"
-      ],
-      "castDetail": [
-        {
-          "name": "Tom Cruise",
-          "character": "Capt. Pete 'Maverick' Mitchell",
-          "profile": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
-        },
-        {
-          "name": "Miles Teller",
-          "character": "Lt. Bradley 'Rooster' Bradshaw",
-          "profile": "/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg"
-        },
-        {
-          "name": "Jennifer Connelly",
-          "character": "Penny Benjamin",
-          "profile": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
-        },
-        {
-          "name": "Bashir Salahuddin",
-          "character": "Wo-1. Bernie 'Hondo' Coleman",
-          "profile": "/ZL5MRzjd6kWkvQXqh5mgPY1CKP.jpg"
-        },
-        {
-          "name": "Jon Hamm",
-          "character": "Adm. Beau 'Cyclone' Simpson",
-          "profile": "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
-        },
-        {
-          "name": "Charles Parnell",
-          "character": "Adm. Solomon 'Warlock' Bates",
-          "profile": "/wLywO5xtR97YKtkYb57hXEFpL7j.jpg"
-        },
-        {
-          "name": "Monica Barbaro",
-          "character": "Lt. Natasha 'Phoenix' Trace",
-          "profile": "/5vwytS9o5t8EINBGOGx677iowQi.jpg"
-        },
-        {
-          "name": "Lewis Pullman",
-          "character": "Lt. Robert 'Bob' Floyd",
-          "profile": "/ws3WR1F2DfjtLLbK8XOGHEZbX1A.jpg"
-        }
-      ],
-      "tmdbRating": 8.152,
-      "tmdbVotes": 12084,
-      "popularity": 25.769,
-      "trailer": "https://www.youtube.com/watch?v=95j_EVjYI_M",
-      "fonte": "azione: tra i più votati",
-      "categoria": "per genere",
-      "perche": "azione: tra i più votati",
-      "motivi": [
-        "azione: tra i più votati"
-      ],
-      "proposto": "2026-12-21"
-    },
-    {
-      "tmdbId": 791523,
-      "imdbId": "tt2056785",
-      "title": "Wildwood - I segreti del bosco proibito",
-      "originalTitle": "Wildwood",
-      "release": "2026-10-22",
-      "releaseFonte": "IT",
-      "genres": [
-        "Animazione",
-        "Fantasy",
-        "Avventura"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 132,
-      "plot": "Wildwood, nei dintorni di Portland, è un posto da cui tenersi lontani e che dovrebbe rimanere nascosto a tutti. Prue McKeel, tuttavia, è costretta a raggiungerlo dopo che il fratellino Mac è stato rapito da uno stormo di corvi e trasportato nei meandri della foresta. Insieme allo sfortunato compagno di classe Curtis, Prue corre a salvare Mac da un pericolo che sembra uscito dalle pagine di una favola.",
-      "tagline": null,
-      "poster": "/kfczsvfehVNDwzWiPuKAuQclzl7.jpg",
-      "backdrop": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "director": "Travis Knight",
-      "cast": [
-        "Peyton Elizabeth Lee",
-        "Jacob Tremblay",
-        "Carey Mulligan",
-        "Mahershala Ali",
-        "Richard E. Grant"
-      ],
-      "castDetail": [
-        {
-          "name": "Peyton Elizabeth Lee",
-          "character": "Prue McKeel (voice)",
-          "profile": "/ligDkFcgi5dE5SQpiaPX67FU1wy.jpg"
-        },
-        {
-          "name": "Jacob Tremblay",
-          "character": "Curtis Mehlberg (voice)",
-          "profile": "/h8CXDp86Y36CUENF4SXJq5ZRTsf.jpg"
-        },
-        {
-          "name": "Carey Mulligan",
-          "character": "Alexandra (voice)",
-          "profile": "/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg"
-        },
-        {
-          "name": "Mahershala Ali",
-          "character": "Brenden (voice)",
-          "profile": "/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
-        },
-        {
-          "name": "Richard E. Grant",
-          "character": "Owl Rex (voice)",
-          "profile": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
-        },
-        {
-          "name": "Angela Bassett",
-          "character": "The General (voice)",
-          "profile": "/tKnuviliyeKNGlo26IU5gIrJAtd.jpg"
-        },
-        {
-          "name": "Awkwafina",
-          "character": "Septima (voice)",
-          "profile": "/l5AKkg3H1QhMuXmTTmq1EyjyiRb.jpg"
-        },
-        {
-          "name": "Amandla Stenberg",
-          "character": "Niamh (voice)",
-          "profile": "/r6aPdJnGV2ZZkg6G55WOCicR39f.jpg"
-        }
-      ],
-      "tmdbRating": 8.267,
-      "tmdbVotes": 534,
-      "popularity": 68.6935,
-      "trailer": "https://www.youtube.com/watch?v=7rQ_JSUt_bs",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "proposto": "2026-12-21"
-    },
-    {
-      "tmdbId": 391,
-      "imdbId": "tt0058461",
-      "title": "Per un pugno di dollari",
-      "originalTitle": "Per un pugno di dollari",
-      "release": "1964-09-12",
-      "releaseFonte": "IT",
-      "genres": [
-        "Western"
-      ],
-      "countries": [
-        "Germania",
-        "Italia",
-        "Spagna"
-      ],
-      "runtime": 101,
-      "plot": "Un pistolero senza nome giunge in una cittadina al confine tra Stati Uniti e Messico. Questo luogo è dominato da due famiglie rivali che si fronteggiano seminando il terrore tra la popolazione. Il pistolero, giocando d'astuzia, le farà sterminare a vicenda.",
-      "tagline": "A suo modo è forse l'uomo più pericoloso che sia mai vissuto!",
-      "poster": "/zLt3exr82F2D3i3tDNvI6QGHFI5.jpg",
-      "backdrop": "/9gMkOYzk7P9QXwndhLRAC8cMZcJ.jpg",
-      "director": "Sergio Leone",
-      "cast": [
-        "Clint Eastwood",
-        "Marianne Koch",
-        "Gian Maria Volonté",
-        "Wolfgang Lukschy",
-        "Sieghardt Rupp"
-      ],
-      "castDetail": [
-        {
-          "name": "Clint Eastwood",
-          "character": "Joe",
-          "profile": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg"
-        },
-        {
-          "name": "Marianne Koch",
-          "character": "Marisol",
-          "profile": "/nwCYARNCREgUqY1tYio34nEWF4X.jpg"
-        },
-        {
-          "name": "Gian Maria Volonté",
-          "character": "Ramón Rojo",
-          "profile": "/xPwxiUgSnvqMvPTm2TlqTUskOJ.jpg"
-        },
-        {
-          "name": "Wolfgang Lukschy",
-          "character": "John Baxter",
-          "profile": "/mYKzLH0RF922ZRVp65ZhAndBcFI.jpg"
-        },
-        {
-          "name": "Sieghardt Rupp",
-          "character": "Esteban Rojo",
-          "profile": "/vXyYnA0v2mB5BGHBuOuNLVF8yrk.jpg"
-        },
-        {
-          "name": "Joseph Egger",
-          "character": "Piripero",
-          "profile": "/qbYagO1s87kPadJLBCYTuihO2CV.jpg"
-        },
-        {
-          "name": "Antonio Prieto",
-          "character": "Don Benito Rojo / Don Miguel Rojo",
-          "profile": "/yE1Pfjm5HKPlZ5RhGkH0umgKJN0.jpg"
-        },
-        {
-          "name": "José Calvo",
-          "character": "Silvanito",
-          "profile": "/qsz2KKV8JYUWIo6qpU7ExnYkXWd.jpg"
-        }
-      ],
-      "tmdbRating": 7.818,
-      "tmdbVotes": 5027,
-      "popularity": 9.3772,
-      "trailer": "https://www.youtube.com/watch?v=9mrKgY2XrY4",
-      "fonte": "western: tra i più votati",
-      "categoria": "per genere",
-      "perche": "western: tra i più votati",
-      "motivi": [
-        "western: tra i più votati"
-      ],
-      "proposto": "2026-12-21"
-    },
-    {
-      "tmdbId": 826,
-      "imdbId": "tt0050212",
-      "title": "Il ponte sul fiume Kwai",
-      "originalTitle": "The Bridge on the River Kwai",
-      "release": "1958-01-30",
-      "releaseFonte": "IT",
-      "genres": [
         "Dramma",
-        "Storia",
-        "Guerra"
+        "Mistero",
+        "Thriller"
       ],
       "countries": [
+        "USA",
         "Regno Unito"
       ],
-      "runtime": 161,
-      "plot": "Nella giungla birmana alcuni ufficiali e soldati inglesi sono prigionieri dei giapponesi. Questi ultimi impongono agli inglesi di costruire un ponte, essenziale per i loro trasporti di guerra. I prigionieri si rifiutano di farlo. Ma in un secondo tempo, il colonnello comandante degli inglesi Nicholson, per dimostrare la propria superiorità, si dedica con i suoi alla costruzione di un ponte imponente, mettendosi per così dire in competizione con gli avversari in una specie di paradossale fanatismo patriottico.",
-      "tagline": "Si estende su un intero nuovo mondo di intrattenimento!",
-      "poster": "/bLEPPodU8yIOKfJCQxJItQ0jDZU.jpg",
-      "backdrop": "/cGi9obHiooPoNR4JX72L9RooeOY.jpg",
-      "director": "David Lean",
-      "cast": [
-        "William Holden",
-        "Alec Guinness",
-        "Jack Hawkins",
-        "Sessue Hayakawa",
-        "James Donald"
-      ],
-      "castDetail": [
-        {
-          "name": "William Holden",
-          "character": "Cmdr. Shears",
-          "profile": "/eMdXRtJVvescfdxHAINVf7dcpAV.jpg"
-        },
-        {
-          "name": "Alec Guinness",
-          "character": "Col. Nicholson",
-          "profile": "/qaN3cZdd2pvKaOXIIJ5BXnbjPp3.jpg"
-        },
-        {
-          "name": "Jack Hawkins",
-          "character": "Maj. Warden",
-          "profile": "/pfpe9NQrcrTrxMeU0xGsh1XRBOK.jpg"
-        },
-        {
-          "name": "Sessue Hayakawa",
-          "character": "Col. Saito",
-          "profile": "/juDoFtoIEMaKZMRL9Ipexkgqw81.jpg"
-        },
-        {
-          "name": "James Donald",
-          "character": "Maj. Clipton",
-          "profile": "/c1Uc1I8jRw1tdJk1gRG49XY5xKF.jpg"
-        },
-        {
-          "name": "Geoffrey Horne",
-          "character": "Lt. Joyce",
-          "profile": "/fhFnWrevffCyaOGUCTgdjVTY3ac.jpg"
-        },
-        {
-          "name": "André Morell",
-          "character": "Col. Green",
-          "profile": "/nY3VaLwWhGNfxQx63Y6TXEe8GFL.jpg"
-        },
-        {
-          "name": "Peter Williams",
-          "character": "Capt. Reeves",
-          "profile": "/rTJmPemUPuj7zVab9GpwqJzlLpd.jpg"
-        }
-      ],
-      "tmdbRating": 7.823,
-      "tmdbVotes": 2574,
-      "popularity": 6.5995,
-      "trailer": "https://www.youtube.com/watch?v=B0FkqP8ipNY",
-      "fonte": "storia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "storia: tra i più votati",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "proposto": "2026-12-21"
-    },
-    {
-      "tmdbId": 76203,
-      "imdbId": "tt2024544",
-      "title": "12 anni schiavo",
-      "originalTitle": "12 Years a Slave",
-      "release": "2014-01-23",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Storia"
-      ],
-      "countries": [
-        "Regno Unito",
-        "USA"
-      ],
-      "runtime": 134,
-      "plot": "Il film è basato sull'autobiografia del 1853 di Solomon Northup, un uomo di colore libero che è stato costretto alla schiavitù. L'uomo, istruito, sposato e cittadino di New York, venne attirato a Washington con una offerta di lavoro, per poi essere rapito e ridotto in schiavitù per anni sotto vari padroni. Tornò libero quando un carpentiere canadese e anti-schiavista riuscì a ottenere, assieme alla moglie di Northup, la sua liberazione.",
-      "tagline": "La straordinaria storia vera di Solomon Northup",
-      "poster": "/8ppARMwWA8VOHuNbZWCp1lMNRYk.jpg",
-      "backdrop": "/4Bb1kMIfrT2tYRZ9M6Jhqy6gkeF.jpg",
-      "director": "Steve McQueen",
-      "cast": [
-        "Chiwetel Ejiofor",
-        "Michael Fassbender",
-        "Lupita Nyong'o",
-        "Benedict Cumberbatch",
-        "Paul Dano"
-      ],
-      "castDetail": [
-        {
-          "name": "Chiwetel Ejiofor",
-          "character": "Solomon Northup",
-          "profile": "/kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg"
-        },
-        {
-          "name": "Michael Fassbender",
-          "character": "Edwin Epps",
-          "profile": "/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg"
-        },
-        {
-          "name": "Lupita Nyong'o",
-          "character": "Patsey",
-          "profile": "/y40Wu1T742kynOqtwXASc5Qgm49.jpg"
-        },
-        {
-          "name": "Benedict Cumberbatch",
-          "character": "William Ford",
-          "profile": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
-        },
-        {
-          "name": "Paul Dano",
-          "character": "John Tibeats",
-          "profile": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
-        },
-        {
-          "name": "Sarah Paulson",
-          "character": "Mary Epps",
-          "profile": "/tJnhBV516yrekR3hTDUw15UMbxS.jpg"
-        },
-        {
-          "name": "Adepero Oduye",
-          "character": "Eliza",
-          "profile": "/w9axk9dSTVpZPnoDH08iClklmF4.jpg"
-        },
-        {
-          "name": "Scoot McNairy",
-          "character": "Brown",
-          "profile": "/oP2LJEqupxVZ2XdEW1lN5Q5LF3M.jpg"
-        }
-      ],
-      "tmdbRating": 7.927,
-      "tmdbVotes": 12467,
-      "popularity": 10.6109,
-      "trailer": "https://www.youtube.com/watch?v=8PQYQ_Cfz0U",
-      "fonte": "storia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "storia: tra i più votati",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "proposto": "2026-12-21"
-    },
-    {
-      "tmdbId": 613,
-      "imdbId": "tt0363163",
-      "title": "La caduta - Gli ultimi giorni di Hitler",
-      "originalTitle": "Der Untergang",
-      "release": "2005-04-29",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "countries": [
-        "Austria",
-        "Germania",
-        "Italia"
-      ],
-      "runtime": 156,
-      "plot": "L'orribile parabola del nazismo racchiusa negli ultimi dodici giorni di Hitler, vissuti nel fondo di un bunker. La storia è narrata dalla sua giovane segretaria, Traudl Junge, che visse quei giorni col Fuhrer e i suoi fedelissimi. L'esercito russo sta ormai circondando Berlino, la capitale è un cumulo di macerie e la sconfitta della Germania è inevitabile. All'interno del bunker, durante i festeggiamenti per il 56° compleanno del Fürhrer, in molti, fra cui il Ministro degli Interni Himmler, pregano Hitler affinché lasci Berlino per un luogo più sicuro. Nel frattempo, in superficie, alcuni raga",
-      "tagline": "Aprile 1945, una nazione attende la sua... Caduta",
-      "poster": "/9lXJKuQgmGmk6CpUzPUdGzUaDIc.jpg",
-      "backdrop": "/xgAEfHByamMdRCA31oERQrsiutF.jpg",
-      "director": "Oliver Hirschbiegel",
-      "cast": [
-        "Bruno Ganz",
-        "Alexandra Maria Lara",
-        "Corinna Harfouch",
-        "Ulrich Matthes",
-        "Juliane Köhler"
-      ],
-      "castDetail": [
-        {
-          "name": "Bruno Ganz",
-          "character": "Adolf Hitler",
-          "profile": "/8bhS1PObqe8OOVcyIRxV5Rcdufd.jpg"
-        },
-        {
-          "name": "Alexandra Maria Lara",
-          "character": "Traudl Junge",
-          "profile": "/68YNY2TfvsE9T3tcCeHDVXbnzyB.jpg"
-        },
-        {
-          "name": "Corinna Harfouch",
-          "character": "Magda Goebbels",
-          "profile": "/vPs5o94S0as2VSnj4JSATnNTmZa.jpg"
-        },
-        {
-          "name": "Ulrich Matthes",
-          "character": "Joseph Goebbels",
-          "profile": "/wghkMqyMfaK1yWzwi142LJiJnBM.jpg"
-        },
-        {
-          "name": "Juliane Köhler",
-          "character": "Eva Braun",
-          "profile": "/v2eHSiEdAhu2mJWxEwa3Sqxtgg1.jpg"
-        },
-        {
-          "name": "Heino Ferch",
-          "character": "Albert Speer",
-          "profile": "/orqYafNbzIezRcRDSE8gdxOUGqk.jpg"
-        },
-        {
-          "name": "Christian Berkel",
-          "character": "Prof. Dr. Ernst-Günter Schenck",
-          "profile": "/aKaYqMWK99nVg4CetvZWImK63oC.jpg"
-        },
-        {
-          "name": "Thomas Kretschmann",
-          "character": "SS-Gruppenführer Hermann Fegelein",
-          "profile": "/7M0P39a3CVA22dJyv5YQEkTThU7.jpg"
-        }
-      ],
-      "tmdbRating": 7.869,
-      "tmdbVotes": 4601,
-      "popularity": 5.4665,
-      "trailer": "https://www.youtube.com/watch?v=yZQQHwOtS9c",
-      "fonte": "storia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "storia: tra i più votati",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "proposto": "2026-12-21"
-    },
-    {
-      "tmdbId": 491480,
-      "imdbId": "tt7533152",
-      "title": "Il ragazzo che catturò il vento",
-      "originalTitle": "The Boy Who Harnessed the Wind",
-      "release": "2019-02-14",
-      "releaseFonte": "globale",
-      "genres": [
-        "Dramma",
-        "Storia"
-      ],
-      "countries": [
-        "Malawi",
-        "Regno Unito",
-        "USA"
-      ],
-      "runtime": 113,
-      "plot": "Contro tutte le difficoltà, un ragazzo di tredici anni in Malawi realizza le sue idee per salvare la sua famiglia e il suo villaggio dalla carestia.",
-      "tagline": null,
-      "poster": "/tUH0rJHOY3w2wMtNdIRAWyxsyCY.jpg",
-      "backdrop": "/lB8mrGjgOxVuiGzBNbHfUrFw02d.jpg",
-      "director": "Chiwetel Ejiofor",
-      "cast": [
-        "Maxwell Simba",
-        "Chiwetel Ejiofor",
-        "Aïssa Maïga",
-        "Lily Banda",
-        "Joseph Marcell"
-      ],
-      "castDetail": [
-        {
-          "name": "Maxwell Simba",
-          "character": "William Kamkwamba",
-          "profile": "/1JTEDVhADvVAJF2L36q6zckk7yf.jpg"
-        },
-        {
-          "name": "Chiwetel Ejiofor",
-          "character": "Trywell Kamkwamba",
-          "profile": "/kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg"
-        },
-        {
-          "name": "Aïssa Maïga",
-          "character": "Agnes Kamkwamba",
-          "profile": "/9FF3z5T9W9FsSNJ367YlwpfGiqM.jpg"
-        },
-        {
-          "name": "Lily Banda",
-          "character": "Annie Kamkwamba",
-          "profile": "/hTgKVcLDIojrBEK1Jn6vDjcIwEB.jpg"
-        },
-        {
-          "name": "Joseph Marcell",
-          "character": "Chief Wembe",
-          "profile": "/mbjY5qqeT9aV7weLzvbN1ikPq0M.jpg"
-        },
-        {
-          "name": "Lemogang Tsipa",
-          "character": "Mike Kachigunda",
-          "profile": "/tQcrjy2PdKYvzPAQEz0eTBgQ5Xi.jpg"
-        },
-        {
-          "name": "Philbert Falakeza",
-          "character": "Gilbert Wimbe",
-          "profile": null
-        },
-        {
-          "name": "Noma Dumezweni",
-          "character": "Edith Sikelo",
-          "profile": "/fDEOIZfAQoOZKH1o4xn7qgOoTyM.jpg"
-        }
-      ],
-      "tmdbRating": 7.882,
-      "tmdbVotes": 1965,
-      "popularity": 4.8778,
-      "trailer": "https://www.youtube.com/watch?v=nPkr9HmglG0",
-      "fonte": "storia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "storia: tra i più votati",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "proposto": "2026-12-21"
-    },
-    {
-      "tmdbId": 9023,
-      "imdbId": "tt0166813",
-      "title": "Spirit - Cavallo selvaggio",
-      "originalTitle": "Spirit: Stallion of the Cimarron",
-      "release": "2002-12-19",
-      "releaseFonte": "IT",
-      "genres": [
-        "Avventura",
-        "Animazione",
-        "Dramma",
-        "Famiglia",
-        "Western"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 83,
-      "plot": "Spirit è la storia di un mustang, un cavallo selvaggio, e del suo viaggio nel vecchio west, del suo primo e poco felice incontro con l'uomo, della sua capacità di non essere domato e restare selvaggio, nonostante il rapporto di rispetto creato con il pellerossa Little Creek.",
-      "tagline": "Capo. Eroe. Leggenda.",
-      "poster": "/6Jcpx1BOJ6LXjTFQq1fZBh5kWMe.jpg",
-      "backdrop": "/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
-      "director": "Kelly Asbury",
+      "runtime": 115,
+      "plot": "Jason Bourne è tornato. La sua angoscia è sempre alimentata dal bisogno di sapere chi e perché lo ha trasformato in una macchina per uccidere cancellandone l'identità. A questo si aggiunge il desiderio di vendicare la morte della sua compagna. Il teatro dell'azione è estremamente vario: da Mosca a Londra, da Torino fino a Tangeri passando per la Spagna fino a un epilogo che dovrebbe essere programmaticamente destinato a chiudere la trilogia.",
+      "tagline": "Ricorda tutto non dimentica nulla",
+      "poster": "/rfZ6FqawArlQGaRlv01lwODWmlK.jpg",
+      "backdrop": "/eeg7RNruMF3oeVMjBNNs6Det0ck.jpg",
+      "director": "Paul Greengrass",
       "cast": [
         "Matt Damon",
-        "James Cromwell",
-        "Daniel Studi",
-        "Chopper Bernet",
-        "Jeff LeBeau"
+        "Julia Stiles",
+        "David Strathairn",
+        "Scott Glenn",
+        "Paddy Considine"
       ],
       "castDetail": [
         {
           "name": "Matt Damon",
-          "character": "Spirit (voice)",
+          "character": "Jason Bourne",
           "profile": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
         },
         {
-          "name": "James Cromwell",
-          "character": "The Colonel (voice)",
-          "profile": "/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
+          "name": "Julia Stiles",
+          "character": "Nicky Parsons",
+          "profile": "/okcblz7pqeapHorLvxtxd3iNNic.jpg"
         },
         {
-          "name": "Daniel Studi",
-          "character": "Little Creek (voice)",
-          "profile": "/5Ycuiy54DqSZiUWb8CvlZBZcZO5.jpg"
+          "name": "David Strathairn",
+          "character": "Noah Vosen",
+          "profile": "/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
         },
         {
-          "name": "Chopper Bernet",
-          "character": "Sgt. Adams (voice)",
-          "profile": "/jNmwdVV7Q34iuzpGNElCIsdVeWO.jpg"
+          "name": "Scott Glenn",
+          "character": "CIA Director Ezra Kramer",
+          "profile": "/8DHORod2l6ZFS9KR0gNAAM3WZfI.jpg"
         },
         {
-          "name": "Jeff LeBeau",
-          "character": "Murphy / Railroad Foreman (voice)",
-          "profile": "/cm2mHWblcKbblJ0NIPR7ZihmWa6.jpg"
+          "name": "Paddy Considine",
+          "character": "Simon Ross",
+          "profile": "/yFDFSlF4J1m9P0kVwBTKIHB8LYk.jpg"
         },
         {
-          "name": "John Rubano",
-          "character": "Soldier (voice)",
-          "profile": null
+          "name": "Edgar Ramírez",
+          "character": "Paz",
+          "profile": "/o9xJcedad1BwpMcgDGtW5dVgzH.jpg"
         },
         {
-          "name": "Richard McGonagle",
-          "character": "Bill (voice)",
-          "profile": "/eso1WgiZiqwOb1vp2sOF6uJyJn1.jpg"
+          "name": "Albert Finney",
+          "character": "Dr. Albert Hirsch",
+          "profile": "/v77sxrIQvkPmiqE4bODGocXgDTl.jpg"
         },
         {
-          "name": "Matt Levin",
-          "character": "Joe (voice)",
-          "profile": "/tqlNtLMiIwFp59EpCnGeTCV4xiS.jpg"
+          "name": "Joan Allen",
+          "character": "Pamela Landy",
+          "profile": "/aLYQFv11lb8hyBuP7ewkuxWbK8q.jpg"
         }
       ],
-      "tmdbRating": 7.711,
-      "tmdbVotes": 5121,
-      "popularity": 8.2422,
-      "trailer": "https://www.youtube.com/watch?v=TPJZ4ehIcyc",
-      "fonte": "western: tra i più votati",
+      "tmdbRating": 7.454,
+      "tmdbVotes": 8850,
+      "popularity": 11.4006,
+      "trailer": "https://www.youtube.com/watch?v=TL9FVFHEQaI",
+      "fonte": "mistero: tra i più votati",
       "categoria": "per genere",
-      "perche": "western: tra i più votati",
+      "perche": "mistero: tra i più votati",
       "motivi": [
-        "western: tra i più votati"
+        "mistero: tra i più votati"
       ],
-      "proposto": "2026-12-21"
+      "proposto": "2026-12-22"
+    },
+    {
+      "tmdbId": 176,
+      "imdbId": "tt0387564",
+      "title": "Saw - L'enigmista",
+      "originalTitle": "Saw",
+      "release": "2005-01-14",
+      "releaseFonte": "IT",
+      "genres": [
+        "Horror",
+        "Mistero",
+        "Crime"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 100,
+      "plot": "Due uomini si svegliano imprigionati nel covo di un feroce serial killer e dovranno dar vita ad una lotta all'ultimo sangue contro un vero e proprio genio del male, la cui pericolosità è senza uguali.",
+      "tagline": "Ogni puzzle ha i suoi pezzi",
+      "poster": "/Af6pA1gRXRCySgmONk4OufQQVOR.jpg",
+      "backdrop": "/ok4ot3YbfDYZcINXf91JUfq3maB.jpg",
+      "director": "James Wan",
+      "cast": [
+        "Leigh Whannell",
+        "Cary Elwes",
+        "Tobin Bell",
+        "Danny Glover",
+        "Ken Leung"
+      ],
+      "castDetail": [
+        {
+          "name": "Leigh Whannell",
+          "character": "Adam",
+          "profile": "/wvoTbsROOHfCqJ3Voe9zpal429L.jpg"
+        },
+        {
+          "name": "Cary Elwes",
+          "character": "Lawrence Gordon",
+          "profile": "/9UszBdQJ9PmyBydIeIBxlStozhW.jpg"
+        },
+        {
+          "name": "Tobin Bell",
+          "character": "Jigsaw",
+          "profile": "/wyyfG5Pml4G1Y3Aw873LIe32wsl.jpg"
+        },
+        {
+          "name": "Danny Glover",
+          "character": "David Tapp",
+          "profile": "/2PJbpI9AyuhG4SWUIDxZwuBnuMb.jpg"
+        },
+        {
+          "name": "Ken Leung",
+          "character": "Steven Sing",
+          "profile": "/hpatUP6u74gkpDRmn9voNY9V43O.jpg"
+        },
+        {
+          "name": "Dina Meyer",
+          "character": "Kerry",
+          "profile": "/1AQEXem8soBEKjjDhE0mOyXtjCG.jpg"
+        },
+        {
+          "name": "Mike Butters",
+          "character": "Paul",
+          "profile": "/fwrOsNREtHO6kYuYdCRsZf2GFG7.jpg"
+        },
+        {
+          "name": "Paul Gutrecht",
+          "character": "Mark",
+          "profile": null
+        }
+      ],
+      "tmdbRating": 7.429,
+      "tmdbVotes": 10614,
+      "popularity": 12.8914,
+      "trailer": "https://www.youtube.com/watch?v=OQ0Ra6lA9oM",
+      "fonte": "horror: tra i più votati",
+      "categoria": "per genere",
+      "perche": "horror: tra i più votati",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "proposto": "2026-12-22"
+    },
+    {
+      "tmdbId": 682507,
+      "imdbId": "tt9411972",
+      "title": "La ragazza della palude",
+      "originalTitle": "Where the Crawdads Sing",
+      "release": "2022-07-14",
+      "releaseFonte": "globale",
+      "genres": [
+        "Dramma",
+        "Mistero",
+        "Romance"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 126,
+      "plot": "Una giovane di nome Kya viene abbandonata dalla sua famiglia e cresce da sola nelle paludi fuori dalla sua piccola città. Tuttavia, quando il suo ex fidanzato viene trovato morto, Kya viene messa sotto i riflettori, immediatamente etichettata dalla gente del posto e dalle forze dell'ordine come la principale sospettata dell'omicidio.",
+      "tagline": "Certe verità sono destinate a riemergere",
+      "poster": "/j0eB4ZWQMvmokwnnAaa1L129Vhr.jpg",
+      "backdrop": "/fsHxHpREPdE299Bl7RvKb1HKk9U.jpg",
+      "director": "Olivia Newman",
+      "cast": [
+        "Daisy Edgar-Jones",
+        "Taylor John Smith",
+        "Harris Dickinson",
+        "David Strathairn",
+        "Michael Hyatt"
+      ],
+      "castDetail": [
+        {
+          "name": "Daisy Edgar-Jones",
+          "character": "Kya Clark",
+          "profile": "/4Fdc3VSoVhkkEZNx5Zpz3AU6DYz.jpg"
+        },
+        {
+          "name": "Taylor John Smith",
+          "character": "Tate Walker",
+          "profile": "/6dXZRf8ePa1oxQN9a5hFGEjDoI0.jpg"
+        },
+        {
+          "name": "Harris Dickinson",
+          "character": "Chase Andrews",
+          "profile": "/pqqnYWWHa3Va80EXofXrVlRqIDM.jpg"
+        },
+        {
+          "name": "David Strathairn",
+          "character": "Tom Milton",
+          "profile": "/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
+        },
+        {
+          "name": "Michael Hyatt",
+          "character": "Mabel",
+          "profile": "/zXJ1mV2NlZuWYgTj8eTuUFhCgp5.jpg"
+        },
+        {
+          "name": "Sterling Macer Jr.",
+          "character": "Jumpin'",
+          "profile": "/mT8VVxkQuT3hr2TKyIhul7NFKyN.jpg"
+        },
+        {
+          "name": "Logan Macrae",
+          "character": "Jodie Clark",
+          "profile": "/iD7PkuRg7fg3AOTgHknQLBgJCM1.jpg"
+        },
+        {
+          "name": "Bill Kelly",
+          "character": "Sheriff Jackson",
+          "profile": "/5aa3F5vFv5yQe10pL2snCUrBIpt.jpg"
+        }
+      ],
+      "tmdbRating": 7.5,
+      "tmdbVotes": 2484,
+      "popularity": 6.2138,
+      "trailer": "https://www.youtube.com/watch?v=s6tHm28F47E",
+      "fonte": "mistero: tra i più votati",
+      "categoria": "per genere",
+      "perche": "mistero: tra i più votati",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "proposto": "2026-12-22"
+    },
+    {
+      "tmdbId": 6114,
+      "imdbId": "tt0103874",
+      "title": "Dracula di Bram Stoker",
+      "originalTitle": "Bram Stoker's Dracula",
+      "release": "1993-01-21",
+      "releaseFonte": "IT",
+      "genres": [
+        "Romance",
+        "Horror"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 128,
+      "plot": "Anno 1462, Costantinopoli era caduta. I musulmani turchi dilagavano in Europa, minacciando tutto il mondo cristiano. Dalla Transilvania si levò a difesa della chiesa un cavaliere rumeno del sacro ordine del Dragone, conosciuto come Draculia. Quando ritornò a casa, scoprì che Elisabeta, principessa romena nonché sua moglie, era morta suicida quando ricevette, dai turchi sconfitti, la falsa notizia della morte dell'amato marito. Alle parole del prete, che sentenziò la dannazione di Elisabeta in quanto suicida, rinnegò Dio e la chiesa, che aveva difeso, e diventò un vampiro.",
+      "tagline": "L'amore non muore mai",
+      "poster": "/4F3t9sAdpmJ8adyForeCcj5G8pX.jpg",
+      "backdrop": "/fGuhbAlDpvmNuC0vkz1vsIzYwsq.jpg",
+      "director": "Francis Ford Coppola",
+      "cast": [
+        "Gary Oldman",
+        "Winona Ryder",
+        "Anthony Hopkins",
+        "Keanu Reeves",
+        "Sadie Frost"
+      ],
+      "castDetail": [
+        {
+          "name": "Gary Oldman",
+          "character": "Dracula",
+          "profile": "/yhaSM5habNNI1Tf4ALRwRk3VvSZ.jpg"
+        },
+        {
+          "name": "Winona Ryder",
+          "character": "Mina Murray / Elisabeta",
+          "profile": "/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg"
+        },
+        {
+          "name": "Anthony Hopkins",
+          "character": "Professor Abraham Van Helsing",
+          "profile": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
+        },
+        {
+          "name": "Keanu Reeves",
+          "character": "Jonathan Harker",
+          "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
+        },
+        {
+          "name": "Sadie Frost",
+          "character": "Lucy Westenra",
+          "profile": "/fzy3ru3r9MbzBPcgkIIcXpzreuD.jpg"
+        },
+        {
+          "name": "Cary Elwes",
+          "character": "Lord Arthur Holmwood",
+          "profile": "/9UszBdQJ9PmyBydIeIBxlStozhW.jpg"
+        },
+        {
+          "name": "Richard E. Grant",
+          "character": "Dr. Jack Seward",
+          "profile": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+        },
+        {
+          "name": "Billy Campbell",
+          "character": "Quincey P. Morris",
+          "profile": "/hMNmtQK3a6mqIQRyXn9G5bbheJV.jpg"
+        }
+      ],
+      "tmdbRating": 7.441,
+      "tmdbVotes": 6126,
+      "popularity": 10.7612,
+      "trailer": "https://www.youtube.com/watch?v=rbCX_oweVlc",
+      "fonte": "horror: tra i più votati",
+      "categoria": "per genere",
+      "perche": "horror: tra i più votati",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "proposto": "2026-12-22"
+    },
+    {
+      "tmdbId": 63311,
+      "imdbId": "tt1189073",
+      "title": "La pelle che abito",
+      "originalTitle": "La piel que habito",
+      "release": "2011-09-23",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Horror",
+        "Mistero",
+        "Thriller"
+      ],
+      "countries": [
+        "Spagna"
+      ],
+      "runtime": 117,
+      "plot": "Da quando sua moglie è morta, bruciata in un incidente d'auto, il dottor Robert Ledgard, eminente chirurgo plastico, ha lavorato alla creazione di una nuova pelle con la quale avrebbe potuto salvarla. Dodici anni dopo riesce a coltivarla nel suo laboratorio, una pelle sensibile alle carezze ad insieme un'autentica corazza contro tutte le aggressioni sia esterne che interne delle quali è vittima il nostro organo più esteso. Oltre agli anni di studio e di sperimentazioni Robert aveva bisogno di ...",
+      "tagline": null,
+      "poster": "/b2xIvs4Wl8k9Chb7wPtE6UlvflW.jpg",
+      "backdrop": "/qLOboFiCtFZXkJJCz0nl5NgXUV1.jpg",
+      "director": "Pedro Almodóvar",
+      "cast": [
+        "Antonio Banderas",
+        "Elena Anaya",
+        "Marisa Paredes",
+        "Jan Cornet",
+        "Roberto Álamo"
+      ],
+      "castDetail": [
+        {
+          "name": "Antonio Banderas",
+          "character": "Dr. Robert Ledgard",
+          "profile": "/lpzfDt22374NPhOXZpUq74e9mfw.jpg"
+        },
+        {
+          "name": "Elena Anaya",
+          "character": "Vera Cruz / Gal",
+          "profile": "/hSkjzOfvRQ8DUJdhWveIKgRlyXb.jpg"
+        },
+        {
+          "name": "Marisa Paredes",
+          "character": "Marilia",
+          "profile": "/71esuRUCyeSyib35mTFPkR24zH7.jpg"
+        },
+        {
+          "name": "Jan Cornet",
+          "character": "Vicente",
+          "profile": "/emrYzbkmRurw7fyVqZyvYpjoRVN.jpg"
+        },
+        {
+          "name": "Roberto Álamo",
+          "character": "Zeca",
+          "profile": "/hy9hZnQxGjs2svlgEXqhdSbQlAR.jpg"
+        },
+        {
+          "name": "Eduard Fernández",
+          "character": "Fulgencio",
+          "profile": "/1oBOegVHnzjNAU3PFsulfYApEb8.jpg"
+        },
+        {
+          "name": "José Luis Gómez",
+          "character": "President of the Institute of Biotechnology",
+          "profile": "/eG52Jd823tAQ1Ktoz7eD3CGY2PR.jpg"
+        },
+        {
+          "name": "Blanca Suárez",
+          "character": "Norma Ledgard",
+          "profile": "/otfekDB4sJbZeXavqyC0CKadSkQ.jpg"
+        }
+      ],
+      "tmdbRating": 7.478,
+      "tmdbVotes": 4854,
+      "popularity": 9.2605,
+      "trailer": "https://www.youtube.com/watch?v=tdo_Bc_oTpM",
+      "fonte": "mistero: tra i più votati",
+      "categoria": "per genere",
+      "perche": "mistero: tra i più votati",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "proposto": "2026-12-22"
+    },
+    {
+      "tmdbId": 1813,
+      "imdbId": "tt0118971",
+      "title": "L'avvocato del diavolo",
+      "originalTitle": "The Devil's Advocate",
+      "release": "1997-12-19",
+      "releaseFonte": "IT",
+      "genres": [
+        "Horror",
+        "Dramma",
+        "Mistero"
+      ],
+      "countries": [
+        "Germania",
+        "USA"
+      ],
+      "runtime": 144,
+      "plot": "Kevin Lomax è un giovane avvocato di successo della Florida. Non ha mai perso una causa, benchè talvolta consapevole della colpevolezza dei propri clienti. E' felicemente sposato con Mary Ann e ha un buon rapporto con la madre. L'eco dei suoi successi giunge all'orecchio di John Milton, fondatore e capo di uno degli studi legali più prestigiosi di New York, che gli fa un'offerta a dir poco allettante.",
+      "tagline": "Il Male trova sempre una strada",
+      "poster": "/6wq4owkyGkdXqehBsgcPOfeVVOE.jpg",
+      "backdrop": "/bFRyrzb16IqM8hTmxT0z1nCaqhr.jpg",
+      "director": "Taylor Hackford",
+      "cast": [
+        "Keanu Reeves",
+        "Al Pacino",
+        "Charlize Theron",
+        "Jeffrey Jones",
+        "Judith Ivey"
+      ],
+      "castDetail": [
+        {
+          "name": "Keanu Reeves",
+          "character": "Kevin Lomax",
+          "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
+        },
+        {
+          "name": "Al Pacino",
+          "character": "John Milton",
+          "profile": "/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
+        },
+        {
+          "name": "Charlize Theron",
+          "character": "Mary Ann Lomax",
+          "profile": "/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
+        },
+        {
+          "name": "Jeffrey Jones",
+          "character": "Eddie Barzoon",
+          "profile": "/zLodpqWUb9OzQLpK1ZY9im1Lh0p.jpg"
+        },
+        {
+          "name": "Judith Ivey",
+          "character": "Mrs. Lomax",
+          "profile": "/yaeKvc55qRoE3snY5axr86dQnHp.jpg"
+        },
+        {
+          "name": "Connie Nielsen",
+          "character": "Christabella",
+          "profile": "/gSQ3O3PJ6ly6nT63joOtfZyscFP.jpg"
+        },
+        {
+          "name": "Craig T. Nelson",
+          "character": "Alexander Cullen",
+          "profile": "/rMh8qdexFKmc7mq7oLzsLLvCCjs.jpg"
+        },
+        {
+          "name": "Tamara Tunie",
+          "character": "Jackie Heath",
+          "profile": "/1KM30uSzeB27UEY7ICtTVDf16CQ.jpg"
+        }
+      ],
+      "tmdbRating": 7.484,
+      "tmdbVotes": 7288,
+      "popularity": 11.9644,
+      "trailer": "https://www.youtube.com/watch?v=77120pQACGQ",
+      "fonte": "mistero: tra i più votati",
+      "categoria": "per genere",
+      "perche": "mistero: tra i più votati",
+      "motivi": [
+        "mistero: tra i più votati"
+      ],
+      "proposto": "2026-12-22"
     }
   ],
   "storico": {
@@ -860,7 +862,9 @@
     "155": "2026-09-28",
     "162": "2026-12-16",
     "165": "2026-09-28",
+    "176": "2026-12-22",
     "185": "2026-10-23",
+    "186": "2026-12-22",
     "194": "2026-12-20",
     "197": "2026-12-21",
     "207": "2026-09-29",
@@ -962,11 +966,13 @@
     "1632": "2026-09-20",
     "1700": "2026-09-16",
     "1726": "2026-09-27",
+    "1813": "2026-12-22",
     "1891": "2026-09-22",
     "1923": "2026-12-18",
     "1954": "2026-10-11",
     "2118": "2026-09-13",
     "2252": "2026-12-19",
+    "2503": "2026-12-22",
     "2654": "2026-12-19",
     "3082": "2026-10-03",
     "4232": "2026-12-17",
@@ -975,6 +981,7 @@
     "5156": "2026-09-14",
     "5915": "2026-12-09",
     "5925": "2026-10-04",
+    "6114": "2026-12-22",
     "6537": "2026-12-19",
     "6977": "2026-09-26",
     "8290": "2026-12-20",
@@ -982,6 +989,7 @@
     "8871": "2026-09-28",
     "9016": "2026-10-08",
     "9023": "2026-12-21",
+    "9426": "2026-12-22",
     "9479": "2026-10-19",
     "9702": "2026-10-04",
     "9806": "2026-10-22",
@@ -1004,6 +1012,7 @@
     "11474": "2026-09-24",
     "11621": "2026-11-27",
     "11878": "2026-09-21",
+    "11906": "2026-12-22",
     "12155": "2026-09-15",
     "12405": "2026-12-16",
     "12429": "2026-12-16",
@@ -1026,6 +1035,7 @@
     "25237": "2026-10-02",
     "27205": "2026-09-27",
     "28178": "2026-12-20",
+    "36685": "2026-12-22",
     "37165": "2026-09-17",
     "37724": "2026-09-27",
     "44214": "2026-10-13",
@@ -1040,6 +1050,7 @@
     "50646": "2026-09-19",
     "51608": "2026-10-13",
     "59967": "2026-09-22",
+    "63311": "2026-12-22",
     "64690": "2026-09-13",
     "68718": "2026-10-01",
     "70160": "2026-11-27",
@@ -1170,6 +1181,7 @@
     "637920": "2026-09-21",
     "646380": "2026-09-20",
     "663260": "2026-12-19",
+    "682507": "2026-12-22",
     "687163": "2026-12-17",
     "693134": "2026-12-20",
     "695721": "2026-11-27",
