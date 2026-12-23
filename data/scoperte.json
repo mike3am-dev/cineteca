@@ -1,832 +1,827 @@
 {
-  "aggiornato": "2026-12-22T17:12:19.535Z",
-  "giorno": "2026-12-22",
+  "aggiornato": "2026-12-23T01:43:37.980Z",
+  "giorno": "2026-12-23",
   "film": [
     {
-      "tmdbId": 186,
-      "imdbId": "tt0425210",
-      "title": "Slevin - Patto criminale",
-      "originalTitle": "Lucky Number Slevin",
-      "release": "2006-08-25",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Thriller",
-        "Crime",
-        "Mistero"
-      ],
-      "countries": [
-        "Canada",
-        "Germania",
-        "Regno Unito"
-      ],
-      "runtime": 110,
-      "plot": "New York. A causa di uno scambio di identità Slevin rimane coinvolto nella guerra ordita da due capi criminali acerrimi nemici: Il Rabbino e Il Boss. Slevin è costantemente sorvegliato dall'inflessibile Detective Brikowski e dallo scellerato assassino Goodkat. Per riuscire ad uscirne vivo Slevin dovrà tramare un'ingegnosa congiura...",
-      "tagline": "Il momento, il luogo, il numero sbagliato.",
-      "poster": "/suzTox5mFsrmmrZcLbnJw7GWAXY.jpg",
-      "backdrop": "/ShDHEWiJ4NL6ldn4W2m3bEkIBr.jpg",
-      "director": "Paul McGuigan",
-      "cast": [
-        "Josh Hartnett",
-        "Morgan Freeman",
-        "Ben Kingsley",
-        "Lucy Liu",
-        "Bruce Willis"
-      ],
-      "castDetail": [
-        {
-          "name": "Josh Hartnett",
-          "character": "Slevin",
-          "profile": "/5eMo8D7h1XrSu6ZN4UXhPcS6YNG.jpg"
-        },
-        {
-          "name": "Morgan Freeman",
-          "character": "The Boss",
-          "profile": "/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
-        },
-        {
-          "name": "Ben Kingsley",
-          "character": "The Rabbi",
-          "profile": "/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg"
-        },
-        {
-          "name": "Lucy Liu",
-          "character": "Lindsey",
-          "profile": "/9nbtjqsx3De7hO2XDtrBQ7M9VCH.jpg"
-        },
-        {
-          "name": "Bruce Willis",
-          "character": "Mr. Goodkat",
-          "profile": "/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
-        },
-        {
-          "name": "Stanley Tucci",
-          "character": "Det. Brikowski",
-          "profile": "/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
-        },
-        {
-          "name": "Mykelti Williamson",
-          "character": "Sloe",
-          "profile": "/dR16zD9AjnHWbeN5OVmJWE0vSax.jpg"
-        },
-        {
-          "name": "Peter Outerbridge",
-          "character": "Dumbrowski",
-          "profile": "/kK4OUFJCk2eVmluzpS28uqjKHpk.jpg"
-        }
-      ],
-      "tmdbRating": 7.485,
-      "tmdbVotes": 4777,
-      "popularity": 6.175,
-      "trailer": "https://www.youtube.com/watch?v=pj6f82eYDhs",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "proposto": "2026-12-22"
-    },
-    {
-      "tmdbId": 11906,
-      "imdbId": "tt0076786",
-      "title": "Suspiria",
-      "originalTitle": "Suspiria",
-      "release": "1977-02-01",
-      "releaseFonte": "IT",
-      "genres": [
-        "Horror",
-        "Mistero"
-      ],
-      "countries": [
-        "Italia"
-      ],
-      "runtime": 98,
-      "plot": "Susy va a Friburgo per iscriversi a un'accademia di danza, ma un paio di compagne vengono massacrate in maniera orripilante. Sull'edificio che ospita la scuola, una vecchia costruzione isolata e immersa in un bosco, grava un'antica maledizione e la direttrice sembra essere in comunicazione con l'aldilà. O meglio, con una strega dura a morire...",
-      "tagline": null,
-      "poster": "/5ya8jTbNZTrCFUx9OwpNBjCivXY.jpg",
-      "backdrop": "/9uXGLBPIJkPqmVwiyh3FI0iAe6n.jpg",
-      "director": "Dario Argento",
-      "cast": [
-        "Jessica Harper",
-        "Stefania Casini",
-        "Flavio Bucci",
-        "Miguel Bosé",
-        "Barbara Magnolfi"
-      ],
-      "castDetail": [
-        {
-          "name": "Jessica Harper",
-          "character": "Suzy Bannion",
-          "profile": "/oKwPtsJ8DcESvLXYe6Q05Q18YVB.jpg"
-        },
-        {
-          "name": "Stefania Casini",
-          "character": "Sara Simms",
-          "profile": "/dB4eGnUgLEUOPV89PAXRdBOxCQa.jpg"
-        },
-        {
-          "name": "Flavio Bucci",
-          "character": "Daniel",
-          "profile": "/lZoYVFD8ebEwM2VQLeVDNg62SJu.jpg"
-        },
-        {
-          "name": "Miguel Bosé",
-          "character": "Mark",
-          "profile": "/9QcXIOoOG38Hxb5FXXq7WqMRK3S.jpg"
-        },
-        {
-          "name": "Barbara Magnolfi",
-          "character": "Olga Ivanova",
-          "profile": "/a8q9HD8UZlR57URpeCnVO11GWdS.jpg"
-        },
-        {
-          "name": "Susanna Javicoli",
-          "character": "Sonia",
-          "profile": "/51eF5PTGWLgxFdLrFtJCDEtPD3l.jpg"
-        },
-        {
-          "name": "Eva Axén",
-          "character": "Pat Hingle",
-          "profile": "/pvbjGiCs5GHHgchPXwzvGgi9OXg.jpg"
-        },
-        {
-          "name": "Rudolf Schündler",
-          "character": "Prof. Milius",
-          "profile": "/pCMgzBPLU4CpAVckCiTkAjEM8ca.jpg"
-        }
-      ],
-      "tmdbRating": 7.438,
-      "tmdbVotes": 3366,
-      "popularity": 5.7548,
-      "trailer": "https://www.youtube.com/watch?v=MVZ8-0qW59Q",
-      "fonte": "horror: tra i più votati",
-      "categoria": "per genere",
-      "perche": "horror: tra i più votati",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "proposto": "2026-12-22"
-    },
-    {
-      "tmdbId": 36685,
-      "imdbId": "tt0073629",
-      "title": "The Rocky Horror Picture Show",
-      "originalTitle": "The Rocky Horror Picture Show",
-      "release": "1975-09-29",
+      "tmdbId": 100,
+      "imdbId": "tt0120735",
+      "title": "Lock & Stock - Pazzi scatenati",
+      "originalTitle": "Lock, Stock and Two Smoking Barrels",
+      "release": "1999-10-15",
       "releaseFonte": "IT",
       "genres": [
         "Commedia",
-        "Fantascienza",
-        "Horror"
+        "Crime"
       ],
       "countries": [
         "Regno Unito",
-        "USA",
-        "Netherlands Antilles"
-      ],
-      "runtime": 95,
-      "plot": "Janet e Brad, due fidanzati molto pudichi, trovano rifugio da un temporale in un castello inquietante. Il non meno inquietante maggiordomo Riff Raff li introduce al padrone di casa, il Dr. Frank-N-Furter, abbigliato solo di tacchi a spillo, calze a rete, baby doll e guanti di pizzo. Sono capitati in un'occasione molto speciale: la convention dei trans-vestiti della Transilvania, il fatidico momento in cui Frank-N-Furter darà vita a Rocky, la perfetta creatura sessuale. I due fidanzatini sono sconvolti dai bizzarri personaggi che abitano il castello ma sono costretti a rimanere per la notte, ch",
-      "tagline": "Irriverente. Trasgressivo. Sexy.",
-      "poster": "/5ycpwyUkYBwm2VFoE3TkP3OtuFw.jpg",
-      "backdrop": "/a53EGF0NzHRGKuRItsrtXBM8FCD.jpg",
-      "director": "Jim Sharman",
-      "cast": [
-        "Tim Curry",
-        "Susan Sarandon",
-        "Barry Bostwick",
-        "Richard O'Brien",
-        "Patricia Quinn"
-      ],
-      "castDetail": [
-        {
-          "name": "Tim Curry",
-          "character": "Dr. Frank-N-Furter",
-          "profile": "/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg"
-        },
-        {
-          "name": "Susan Sarandon",
-          "character": "Janet Weiss",
-          "profile": "/jR6l2EfvvGA8qCzZ7MB5FT9ZLkq.jpg"
-        },
-        {
-          "name": "Barry Bostwick",
-          "character": "Brad Majors",
-          "profile": "/z2jlL5g5PMxelSHMXFF03fTSsLl.jpg"
-        },
-        {
-          "name": "Richard O'Brien",
-          "character": "Riff Raff",
-          "profile": "/9FMfj8IcXuwKrfBvdNRBKv6WPC1.jpg"
-        },
-        {
-          "name": "Patricia Quinn",
-          "character": "Magenta",
-          "profile": "/lSJZF8Ylw2kpyqQH9CTDPVc2W6h.jpg"
-        },
-        {
-          "name": "Nell Campbell",
-          "character": "Columbia",
-          "profile": "/b6OkA7GscpvxF78oZxMPmeoCGlJ.jpg"
-        },
-        {
-          "name": "Jonathan Adams",
-          "character": "Dr. Everett V. Scott",
-          "profile": "/eLiO3JV9k1C2ihyNQyEqT8zSW9K.jpg"
-        },
-        {
-          "name": "Peter Hinwood",
-          "character": "Rocky Horror",
-          "profile": "/iLJgApUfOLtrzGXsIi99jy7YAzY.jpg"
-        }
-      ],
-      "tmdbRating": 7.432,
-      "tmdbVotes": 3379,
-      "popularity": 6.9477,
-      "trailer": "https://www.youtube.com/watch?v=RJbpFGT9RRg",
-      "fonte": "horror: tra i più votati",
-      "categoria": "per genere",
-      "perche": "horror: tra i più votati",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "proposto": "2026-12-22"
-    },
-    {
-      "tmdbId": 9426,
-      "imdbId": "tt0091064",
-      "title": "La mosca",
-      "originalTitle": "The Fly",
-      "release": "1987-01-08",
-      "releaseFonte": "IT",
-      "genres": [
-        "Horror",
-        "Fantascienza"
-      ],
-      "countries": [
         "USA"
       ],
-      "runtime": 100,
-      "plot": "Lo scienziato Seth Brundle inventa una macchina in grado di teletrasportare la materia e decide di sperimentarla in prima persona, non accorgendosi però, che nella cabina di teletrasporto è entrata anche una mosca. Il teletrasporto funziona alla perfezione, ma qualcosa in Seth sta cambiando.",
-      "tagline": "Abbiate paura. Molta paura.",
-      "poster": "/iIUZPJk6geT25BYm329lO6KvMpl.jpg",
-      "backdrop": "/g1FzhbtWYKk9WMJYi1X26kf2Q4Q.jpg",
-      "director": "David Cronenberg",
+      "runtime": 107,
+      "plot": "Quattro ragazzi tentano la fortuna nel gioco d'azzardo ma si ritorvano fortmente indebitati con un boss locale. Disperati, decidono di derubare dei coltivatori di erba, ma le cose non andranno nel modo stabilito.",
+      "tagline": "Aggressivo? Trasgressivo? Molto di più...",
+      "poster": "/b2U6RVPmbQQVAajHwtmTwUBuF22.jpg",
+      "backdrop": "/qQz3DeR9PxrMBtVGMnH3EqvMlVU.jpg",
+      "director": "Guy Ritchie",
       "cast": [
-        "Jeff Goldblum",
-        "Geena Davis",
-        "John Getz",
-        "Joy Boushel",
-        "Leslie Carlson"
+        "Vinnie Jones",
+        "Jason Flemyng",
+        "Dexter Fletcher",
+        "Nick Moran",
+        "Jason Statham"
       ],
       "castDetail": [
         {
-          "name": "Jeff Goldblum",
-          "character": "Seth Brundle",
-          "profile": "/ceSmXnD0FUSTaq2WIrnZu9caL0t.jpg"
+          "name": "Vinnie Jones",
+          "character": "Big Chris",
+          "profile": "/tkYWG9gY2QpoBfOh4OWNz8yQfsw.jpg"
         },
         {
-          "name": "Geena Davis",
-          "character": "Veronica Quaife",
-          "profile": "/jNsZLedzKPuyUmgnvpRpP5oG3Wr.jpg"
+          "name": "Jason Flemyng",
+          "character": "Tom",
+          "profile": "/nYl0180ACnLzVlGbaAfuPtdGr9K.jpg"
         },
         {
-          "name": "John Getz",
-          "character": "Stathis Borans",
-          "profile": "/NL52y1nH5SZMlJKfKpPBnofoJk.jpg"
+          "name": "Dexter Fletcher",
+          "character": "Soap",
+          "profile": "/gCmb47jus3aKjylqAIi3yEZA9jd.jpg"
         },
         {
-          "name": "Joy Boushel",
-          "character": "Tawny",
-          "profile": "/8dRLwnJOQvcQRaRaCiN27MEn87T.jpg"
+          "name": "Nick Moran",
+          "character": "Eddy",
+          "profile": "/kfWebCAm72JBZLXcNbA2Myr950E.jpg"
         },
         {
-          "name": "Leslie Carlson",
-          "character": "Dr. Cheevers",
-          "profile": "/9WEm25ndfB1pzJspHsigUn1y0iX.jpg"
+          "name": "Jason Statham",
+          "character": "Bacon",
+          "profile": "/8l6lmrmKFDvhDjMJPj6tBpJdhaA.jpg"
         },
         {
-          "name": "George Chuvalo",
-          "character": "Marky",
-          "profile": "/fOGvKVGk6ZL1I1LM01fcqL33Tv1.jpg"
+          "name": "Steven Mackintosh",
+          "character": "Winston",
+          "profile": "/vDA4mmVe0XMnqd6qMyGWI8bUEeC.jpg"
         },
         {
-          "name": "Michael Copeman",
-          "character": "2nd Man in Bar",
-          "profile": "/wfzPhnXabS50dpF23Ybz0CJtmsN.jpg"
+          "name": "Nicholas Rowe",
+          "character": "J",
+          "profile": "/mAR7cSZO9V9v0fFlDxiKDfvHlkQ.jpg"
         },
         {
-          "name": "David Cronenberg",
-          "character": "Gynecologist",
-          "profile": "/3xh4e2gWHDilMLtucHzDGsmJMuQ.jpg"
+          "name": "Nick Marcq",
+          "character": "Charles",
+          "profile": "/c38EBmS4VL902Uci9KcBQCDWTnH.jpg"
         }
       ],
-      "tmdbRating": 7.456,
-      "tmdbVotes": 5339,
-      "popularity": 9.7978,
-      "trailer": "https://www.youtube.com/watch?v=GX7yL_rA47Q",
-      "fonte": "horror: tra i più votati",
+      "tmdbRating": 8.087,
+      "tmdbVotes": 7642,
+      "popularity": 4.6442,
+      "trailer": "https://www.youtube.com/watch?v=txmn4e4QQYc",
+      "fonte": "commedia: tra i più votati",
       "categoria": "per genere",
-      "perche": "horror: tra i più votati",
+      "perche": "commedia: tra i più votati",
       "motivi": [
-        "horror: tra i più votati"
+        "commedia: tra i più votati"
       ],
-      "proposto": "2026-12-22"
+      "proposto": "2026-12-23"
     },
     {
-      "tmdbId": 2503,
-      "imdbId": "tt0440963",
-      "title": "The Bourne Ultimatum - Il ritorno dello sciacallo",
-      "originalTitle": "The Bourne Ultimatum",
-      "release": "2007-11-01",
+      "tmdbId": 239,
+      "imdbId": "tt0053291",
+      "title": "A qualcuno piace caldo",
+      "originalTitle": "Some Like It Hot",
+      "release": "1959-09-16",
       "releaseFonte": "IT",
       "genres": [
-        "Azione",
-        "Dramma",
-        "Mistero",
-        "Thriller"
-      ],
-      "countries": [
-        "USA",
-        "Regno Unito"
-      ],
-      "runtime": 115,
-      "plot": "Jason Bourne è tornato. La sua angoscia è sempre alimentata dal bisogno di sapere chi e perché lo ha trasformato in una macchina per uccidere cancellandone l'identità. A questo si aggiunge il desiderio di vendicare la morte della sua compagna. Il teatro dell'azione è estremamente vario: da Mosca a Londra, da Torino fino a Tangeri passando per la Spagna fino a un epilogo che dovrebbe essere programmaticamente destinato a chiudere la trilogia.",
-      "tagline": "Ricorda tutto non dimentica nulla",
-      "poster": "/rfZ6FqawArlQGaRlv01lwODWmlK.jpg",
-      "backdrop": "/eeg7RNruMF3oeVMjBNNs6Det0ck.jpg",
-      "director": "Paul Greengrass",
-      "cast": [
-        "Matt Damon",
-        "Julia Stiles",
-        "David Strathairn",
-        "Scott Glenn",
-        "Paddy Considine"
-      ],
-      "castDetail": [
-        {
-          "name": "Matt Damon",
-          "character": "Jason Bourne",
-          "profile": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
-        },
-        {
-          "name": "Julia Stiles",
-          "character": "Nicky Parsons",
-          "profile": "/okcblz7pqeapHorLvxtxd3iNNic.jpg"
-        },
-        {
-          "name": "David Strathairn",
-          "character": "Noah Vosen",
-          "profile": "/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
-        },
-        {
-          "name": "Scott Glenn",
-          "character": "CIA Director Ezra Kramer",
-          "profile": "/8DHORod2l6ZFS9KR0gNAAM3WZfI.jpg"
-        },
-        {
-          "name": "Paddy Considine",
-          "character": "Simon Ross",
-          "profile": "/yFDFSlF4J1m9P0kVwBTKIHB8LYk.jpg"
-        },
-        {
-          "name": "Edgar Ramírez",
-          "character": "Paz",
-          "profile": "/o9xJcedad1BwpMcgDGtW5dVgzH.jpg"
-        },
-        {
-          "name": "Albert Finney",
-          "character": "Dr. Albert Hirsch",
-          "profile": "/v77sxrIQvkPmiqE4bODGocXgDTl.jpg"
-        },
-        {
-          "name": "Joan Allen",
-          "character": "Pamela Landy",
-          "profile": "/aLYQFv11lb8hyBuP7ewkuxWbK8q.jpg"
-        }
-      ],
-      "tmdbRating": 7.454,
-      "tmdbVotes": 8850,
-      "popularity": 11.4006,
-      "trailer": "https://www.youtube.com/watch?v=TL9FVFHEQaI",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "proposto": "2026-12-22"
-    },
-    {
-      "tmdbId": 176,
-      "imdbId": "tt0387564",
-      "title": "Saw - L'enigmista",
-      "originalTitle": "Saw",
-      "release": "2005-01-14",
-      "releaseFonte": "IT",
-      "genres": [
-        "Horror",
-        "Mistero",
+        "Commedia",
+        "Romance",
         "Crime"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 100,
-      "plot": "Due uomini si svegliano imprigionati nel covo di un feroce serial killer e dovranno dar vita ad una lotta all'ultimo sangue contro un vero e proprio genio del male, la cui pericolosità è senza uguali.",
-      "tagline": "Ogni puzzle ha i suoi pezzi",
-      "poster": "/Af6pA1gRXRCySgmONk4OufQQVOR.jpg",
-      "backdrop": "/ok4ot3YbfDYZcINXf91JUfq3maB.jpg",
-      "director": "James Wan",
+      "runtime": 120,
+      "plot": "Joe e Jerry, due musicisti assistono per errore al massacro del giorno di San Valentino, a Chicago, nel 1929 e sono costretti a scappare. Per nascondersi si inseriscono un una piccola orchestra tutta femminile, fingendosi donne. Ma per per \"Josephine\" e \"Daphne\" sarà l'inizio di una lunga serie di equivoci...",
+      "tagline": "Il film è troppo caldo per le parole!",
+      "poster": "/7zJgYmByjb9R3Gmi1HaK7OUhrCu.jpg",
+      "backdrop": "/sv2VnbZmgy2rkrtkA2nz7rzH0VK.jpg",
+      "director": "Billy Wilder",
       "cast": [
-        "Leigh Whannell",
-        "Cary Elwes",
-        "Tobin Bell",
-        "Danny Glover",
-        "Ken Leung"
+        "Tony Curtis",
+        "Jack Lemmon",
+        "Marilyn Monroe",
+        "George Raft",
+        "Pat O'Brien"
       ],
       "castDetail": [
         {
-          "name": "Leigh Whannell",
-          "character": "Adam",
-          "profile": "/wvoTbsROOHfCqJ3Voe9zpal429L.jpg"
+          "name": "Tony Curtis",
+          "character": "Joe (Josephine)",
+          "profile": "/6Pj1XkYdI5Wc40Jl0UxJk8PPwlY.jpg"
         },
         {
-          "name": "Cary Elwes",
-          "character": "Lawrence Gordon",
-          "profile": "/9UszBdQJ9PmyBydIeIBxlStozhW.jpg"
+          "name": "Jack Lemmon",
+          "character": "Jerry (Daphne)",
+          "profile": "/7jWVWLr1VJqQrN3d4YJaATCIHRw.jpg"
         },
         {
-          "name": "Tobin Bell",
-          "character": "Jigsaw",
-          "profile": "/wyyfG5Pml4G1Y3Aw873LIe32wsl.jpg"
+          "name": "Marilyn Monroe",
+          "character": "Sugar Kane Kowalczyk",
+          "profile": "/vcp6rHL2sZWdlJQDEWsEe0jAAe1.jpg"
         },
         {
-          "name": "Danny Glover",
-          "character": "David Tapp",
-          "profile": "/2PJbpI9AyuhG4SWUIDxZwuBnuMb.jpg"
+          "name": "George Raft",
+          "character": "Spats Colombo",
+          "profile": "/rTNM6gZpPduQfPb5UrDmYj48ALk.jpg"
         },
         {
-          "name": "Ken Leung",
-          "character": "Steven Sing",
-          "profile": "/hpatUP6u74gkpDRmn9voNY9V43O.jpg"
+          "name": "Pat O'Brien",
+          "character": "Detective Mulligan",
+          "profile": "/a2io08DZPKgsaM8p9So2LAHOiPn.jpg"
         },
         {
-          "name": "Dina Meyer",
-          "character": "Kerry",
-          "profile": "/1AQEXem8soBEKjjDhE0mOyXtjCG.jpg"
+          "name": "Joe E. Brown",
+          "character": "Osgood Fielding III",
+          "profile": "/r4xvWwOfTjDrSxx2MRhsJW1omX.jpg"
         },
         {
-          "name": "Mike Butters",
-          "character": "Paul",
-          "profile": "/fwrOsNREtHO6kYuYdCRsZf2GFG7.jpg"
+          "name": "Nehemiah Persoff",
+          "character": "Little Bonaparte",
+          "profile": "/vJoqhr7HVxP9HLTqt2rxo5OsSvq.jpg"
         },
         {
-          "name": "Paul Gutrecht",
-          "character": "Mark",
-          "profile": null
+          "name": "Joan Shawlee",
+          "character": "Sweet Sue",
+          "profile": "/oUmK5YF1jcGs5eEGStI1I3iF5vd.jpg"
         }
       ],
-      "tmdbRating": 7.429,
-      "tmdbVotes": 10614,
-      "popularity": 12.8914,
-      "trailer": "https://www.youtube.com/watch?v=OQ0Ra6lA9oM",
-      "fonte": "horror: tra i più votati",
+      "tmdbRating": 8.073,
+      "tmdbVotes": 4126,
+      "popularity": 8.0852,
+      "trailer": "https://www.youtube.com/watch?v=97TYs2YXbJw",
+      "fonte": "commedia: tra i più votati",
       "categoria": "per genere",
-      "perche": "horror: tra i più votati",
+      "perche": "commedia: tra i più votati",
       "motivi": [
-        "horror: tra i più votati"
+        "commedia: tra i più votati"
       ],
-      "proposto": "2026-12-22"
+      "proposto": "2026-12-23"
     },
     {
-      "tmdbId": 682507,
-      "imdbId": "tt9411972",
-      "title": "La ragazza della palude",
-      "originalTitle": "Where the Crawdads Sing",
-      "release": "2022-07-14",
+      "tmdbId": 277217,
+      "imdbId": "tt3440298",
+      "title": "Descendants",
+      "originalTitle": "Descendants",
+      "release": "2015-10-03",
+      "releaseFonte": "IT",
+      "genres": [
+        "Famiglia",
+        "Avventura",
+        "Fantasy",
+        "televisione film"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 112,
+      "plot": "La pellicola è ambientata ai giorni nostri in un regno idilliaco dove il volentroso figlio adolescente del re e della regina (la Bella e la Bestia del film Disney) sale al trono. Il suo primo atto pubblico consiste nell'offrire una possibilità per redimersi ai figli di Cruella De Vil (Carlos), Malefica (Mal), la regina cattiva (Evvie) e Jafar (Jay), che sono stati imprigionati su un'isola proibita con altri cattivi, bracci destri, matrigne e sorellastre malvagie. Ai discendenti viene concesso di entrare nel regno e di frequentare la scuola assieme a eroi Disney quali la Fata madrina, la Bella ",
+      "tagline": null,
+      "poster": "/65DkgHPSLVjgr6IYkpY9Aqqqid5.jpg",
+      "backdrop": "/20ncMtoy9Cxy6OQxgXZemHoFymz.jpg",
+      "director": "Kenny Ortega",
+      "cast": [
+        "Dove Cameron",
+        "Sofia Carson",
+        "Cameron Boyce",
+        "Booboo Stewart",
+        "Brenna D'Amico"
+      ],
+      "castDetail": [
+        {
+          "name": "Dove Cameron",
+          "character": "Mal",
+          "profile": "/7sfEvzwUGrqs1qORnXCnLehwHfm.jpg"
+        },
+        {
+          "name": "Sofia Carson",
+          "character": "Evie",
+          "profile": "/aQudxuIAd2UEGQD1YWsdrHH11Kc.jpg"
+        },
+        {
+          "name": "Cameron Boyce",
+          "character": "Carlos",
+          "profile": "/dtONrW7kQ9DFyduL0W1YPawkGYs.jpg"
+        },
+        {
+          "name": "Booboo Stewart",
+          "character": "Jay",
+          "profile": "/8V4UXWSMZHJ5juaY7pp1KuVQp20.jpg"
+        },
+        {
+          "name": "Brenna D'Amico",
+          "character": "Jane",
+          "profile": "/xG3AHEzBdMpVhxOamytCmUsoTp2.jpg"
+        },
+        {
+          "name": "Mitchell Hope",
+          "character": "Ben",
+          "profile": "/gpuRDlEhFUvqju2kmzfl6ijWMjR.jpg"
+        },
+        {
+          "name": "Sarah Jeffery",
+          "character": "Audrey",
+          "profile": "/vZxH2nVWFF9eNIqABDyMwQDQfSX.jpg"
+        },
+        {
+          "name": "Jedidiah Goodacre",
+          "character": "Chad Charming",
+          "profile": "/tdPKfDlQn83qw0OqYnccxpuxuUc.jpg"
+        }
+      ],
+      "tmdbRating": 7.184,
+      "tmdbVotes": 2619,
+      "popularity": 5.7341,
+      "trailer": "https://www.youtube.com/watch?v=L5iBcUO9Egw",
+      "fonte": "televisione film: tra i più votati",
+      "categoria": "per genere",
+      "perche": "televisione film: tra i più votati",
+      "motivi": [
+        "televisione film: tra i più votati"
+      ],
+      "proposto": "2026-12-23"
+    },
+    {
+      "tmdbId": 483104,
+      "imdbId": "tt7608418",
+      "title": "Un principe per Natale",
+      "originalTitle": "A Christmas Prince",
+      "release": "2017-11-17",
       "releaseFonte": "globale",
       "genres": [
-        "Dramma",
-        "Mistero",
-        "Romance"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 126,
-      "plot": "Una giovane di nome Kya viene abbandonata dalla sua famiglia e cresce da sola nelle paludi fuori dalla sua piccola città. Tuttavia, quando il suo ex fidanzato viene trovato morto, Kya viene messa sotto i riflettori, immediatamente etichettata dalla gente del posto e dalle forze dell'ordine come la principale sospettata dell'omicidio.",
-      "tagline": "Certe verità sono destinate a riemergere",
-      "poster": "/j0eB4ZWQMvmokwnnAaa1L129Vhr.jpg",
-      "backdrop": "/fsHxHpREPdE299Bl7RvKb1HKk9U.jpg",
-      "director": "Olivia Newman",
-      "cast": [
-        "Daisy Edgar-Jones",
-        "Taylor John Smith",
-        "Harris Dickinson",
-        "David Strathairn",
-        "Michael Hyatt"
-      ],
-      "castDetail": [
-        {
-          "name": "Daisy Edgar-Jones",
-          "character": "Kya Clark",
-          "profile": "/4Fdc3VSoVhkkEZNx5Zpz3AU6DYz.jpg"
-        },
-        {
-          "name": "Taylor John Smith",
-          "character": "Tate Walker",
-          "profile": "/6dXZRf8ePa1oxQN9a5hFGEjDoI0.jpg"
-        },
-        {
-          "name": "Harris Dickinson",
-          "character": "Chase Andrews",
-          "profile": "/pqqnYWWHa3Va80EXofXrVlRqIDM.jpg"
-        },
-        {
-          "name": "David Strathairn",
-          "character": "Tom Milton",
-          "profile": "/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
-        },
-        {
-          "name": "Michael Hyatt",
-          "character": "Mabel",
-          "profile": "/zXJ1mV2NlZuWYgTj8eTuUFhCgp5.jpg"
-        },
-        {
-          "name": "Sterling Macer Jr.",
-          "character": "Jumpin'",
-          "profile": "/mT8VVxkQuT3hr2TKyIhul7NFKyN.jpg"
-        },
-        {
-          "name": "Logan Macrae",
-          "character": "Jodie Clark",
-          "profile": "/iD7PkuRg7fg3AOTgHknQLBgJCM1.jpg"
-        },
-        {
-          "name": "Bill Kelly",
-          "character": "Sheriff Jackson",
-          "profile": "/5aa3F5vFv5yQe10pL2snCUrBIpt.jpg"
-        }
-      ],
-      "tmdbRating": 7.5,
-      "tmdbVotes": 2484,
-      "popularity": 6.2138,
-      "trailer": "https://www.youtube.com/watch?v=s6tHm28F47E",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "proposto": "2026-12-22"
-    },
-    {
-      "tmdbId": 6114,
-      "imdbId": "tt0103874",
-      "title": "Dracula di Bram Stoker",
-      "originalTitle": "Bram Stoker's Dracula",
-      "release": "1993-01-21",
-      "releaseFonte": "IT",
-      "genres": [
         "Romance",
-        "Horror"
+        "televisione film"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 128,
-      "plot": "Anno 1462, Costantinopoli era caduta. I musulmani turchi dilagavano in Europa, minacciando tutto il mondo cristiano. Dalla Transilvania si levò a difesa della chiesa un cavaliere rumeno del sacro ordine del Dragone, conosciuto come Draculia. Quando ritornò a casa, scoprì che Elisabeta, principessa romena nonché sua moglie, era morta suicida quando ricevette, dai turchi sconfitti, la falsa notizia della morte dell'amato marito. Alle parole del prete, che sentenziò la dannazione di Elisabeta in quanto suicida, rinnegò Dio e la chiesa, che aveva difeso, e diventò un vampiro.",
-      "tagline": "L'amore non muore mai",
-      "poster": "/4F3t9sAdpmJ8adyForeCcj5G8pX.jpg",
-      "backdrop": "/fGuhbAlDpvmNuC0vkz1vsIzYwsq.jpg",
-      "director": "Francis Ford Coppola",
+      "runtime": 92,
+      "plot": "Amber è la giovane redattrice di un magazine che deve seguire la conferenza stampa del principe Richard, prossimo al trono del regno di Aldovia dopo la morte del padre. Il destino fa sì che Amber riesca a intrufolarsi nel palazzo reale, finga di essere la tutrice della giovane principessa, si innamori del principe e scopra qualcosa che il mondo è meglio che non sappia.",
+      "tagline": null,
+      "poster": "/x0IGQsMzVbsF7noj5cCfEk1GU7s.jpg",
+      "backdrop": "/mNjoA9jDNbxPJqeYmeETLStpYZF.jpg",
+      "director": "Alex Zamm",
       "cast": [
-        "Gary Oldman",
-        "Winona Ryder",
-        "Anthony Hopkins",
-        "Keanu Reeves",
-        "Sadie Frost"
+        "Rose McIver",
+        "Ben Lamb",
+        "Alice Krige",
+        "Honor Kneafsey",
+        "Theo Devaney"
       ],
       "castDetail": [
         {
-          "name": "Gary Oldman",
-          "character": "Dracula",
-          "profile": "/yhaSM5habNNI1Tf4ALRwRk3VvSZ.jpg"
+          "name": "Rose McIver",
+          "character": "Amber Moore",
+          "profile": "/7oswXIUIGAZphpZMBhuXoUgOIJi.jpg"
         },
         {
-          "name": "Winona Ryder",
-          "character": "Mina Murray / Elisabeta",
-          "profile": "/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg"
+          "name": "Ben Lamb",
+          "character": "Richard Charlton",
+          "profile": "/mxbN5DgsT1YMFaEo7FZ4uMAJ14b.jpg"
         },
         {
-          "name": "Anthony Hopkins",
-          "character": "Professor Abraham Van Helsing",
-          "profile": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
+          "name": "Alice Krige",
+          "character": "Helena Charlton",
+          "profile": "/jHOknQMjkIqqrm5RjtMCnJfnGXl.jpg"
         },
         {
-          "name": "Keanu Reeves",
-          "character": "Jonathan Harker",
-          "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
+          "name": "Honor Kneafsey",
+          "character": "Emily Charlton",
+          "profile": "/xce8nauB4HuvwkqWDlIkJbaBSfw.jpg"
         },
         {
-          "name": "Sadie Frost",
-          "character": "Lucy Westenra",
-          "profile": "/fzy3ru3r9MbzBPcgkIIcXpzreuD.jpg"
+          "name": "Theo Devaney",
+          "character": "Simon Duxbury",
+          "profile": "/zfc8Q26ew39M9d469Q6t1lqjZa3.jpg"
         },
         {
-          "name": "Cary Elwes",
-          "character": "Lord Arthur Holmwood",
-          "profile": "/9UszBdQJ9PmyBydIeIBxlStozhW.jpg"
+          "name": "Sarah Douglas",
+          "character": "Averill",
+          "profile": "/76YfRJyQodMIBiuO33slvSYEQhS.jpg"
         },
         {
-          "name": "Richard E. Grant",
-          "character": "Dr. Jack Seward",
-          "profile": "/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+          "name": "Emma Louise Saunders",
+          "character": "Sophia Taylor",
+          "profile": "/xc4mvpIsBcZPKM9Wj8HCYE7awzX.jpg"
         },
         {
-          "name": "Billy Campbell",
-          "character": "Quincey P. Morris",
-          "profile": "/hMNmtQK3a6mqIQRyXn9G5bbheJV.jpg"
+          "name": "Tom Knight",
+          "character": "Denzil",
+          "profile": "/plzJmmxvO2Bu6FiQPUgNTCItSEd.jpg"
         }
       ],
-      "tmdbRating": 7.441,
-      "tmdbVotes": 6126,
-      "popularity": 10.7612,
-      "trailer": "https://www.youtube.com/watch?v=rbCX_oweVlc",
-      "fonte": "horror: tra i più votati",
+      "tmdbRating": 6.586,
+      "tmdbVotes": 1501,
+      "popularity": 2.4551,
+      "trailer": "https://www.youtube.com/watch?v=tG4Fbj1B1bY",
+      "fonte": "televisione film: tra i più votati",
       "categoria": "per genere",
-      "perche": "horror: tra i più votati",
+      "perche": "televisione film: tra i più votati",
       "motivi": [
-        "horror: tra i più votati"
+        "televisione film: tra i più votati"
       ],
-      "proposto": "2026-12-22"
+      "proposto": "2026-12-23"
     },
     {
-      "tmdbId": 63311,
-      "imdbId": "tt1189073",
-      "title": "La pelle che abito",
-      "originalTitle": "La piel que habito",
-      "release": "2011-09-23",
+      "tmdbId": 13649,
+      "imdbId": "tt0810900",
+      "title": "High School Musical 2",
+      "originalTitle": "High School Musical 2",
+      "release": "2007-08-17",
+      "releaseFonte": "globale",
+      "genres": [
+        "Commedia",
+        "Famiglia",
+        "televisione film"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 111,
+      "plot": "Sequel del Disney Channel Original Movie diventato per i giovani un fenomeno a livello globale. Troy e Gabriella sono due adolescenti che frequentano la stessa scuola ad Albuquerque, apparentemente molto diversi sia per interessi uno ama lo sport, l’altro lo studio che per estrazione sociale. Inaspettatamente scoprono di avere una passione comune: il canto…",
+      "tagline": "È tempo di festeggiare 2!",
+      "poster": "/kqImEYXsDIlzPpu0KxyTXIx7smW.jpg",
+      "backdrop": "/aS7M839gMmcokvUwNM3DFqOLqzu.jpg",
+      "director": "Kenny Ortega",
+      "cast": [
+        "Zac Efron",
+        "Vanessa Hudgens",
+        "Ashley French",
+        "Lucas Grabeel",
+        "Corbin Bleu"
+      ],
+      "castDetail": [
+        {
+          "name": "Zac Efron",
+          "character": "Troy Bolton",
+          "profile": "/6yL3AGhT3QBQBY6SSWIFWwdQySl.jpg"
+        },
+        {
+          "name": "Vanessa Hudgens",
+          "character": "Gabriella Montez",
+          "profile": "/lZQPTRoJLgfsARWdpxQid2dDzhr.jpg"
+        },
+        {
+          "name": "Ashley French",
+          "character": "Sharpay Evans",
+          "profile": "/ot6ib67jxvKVG1JCBl0ROPGtdeP.jpg"
+        },
+        {
+          "name": "Lucas Grabeel",
+          "character": "Ryan Evans",
+          "profile": "/tyhpSWU7YDKntONxqC83Ifat2w6.jpg"
+        },
+        {
+          "name": "Corbin Bleu",
+          "character": "Chad Danforth",
+          "profile": "/46szA5sJA9iuWFf4JfO4lECFqeH.jpg"
+        },
+        {
+          "name": "Olesya Rulin",
+          "character": "Kelsi Nielsen",
+          "profile": "/jkKMcIsluWbcivCNIVbLJsX4ISK.jpg"
+        },
+        {
+          "name": "Chris Warren",
+          "character": "Zeke Baylor",
+          "profile": "/xBVDjsdeJacMJhSX2WkYRIuat1M.jpg"
+        },
+        {
+          "name": "Monique Coleman",
+          "character": "Taylor McKessie",
+          "profile": "/ouXVNDzvu2Foy3HhSFeTX10bxAt.jpg"
+        }
+      ],
+      "tmdbRating": 6.5,
+      "tmdbVotes": 3957,
+      "popularity": 4.1124,
+      "trailer": "https://www.youtube.com/watch?v=8UiHFHF-Nqk",
+      "fonte": "televisione film: tra i più votati",
+      "categoria": "per genere",
+      "perche": "televisione film: tra i più votati",
+      "motivi": [
+        "televisione film: tra i più votati"
+      ],
+      "proposto": "2026-12-23"
+    },
+    {
+      "tmdbId": 106646,
+      "imdbId": "tt0993846",
+      "title": "The Wolf of Wall Street",
+      "originalTitle": "The Wolf of Wall Street",
+      "release": "2014-01-23",
       "releaseFonte": "IT",
       "genres": [
+        "Crime",
         "Dramma",
+        "Commedia"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 180,
+      "plot": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori. Il film segue la folle cavalcata di Belfort, un giovane “nuovo arrivato” a Wall Street che si trasforma via via in un corrotto manipolatore dei mercati e in un cowboy della Borsa. Avendo conquistato rapidamente una ricchezza enorme, Jordan la utilizza per comprarsi un’infinita gamma di afrodisiaci: donne, cocaina, au",
+      "tagline": "Guadagna. Spendi. Festeggia.",
+      "poster": "/hwg3pXw2m4HfRGbyRMIP8laf5Lf.jpg",
+      "backdrop": "/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+      "director": "Martin Scorsese",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Jonah Hill",
+        "Margot Robbie",
+        "Matthew McConaughey",
+        "Kyle Chandler"
+      ],
+      "castDetail": [
+        {
+          "name": "Leonardo DiCaprio",
+          "character": "Jordan Belfort",
+          "profile": "/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+        },
+        {
+          "name": "Jonah Hill",
+          "character": "Donnie Azoff",
+          "profile": "/cymlWttB83MsAGR2EkTgANtjeRH.jpg"
+        },
+        {
+          "name": "Margot Robbie",
+          "character": "Naomi Lapaglia",
+          "profile": "/rvkpaosyMm5tyVIs7mkmBNT0xx2.jpg"
+        },
+        {
+          "name": "Matthew McConaughey",
+          "character": "Mark Hanna",
+          "profile": "/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
+        },
+        {
+          "name": "Kyle Chandler",
+          "character": "Agent Patrick Denham",
+          "profile": "/66n7XNj1dyYkzCBWR3Lq8Vz4PJ1.jpg"
+        },
+        {
+          "name": "Rob Reiner",
+          "character": "Max Belfort",
+          "profile": "/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg"
+        },
+        {
+          "name": "Jon Bernthal",
+          "character": "Brad",
+          "profile": "/aSH27tGD4PJoCO54RQnARSSSIQy.jpg"
+        },
+        {
+          "name": "Jon Favreau",
+          "character": "Manny Riskin",
+          "profile": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+        }
+      ],
+      "tmdbRating": 8.027,
+      "tmdbVotes": 27230,
+      "popularity": 30.3674,
+      "trailer": "https://www.youtube.com/watch?v=RWwuqohlMj8",
+      "fonte": "commedia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "commedia: tra i più votati",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "proposto": "2026-12-23"
+    },
+    {
+      "tmdbId": 423108,
+      "imdbId": "tt7069210",
+      "title": "The Conjuring - Per ordine del diavolo",
+      "originalTitle": "The Conjuring: The Devil Made Me Do It",
+      "release": "2021-06-03",
+      "releaseFonte": "IT",
+      "genres": [
         "Horror",
         "Mistero",
         "Thriller"
       ],
       "countries": [
-        "Spagna"
+        "USA"
       ],
-      "runtime": 117,
-      "plot": "Da quando sua moglie è morta, bruciata in un incidente d'auto, il dottor Robert Ledgard, eminente chirurgo plastico, ha lavorato alla creazione di una nuova pelle con la quale avrebbe potuto salvarla. Dodici anni dopo riesce a coltivarla nel suo laboratorio, una pelle sensibile alle carezze ad insieme un'autentica corazza contro tutte le aggressioni sia esterne che interne delle quali è vittima il nostro organo più esteso. Oltre agli anni di studio e di sperimentazioni Robert aveva bisogno di ...",
-      "tagline": null,
-      "poster": "/b2xIvs4Wl8k9Chb7wPtE6UlvflW.jpg",
-      "backdrop": "/qLOboFiCtFZXkJJCz0nl5NgXUV1.jpg",
-      "director": "Pedro Almodóvar",
+      "runtime": 112,
+      "plot": "Dopo un esorcismo, uno dei presenti commette un omicidio per cui rischia la condanna a morte. Ed e Lorraine Warren cercano di scagionarlo dimostrando che durante l'omicidio era in preda a una possessione demoniaca.",
+      "tagline": "Basato su una terrificante storia vera di possessione demoniaca",
+      "poster": "/9ujaFDOZCbBI72YFtNzCRuiOxpD.jpg",
+      "backdrop": "/p26c040MErns7DJYhisa1CpVB5i.jpg",
+      "director": "Michael Chaves",
       "cast": [
-        "Antonio Banderas",
-        "Elena Anaya",
-        "Marisa Paredes",
-        "Jan Cornet",
-        "Roberto Álamo"
+        "Vera Farmiga",
+        "Patrick Wilson",
+        "Sterling Jerins",
+        "Sarah Catherine Hook",
+        "Ruairí O'Connor"
       ],
       "castDetail": [
         {
-          "name": "Antonio Banderas",
-          "character": "Dr. Robert Ledgard",
-          "profile": "/lpzfDt22374NPhOXZpUq74e9mfw.jpg"
+          "name": "Vera Farmiga",
+          "character": "Lorraine Warren",
+          "profile": "/5Vs7huBmTKftwlsc2BPAntyaQYj.jpg"
         },
         {
-          "name": "Elena Anaya",
-          "character": "Vera Cruz / Gal",
-          "profile": "/hSkjzOfvRQ8DUJdhWveIKgRlyXb.jpg"
+          "name": "Patrick Wilson",
+          "character": "Ed Warren",
+          "profile": "/tc1ezEfIY8BhCy85svOUDtpBFPt.jpg"
         },
         {
-          "name": "Marisa Paredes",
-          "character": "Marilia",
-          "profile": "/71esuRUCyeSyib35mTFPkR24zH7.jpg"
+          "name": "Sterling Jerins",
+          "character": "Judy Warren",
+          "profile": "/rVqbOn2xRwn12MisEXUnaRZiP8L.jpg"
         },
         {
-          "name": "Jan Cornet",
-          "character": "Vicente",
-          "profile": "/emrYzbkmRurw7fyVqZyvYpjoRVN.jpg"
+          "name": "Sarah Catherine Hook",
+          "character": "Debbie Glatzel",
+          "profile": "/37fcP1czSI7LYuF4OgMdYz8SEHf.jpg"
         },
         {
-          "name": "Roberto Álamo",
-          "character": "Zeca",
-          "profile": "/hy9hZnQxGjs2svlgEXqhdSbQlAR.jpg"
+          "name": "Ruairí O'Connor",
+          "character": "Arne Cheyne Johnson",
+          "profile": "/lSnYC598qzvh20VfSDOa3tpcLBo.jpg"
         },
         {
-          "name": "Eduard Fernández",
-          "character": "Fulgencio",
-          "profile": "/1oBOegVHnzjNAU3PFsulfYApEb8.jpg"
+          "name": "Julian Hilliard",
+          "character": "David Glatzel",
+          "profile": "/lp1IJliBZb9OFP5KK09HjSGOsau.jpg"
         },
         {
-          "name": "José Luis Gómez",
-          "character": "President of the Institute of Biotechnology",
-          "profile": "/eG52Jd823tAQ1Ktoz7eD3CGY2PR.jpg"
+          "name": "Charlene Amoia",
+          "character": "Judy Glatzel",
+          "profile": "/8hJNPw3XCErifcZZPOfd20JmiTC.jpg"
         },
         {
-          "name": "Blanca Suárez",
-          "character": "Norma Ledgard",
-          "profile": "/otfekDB4sJbZeXavqyC0CKadSkQ.jpg"
+          "name": "John Noble",
+          "character": "Father Kastner",
+          "profile": "/t9dB8uU27sQDaEEFMiQvp5sbrXU.jpg"
         }
       ],
-      "tmdbRating": 7.478,
-      "tmdbVotes": 4854,
-      "popularity": 9.2605,
-      "trailer": "https://www.youtube.com/watch?v=tdo_Bc_oTpM",
+      "tmdbRating": 7.3,
+      "tmdbVotes": 6860,
+      "popularity": 6.8972,
+      "trailer": "https://www.youtube.com/watch?v=nv1S3cGNByk",
       "fonte": "mistero: tra i più votati",
       "categoria": "per genere",
       "perche": "mistero: tra i più votati",
       "motivi": [
         "mistero: tra i più votati"
       ],
-      "proposto": "2026-12-22"
+      "proposto": "2026-12-23"
     },
     {
-      "tmdbId": 1813,
-      "imdbId": "tt0118971",
-      "title": "L'avvocato del diavolo",
-      "originalTitle": "The Devil's Advocate",
-      "release": "1997-12-19",
+      "tmdbId": 1368337,
+      "imdbId": "tt33764258",
+      "title": "Odissea",
+      "originalTitle": "The Odyssey",
+      "release": "2026-07-16",
       "releaseFonte": "IT",
       "genres": [
-        "Horror",
-        "Dramma",
-        "Mistero"
+        "Avventura",
+        "Azione",
+        "Fantasy"
       ],
       "countries": [
-        "Germania",
+        "Regno Unito",
         "USA"
       ],
-      "runtime": 144,
-      "plot": "Kevin Lomax è un giovane avvocato di successo della Florida. Non ha mai perso una causa, benchè talvolta consapevole della colpevolezza dei propri clienti. E' felicemente sposato con Mary Ann e ha un buon rapporto con la madre. L'eco dei suoi successi giunge all'orecchio di John Milton, fondatore e capo di uno degli studi legali più prestigiosi di New York, che gli fa un'offerta a dir poco allettante.",
-      "tagline": "Il Male trova sempre una strada",
-      "poster": "/6wq4owkyGkdXqehBsgcPOfeVVOE.jpg",
-      "backdrop": "/bFRyrzb16IqM8hTmxT0z1nCaqhr.jpg",
-      "director": "Taylor Hackford",
+      "runtime": 173,
+      "plot": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
+      "tagline": "Ogni leggenda ha un inizio. Ogni eroe trova la sua strada.",
+      "poster": "/qQhInj9fw3S2bMbiEujVldthgKe.jpg",
+      "backdrop": "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+      "director": "Christopher Nolan",
       "cast": [
-        "Keanu Reeves",
-        "Al Pacino",
-        "Charlize Theron",
-        "Jeffrey Jones",
-        "Judith Ivey"
+        "Matt Damon",
+        "Tom Holland",
+        "Anne Hathaway",
+        "Robert Pattinson",
+        "Himesh Patel"
       ],
       "castDetail": [
         {
-          "name": "Keanu Reeves",
-          "character": "Kevin Lomax",
-          "profile": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
+          "name": "Matt Damon",
+          "character": "Odysseus",
+          "profile": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
         },
         {
-          "name": "Al Pacino",
-          "character": "John Milton",
-          "profile": "/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
+          "name": "Tom Holland",
+          "character": "Telemachus",
+          "profile": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg"
+        },
+        {
+          "name": "Anne Hathaway",
+          "character": "Penelope",
+          "profile": "/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+        },
+        {
+          "name": "Robert Pattinson",
+          "character": "Antinous",
+          "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        },
+        {
+          "name": "Himesh Patel",
+          "character": "Eurylochus",
+          "profile": "/icqsXLmU0FxBGTv63kkA0GcrecO.jpg"
         },
         {
           "name": "Charlize Theron",
-          "character": "Mary Ann Lomax",
+          "character": "Calypso",
           "profile": "/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
         },
         {
-          "name": "Jeffrey Jones",
-          "character": "Eddie Barzoon",
-          "profile": "/zLodpqWUb9OzQLpK1ZY9im1Lh0p.jpg"
+          "name": "John Leguizamo",
+          "character": "Eumaeus",
+          "profile": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
         },
         {
-          "name": "Judith Ivey",
-          "character": "Mrs. Lomax",
-          "profile": "/yaeKvc55qRoE3snY5axr86dQnHp.jpg"
-        },
-        {
-          "name": "Connie Nielsen",
-          "character": "Christabella",
-          "profile": "/gSQ3O3PJ6ly6nT63joOtfZyscFP.jpg"
-        },
-        {
-          "name": "Craig T. Nelson",
-          "character": "Alexander Cullen",
-          "profile": "/rMh8qdexFKmc7mq7oLzsLLvCCjs.jpg"
-        },
-        {
-          "name": "Tamara Tunie",
-          "character": "Jackie Heath",
-          "profile": "/1KM30uSzeB27UEY7ICtTVDf16CQ.jpg"
+          "name": "Travis Scott",
+          "character": "Bard",
+          "profile": "/eBdm7HQS6lLGg4BocgfoJ5qB9yp.jpg"
         }
       ],
-      "tmdbRating": 7.484,
-      "tmdbVotes": 7288,
-      "popularity": 11.9644,
-      "trailer": "https://www.youtube.com/watch?v=77120pQACGQ",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
+      "tmdbRating": 8,
+      "tmdbVotes": 6260,
+      "popularity": 142.4666,
+      "trailer": "https://www.youtube.com/watch?v=fkYXlkNkX4U",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
       "motivi": [
-        "mistero: tra i più votati"
+        "se ne parla adesso"
       ],
-      "proposto": "2026-12-22"
+      "proposto": "2026-12-23"
+    },
+    {
+      "tmdbId": 1026227,
+      "imdbId": "tt21800162",
+      "title": "C'è ancora domani",
+      "originalTitle": "C'è ancora domani",
+      "release": "2023-10-26",
+      "releaseFonte": "IT",
+      "genres": [
+        "Storia",
+        "Commedia",
+        "Dramma"
+      ],
+      "countries": [
+        "Italia"
+      ],
+      "runtime": 118,
+      "plot": "È primavera e tutta la famiglia è in fermento per l'imminente fidanzamento dell'amata primogenita Marcella (Romana Maggiora Vergano), che, dal canto suo, spera solo di sposarsi in fretta con un bravo ragazzo di ceto borghese, Giulio (Francesco Centorame), e liberarsi finalmente di quella famiglia imbarazzante.",
+      "tagline": null,
+      "poster": "/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
+      "backdrop": "/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
+      "director": "Paola Cortellesi",
+      "cast": [
+        "Paola Cortellesi",
+        "Valerio Mastandrea",
+        "Romana Maggiora Vergano",
+        "Emanuela Fanelli",
+        "Giorgio Colangeli"
+      ],
+      "castDetail": [
+        {
+          "name": "Paola Cortellesi",
+          "character": "Delia",
+          "profile": "/6saUVpvd5WASLoWokWErTp5VviY.jpg"
+        },
+        {
+          "name": "Valerio Mastandrea",
+          "character": "Ivano",
+          "profile": "/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg"
+        },
+        {
+          "name": "Romana Maggiora Vergano",
+          "character": "Marcella",
+          "profile": "/2tT5redcYdVbsgjd4kXXM4NspgU.jpg"
+        },
+        {
+          "name": "Emanuela Fanelli",
+          "character": "Marisa",
+          "profile": "/iBnInh4sJq0VQKITiHPp4R5gJWc.jpg"
+        },
+        {
+          "name": "Giorgio Colangeli",
+          "character": "Sor Ottorino",
+          "profile": "/3LxOBPqDPT4k0CJ4hJGMSrYKtP1.jpg"
+        },
+        {
+          "name": "Vinicio Marchioni",
+          "character": "Nino",
+          "profile": "/phasNXLAL4fylSgts1dNdeXUkuZ.jpg"
+        },
+        {
+          "name": "Alessia Barela",
+          "character": "Orietta",
+          "profile": "/m2TBypmvWiWEo41srU0LwCDZA3o.jpg"
+        },
+        {
+          "name": "Francesco Centorame",
+          "character": "Giulio",
+          "profile": "/oj1j5jB4lqvHnuPd0dz2BFVXfzI.jpg"
+        }
+      ],
+      "tmdbRating": 8.041,
+      "tmdbVotes": 1596,
+      "popularity": 3.0036,
+      "trailer": "https://www.youtube.com/watch?v=dD8ru7mFXuo",
+      "fonte": "commedia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "commedia: tra i più votati",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "proposto": "2026-12-23"
+    },
+    {
+      "tmdbId": 439,
+      "imdbId": "tt0053779",
+      "title": "La dolce vita",
+      "originalTitle": "La dolce vita",
+      "release": "1960-02-05",
+      "releaseFonte": "IT",
+      "genres": [
+        "Commedia",
+        "Dramma"
+      ],
+      "countries": [
+        "Italia",
+        "Francia"
+      ],
+      "runtime": 174,
+      "plot": "A Roma, in pieno giorno, compare nel cielo una statua di Gesù Cristo trasportata da un elicottero. La visione suscita l'interesse di gran parte della popolazione, dai ragazzi delle periferie alle ricche signore degli attici del centro storico, e un cronista, Marcello Rubini, ne approfitta per far immortalare le scene dai suoi amici fotografi e dal fedele fotoreporter d'assalto Paparazzo.",
+      "tagline": "Un grandioso affascinante affresco.",
+      "poster": "/bT6bICAhQLY40Hrs7Lq2fnwNLsf.jpg",
+      "backdrop": "/eN2NdMeJLNzLYzWIEEoaGzZAsiD.jpg",
+      "director": "Federico Fellini",
+      "cast": [
+        "Marcello Mastroianni",
+        "Anita Ekberg",
+        "Anouk Aimée",
+        "Yvonne Furneaux",
+        "Magali Noël"
+      ],
+      "castDetail": [
+        {
+          "name": "Marcello Mastroianni",
+          "character": "Marcello Rubini",
+          "profile": "/bfLnFfNfMC73Q7WW90xQy2PvRZm.jpg"
+        },
+        {
+          "name": "Anita Ekberg",
+          "character": "Sylvia",
+          "profile": "/phJHJJ4i2jnoqXBltL983jY8QYN.jpg"
+        },
+        {
+          "name": "Anouk Aimée",
+          "character": "Maddalena",
+          "profile": "/rXkZZRfbBlGfcxQstQqeXX0GDZx.jpg"
+        },
+        {
+          "name": "Yvonne Furneaux",
+          "character": "Emma",
+          "profile": "/qbwcJG0oiCS6IefC6ZwqjxVZ3nX.jpg"
+        },
+        {
+          "name": "Magali Noël",
+          "character": "Fanny",
+          "profile": "/mEFJnEVJ3MVOFrQLD40a8HMPr4O.jpg"
+        },
+        {
+          "name": "Alain Cuny",
+          "character": "Steiner",
+          "profile": "/x0MuRVq83DqHeQb1NIA4SXEwv2g.jpg"
+        },
+        {
+          "name": "Annibale Ninchi",
+          "character": "Marcello's father",
+          "profile": "/kwO6UhwndhSVwEZZ3XGwsNizZfu.jpg"
+        },
+        {
+          "name": "Walter Santesso",
+          "character": "Paparazzo",
+          "profile": "/4bqRbyVxNEAObJklMiMDgaWsnhh.jpg"
+        }
+      ],
+      "tmdbRating": 8.018,
+      "tmdbVotes": 2124,
+      "popularity": 4.5076,
+      "trailer": "https://www.youtube.com/watch?v=yg3--NK-Xzo",
+      "fonte": "commedia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "commedia: tra i più votati",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "proposto": "2026-12-23"
     }
   ],
   "storico": {
@@ -847,6 +842,7 @@
     "85": "2026-10-13",
     "89": "2026-10-16",
     "98": "2026-09-16",
+    "100": "2026-12-23",
     "101": "2026-09-29",
     "103": "2026-10-16",
     "105": "2026-09-24",
@@ -874,6 +870,7 @@
     "234": "2026-10-07",
     "235": "2026-09-12",
     "238": "2026-09-20",
+    "239": "2026-12-23",
     "240": "2026-10-10",
     "272": "2026-09-25",
     "274": "2026-09-18",
@@ -898,6 +895,7 @@
     "424": "2026-09-25",
     "426": "2026-09-14",
     "429": "2026-09-26",
+    "439": "2026-12-23",
     "453": "2026-09-30",
     "489": "2026-09-14",
     "490": "2026-10-08",
@@ -1020,6 +1018,7 @@
     "12445": "2026-09-30",
     "12477": "2026-09-16",
     "13398": "2026-12-20",
+    "13649": "2026-12-23",
     "13855": "2026-10-01",
     "14160": "2026-10-13",
     "14306": "2026-09-12",
@@ -1065,6 +1064,7 @@
     "100402": "2026-10-01",
     "101299": "2026-11-24",
     "103663": "2026-09-18",
+    "106646": "2026-12-23",
     "110420": "2026-10-21",
     "118340": "2026-09-14",
     "122917": "2026-10-16",
@@ -1095,6 +1095,7 @@
     "269149": "2026-09-16",
     "273481": "2026-09-15",
     "274870": "2026-09-30",
+    "277217": "2026-12-23",
     "283995": "2026-09-21",
     "284053": "2026-10-13",
     "290098": "2026-10-01",
@@ -1128,6 +1129,7 @@
     "402900": "2026-09-16",
     "406997": "2026-09-29",
     "411088": "2026-10-05",
+    "423108": "2026-12-23",
     "438631": "2026-12-16",
     "446893": "2026-10-26",
     "447332": "2026-09-17",
@@ -1139,6 +1141,7 @@
     "460458": "2026-09-24",
     "475557": "2026-12-18",
     "482321": "2026-09-20",
+    "483104": "2026-12-23",
     "490132": "2026-09-22",
     "491480": "2026-12-21",
     "496243": "2026-09-23",
@@ -1214,6 +1217,7 @@
     "980431": "2026-09-14",
     "994108": "2026-09-29",
     "1007757": "2026-09-19",
+    "1026227": "2026-12-23",
     "1058424": "2026-10-24",
     "1084244": "2026-12-20",
     "1084736": "2026-11-20",
@@ -1235,6 +1239,7 @@
     "1311031": "2026-09-20",
     "1315772": "2026-09-12",
     "1339713": "2026-12-18",
+    "1368337": "2026-12-23",
     "1375646": "2026-09-18",
     "1377237": "2026-10-24",
     "1400940": "2026-12-20",

@@ -1,38 +1,38 @@
 {
-  "preparato": "2026-12-22T17:12:19.536Z",
+  "preparato": "2026-12-23T01:43:37.982Z",
   "film": [
     {
-      "id": "tmdb-1177369",
-      "tmdbId": 1177369,
-      "imdbId": "tt29873948",
+      "id": "tmdb-1440769",
+      "tmdbId": 1440769,
+      "imdbId": "tt35935357",
       "origine": "trailer",
-      "titolo": "The Legend of Zelda",
-      "titoloOriginale": "The Legend of Zelda",
+      "titolo": "The Beekeeper 2",
+      "titoloOriginale": "The Beekeeper 2",
       "anno": "2027",
-      "uscitaItalia": "2027-04-29",
-      "regia": "Wes Ball",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Timo Tjahjanto",
       "generi": [
         "Azione",
-        "Avventura",
-        "Fantasy"
+        "Crime",
+        "Thriller"
       ],
       "paesi": [
-        "Giappone",
-        "USA"
+        "USA",
+        "Regno Unito"
       ],
-      "durata": null,
+      "durata": 117,
       "tagline": null,
       "cast": [
-        "Benjamin Evan Ainsworth (Link)",
-        "Bo Bragason (Princess Zelda)",
-        "Uli Latukefu (Ganondorf)",
-        "Dichen Lachman (Impa)",
-        "Sam Neill (King Rhoam)",
-        "Yvonne Strahovski"
+        "Jason Statham (Adam Clay)",
+        "Jeremy Irons (Wallace Westwyld)",
+        "Yara Shahidi",
+        "Emmy Raver-Lampman (Agent Verona Parker)",
+        "Bobby Naderi (Agent Matt Wiley)",
+        "Jemma Redgrave (President Danforth)"
       ],
-      "tramaTmdb": null,
+      "tramaTmdb": "Ricercato e costretto a tornare in azione, l'ex agente Adam Clay deve affrontare la stessa organizzazione segreta dei Beekeeper che lo ha addestrato, quando questa si ribella per prendere il controllo del governo.",
       "motivi": [],
-      "impronta": "The Legend of Zelda|0|Wes Ball"
+      "impronta": "The Beekeeper 2|213|Timo Tjahjanto"
     },
     {
       "id": "tmdb-1421903",
@@ -52,7 +52,7 @@
         "USA"
       ],
       "durata": 120,
-      "tagline": null,
+      "tagline": "Colui che degli uomini si nutre.",
       "cast": [
         "Aaron Taylor-Johnson (Man)",
         "Lily-Rose Depp (Woman)",
@@ -97,350 +97,345 @@
       "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
-      "id": "tmdb-186",
-      "tmdbId": 186,
-      "imdbId": "tt0425210",
+      "id": "tmdb-100",
+      "tmdbId": 100,
+      "imdbId": "tt0120735",
       "origine": "scoperta",
-      "titolo": "Slevin - Patto criminale",
-      "titoloOriginale": "Lucky Number Slevin",
-      "anno": "2006",
-      "uscitaItalia": "2006-08-25",
-      "regia": "Paul McGuigan",
-      "generi": [
-        "Dramma",
-        "Thriller",
-        "Crime",
-        "Mistero"
-      ],
-      "paesi": [
-        "Canada",
-        "Germania",
-        "Regno Unito"
-      ],
-      "durata": 110,
-      "tagline": "Il momento, il luogo, il numero sbagliato.",
-      "cast": [
-        "Josh Hartnett (Slevin)",
-        "Morgan Freeman (The Boss)",
-        "Ben Kingsley (The Rabbi)",
-        "Lucy Liu (Lindsey)",
-        "Bruce Willis (Mr. Goodkat)",
-        "Stanley Tucci (Det. Brikowski)"
-      ],
-      "tramaTmdb": "New York. A causa di uno scambio di identità Slevin rimane coinvolto nella guerra ordita da due capi criminali acerrimi nemici: Il Rabbino e Il Boss. Slevin è costantemente sorvegliato dall'inflessibile Detective Brikowski e dallo scellerato assassino Goodkat. Per riuscire ad uscirne vivo Slevin dovrà tramare un'ingegnosa congiura...",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "impronta": "Slevin - Patto criminale|335|Paul McGuigan"
-    },
-    {
-      "id": "tmdb-11906",
-      "tmdbId": 11906,
-      "imdbId": "tt0076786",
-      "origine": "scoperta",
-      "titolo": "Suspiria",
-      "titoloOriginale": "Suspiria",
-      "anno": "1977",
-      "uscitaItalia": "1977-02-01",
-      "regia": "Dario Argento",
-      "generi": [
-        "Horror",
-        "Mistero"
-      ],
-      "paesi": [
-        "Italia"
-      ],
-      "durata": 98,
-      "tagline": null,
-      "cast": [
-        "Jessica Harper (Suzy Bannion)",
-        "Stefania Casini (Sara Simms)",
-        "Flavio Bucci (Daniel)",
-        "Miguel Bosé (Mark)",
-        "Barbara Magnolfi (Olga Ivanova)",
-        "Susanna Javicoli (Sonia)"
-      ],
-      "tramaTmdb": "Susy va a Friburgo per iscriversi a un'accademia di danza, ma un paio di compagne vengono massacrate in maniera orripilante. Sull'edificio che ospita la scuola, una vecchia costruzione isolata e immersa in un bosco, grava un'antica maledizione e la direttrice sembra essere in comunicazione con l'aldilà. O meglio, con una strega dura a morire...",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "Suspiria|346|Dario Argento"
-    },
-    {
-      "id": "tmdb-36685",
-      "tmdbId": 36685,
-      "imdbId": "tt0073629",
-      "origine": "scoperta",
-      "titolo": "The Rocky Horror Picture Show",
-      "titoloOriginale": "The Rocky Horror Picture Show",
-      "anno": "1975",
-      "uscitaItalia": "1975-09-29",
-      "regia": "Jim Sharman",
+      "titolo": "Lock & Stock - Pazzi scatenati",
+      "titoloOriginale": "Lock, Stock and Two Smoking Barrels",
+      "anno": "1999",
+      "uscitaItalia": "1999-10-15",
+      "regia": "Guy Ritchie",
       "generi": [
         "Commedia",
-        "Fantascienza",
-        "Horror"
+        "Crime"
       ],
       "paesi": [
         "Regno Unito",
-        "USA",
-        "Netherlands Antilles"
-      ],
-      "durata": 95,
-      "tagline": "Irriverente. Trasgressivo. Sexy.",
-      "cast": [
-        "Tim Curry (Dr. Frank-N-Furter)",
-        "Susan Sarandon (Janet Weiss)",
-        "Barry Bostwick (Brad Majors)",
-        "Richard O'Brien (Riff Raff)",
-        "Patricia Quinn (Magenta)",
-        "Nell Campbell (Columbia)"
-      ],
-      "tramaTmdb": "Janet e Brad, due fidanzati molto pudichi, trovano rifugio da un temporale in un castello inquietante. Il non meno inquietante maggiordomo Riff Raff li introduce al padrone di casa, il Dr. Frank-N-Furter, abbigliato solo di tacchi a spillo, calze a rete, baby doll e guanti di pizzo. Sono capitati in un'occasione molto speciale: la convention dei trans-vestiti della Transilvania, il fatidico momento in cui Frank-N-Furter darà vita a Rocky, la perfetta creatura sessuale. I due fidanzatini sono sconvolti dai bizzarri personaggi che abitano il castello ma sono costretti a rimanere per la notte, ch",
-      "motivi": [
-        "horror: tra i più votati"
-      ],
-      "impronta": "The Rocky Horror Picture Show|600|Jim Sharman"
-    },
-    {
-      "id": "tmdb-9426",
-      "tmdbId": 9426,
-      "imdbId": "tt0091064",
-      "origine": "scoperta",
-      "titolo": "La mosca",
-      "titoloOriginale": "The Fly",
-      "anno": "1987",
-      "uscitaItalia": "1987-01-08",
-      "regia": "David Cronenberg",
-      "generi": [
-        "Horror",
-        "Fantascienza"
-      ],
-      "paesi": [
         "USA"
       ],
-      "durata": 100,
-      "tagline": "Abbiate paura. Molta paura.",
+      "durata": 107,
+      "tagline": "Aggressivo? Trasgressivo? Molto di più...",
       "cast": [
-        "Jeff Goldblum (Seth Brundle)",
-        "Geena Davis (Veronica Quaife)",
-        "John Getz (Stathis Borans)",
-        "Joy Boushel (Tawny)",
-        "Leslie Carlson (Dr. Cheevers)",
-        "George Chuvalo (Marky)"
+        "Vinnie Jones (Big Chris)",
+        "Jason Flemyng (Tom)",
+        "Dexter Fletcher (Soap)",
+        "Nick Moran (Eddy)",
+        "Jason Statham (Bacon)",
+        "Steven Mackintosh (Winston)"
       ],
-      "tramaTmdb": "Lo scienziato Seth Brundle inventa una macchina in grado di teletrasportare la materia e decide di sperimentarla in prima persona, non accorgendosi però, che nella cabina di teletrasporto è entrata anche una mosca. Il teletrasporto funziona alla perfezione, ma qualcosa in Seth sta cambiando.",
+      "tramaTmdb": "Quattro ragazzi tentano la fortuna nel gioco d'azzardo ma si ritorvano fortmente indebitati con un boss locale. Disperati, decidono di derubare dei coltivatori di erba, ma le cose non andranno nel modo stabilito.",
       "motivi": [
-        "horror: tra i più votati"
+        "commedia: tra i più votati"
       ],
-      "impronta": "La mosca|292|David Cronenberg"
+      "impronta": "Lock & Stock - Pazzi scatenati|212|Guy Ritchie"
     },
     {
-      "id": "tmdb-2503",
-      "tmdbId": 2503,
-      "imdbId": "tt0440963",
+      "id": "tmdb-239",
+      "tmdbId": 239,
+      "imdbId": "tt0053291",
       "origine": "scoperta",
-      "titolo": "The Bourne Ultimatum - Il ritorno dello sciacallo",
-      "titoloOriginale": "The Bourne Ultimatum",
-      "anno": "2007",
-      "uscitaItalia": "2007-11-01",
-      "regia": "Paul Greengrass",
+      "titolo": "A qualcuno piace caldo",
+      "titoloOriginale": "Some Like It Hot",
+      "anno": "1959",
+      "uscitaItalia": "1959-09-16",
+      "regia": "Billy Wilder",
       "generi": [
-        "Azione",
-        "Dramma",
-        "Mistero",
-        "Thriller"
-      ],
-      "paesi": [
-        "USA",
-        "Regno Unito"
-      ],
-      "durata": 115,
-      "tagline": "Ricorda tutto non dimentica nulla",
-      "cast": [
-        "Matt Damon (Jason Bourne)",
-        "Julia Stiles (Nicky Parsons)",
-        "David Strathairn (Noah Vosen)",
-        "Scott Glenn (CIA Director Ezra Kramer)",
-        "Paddy Considine (Simon Ross)",
-        "Edgar Ramírez (Paz)"
-      ],
-      "tramaTmdb": "Jason Bourne è tornato. La sua angoscia è sempre alimentata dal bisogno di sapere chi e perché lo ha trasformato in una macchina per uccidere cancellandone l'identità. A questo si aggiunge il desiderio di vendicare la morte della sua compagna. Il teatro dell'azione è estremamente vario: da Mosca a Londra, da Torino fino a Tangeri passando per la Spagna fino a un epilogo che dovrebbe essere programmaticamente destinato a chiudere la trilogia.",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "impronta": "The Bourne Ultimatum - Il ritorno dello sciacallo|445|Paul Greengrass"
-    },
-    {
-      "id": "tmdb-176",
-      "tmdbId": 176,
-      "imdbId": "tt0387564",
-      "origine": "scoperta",
-      "titolo": "Saw - L'enigmista",
-      "titoloOriginale": "Saw",
-      "anno": "2005",
-      "uscitaItalia": "2005-01-14",
-      "regia": "James Wan",
-      "generi": [
-        "Horror",
-        "Mistero",
+        "Commedia",
+        "Romance",
         "Crime"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 100,
-      "tagline": "Ogni puzzle ha i suoi pezzi",
+      "durata": 120,
+      "tagline": "Il film è troppo caldo per le parole!",
       "cast": [
-        "Leigh Whannell (Adam)",
-        "Cary Elwes (Lawrence Gordon)",
-        "Tobin Bell (Jigsaw)",
-        "Danny Glover (David Tapp)",
-        "Ken Leung (Steven Sing)",
-        "Dina Meyer (Kerry)"
+        "Tony Curtis (Joe (Josephine))",
+        "Jack Lemmon (Jerry (Daphne))",
+        "Marilyn Monroe (Sugar Kane Kowalczyk)",
+        "George Raft (Spats Colombo)",
+        "Pat O'Brien (Detective Mulligan)",
+        "Joe E. Brown (Osgood Fielding III)"
       ],
-      "tramaTmdb": "Due uomini si svegliano imprigionati nel covo di un feroce serial killer e dovranno dar vita ad una lotta all'ultimo sangue contro un vero e proprio genio del male, la cui pericolosità è senza uguali.",
+      "tramaTmdb": "Joe e Jerry, due musicisti assistono per errore al massacro del giorno di San Valentino, a Chicago, nel 1929 e sono costretti a scappare. Per nascondersi si inseriscono un una piccola orchestra tutta femminile, fingendosi donne. Ma per per \"Josephine\" e \"Daphne\" sarà l'inizio di una lunga serie di equivoci...",
       "motivi": [
-        "horror: tra i più votati"
+        "commedia: tra i più votati"
       ],
-      "impronta": "Saw - L'enigmista|200|James Wan"
+      "impronta": "A qualcuno piace caldo|310|Billy Wilder"
     },
     {
-      "id": "tmdb-682507",
-      "tmdbId": 682507,
-      "imdbId": "tt9411972",
+      "id": "tmdb-277217",
+      "tmdbId": 277217,
+      "imdbId": "tt3440298",
       "origine": "scoperta",
-      "titolo": "La ragazza della palude",
-      "titoloOriginale": "Where the Crawdads Sing",
-      "anno": "2022",
-      "uscitaItalia": "2022-07-14",
-      "regia": "Olivia Newman",
+      "titolo": "Descendants",
+      "titoloOriginale": "Descendants",
+      "anno": "2015",
+      "uscitaItalia": "2015-10-03",
+      "regia": "Kenny Ortega",
       "generi": [
-        "Dramma",
-        "Mistero",
-        "Romance"
+        "Famiglia",
+        "Avventura",
+        "Fantasy",
+        "televisione film"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 126,
-      "tagline": "Certe verità sono destinate a riemergere",
+      "durata": 112,
+      "tagline": null,
       "cast": [
-        "Daisy Edgar-Jones (Kya Clark)",
-        "Taylor John Smith (Tate Walker)",
-        "Harris Dickinson (Chase Andrews)",
-        "David Strathairn (Tom Milton)",
-        "Michael Hyatt (Mabel)",
-        "Sterling Macer Jr. (Jumpin')"
+        "Dove Cameron (Mal)",
+        "Sofia Carson (Evie)",
+        "Cameron Boyce (Carlos)",
+        "Booboo Stewart (Jay)",
+        "Brenna D'Amico (Jane)",
+        "Mitchell Hope (Ben)"
       ],
-      "tramaTmdb": "Una giovane di nome Kya viene abbandonata dalla sua famiglia e cresce da sola nelle paludi fuori dalla sua piccola città. Tuttavia, quando il suo ex fidanzato viene trovato morto, Kya viene messa sotto i riflettori, immediatamente etichettata dalla gente del posto e dalle forze dell'ordine come la principale sospettata dell'omicidio.",
+      "tramaTmdb": "La pellicola è ambientata ai giorni nostri in un regno idilliaco dove il volentroso figlio adolescente del re e della regina (la Bella e la Bestia del film Disney) sale al trono. Il suo primo atto pubblico consiste nell'offrire una possibilità per redimersi ai figli di Cruella De Vil (Carlos), Malefica (Mal), la regina cattiva (Evvie) e Jafar (Jay), che sono stati imprigionati su un'isola proibita con altri cattivi, bracci destri, matrigne e sorellastre malvagie. Ai discendenti viene concesso di entrare nel regno e di frequentare la scuola assieme a eroi Disney quali la Fata madrina, la Bella ",
       "motivi": [
-        "mistero: tra i più votati"
+        "televisione film: tra i più votati"
       ],
-      "impronta": "La ragazza della palude|335|Olivia Newman"
+      "impronta": "Descendants|600|Kenny Ortega"
     },
     {
-      "id": "tmdb-6114",
-      "tmdbId": 6114,
-      "imdbId": "tt0103874",
+      "id": "tmdb-483104",
+      "tmdbId": 483104,
+      "imdbId": "tt7608418",
       "origine": "scoperta",
-      "titolo": "Dracula di Bram Stoker",
-      "titoloOriginale": "Bram Stoker's Dracula",
-      "anno": "1993",
-      "uscitaItalia": "1993-01-21",
-      "regia": "Francis Ford Coppola",
+      "titolo": "Un principe per Natale",
+      "titoloOriginale": "A Christmas Prince",
+      "anno": "2017",
+      "uscitaItalia": "2017-11-17",
+      "regia": "Alex Zamm",
       "generi": [
         "Romance",
-        "Horror"
+        "televisione film"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 128,
-      "tagline": "L'amore non muore mai",
+      "durata": 92,
+      "tagline": null,
       "cast": [
-        "Gary Oldman (Dracula)",
-        "Winona Ryder (Mina Murray / Elisabeta)",
-        "Anthony Hopkins (Professor Abraham Van Helsing)",
-        "Keanu Reeves (Jonathan Harker)",
-        "Sadie Frost (Lucy Westenra)",
-        "Cary Elwes (Lord Arthur Holmwood)"
+        "Rose McIver (Amber Moore)",
+        "Ben Lamb (Richard Charlton)",
+        "Alice Krige (Helena Charlton)",
+        "Honor Kneafsey (Emily Charlton)",
+        "Theo Devaney (Simon Duxbury)",
+        "Sarah Douglas (Averill)"
       ],
-      "tramaTmdb": "Anno 1462, Costantinopoli era caduta. I musulmani turchi dilagavano in Europa, minacciando tutto il mondo cristiano. Dalla Transilvania si levò a difesa della chiesa un cavaliere rumeno del sacro ordine del Dragone, conosciuto come Draculia. Quando ritornò a casa, scoprì che Elisabeta, principessa romena nonché sua moglie, era morta suicida quando ricevette, dai turchi sconfitti, la falsa notizia della morte dell'amato marito. Alle parole del prete, che sentenziò la dannazione di Elisabeta in quanto suicida, rinnegò Dio e la chiesa, che aveva difeso, e diventò un vampiro.",
+      "tramaTmdb": "Amber è la giovane redattrice di un magazine che deve seguire la conferenza stampa del principe Richard, prossimo al trono del regno di Aldovia dopo la morte del padre. Il destino fa sì che Amber riesca a intrufolarsi nel palazzo reale, finga di essere la tutrice della giovane principessa, si innamori del principe e scopra qualcosa che il mondo è meglio che non sappia.",
       "motivi": [
-        "horror: tra i più votati"
+        "televisione film: tra i più votati"
       ],
-      "impronta": "Dracula di Bram Stoker|578|Francis Ford Coppola"
+      "impronta": "Un principe per Natale|371|Alex Zamm"
     },
     {
-      "id": "tmdb-63311",
-      "tmdbId": 63311,
-      "imdbId": "tt1189073",
+      "id": "tmdb-13649",
+      "tmdbId": 13649,
+      "imdbId": "tt0810900",
       "origine": "scoperta",
-      "titolo": "La pelle che abito",
-      "titoloOriginale": "La piel que habito",
-      "anno": "2011",
-      "uscitaItalia": "2011-09-23",
-      "regia": "Pedro Almodóvar",
+      "titolo": "High School Musical 2",
+      "titoloOriginale": "High School Musical 2",
+      "anno": "2007",
+      "uscitaItalia": "2007-08-17",
+      "regia": "Kenny Ortega",
       "generi": [
+        "Commedia",
+        "Famiglia",
+        "televisione film"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 111,
+      "tagline": "È tempo di festeggiare 2!",
+      "cast": [
+        "Zac Efron (Troy Bolton)",
+        "Vanessa Hudgens (Gabriella Montez)",
+        "Ashley French (Sharpay Evans)",
+        "Lucas Grabeel (Ryan Evans)",
+        "Corbin Bleu (Chad Danforth)",
+        "Olesya Rulin (Kelsi Nielsen)"
+      ],
+      "tramaTmdb": "Sequel del Disney Channel Original Movie diventato per i giovani un fenomeno a livello globale. Troy e Gabriella sono due adolescenti che frequentano la stessa scuola ad Albuquerque, apparentemente molto diversi sia per interessi uno ama lo sport, l’altro lo studio che per estrazione sociale. Inaspettatamente scoprono di avere una passione comune: il canto…",
+      "motivi": [
+        "televisione film: tra i più votati"
+      ],
+      "impronta": "High School Musical 2|359|Kenny Ortega"
+    },
+    {
+      "id": "tmdb-106646",
+      "tmdbId": 106646,
+      "imdbId": "tt0993846",
+      "origine": "scoperta",
+      "titolo": "The Wolf of Wall Street",
+      "titoloOriginale": "The Wolf of Wall Street",
+      "anno": "2014",
+      "uscitaItalia": "2014-01-23",
+      "regia": "Martin Scorsese",
+      "generi": [
+        "Crime",
         "Dramma",
+        "Commedia"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 180,
+      "tagline": "Guadagna. Spendi. Festeggia.",
+      "cast": [
+        "Leonardo DiCaprio (Jordan Belfort)",
+        "Jonah Hill (Donnie Azoff)",
+        "Margot Robbie (Naomi Lapaglia)",
+        "Matthew McConaughey (Mark Hanna)",
+        "Kyle Chandler (Agent Patrick Denham)",
+        "Rob Reiner (Max Belfort)"
+      ],
+      "tramaTmdb": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori. Il film segue la folle cavalcata di Belfort, un giovane “nuovo arrivato” a Wall Street che si trasforma via via in un corrotto manipolatore dei mercati e in un cowboy della Borsa. Avendo conquistato rapidamente una ricchezza enorme, Jordan la utilizza per comprarsi un’infinita gamma di afrodisiaci: donne, cocaina, au",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "impronta": "The Wolf of Wall Street|600|Martin Scorsese"
+    },
+    {
+      "id": "tmdb-423108",
+      "tmdbId": 423108,
+      "imdbId": "tt7069210",
+      "origine": "scoperta",
+      "titolo": "The Conjuring - Per ordine del diavolo",
+      "titoloOriginale": "The Conjuring: The Devil Made Me Do It",
+      "anno": "2021",
+      "uscitaItalia": "2021-06-03",
+      "regia": "Michael Chaves",
+      "generi": [
         "Horror",
         "Mistero",
         "Thriller"
       ],
       "paesi": [
-        "Spagna"
-      ],
-      "durata": 117,
-      "tagline": null,
-      "cast": [
-        "Antonio Banderas (Dr. Robert Ledgard)",
-        "Elena Anaya (Vera Cruz / Gal)",
-        "Marisa Paredes (Marilia)",
-        "Jan Cornet (Vicente)",
-        "Roberto Álamo (Zeca)",
-        "Eduard Fernández (Fulgencio)"
-      ],
-      "tramaTmdb": "Da quando sua moglie è morta, bruciata in un incidente d'auto, il dottor Robert Ledgard, eminente chirurgo plastico, ha lavorato alla creazione di una nuova pelle con la quale avrebbe potuto salvarla. Dodici anni dopo riesce a coltivarla nel suo laboratorio, una pelle sensibile alle carezze ad insieme un'autentica corazza contro tutte le aggressioni sia esterne che interne delle quali è vittima il nostro organo più esteso. Oltre agli anni di studio e di sperimentazioni Robert aveva bisogno di ...",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "impronta": "La pelle che abito|501|Pedro Almodóvar"
-    },
-    {
-      "id": "tmdb-1813",
-      "tmdbId": 1813,
-      "imdbId": "tt0118971",
-      "origine": "scoperta",
-      "titolo": "L'avvocato del diavolo",
-      "titoloOriginale": "The Devil's Advocate",
-      "anno": "1997",
-      "uscitaItalia": "1997-12-19",
-      "regia": "Taylor Hackford",
-      "generi": [
-        "Horror",
-        "Dramma",
-        "Mistero"
-      ],
-      "paesi": [
-        "Germania",
         "USA"
       ],
-      "durata": 144,
-      "tagline": "Il Male trova sempre una strada",
+      "durata": 112,
+      "tagline": "Basato su una terrificante storia vera di possessione demoniaca",
       "cast": [
-        "Keanu Reeves (Kevin Lomax)",
-        "Al Pacino (John Milton)",
-        "Charlize Theron (Mary Ann Lomax)",
-        "Jeffrey Jones (Eddie Barzoon)",
-        "Judith Ivey (Mrs. Lomax)",
-        "Connie Nielsen (Christabella)"
+        "Vera Farmiga (Lorraine Warren)",
+        "Patrick Wilson (Ed Warren)",
+        "Sterling Jerins (Judy Warren)",
+        "Sarah Catherine Hook (Debbie Glatzel)",
+        "Ruairí O'Connor (Arne Cheyne Johnson)",
+        "Julian Hilliard (David Glatzel)"
       ],
-      "tramaTmdb": "Kevin Lomax è un giovane avvocato di successo della Florida. Non ha mai perso una causa, benchè talvolta consapevole della colpevolezza dei propri clienti. E' felicemente sposato con Mary Ann e ha un buon rapporto con la madre. L'eco dei suoi successi giunge all'orecchio di John Milton, fondatore e capo di uno degli studi legali più prestigiosi di New York, che gli fa un'offerta a dir poco allettante.",
+      "tramaTmdb": "Dopo un esorcismo, uno dei presenti commette un omicidio per cui rischia la condanna a morte. Ed e Lorraine Warren cercano di scagionarlo dimostrando che durante l'omicidio era in preda a una possessione demoniaca.",
       "motivi": [
         "mistero: tra i più votati"
       ],
-      "impronta": "L'avvocato del diavolo|404|Taylor Hackford"
+      "impronta": "The Conjuring - Per ordine del diavolo|214|Michael Chaves"
+    },
+    {
+      "id": "tmdb-1368337",
+      "tmdbId": 1368337,
+      "imdbId": "tt33764258",
+      "origine": "scoperta",
+      "titolo": "Odissea",
+      "titoloOriginale": "The Odyssey",
+      "anno": "2026",
+      "uscitaItalia": "2026-07-16",
+      "regia": "Christopher Nolan",
+      "generi": [
+        "Avventura",
+        "Azione",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 173,
+      "tagline": "Ogni leggenda ha un inizio. Ogni eroe trova la sua strada.",
+      "cast": [
+        "Matt Damon (Odysseus)",
+        "Tom Holland (Telemachus)",
+        "Anne Hathaway (Penelope)",
+        "Robert Pattinson (Antinous)",
+        "Himesh Patel (Eurylochus)",
+        "Charlize Theron (Calypso)"
+      ],
+      "tramaTmdb": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Odissea|280|Christopher Nolan"
+    },
+    {
+      "id": "tmdb-1026227",
+      "tmdbId": 1026227,
+      "imdbId": "tt21800162",
+      "origine": "scoperta",
+      "titolo": "C'è ancora domani",
+      "titoloOriginale": "C'è ancora domani",
+      "anno": "2023",
+      "uscitaItalia": "2023-10-26",
+      "regia": "Paola Cortellesi",
+      "generi": [
+        "Storia",
+        "Commedia",
+        "Dramma"
+      ],
+      "paesi": [
+        "Italia"
+      ],
+      "durata": 118,
+      "tagline": null,
+      "cast": [
+        "Paola Cortellesi (Delia)",
+        "Valerio Mastandrea (Ivano)",
+        "Romana Maggiora Vergano (Marcella)",
+        "Emanuela Fanelli (Marisa)",
+        "Giorgio Colangeli (Sor Ottorino)",
+        "Vinicio Marchioni (Nino)"
+      ],
+      "tramaTmdb": "È primavera e tutta la famiglia è in fermento per l'imminente fidanzamento dell'amata primogenita Marcella (Romana Maggiora Vergano), che, dal canto suo, spera solo di sposarsi in fretta con un bravo ragazzo di ceto borghese, Giulio (Francesco Centorame), e liberarsi finalmente di quella famiglia imbarazzante.",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "impronta": "C'è ancora domani|311|Paola Cortellesi"
+    },
+    {
+      "id": "tmdb-439",
+      "tmdbId": 439,
+      "imdbId": "tt0053779",
+      "origine": "scoperta",
+      "titolo": "La dolce vita",
+      "titoloOriginale": "La dolce vita",
+      "anno": "1960",
+      "uscitaItalia": "1960-02-05",
+      "regia": "Federico Fellini",
+      "generi": [
+        "Commedia",
+        "Dramma"
+      ],
+      "paesi": [
+        "Italia",
+        "Francia"
+      ],
+      "durata": 174,
+      "tagline": "Un grandioso affascinante affresco.",
+      "cast": [
+        "Marcello Mastroianni (Marcello Rubini)",
+        "Anita Ekberg (Sylvia)",
+        "Anouk Aimée (Maddalena)",
+        "Yvonne Furneaux (Emma)",
+        "Magali Noël (Fanny)",
+        "Alain Cuny (Steiner)"
+      ],
+      "tramaTmdb": "A Roma, in pieno giorno, compare nel cielo una statua di Gesù Cristo trasportata da un elicottero. La visione suscita l'interesse di gran parte della popolazione, dai ragazzi delle periferie alle ricche signore degli attici del centro storico, e un cronista, Marcello Rubini, ne approfitta per far immortalare le scene dai suoi amici fotografi e dal fedele fotoreporter d'assalto Paparazzo.",
+      "motivi": [
+        "commedia: tra i più votati"
+      ],
+      "impronta": "La dolce vita|390|Federico Fellini"
     }
   ]
 }
