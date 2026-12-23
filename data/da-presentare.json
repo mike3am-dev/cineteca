@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-23T12:04:32.792Z",
+  "preparato": "2026-12-23T16:51:06.087Z",
   "film": [
     {
       "id": "tmdb-1177369",
@@ -163,36 +163,35 @@
       "impronta": "Artificial|480|Luca Guadagnino"
     },
     {
-      "id": "tmdb-1422041",
-      "tmdbId": 1422041,
-      "imdbId": "tt35511966",
+      "id": "tmdb-1784603",
+      "tmdbId": 1784603,
+      "imdbId": "tt50644703",
       "origine": "trailer",
-      "titolo": "La bola negra",
-      "titoloOriginale": "La bola negra",
+      "titolo": "Lucio",
+      "titoloOriginale": "Lucio",
       "anno": "2027",
-      "uscitaItalia": "2027-01-14",
-      "regia": "Javier Ambrossi",
+      "uscitaItalia": "2027-01-18",
+      "regia": "Ambrogio Lo Giudice",
       "generi": [
         "Dramma",
-        "Guerra"
+        "Musica"
       ],
       "paesi": [
-        "Spagna",
-        "Francia"
+        "Italia"
       ],
-      "durata": 159,
-      "tagline": null,
+      "durata": null,
+      "tagline": "Tutti conoscono Dalla, pochissimi hanno conosciuto...",
       "cast": [
-        "Guitarricadelafuente (Sebastián)",
-        "Miguel Bernardeau (Rafael)",
-        "Carlos González (Alberto)",
-        "Milo Quifes (Carlos)",
-        "Lola Dueñas (Teresa)",
-        "Penélope Cruz (Nené Romero)"
+        "Valentino Aquilano (Lucio Dalla)",
+        "Stefano Fregni (Renzo Cremonini)",
+        "Tredici Pietro (Gianni Morandi)",
+        "Achille Bianchi (Lucio bambino)",
+        "Gabriele Falsetta (Gino Paoli)",
+        "Giovanna Mezzogiorno (Iole, mamma di Lucio Dalla)"
       ],
-      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "tramaTmdb": "Tutti gli italiani sanno chi è Dalla, ma pochissimi conoscono Lucio. Cresciuto senza il padre l’unico affetto è sua madre Iole. Una mamma sui generis, una donna molto libera per i tempi e senza pregiudizi, il cui amore è sia scudo che gabbia.Lo salva un talento musicale folgorante e funambolico che gli regala una carriera precoce come clarinettista. A convincerlo a cantare è Gino Paoli, il primo di una serie di mentori – gli altri sono Ennio Melis, Paola Pallottino e Roberto Roversi – e di amici come Gianni Morandi che lo accompagnano in un periodo di formazione umana e artistica lunga tredici",
       "motivi": [],
-      "impronta": "La bola negra|173|Javier Ambrossi"
+      "impronta": "Lucio|600|Ambrogio Lo Giudice"
     },
     {
       "id": "tmdb-100",
