@@ -1,6 +1,39 @@
 {
-  "preparato": "2026-12-23T01:43:37.982Z",
+  "preparato": "2026-12-23T12:04:32.792Z",
   "film": [
+    {
+      "id": "tmdb-1177369",
+      "tmdbId": 1177369,
+      "imdbId": "tt29873948",
+      "origine": "trailer",
+      "titolo": "The Legend of Zelda",
+      "titoloOriginale": "The Legend of Zelda",
+      "anno": "2027",
+      "uscitaItalia": "2027-04-29",
+      "regia": "Wes Ball",
+      "generi": [
+        "Azione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "paesi": [
+        "Giappone",
+        "USA"
+      ],
+      "durata": null,
+      "tagline": "Saggezza. Forza. Coraggio.",
+      "cast": [
+        "Benjamin Evan Ainsworth (Link)",
+        "Bo Bragason (Princess Zelda)",
+        "Uli Latukefu (Ganondorf)",
+        "Dichen Lachman (Impa)",
+        "Simon Helberg (Beedle)",
+        "Sam Neill (King Rhoam)"
+      ],
+      "tramaTmdb": null,
+      "motivi": [],
+      "impronta": "The Legend of Zelda|0|Wes Ball"
+    },
     {
       "id": "tmdb-1440769",
       "tmdbId": 1440769,
@@ -95,6 +128,71 @@
       "tramaTmdb": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell",
       "motivi": [],
       "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
+    },
+    {
+      "id": "tmdb-1492198",
+      "tmdbId": 1492198,
+      "imdbId": "tt37171180",
+      "origine": "trailer",
+      "titolo": "Artificial",
+      "titoloOriginale": "Artificial",
+      "anno": "2027",
+      "uscitaItalia": "2027-02-03",
+      "regia": "Luca Guadagnino",
+      "generi": [
+        "Dramma",
+        "Commedia"
+      ],
+      "paesi": [
+        "Italia",
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 140,
+      "tagline": null,
+      "cast": [
+        "Andrew Garfield (Sam Altman)",
+        "Jura Borisov (Ilya Sutskever)",
+        "Jason Schwartzman (Zeke)",
+        "Cooper Koch (Patrick)",
+        "Cooper Hoffman (Greg Brockman)",
+        "Monica Barbaro (Mira Murati)"
+      ],
+      "tramaTmdb": "Nel novembre 2023, nel pieno del boom globale dell'intelligenza artificiale, il cofondatore di OpenAI Ilya Sutskever si alleò con il consiglio di amministrazione dell'azienda per prendere una delle decisioni più significative che hanno profondamente trasformato l'azienda così come la conosciamo oggi: il licenziamento dell'attuale CEO Sam Altman. Questa controversa decisione avrebbe provocato un'enorme reazione negativa, portando infine al ritorno di Altman cinque giorni dopo.",
+      "motivi": [],
+      "impronta": "Artificial|480|Luca Guadagnino"
+    },
+    {
+      "id": "tmdb-1422041",
+      "tmdbId": 1422041,
+      "imdbId": "tt35511966",
+      "origine": "trailer",
+      "titolo": "La bola negra",
+      "titoloOriginale": "La bola negra",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Javier Ambrossi",
+      "generi": [
+        "Dramma",
+        "Guerra"
+      ],
+      "paesi": [
+        "Spagna",
+        "Francia"
+      ],
+      "durata": 159,
+      "tagline": null,
+      "cast": [
+        "Guitarricadelafuente (Sebastián)",
+        "Miguel Bernardeau (Rafael)",
+        "Carlos González (Alberto)",
+        "Milo Quifes (Carlos)",
+        "Lola Dueñas (Teresa)",
+        "Penélope Cruz (Nené Romero)"
+      ],
+      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "motivi": [],
+      "impronta": "La bola negra|173|Javier Ambrossi"
     },
     {
       "id": "tmdb-100",
