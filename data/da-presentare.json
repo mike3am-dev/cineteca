@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-24T01:50:56.659Z",
+  "preparato": "2026-12-24T12:13:15.759Z",
   "film": [
     {
       "id": "tmdb-1440769",
@@ -54,9 +54,9 @@
       "durata": 120,
       "tagline": "Colui che degli uomini si nutre.",
       "cast": [
-        "Aaron Taylor-Johnson (Man)",
-        "Lily-Rose Depp (Woman)",
-        "Willem Dafoe (Old Hunter)",
+        "Aaron Taylor-Johnson (The Man)",
+        "Lily-Rose Depp (The Woman)",
+        "Willem Dafoe (The Old Hunter)",
         "Vidal Arzoni (Young Man)",
         "Bodhi Rae Breathnach (Girl)",
         "Ralph Ineson (Tall Hunter)"
@@ -128,38 +128,6 @@
       "tramaTmdb": "Tutti gli italiani sanno chi è Dalla, ma pochissimi conoscono Lucio. Cresciuto senza il padre l’unico affetto è sua madre Iole. Una mamma sui generis, una donna molto libera per i tempi e senza pregiudizi, il cui amore è sia scudo che gabbia.Lo salva un talento musicale folgorante e funambolico che gli regala una carriera precoce come clarinettista. A convincerlo a cantare è Gino Paoli, il primo di una serie di mentori – gli altri sono Ennio Melis, Paola Pallottino e Roberto Roversi – e di amici come Gianni Morandi che lo accompagnano in un periodo di formazione umana e artistica lunga tredici",
       "motivi": [],
       "impronta": "Lucio|600|Ambrogio Lo Giudice"
-    },
-    {
-      "id": "tmdb-1422041",
-      "tmdbId": 1422041,
-      "imdbId": "tt35511966",
-      "origine": "trailer",
-      "titolo": "La bola negra",
-      "titoloOriginale": "La bola negra",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-14",
-      "regia": "Javier Ambrossi",
-      "generi": [
-        "Dramma",
-        "Guerra"
-      ],
-      "paesi": [
-        "Spagna",
-        "Francia"
-      ],
-      "durata": 159,
-      "tagline": null,
-      "cast": [
-        "Guitarricadelafuente (Sebastián)",
-        "Miguel Bernardeau (Rafael)",
-        "Carlos González (Alberto)",
-        "Milo Quifes (Carlos)",
-        "Lola Dueñas (Teresa)",
-        "Penélope Cruz (Nené Romero)"
-      ],
-      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
-      "motivi": [],
-      "impronta": "La bola negra|173|Javier Ambrossi"
     },
     {
       "id": "tmdb-1327819",
