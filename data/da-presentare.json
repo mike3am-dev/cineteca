@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-24T12:13:15.759Z",
+  "preparato": "2026-12-24T16:49:58.351Z",
   "film": [
     {
       "id": "tmdb-1440769",
@@ -128,6 +128,38 @@
       "tramaTmdb": "Tutti gli italiani sanno chi è Dalla, ma pochissimi conoscono Lucio. Cresciuto senza il padre l’unico affetto è sua madre Iole. Una mamma sui generis, una donna molto libera per i tempi e senza pregiudizi, il cui amore è sia scudo che gabbia.Lo salva un talento musicale folgorante e funambolico che gli regala una carriera precoce come clarinettista. A convincerlo a cantare è Gino Paoli, il primo di una serie di mentori – gli altri sono Ennio Melis, Paola Pallottino e Roberto Roversi – e di amici come Gianni Morandi che lo accompagnano in un periodo di formazione umana e artistica lunga tredici",
       "motivi": [],
       "impronta": "Lucio|600|Ambrogio Lo Giudice"
+    },
+    {
+      "id": "tmdb-1214368",
+      "tmdbId": 1214368,
+      "imdbId": "tt9598520",
+      "origine": "trailer",
+      "titolo": "गोलमाल ५",
+      "titoloOriginale": "गोलमाल ५",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-08",
+      "regia": "Rohit Shetty",
+      "generi": [
+        "Azione",
+        "Commedia",
+        "Horror"
+      ],
+      "paesi": [
+        "India"
+      ],
+      "durata": 150,
+      "tagline": null,
+      "cast": [
+        "Ajay Devgan (Gopal Kumar Santoshi)",
+        "Akshay Kumar (Bala Bhau)",
+        "Arshad Warsi (Madhav Singh Ghai)",
+        "Kunal Khemu (Laxman)",
+        "Shreyas Talpade (Laxman)",
+        "Tusshar Kapoor (Lucky Gill)"
+      ],
+      "tramaTmdb": null,
+      "motivi": [],
+      "impronta": "गोलमाल ५|0|Rohit Shetty"
     },
     {
       "id": "tmdb-1327819",
