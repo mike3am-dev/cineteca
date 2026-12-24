@@ -1,39 +1,6 @@
 {
-  "preparato": "2026-12-23T16:51:06.087Z",
+  "preparato": "2026-12-24T01:50:56.659Z",
   "film": [
-    {
-      "id": "tmdb-1177369",
-      "tmdbId": 1177369,
-      "imdbId": "tt29873948",
-      "origine": "trailer",
-      "titolo": "The Legend of Zelda",
-      "titoloOriginale": "The Legend of Zelda",
-      "anno": "2027",
-      "uscitaItalia": "2027-04-29",
-      "regia": "Wes Ball",
-      "generi": [
-        "Azione",
-        "Avventura",
-        "Fantasy"
-      ],
-      "paesi": [
-        "Giappone",
-        "USA"
-      ],
-      "durata": null,
-      "tagline": "Saggezza. Forza. Coraggio.",
-      "cast": [
-        "Benjamin Evan Ainsworth (Link)",
-        "Bo Bragason (Princess Zelda)",
-        "Uli Latukefu (Ganondorf)",
-        "Dichen Lachman (Impa)",
-        "Simon Helberg (Beedle)",
-        "Sam Neill (King Rhoam)"
-      ],
-      "tramaTmdb": null,
-      "motivi": [],
-      "impronta": "The Legend of Zelda|0|Wes Ball"
-    },
     {
       "id": "tmdb-1440769",
       "tmdbId": 1440769,
@@ -97,37 +64,6 @@
       "tramaTmdb": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
       "motivi": [],
       "impronta": "Werwulf|229|Robert Eggers"
-    },
-    {
-      "id": "tmdb-1078446",
-      "tmdbId": 1078446,
-      "imdbId": "tt32432428",
-      "origine": "trailer",
-      "titolo": "Un'altra notte violenta e silenziosa",
-      "titoloOriginale": "Violent Night 2",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-03",
-      "regia": "Tommy Wirkola",
-      "generi": [
-        "Azione",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 110,
-      "tagline": "Babbo Natale è tornato",
-      "cast": [
-        "David Harbour (Santa Claus)",
-        "Jared Harris (Mason)",
-        "Daniela Melchior (Erica)",
-        "Kristen Bell (Mrs. Claus)",
-        "Joe Pantoliano (Hartman)",
-        "Maxwell Jacob Friedman (Denny)"
-      ],
-      "tramaTmdb": "Il non proprio bonario San Nicola torna in azione per fermare uno spietato boss della criminalità che sta seminando il terrore tra i negozianti del centro commerciale Silver Bell Mall. Ma quando Babbo Natale perde di vista il vero spirito del Natale, si ritrova nel cuore di una vivace comunità che anima il centro commerciale e che ha disperatamente bisogno del suo aiuto. Privato dei suoi poteri magici, dovrà trovare un nuovo modo per affrontare i criminali che minacciano il mall, mentre il tempo stringe. Per riuscirci dovrà ritrovare la fiducia nella bontà delle persone e chiedere l'aiuto dell",
-      "motivi": [],
-      "impronta": "Un'altra notte violenta e silenziosa|600|Tommy Wirkola"
     },
     {
       "id": "tmdb-1492198",
@@ -194,345 +130,385 @@
       "impronta": "Lucio|600|Ambrogio Lo Giudice"
     },
     {
-      "id": "tmdb-100",
-      "tmdbId": 100,
-      "imdbId": "tt0120735",
-      "origine": "scoperta",
-      "titolo": "Lock & Stock - Pazzi scatenati",
-      "titoloOriginale": "Lock, Stock and Two Smoking Barrels",
-      "anno": "1999",
-      "uscitaItalia": "1999-10-15",
-      "regia": "Guy Ritchie",
+      "id": "tmdb-1422041",
+      "tmdbId": 1422041,
+      "imdbId": "tt35511966",
+      "origine": "trailer",
+      "titolo": "La bola negra",
+      "titoloOriginale": "La bola negra",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Javier Ambrossi",
       "generi": [
-        "Commedia",
-        "Crime"
+        "Dramma",
+        "Guerra"
       ],
       "paesi": [
+        "Spagna",
+        "Francia"
+      ],
+      "durata": 159,
+      "tagline": null,
+      "cast": [
+        "Guitarricadelafuente (Sebastián)",
+        "Miguel Bernardeau (Rafael)",
+        "Carlos González (Alberto)",
+        "Milo Quifes (Carlos)",
+        "Lola Dueñas (Teresa)",
+        "Penélope Cruz (Nené Romero)"
+      ],
+      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "motivi": [],
+      "impronta": "La bola negra|173|Javier Ambrossi"
+    },
+    {
+      "id": "tmdb-1327819",
+      "tmdbId": 1327819,
+      "imdbId": "tt26443616",
+      "origine": "scoperta",
+      "titolo": "Jumpers - Un salto tra gli animali",
+      "titoloOriginale": "Hoppers",
+      "anno": "2026",
+      "uscitaItalia": "2026-03-05",
+      "regia": "Daniel Chong",
+      "generi": [
+        "Animazione",
+        "Avventura",
+        "Commedia",
+        "Famiglia",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 105,
+      "tagline": "Sii naturale.",
+      "cast": [
+        "Piper Curda (Mabel (voice))",
+        "Bobby Moynihan (King George (voice))",
+        "Jon Hamm (Mayor Jerry Generazzo (voice))",
+        "Kathy Najimy (Dr. Sam (voice))",
+        "Dave Franco (Insect King (voice))",
+        "Eduardo Franco (Loaf (voice))"
+      ],
+      "tramaTmdb": "Gli scienziati hanno scoperto come far “saltare” la coscienza umana in animali robotici realistici, permettendo alle persone di comunicare con gli animali, come animali! L'amante degli animali Mabel coglie l'opportunità per usare la tecnologia, svelando misteri nel mondo animale oltre qualsiasi cosa potesse immaginare.",
+      "motivi": [
+        "avventura: tra i più votati"
+      ],
+      "impronta": "Jumpers - Un salto tra gli animali|320|Daniel Chong"
+    },
+    {
+      "id": "tmdb-929590",
+      "tmdbId": 929590,
+      "imdbId": "tt17279496",
+      "origine": "scoperta",
+      "titolo": "Civil War",
+      "titoloOriginale": "Civil War",
+      "anno": "2024",
+      "uscitaItalia": "2024-04-18",
+      "regia": "Alex Garland",
+      "generi": [
+        "Guerra",
+        "Azione",
+        "Dramma"
+      ],
+      "paesi": [
+        "Finlandia",
         "Regno Unito",
         "USA"
       ],
-      "durata": 107,
-      "tagline": "Aggressivo? Trasgressivo? Molto di più...",
+      "durata": 109,
+      "tagline": "Benvenuti in prima linea",
       "cast": [
-        "Vinnie Jones (Big Chris)",
-        "Jason Flemyng (Tom)",
-        "Dexter Fletcher (Soap)",
-        "Nick Moran (Eddy)",
-        "Jason Statham (Bacon)",
-        "Steven Mackintosh (Winston)"
+        "Kirsten Dunst (Lee)",
+        "Wagner Moura (Joel)",
+        "Cailee Spaeny (Jessie)",
+        "Stephen McKinley Henderson (Sammy)",
+        "李志傑 (Tony)",
+        "Nick Offerman (President)"
       ],
-      "tramaTmdb": "Quattro ragazzi tentano la fortuna nel gioco d'azzardo ma si ritorvano fortmente indebitati con un boss locale. Disperati, decidono di derubare dei coltivatori di erba, ma le cose non andranno nel modo stabilito.",
+      "tramaTmdb": "In un'America sull'orlo del collasso, attraverso terre desolate e città distrutte dall’esplosione di una guerra civile, un gruppo di reporter intraprende un viaggio in condizioni estreme, mettendo a rischio le proprie vite per raccontare la verità.",
       "motivi": [
-        "commedia: tra i più votati"
+        "guerra: tra i più votati"
       ],
-      "impronta": "Lock & Stock - Pazzi scatenati|212|Guy Ritchie"
+      "impronta": "Civil War|248|Alex Garland"
     },
     {
-      "id": "tmdb-239",
-      "tmdbId": 239,
-      "imdbId": "tt0053291",
+      "id": "tmdb-13813",
+      "tmdbId": 13813,
+      "imdbId": "tt1034303",
       "origine": "scoperta",
-      "titolo": "A qualcuno piace caldo",
-      "titoloOriginale": "Some Like It Hot",
-      "anno": "1959",
-      "uscitaItalia": "1959-09-16",
-      "regia": "Billy Wilder",
+      "titolo": "Defiance - I giorni del coraggio",
+      "titoloOriginale": "Defiance",
+      "anno": "2009",
+      "uscitaItalia": "2009-01-23",
+      "regia": "Edward Zwick",
       "generi": [
-        "Commedia",
-        "Romance",
-        "Crime"
+        "Dramma",
+        "Storia",
+        "Guerra"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 120,
-      "tagline": "Il film è troppo caldo per le parole!",
+      "durata": 137,
+      "tagline": "La libertà comincia con un gesto di sfida",
       "cast": [
-        "Tony Curtis (Joe (Josephine))",
-        "Jack Lemmon (Jerry (Daphne))",
-        "Marilyn Monroe (Sugar Kane Kowalczyk)",
-        "George Raft (Spats Colombo)",
-        "Pat O'Brien (Detective Mulligan)",
-        "Joe E. Brown (Osgood Fielding III)"
+        "Daniel Craig (Tuvia Bielski)",
+        "Liev Schreiber (Zus Bielski)",
+        "Jamie Bell (Asael Bielski)",
+        "Alexa Davalos (Lilka Ticktin)",
+        "Allan Corduner (Shimon Haretz)",
+        "Mark Feuerstein (Isaac Malbin)"
       ],
-      "tramaTmdb": "Joe e Jerry, due musicisti assistono per errore al massacro del giorno di San Valentino, a Chicago, nel 1929 e sono costretti a scappare. Per nascondersi si inseriscono un una piccola orchestra tutta femminile, fingendosi donne. Ma per per \"Josephine\" e \"Daphne\" sarà l'inizio di una lunga serie di equivoci...",
+      "tramaTmdb": "1941, i nazisti rastrellano l'Europa Orientale a caccia di ebrei da sterminare. I fratelli Bielski, agricoltori bielorussi, sopravvivono al massacro dei genitori e trovano riparo nei boschi dell'entroterra, dove giocavano da bambini. Qui incontrano altri fuggiaschi, ai quali Tuvia, il fratello maggiore, offre spontaneamente protezione. La notizia della loro resistenza e del furore con cui cercano vendetta, richiama nella foresta molti altri ebrei, che hanno bisogno di essere curati e sfamati. Zus, impulsivo e competitivo, non ci sta e si arruola tra i partigiani armati, mentre Tuvia e il giova",
       "motivi": [
-        "commedia: tra i più votati"
+        "guerra: tra i più votati"
       ],
-      "impronta": "A qualcuno piace caldo|310|Billy Wilder"
+      "impronta": "Defiance - I giorni del coraggio|600|Edward Zwick"
     },
     {
-      "id": "tmdb-277217",
-      "tmdbId": 277217,
-      "imdbId": "tt3440298",
+      "id": "tmdb-2649",
+      "tmdbId": 2649,
+      "imdbId": "tt0119174",
       "origine": "scoperta",
-      "titolo": "Descendants",
-      "titoloOriginale": "Descendants",
-      "anno": "2015",
-      "uscitaItalia": "2015-10-03",
-      "regia": "Kenny Ortega",
+      "titolo": "The Game - Nessuna regola",
+      "titoloOriginale": "The Game",
+      "anno": "1998",
+      "uscitaItalia": "1998-03-13",
+      "regia": "David Fincher",
       "generi": [
-        "Famiglia",
-        "Avventura",
-        "Fantasy",
-        "televisione film"
+        "Dramma",
+        "Thriller",
+        "Mistero"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 112,
-      "tagline": null,
+      "durata": 123,
+      "tagline": "Quando il gioco si trasforma in un incubo!",
       "cast": [
-        "Dove Cameron (Mal)",
-        "Sofia Carson (Evie)",
-        "Cameron Boyce (Carlos)",
-        "Booboo Stewart (Jay)",
-        "Brenna D'Amico (Jane)",
-        "Mitchell Hope (Ben)"
+        "Michael Douglas (Nicholas Van Orton)",
+        "Sean Penn (Conrad Van Orton)",
+        "Deborah Kara Unger (Christine)",
+        "James Rebhorn (Jim Feingold)",
+        "Peter Donat (Samuel Sutherland)",
+        "Carroll Baker (Ilsa)"
       ],
-      "tramaTmdb": "La pellicola è ambientata ai giorni nostri in un regno idilliaco dove il volentroso figlio adolescente del re e della regina (la Bella e la Bestia del film Disney) sale al trono. Il suo primo atto pubblico consiste nell'offrire una possibilità per redimersi ai figli di Cruella De Vil (Carlos), Malefica (Mal), la regina cattiva (Evvie) e Jafar (Jay), che sono stati imprigionati su un'isola proibita con altri cattivi, bracci destri, matrigne e sorellastre malvagie. Ai discendenti viene concesso di entrare nel regno e di frequentare la scuola assieme a eroi Disney quali la Fata madrina, la Bella ",
+      "tramaTmdb": "Nicholas Van Horton è un uomo d'affari che riscuote molto successo e che è abituato a tenere sotto controllo ogni aspetto dei suoi investimenti. La sua vita, fin troppo ordinata, cambia improvvisamente corso nel momento in cui suo fratello Conrad, in occasione del suo compleanno, gli organizza una sorpresa, un vero e proprio gioco di ruolo. Appena entrato nel gioco Nicholas si rende conto che i rischi sono altissimi e scopre di essere tenuto sotto controllo, perfino dentro casa, da cospiratori sconosciuti che lo vogliono annientare.",
       "motivi": [
-        "televisione film: tra i più votati"
+        "mistero: tra i più votati"
       ],
-      "impronta": "Descendants|600|Kenny Ortega"
+      "impronta": "The Game - Nessuna regola|538|David Fincher"
     },
     {
-      "id": "tmdb-483104",
-      "tmdbId": 483104,
-      "imdbId": "tt7608418",
+      "id": "tmdb-414906",
+      "tmdbId": 414906,
+      "imdbId": "tt1877830",
       "origine": "scoperta",
-      "titolo": "Un principe per Natale",
-      "titoloOriginale": "A Christmas Prince",
-      "anno": "2017",
-      "uscitaItalia": "2017-11-17",
-      "regia": "Alex Zamm",
-      "generi": [
-        "Romance",
-        "televisione film"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 92,
-      "tagline": null,
-      "cast": [
-        "Rose McIver (Amber Moore)",
-        "Ben Lamb (Richard Charlton)",
-        "Alice Krige (Helena Charlton)",
-        "Honor Kneafsey (Emily Charlton)",
-        "Theo Devaney (Simon Duxbury)",
-        "Sarah Douglas (Averill)"
-      ],
-      "tramaTmdb": "Amber è la giovane redattrice di un magazine che deve seguire la conferenza stampa del principe Richard, prossimo al trono del regno di Aldovia dopo la morte del padre. Il destino fa sì che Amber riesca a intrufolarsi nel palazzo reale, finga di essere la tutrice della giovane principessa, si innamori del principe e scopra qualcosa che il mondo è meglio che non sappia.",
-      "motivi": [
-        "televisione film: tra i più votati"
-      ],
-      "impronta": "Un principe per Natale|371|Alex Zamm"
-    },
-    {
-      "id": "tmdb-13649",
-      "tmdbId": 13649,
-      "imdbId": "tt0810900",
-      "origine": "scoperta",
-      "titolo": "High School Musical 2",
-      "titoloOriginale": "High School Musical 2",
-      "anno": "2007",
-      "uscitaItalia": "2007-08-17",
-      "regia": "Kenny Ortega",
-      "generi": [
-        "Commedia",
-        "Famiglia",
-        "televisione film"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 111,
-      "tagline": "È tempo di festeggiare 2!",
-      "cast": [
-        "Zac Efron (Troy Bolton)",
-        "Vanessa Hudgens (Gabriella Montez)",
-        "Ashley French (Sharpay Evans)",
-        "Lucas Grabeel (Ryan Evans)",
-        "Corbin Bleu (Chad Danforth)",
-        "Olesya Rulin (Kelsi Nielsen)"
-      ],
-      "tramaTmdb": "Sequel del Disney Channel Original Movie diventato per i giovani un fenomeno a livello globale. Troy e Gabriella sono due adolescenti che frequentano la stessa scuola ad Albuquerque, apparentemente molto diversi sia per interessi uno ama lo sport, l’altro lo studio che per estrazione sociale. Inaspettatamente scoprono di avere una passione comune: il canto…",
-      "motivi": [
-        "televisione film: tra i più votati"
-      ],
-      "impronta": "High School Musical 2|359|Kenny Ortega"
-    },
-    {
-      "id": "tmdb-106646",
-      "tmdbId": 106646,
-      "imdbId": "tt0993846",
-      "origine": "scoperta",
-      "titolo": "The Wolf of Wall Street",
-      "titoloOriginale": "The Wolf of Wall Street",
-      "anno": "2014",
-      "uscitaItalia": "2014-01-23",
-      "regia": "Martin Scorsese",
+      "titolo": "The Batman",
+      "titoloOriginale": "The Batman",
+      "anno": "2022",
+      "uscitaItalia": "2022-03-03",
+      "regia": "Matt Reeves",
       "generi": [
         "Crime",
-        "Dramma",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 180,
-      "tagline": "Guadagna. Spendi. Festeggia.",
-      "cast": [
-        "Leonardo DiCaprio (Jordan Belfort)",
-        "Jonah Hill (Donnie Azoff)",
-        "Margot Robbie (Naomi Lapaglia)",
-        "Matthew McConaughey (Mark Hanna)",
-        "Kyle Chandler (Agent Patrick Denham)",
-        "Rob Reiner (Max Belfort)"
-      ],
-      "tramaTmdb": "Basato su una storia vera, The Wolf of Wall Street segue l’impressionante ascesa e la caduta di Jordan Belfort (interpretato dal tre volte candidato all’Academy Award® Leonardo DiCaprio), il broker di New York che conquista una fortuna incredibile truffando milioni di investitori. Il film segue la folle cavalcata di Belfort, un giovane “nuovo arrivato” a Wall Street che si trasforma via via in un corrotto manipolatore dei mercati e in un cowboy della Borsa. Avendo conquistato rapidamente una ricchezza enorme, Jordan la utilizza per comprarsi un’infinita gamma di afrodisiaci: donne, cocaina, au",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "impronta": "The Wolf of Wall Street|600|Martin Scorsese"
-    },
-    {
-      "id": "tmdb-423108",
-      "tmdbId": 423108,
-      "imdbId": "tt7069210",
-      "origine": "scoperta",
-      "titolo": "The Conjuring - Per ordine del diavolo",
-      "titoloOriginale": "The Conjuring: The Devil Made Me Do It",
-      "anno": "2021",
-      "uscitaItalia": "2021-06-03",
-      "regia": "Michael Chaves",
-      "generi": [
-        "Horror",
         "Mistero",
         "Thriller"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 112,
-      "tagline": "Basato su una terrificante storia vera di possessione demoniaca",
+      "durata": 176,
+      "tagline": "Smaschera la verità.",
       "cast": [
-        "Vera Farmiga (Lorraine Warren)",
-        "Patrick Wilson (Ed Warren)",
-        "Sterling Jerins (Judy Warren)",
-        "Sarah Catherine Hook (Debbie Glatzel)",
-        "Ruairí O'Connor (Arne Cheyne Johnson)",
-        "Julian Hilliard (David Glatzel)"
+        "Robert Pattinson (Bruce Wayne / The Batman)",
+        "Zoë Kravitz (Selina Kyle)",
+        "Jeffrey Wright (Lt. James Gordon)",
+        "Colin Farrell (Oz / The Penguin)",
+        "Paul Dano (The Riddler)",
+        "John Turturro (Carmine Falcone)"
       ],
-      "tramaTmdb": "Dopo un esorcismo, uno dei presenti commette un omicidio per cui rischia la condanna a morte. Ed e Lorraine Warren cercano di scagionarlo dimostrando che durante l'omicidio era in preda a una possessione demoniaca.",
+      "tramaTmdb": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carmine Falcone e Edward Nashton alias l’Enigmista. Mentre le prove iniziano a condurlo più vicino alla soluzione e la portata dei piani del malfattore diventa chiara, Batman deve stringere nuove alleanze, smascherare il colpevole e rendere giustizia all’abuso di potere e alla corruzione che da tempo affliggono Gotham City",
       "motivi": [
-        "mistero: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "impronta": "The Conjuring - Per ordine del diavolo|214|Michael Chaves"
+      "impronta": "The Batman|600|Matt Reeves"
     },
     {
-      "id": "tmdb-1368337",
-      "tmdbId": 1368337,
-      "imdbId": "tt33764258",
+      "id": "tmdb-441130",
+      "tmdbId": 441130,
+      "imdbId": "tt5198068",
       "origine": "scoperta",
-      "titolo": "Odissea",
-      "titoloOriginale": "The Odyssey",
-      "anno": "2026",
-      "uscitaItalia": "2026-07-16",
-      "regia": "Christopher Nolan",
+      "titolo": "Wolfwalkers - Il popolo dei lupi",
+      "titoloOriginale": "Wolfwalkers",
+      "anno": "2020",
+      "uscitaItalia": "2020-10-26",
+      "regia": "Tomm Moore",
       "generi": [
+        "Animazione",
+        "Famiglia",
         "Avventura",
-        "Azione",
         "Fantasy"
+      ],
+      "paesi": [
+        "Francia",
+        "Irlanda",
+        "Luxembourg"
+      ],
+      "durata": 103,
+      "tagline": "Intrepide. Selvagge. Libere.",
+      "cast": [
+        "Honor Kneafsey (Robyn Goodfellowe (voice))",
+        "Eva Whittaker (Mebh Óg MacTíre (voice))",
+        "Sean Bean (Robyn's Father, Bill Goodfellowe (voice))",
+        "Simon McBurney (Lord Protector (voice))",
+        "Tommy Tiernan (Sean Óg (voice))",
+        "Maria Doyle Kennedy (Mebh's Mother, Moll MacTíre (voice))"
+      ],
+      "tramaTmdb": "Un’apprendista cacciatrice si reca in Irlanda con suo padre per eliminare gli ultimi, temuti, esemplari di lupo. Ma tutto cambia quando fa amicizia con un’altra giovane, uno spirito libero di una misteriosa tribù che di notte, si dice, si trasforma in lupo.",
+      "motivi": [
+        "avventura: tra i più votati"
+      ],
+      "impronta": "Wolfwalkers - Il popolo dei lupi|257|Tomm Moore"
+    },
+    {
+      "id": "tmdb-3683",
+      "tmdbId": 3683,
+      "imdbId": "tt0418689",
+      "origine": "scoperta",
+      "titolo": "Flags of Our Fathers",
+      "titoloOriginale": "Flags of Our Fathers",
+      "anno": "2006",
+      "uscitaItalia": "2006-11-10",
+      "regia": "Clint Eastwood",
+      "generi": [
+        "Guerra",
+        "Dramma",
+        "Storia"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 132,
+      "tagline": "Ogni eroe ha un soldato al suo fianco",
+      "cast": [
+        "Ryan Phillippe (John 'Doc' Bradley)",
+        "Jesse Bradford (Rene Gagnon)",
+        "Adam Beach (Ira Hayes)",
+        "John Benjamin Hickey (Keyes Beech)",
+        "John Slattery (Bud Gerber)",
+        "Barry Pepper (Mike Strank)"
+      ],
+      "tramaTmdb": "Ci sono immagini che fanno parte della memoria storica, istantanee che hanno letteralmente fatto le guerre. Gli esempi recenti sono piazza Tiennamen, dove il 4 giugno del 1989 lo studente cinese affrontava il carro armato. Oppure la statua di Saddam abbattuta dagli americani nell’aprile del 2003. All’inizio del ’45, ormai sul finire della guerra, sei marines vennero fotografati mentre issavano, sulla cima di una collina dell’isola di Iwo Jima, la bandiera americana. Iwo, territorio vitale e sacro giapponese, fu battaglia cruentissima. Quella fotografia divenne il simbolo dell’azione e del cuor",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Flags of Our Fathers|600|Clint Eastwood"
+    },
+    {
+      "id": "tmdb-525",
+      "tmdbId": 525,
+      "imdbId": "tt0080455",
+      "origine": "scoperta",
+      "titolo": "The Blues Brothers - I fratelli Blues",
+      "titoloOriginale": "The Blues Brothers",
+      "anno": "1980",
+      "uscitaItalia": "1980-11-13",
+      "regia": "John Landis",
+      "generi": [
+        "Musica",
+        "Commedia",
+        "Crime"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 133,
+      "tagline": "Sono in missione per conto di Dio... E nessuno può fermarli!",
+      "cast": [
+        "John Belushi ('Joliet' Jake Blues)",
+        "Dan Aykroyd (Elwood Blues)",
+        "James Brown (Cleophus James)",
+        "Cab Calloway (Curtis)",
+        "Ray Charles (Ray)",
+        "Aretha Franklin (Mrs. Murphy)"
+      ],
+      "tramaTmdb": "Tre anni dopo essere finito dietro le sbarre, il rapinatore armato Jake Blues viene liberato per buona condotta. Ad attenderlo fuori dal carcere c'è il fratello Elwood, una ex fidanzata inferocita, la notizia che l'orfanotrofio dove sono cresciuti sta per essere chiuso e l'illuminazione divina. Convinti di essere in missione per conto di Dio i Blues brothers riuniscono con le buone e le cattive la vecchia band e organizzano un grande concerto benefico mentre fuggono da polizia, una banda di musicisti, il proprietario di un locale e i nazisti dell'Illinois che li vogliono fare fuori.",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "impronta": "The Blues Brothers - I fratelli Blues|589|John Landis"
+    },
+    {
+      "id": "tmdb-454227",
+      "tmdbId": 454227,
+      "imdbId": "tt6679794",
+      "origine": "scoperta",
+      "titolo": "Outlaw King - Il re fuorilegge",
+      "titoloOriginale": "Outlaw King",
+      "anno": "2018",
+      "uscitaItalia": "2018-09-06",
+      "regia": "David Mackenzie",
+      "generi": [
+        "Azione",
+        "Storia",
+        "Guerra"
       ],
       "paesi": [
         "Regno Unito",
         "USA"
       ],
-      "durata": 173,
-      "tagline": "Ogni leggenda ha un inizio. Ogni eroe trova la sua strada.",
+      "durata": 121,
+      "tagline": "Basato sulla storia vera non raccontata",
       "cast": [
-        "Matt Damon (Odysseus)",
-        "Tom Holland (Telemachus)",
-        "Anne Hathaway (Penelope)",
-        "Robert Pattinson (Antinous)",
-        "Himesh Patel (Eurylochus)",
-        "Charlize Theron (Calypso)"
+        "Chris Pine (Robert Bruce, Earl of Carrick)",
+        "Aaron Taylor-Johnson (James Douglas, Lord of Douglas)",
+        "Florence Pugh (Elizabeth Burgh)",
+        "Billy Howle (Edward, Prince of Wales)",
+        "Sam Spruell (Aymer de Valence, Earl of Pembroke)",
+        "Tony Curran (Angus Og Macdonald, Lord of Islay)"
       ],
-      "tramaTmdb": "Ogni leggenda ha un prezzo. Ogni ritorno richiede un sacrificio. Mentre il mare diventa il suo più grande nemico, Ulisse affronta un cammino fatto di illusioni, battaglie e prove impossibili. Un'epica odissea che mette alla prova il coraggio di un uomo contro il volere degli dèi.",
+      "tramaTmdb": "Il racconto dell'eccezionale anno storico che vede Robert the Bruce incoronato Re di Scozia combattere per riottenere il controllo del territorio, per poi essere sconfitto e dichiarato fuorilegge dopo un attacco a sorpresa del Re d'Inghilterra e delle sue armate.",
       "motivi": [
-        "se ne parla adesso"
+        "guerra: tra i più votati"
       ],
-      "impronta": "Odissea|280|Christopher Nolan"
+      "impronta": "Outlaw King - Il re fuorilegge|263|David Mackenzie"
     },
     {
-      "id": "tmdb-1026227",
-      "tmdbId": 1026227,
-      "imdbId": "tt21800162",
+      "id": "tmdb-316152",
+      "tmdbId": 316152,
+      "imdbId": "tt1124037",
       "origine": "scoperta",
-      "titolo": "C'è ancora domani",
-      "titoloOriginale": "C'è ancora domani",
-      "anno": "2023",
-      "uscitaItalia": "2023-10-26",
-      "regia": "Paola Cortellesi",
+      "titolo": "Free State of Jones",
+      "titoloOriginale": "Free State of Jones",
+      "anno": "2016",
+      "uscitaItalia": "2016-12-01",
+      "regia": "Gary Ross",
       "generi": [
+        "Azione",
+        "Dramma",
         "Storia",
-        "Commedia",
-        "Dramma"
+        "Guerra"
       ],
       "paesi": [
-        "Italia"
+        "USA"
       ],
-      "durata": 118,
+      "durata": 139,
       "tagline": null,
       "cast": [
-        "Paola Cortellesi (Delia)",
-        "Valerio Mastandrea (Ivano)",
-        "Romana Maggiora Vergano (Marcella)",
-        "Emanuela Fanelli (Marisa)",
-        "Giorgio Colangeli (Sor Ottorino)",
-        "Vinicio Marchioni (Nino)"
+        "Matthew McConaughey (Newton Knight)",
+        "Gugu Mbatha-Raw (Rachel)",
+        "Mahershala Ali (Moses Washington)",
+        "Keri Russell (Serena Knight)",
+        "Jacob Lofland (Daniel)",
+        "Sean Bridgers (Sumrall)"
       ],
-      "tramaTmdb": "È primavera e tutta la famiglia è in fermento per l'imminente fidanzamento dell'amata primogenita Marcella (Romana Maggiora Vergano), che, dal canto suo, spera solo di sposarsi in fretta con un bravo ragazzo di ceto borghese, Giulio (Francesco Centorame), e liberarsi finalmente di quella famiglia imbarazzante.",
+      "tramaTmdb": "1862: guerra civile americana. L'infermiere dell'esercito sudista Newt Knight, avendo assistito a troppe ingiustizie, decide di disertare per riportare a casa il cadavere del giovane nipote a cui non è stato prestato soccorso dopo che era stato ferito. Giunto a casa è testimone di altri soprusi commessi dai soldati confederati nei confronti della popolazione. Da quel momento Knight comincia a raccogliere intorno a sé uomini e donne di razza bianca e nera pronti ad opporsi alla prepotenza militare. Accade così che la contea Jones del Mississippi si costituisce in uno Stato Libero sotto la guida",
       "motivi": [
-        "commedia: tra i più votati"
+        "guerra: tra i più votati"
       ],
-      "impronta": "C'è ancora domani|311|Paola Cortellesi"
-    },
-    {
-      "id": "tmdb-439",
-      "tmdbId": 439,
-      "imdbId": "tt0053779",
-      "origine": "scoperta",
-      "titolo": "La dolce vita",
-      "titoloOriginale": "La dolce vita",
-      "anno": "1960",
-      "uscitaItalia": "1960-02-05",
-      "regia": "Federico Fellini",
-      "generi": [
-        "Commedia",
-        "Dramma"
-      ],
-      "paesi": [
-        "Italia",
-        "Francia"
-      ],
-      "durata": 174,
-      "tagline": "Un grandioso affascinante affresco.",
-      "cast": [
-        "Marcello Mastroianni (Marcello Rubini)",
-        "Anita Ekberg (Sylvia)",
-        "Anouk Aimée (Maddalena)",
-        "Yvonne Furneaux (Emma)",
-        "Magali Noël (Fanny)",
-        "Alain Cuny (Steiner)"
-      ],
-      "tramaTmdb": "A Roma, in pieno giorno, compare nel cielo una statua di Gesù Cristo trasportata da un elicottero. La visione suscita l'interesse di gran parte della popolazione, dai ragazzi delle periferie alle ricche signore degli attici del centro storico, e un cronista, Marcello Rubini, ne approfitta per far immortalare le scene dai suoi amici fotografi e dal fedele fotoreporter d'assalto Paparazzo.",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "impronta": "La dolce vita|390|Federico Fellini"
+      "impronta": "Free State of Jones|600|Gary Ross"
     }
   ]
 }
