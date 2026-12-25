@@ -1,6 +1,38 @@
 {
-  "preparato": "2026-12-24T16:49:58.351Z",
+  "preparato": "2026-12-25T01:44:59.257Z",
   "film": [
+    {
+      "id": "tmdb-621304",
+      "tmdbId": 621304,
+      "imdbId": "tt6779038",
+      "origine": "trailer",
+      "titolo": "Il regno di Orïsha",
+      "titoloOriginale": "Children of Blood and Bone",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Gina Prince-Bythewood",
+      "generi": [
+        "Fantasy",
+        "Azione",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 146,
+      "tagline": null,
+      "cast": [
+        "Thuso Mbedu (Zelie)",
+        "Damson Idris (Prince Inan)",
+        "Amandla Stenberg (Princess Amari)",
+        "Tosin Cole (Tzain)",
+        "Viola Davis (Mama Agba)",
+        "Cynthia Erivo (Admiral Kaea)"
+      ],
+      "tramaTmdb": "Nel leggendario regno di Orïsha, dove la magia un tempo scorreva potente, una giovane eroina intraprende un viaggio destinato a cambiare il destino del suo popolo. Determinata a riportare in vita l'antico potere che è stato brutalmente strappato alla sua gente, unirà le forze con il fratello e con il principe e la principessa del regno, sfidando il tirannico sovrano che ha imposto il suo dominio con il ferro e il sangue.",
+      "motivi": [],
+      "impronta": "Il regno di Orïsha|424|Gina Prince-Bythewood"
+    },
     {
       "id": "tmdb-1440769",
       "tmdbId": 1440769,
@@ -99,37 +131,6 @@
       "impronta": "Artificial|480|Luca Guadagnino"
     },
     {
-      "id": "tmdb-1784603",
-      "tmdbId": 1784603,
-      "imdbId": "tt50644703",
-      "origine": "trailer",
-      "titolo": "Lucio",
-      "titoloOriginale": "Lucio",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-18",
-      "regia": "Ambrogio Lo Giudice",
-      "generi": [
-        "Dramma",
-        "Musica"
-      ],
-      "paesi": [
-        "Italia"
-      ],
-      "durata": null,
-      "tagline": "Tutti conoscono Dalla, pochissimi hanno conosciuto...",
-      "cast": [
-        "Valentino Aquilano (Lucio Dalla)",
-        "Stefano Fregni (Renzo Cremonini)",
-        "Tredici Pietro (Gianni Morandi)",
-        "Achille Bianchi (Lucio bambino)",
-        "Gabriele Falsetta (Gino Paoli)",
-        "Giovanna Mezzogiorno (Iole, mamma di Lucio Dalla)"
-      ],
-      "tramaTmdb": "Tutti gli italiani sanno chi è Dalla, ma pochissimi conoscono Lucio. Cresciuto senza il padre l’unico affetto è sua madre Iole. Una mamma sui generis, una donna molto libera per i tempi e senza pregiudizi, il cui amore è sia scudo che gabbia.Lo salva un talento musicale folgorante e funambolico che gli regala una carriera precoce come clarinettista. A convincerlo a cantare è Gino Paoli, il primo di una serie di mentori – gli altri sono Ennio Melis, Paola Pallottino e Roberto Roversi – e di amici come Gianni Morandi che lo accompagnano in un periodo di formazione umana e artistica lunga tredici",
-      "motivi": [],
-      "impronta": "Lucio|600|Ambrogio Lo Giudice"
-    },
-    {
       "id": "tmdb-1214368",
       "tmdbId": 1214368,
       "imdbId": "tt9598520",
@@ -162,353 +163,354 @@
       "impronta": "गोलमाल ५|0|Rohit Shetty"
     },
     {
-      "id": "tmdb-1327819",
-      "tmdbId": 1327819,
-      "imdbId": "tt26443616",
+      "id": "tmdb-579974",
+      "tmdbId": 579974,
+      "imdbId": "tt8178634",
       "origine": "scoperta",
-      "titolo": "Jumpers - Un salto tra gli animali",
-      "titoloOriginale": "Hoppers",
-      "anno": "2026",
-      "uscitaItalia": "2026-03-05",
-      "regia": "Daniel Chong",
+      "titolo": "RRR",
+      "titoloOriginale": "రౌద్రం రణం రుధిరం",
+      "anno": "2022",
+      "uscitaItalia": "2022-03-24",
+      "regia": "ఎస్.ఎస్. రాజమౌళి",
       "generi": [
-        "Animazione",
+        "Azione",
+        "Storia",
+        "Dramma"
+      ],
+      "paesi": [
+        "India"
+      ],
+      "durata": 186,
+      "tagline": null,
+      "cast": [
+        "N.T. Rama Rao Jr. (Komaram Bheem)",
+        "రామ్ చరణ్ (Alluri Sitarama Raju)",
+        "Olivia Morris (Jennifer 'Jenny' Buxton)",
+        "Ray Stevenson (Scott Buxton)",
+        "Alison Doody (Cassandra Buxton)",
+        "Ajay Devgan (Alluri Venkatarama Raju)"
+      ],
+      "tramaTmdb": "Una storia immaginaria del viaggio di due leggendari rivoluzionari lontano da casa prima che iniziassero a combattere per il loro paese negli anni '20.",
+      "motivi": [
+        "azione: tra i più votati"
+      ],
+      "impronta": "RRR|151|ఎస్.ఎస్. రాజమౌళి"
+    },
+    {
+      "id": "tmdb-964980",
+      "tmdbId": 964980,
+      "imdbId": "tt16419074",
+      "origine": "scoperta",
+      "titolo": "Air - La storia del grande salto",
+      "titoloOriginale": "Air",
+      "anno": "2023",
+      "uscitaItalia": "2023-04-06",
+      "regia": "Ben Affleck",
+      "generi": [
+        "Dramma",
+        "Storia"
+      ],
+      "paesi": [
+        "USA",
+        "Hong Kong SAR China"
+      ],
+      "durata": 112,
+      "tagline": "Alcune icone sono nate per volare",
+      "cast": [
+        "Matt Damon (Sonny Vaccaro)",
+        "Jason Bateman (Rob Strasser)",
+        "Ben Affleck (Phil Knight)",
+        "Chris Messina (David Falk)",
+        "Viola Davis (Deloris Jordan)",
+        "Julius Tennon (James Jordan)"
+      ],
+      "tramaTmdb": "Sonny Vaccaro, organizzatore di tornei di pallacanestro di provincia e personaggio apparentemente senza arte né parte, viene assunto negli anni '70 dalla Nike per convincere giocatori e allenatori a diventare rappresentanti del giovane marchio sportivo. Vaccaro sarà l'unica persona in grado di convincere un giovanissimo Michael Jordan a firmare per la Nike, cambiando per sempre la storia dello sport, del marketing e dell'abbigliamento sportivo.",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "Air - La storia del grande salto|448|Ben Affleck"
+    },
+    {
+      "id": "tmdb-289222",
+      "tmdbId": 289222,
+      "imdbId": "tt1730768",
+      "origine": "scoperta",
+      "titolo": "La signora dello zoo di Varsavia",
+      "titoloOriginale": "The Zookeeper's Wife",
+      "anno": "2017",
+      "uscitaItalia": "2017-11-16",
+      "regia": "Niki Caro",
+      "generi": [
+        "Dramma",
+        "Storia",
+        "Guerra"
+      ],
+      "paesi": [
+        "Czech Republic",
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 126,
+      "tagline": "Se puoi salvare la vita di qualcuno è tuo dovere provarci",
+      "cast": [
+        "Jessica Chastain (Antonina Żabińska)",
+        "Daniel Brühl (Lutz Heck)",
+        "Johan Heldenbergh (Jan Żabiński)",
+        "Michael McElhatton (Jerzyk)",
+        "Timothy Radford (Ryszard Żabiński (Younger))",
+        "אפרת דור (Magda Gross)"
+      ],
+      "tramaTmdb": "Ispirato alla storia vera di Jan e Antonina Zabinski, La signora dello zoo di Varsavia è un racconto di eroismo civile in tempo di guerra, e insieme una dichiarazione d'amore per la natura e gli animali.  Sul finire del 1939, le truppe naziste bombardano la capitale polacca, riducendo il famoso zoo a un cumulo di macerie. Il direttore della struttura e sua moglie (Jessica Chastain) assistono impotenti all'occupazione del Paese e alla costruzione del ghetto ebraico. Ma con l'inizio delle deportazioni, nel 1942, la coppia si mobilita per nascondere intere famiglie di Ebrei all'interno del giardi",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "La signora dello zoo di Varsavia|600|Niki Caro"
+    },
+    {
+      "id": "tmdb-57212",
+      "tmdbId": 57212,
+      "imdbId": "tt1568911",
+      "origine": "scoperta",
+      "titolo": "War Horse",
+      "titoloOriginale": "War Horse",
+      "anno": "2012",
+      "uscitaItalia": "2012-02-17",
+      "regia": "Steven Spielberg",
+      "generi": [
+        "Guerra",
+        "Storia",
+        "Dramma"
+      ],
+      "paesi": [
+        "USA",
+        "India"
+      ],
+      "durata": 146,
+      "tagline": "Separati dalla guerra. Temprati dalla battaglia. Uniti dal destino.",
+      "cast": [
+        "Jeremy Irvine (Albert Narracott)",
+        "Peter Mullan (Ted Narracott)",
+        "Emily Watson (Rose Narracott)",
+        "Niels Arestrup (Grandfather)",
+        "David Thewlis (Lyons)",
+        "Tom Hiddleston (Capt. James Nicholls)"
+      ],
+      "tramaTmdb": "Joey è un puledro esuberante, cresciuto libero e selvaggio nella campagna inglese. Separato dalla madre e acquistato da Ted, un ruvido agricoltore, è destinato all'aratro e a risollevare le sorti della famiglia Narracott. Addestrato da Albert, il giovane e ostinato figlio di Ted, Joey ne diventa il compagno di avventura inseparabile, almeno fino a quando i debiti e la guerra non chiederanno il conto. Venduto dal padre per far fronte all'affitto della fattoria, Joey entra a far parte della cavalleria al servizio di un giovane capitano inglese, che promette ad Albert di prendersene cura e di ric",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "War Horse|600|Steven Spielberg"
+    },
+    {
+      "id": "tmdb-545611",
+      "tmdbId": 545611,
+      "imdbId": "tt6710474",
+      "origine": "scoperta",
+      "titolo": "Everything Everywhere All at Once",
+      "titoloOriginale": "Everything Everywhere All at Once",
+      "anno": "2022",
+      "uscitaItalia": "2022-10-06",
+      "regia": "Daniel Scheinert",
+      "generi": [
+        "Azione",
         "Avventura",
-        "Commedia",
-        "Famiglia",
         "Fantascienza"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 105,
-      "tagline": "Sii naturale.",
+      "durata": 140,
+      "tagline": "L'universo è molto più grande di quanto pensi.",
       "cast": [
-        "Piper Curda (Mabel (voice))",
-        "Bobby Moynihan (King George (voice))",
-        "Jon Hamm (Mayor Jerry Generazzo (voice))",
-        "Kathy Najimy (Dr. Sam (voice))",
-        "Dave Franco (Insect King (voice))",
-        "Eduardo Franco (Loaf (voice))"
+        "Michelle Yeoh (Evelyn Wang)",
+        "Stephanie Hsu (Joy Wang / Jobu Tupaki)",
+        "Ke Huy Quan (Waymond Wang)",
+        "James Hong (Gong Gong)",
+        "Jamie Lee Curtis (Deirdre Beaubeirdre)",
+        "Tallie Medel (Becky Sregor)"
       ],
-      "tramaTmdb": "Gli scienziati hanno scoperto come far “saltare” la coscienza umana in animali robotici realistici, permettendo alle persone di comunicare con gli animali, come animali! L'amante degli animali Mabel coglie l'opportunità per usare la tecnologia, svelando misteri nel mondo animale oltre qualsiasi cosa potesse immaginare.",
+      "tramaTmdb": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta.  Un controllo fiscale di routine diventa inaspettatamente la porta attraverso cui Evelyn viene trascinata in una avvincente e coloratissima avventura nel multiverso più innovativo e divertente mai visto al cinema. Chiamata a salvare il destino degli universi, dovrà attingere a tutto il suo coraggio per sconfiggere un nemico all’apparenza inarrestabile e riportare l’armonia nella sua famiglia.  Con la sorprendente Stephanie Hsu (S",
       "motivi": [
-        "avventura: tra i più votati"
+        "azione: tra i più votati"
       ],
-      "impronta": "Jumpers - Un salto tra gli animali|320|Daniel Chong"
+      "impronta": "Everything Everywhere All at Once|600|Daniel Scheinert"
     },
     {
-      "id": "tmdb-929590",
-      "tmdbId": 929590,
-      "imdbId": "tt17279496",
+      "id": "tmdb-882569",
+      "tmdbId": 882569,
+      "imdbId": "tt4873118",
       "origine": "scoperta",
-      "titolo": "Civil War",
-      "titoloOriginale": "Civil War",
-      "anno": "2024",
-      "uscitaItalia": "2024-04-18",
-      "regia": "Alex Garland",
+      "titolo": "The Covenant",
+      "titoloOriginale": "Guy Ritchie's The Covenant",
+      "anno": "2023",
+      "uscitaItalia": "2023-04-19",
+      "regia": "Guy Ritchie",
       "generi": [
         "Guerra",
         "Azione",
-        "Dramma"
-      ],
-      "paesi": [
-        "Finlandia",
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 109,
-      "tagline": "Benvenuti in prima linea",
-      "cast": [
-        "Kirsten Dunst (Lee)",
-        "Wagner Moura (Joel)",
-        "Cailee Spaeny (Jessie)",
-        "Stephen McKinley Henderson (Sammy)",
-        "李志傑 (Tony)",
-        "Nick Offerman (President)"
-      ],
-      "tramaTmdb": "In un'America sull'orlo del collasso, attraverso terre desolate e città distrutte dall’esplosione di una guerra civile, un gruppo di reporter intraprende un viaggio in condizioni estreme, mettendo a rischio le proprie vite per raccontare la verità.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Civil War|248|Alex Garland"
-    },
-    {
-      "id": "tmdb-13813",
-      "tmdbId": 13813,
-      "imdbId": "tt1034303",
-      "origine": "scoperta",
-      "titolo": "Defiance - I giorni del coraggio",
-      "titoloOriginale": "Defiance",
-      "anno": "2009",
-      "uscitaItalia": "2009-01-23",
-      "regia": "Edward Zwick",
-      "generi": [
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 137,
-      "tagline": "La libertà comincia con un gesto di sfida",
-      "cast": [
-        "Daniel Craig (Tuvia Bielski)",
-        "Liev Schreiber (Zus Bielski)",
-        "Jamie Bell (Asael Bielski)",
-        "Alexa Davalos (Lilka Ticktin)",
-        "Allan Corduner (Shimon Haretz)",
-        "Mark Feuerstein (Isaac Malbin)"
-      ],
-      "tramaTmdb": "1941, i nazisti rastrellano l'Europa Orientale a caccia di ebrei da sterminare. I fratelli Bielski, agricoltori bielorussi, sopravvivono al massacro dei genitori e trovano riparo nei boschi dell'entroterra, dove giocavano da bambini. Qui incontrano altri fuggiaschi, ai quali Tuvia, il fratello maggiore, offre spontaneamente protezione. La notizia della loro resistenza e del furore con cui cercano vendetta, richiama nella foresta molti altri ebrei, che hanno bisogno di essere curati e sfamati. Zus, impulsivo e competitivo, non ci sta e si arruola tra i partigiani armati, mentre Tuvia e il giova",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Defiance - I giorni del coraggio|600|Edward Zwick"
-    },
-    {
-      "id": "tmdb-2649",
-      "tmdbId": 2649,
-      "imdbId": "tt0119174",
-      "origine": "scoperta",
-      "titolo": "The Game - Nessuna regola",
-      "titoloOriginale": "The Game",
-      "anno": "1998",
-      "uscitaItalia": "1998-03-13",
-      "regia": "David Fincher",
-      "generi": [
-        "Dramma",
-        "Thriller",
-        "Mistero"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 123,
-      "tagline": "Quando il gioco si trasforma in un incubo!",
-      "cast": [
-        "Michael Douglas (Nicholas Van Orton)",
-        "Sean Penn (Conrad Van Orton)",
-        "Deborah Kara Unger (Christine)",
-        "James Rebhorn (Jim Feingold)",
-        "Peter Donat (Samuel Sutherland)",
-        "Carroll Baker (Ilsa)"
-      ],
-      "tramaTmdb": "Nicholas Van Horton è un uomo d'affari che riscuote molto successo e che è abituato a tenere sotto controllo ogni aspetto dei suoi investimenti. La sua vita, fin troppo ordinata, cambia improvvisamente corso nel momento in cui suo fratello Conrad, in occasione del suo compleanno, gli organizza una sorpresa, un vero e proprio gioco di ruolo. Appena entrato nel gioco Nicholas si rende conto che i rischi sono altissimi e scopre di essere tenuto sotto controllo, perfino dentro casa, da cospiratori sconosciuti che lo vogliono annientare.",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "impronta": "The Game - Nessuna regola|538|David Fincher"
-    },
-    {
-      "id": "tmdb-414906",
-      "tmdbId": 414906,
-      "imdbId": "tt1877830",
-      "origine": "scoperta",
-      "titolo": "The Batman",
-      "titoloOriginale": "The Batman",
-      "anno": "2022",
-      "uscitaItalia": "2022-03-03",
-      "regia": "Matt Reeves",
-      "generi": [
-        "Crime",
-        "Mistero",
         "Thriller"
       ],
       "paesi": [
+        "Regno Unito",
         "USA"
       ],
-      "durata": 176,
-      "tagline": "Smaschera la verità.",
+      "durata": 123,
+      "tagline": "Un legame. Un pegno. Un impegno.",
       "cast": [
-        "Robert Pattinson (Bruce Wayne / The Batman)",
-        "Zoë Kravitz (Selina Kyle)",
-        "Jeffrey Wright (Lt. James Gordon)",
-        "Colin Farrell (Oz / The Penguin)",
-        "Paul Dano (The Riddler)",
-        "John Turturro (Carmine Falcone)"
+        "Jake Gyllenhaal (Master Sergeant John Kinley)",
+        "Dar Salim (Ahmed)",
+        "Sean Sagar (Charlie 'Jizzy' Crow)",
+        "Jason Wong (Joshua 'JJ' Jung)",
+        "Rhys Yates (Tom 'Tom Cat' Hancock)",
+        "Christian Ochoa Lavernia (Eduardo 'Chow Chow' Lopez)"
       ],
-      "tramaTmdb": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carmine Falcone e Edward Nashton alias l’Enigmista. Mentre le prove iniziano a condurlo più vicino alla soluzione e la portata dei piani del malfattore diventa chiara, Batman deve stringere nuove alleanze, smascherare il colpevole e rendere giustizia all’abuso di potere e alla corruzione che da tempo affliggono Gotham City",
+      "tramaTmdb": "Il sergente John è al suo ultimo turno di servizio in Afghanistan ed è accompagnato dall'interprete locale Ahmed, che rischia la propria vita per portare in salvo il soldato, gravemente ferito, attraverso i chilometri e chilometri di un sentiero remoto ed estenuante.",
       "motivi": [
-        "crime: tra i più votati"
+        "azione: tra i più votati"
       ],
-      "impronta": "The Batman|600|Matt Reeves"
+      "impronta": "The Covenant|267|Guy Ritchie"
     },
     {
-      "id": "tmdb-441130",
-      "tmdbId": 441130,
-      "imdbId": "tt5198068",
+      "id": "tmdb-177572",
+      "tmdbId": 177572,
+      "imdbId": "tt2245084",
       "origine": "scoperta",
-      "titolo": "Wolfwalkers - Il popolo dei lupi",
-      "titoloOriginale": "Wolfwalkers",
-      "anno": "2020",
-      "uscitaItalia": "2020-10-26",
-      "regia": "Tomm Moore",
+      "titolo": "Big Hero 6",
+      "titoloOriginale": "Big Hero 6",
+      "anno": "2014",
+      "uscitaItalia": "2014-12-18",
+      "regia": "Chris Williams",
       "generi": [
-        "Animazione",
-        "Famiglia",
         "Avventura",
-        "Fantasy"
+        "Famiglia",
+        "Animazione",
+        "Azione",
+        "Commedia"
       ],
       "paesi": [
-        "Francia",
-        "Irlanda",
-        "Luxembourg"
+        "USA"
       ],
-      "durata": 103,
-      "tagline": "Intrepide. Selvagge. Libere.",
+      "durata": 102,
+      "tagline": "Dai creatori di Frozen - il regno di ghiaccio.",
       "cast": [
-        "Honor Kneafsey (Robyn Goodfellowe (voice))",
-        "Eva Whittaker (Mebh Óg MacTíre (voice))",
-        "Sean Bean (Robyn's Father, Bill Goodfellowe (voice))",
-        "Simon McBurney (Lord Protector (voice))",
-        "Tommy Tiernan (Sean Óg (voice))",
-        "Maria Doyle Kennedy (Mebh's Mother, Moll MacTíre (voice))"
+        "Scott Adsit (Baymax (voice))",
+        "Ryan Potter (Hiro Hamada (voice))",
+        "Daniel Henney (Tadashi Hamada (voice))",
+        "T.J. Miller (Fred (voice))",
+        "Jamie Chung (GoGo Tomago (voice))",
+        "Damon Wayans Jr. (Wasabi (voice))"
       ],
-      "tramaTmdb": "Un’apprendista cacciatrice si reca in Irlanda con suo padre per eliminare gli ultimi, temuti, esemplari di lupo. Ma tutto cambia quando fa amicizia con un’altra giovane, uno spirito libero di una misteriosa tribù che di notte, si dice, si trasforma in lupo.",
+      "tramaTmdb": "Big Hero 6 e' un'avventura ispirata all’omonimo fumetto Marvel che si sviluppa intorno all’amicizia tra il giovane Hiro, un teenager che ha perso la sua strada, e Baymax un robot all’avanguardia progettato per prendersi cura delle persone. Caratterizzato dalla girandola di sentimenti e umorismo che il pubblico si aspetta dai Walt Disney Animation Studios, Big Hero 6 racconta la storia dell’enfant prodige esperto di robot Hiro Hamada, che imparerà a gestire le sue geniali capacità grazie al suo brillante fratello Tadashi e ai suoi amici: l’adrenalica Go Go Tamago, il maniaco dell’ordine Wasabi ",
       "motivi": [
-        "avventura: tra i più votati"
+        "azione: tra i più votati"
       ],
-      "impronta": "Wolfwalkers - Il popolo dei lupi|257|Tomm Moore"
+      "impronta": "Big Hero 6|600|Chris Williams"
     },
     {
-      "id": "tmdb-3683",
-      "tmdbId": 3683,
-      "imdbId": "tt0418689",
+      "id": "tmdb-167073",
+      "tmdbId": 167073,
+      "imdbId": "tt2381111",
       "origine": "scoperta",
-      "titolo": "Flags of Our Fathers",
-      "titoloOriginale": "Flags of Our Fathers",
-      "anno": "2006",
-      "uscitaItalia": "2006-11-10",
-      "regia": "Clint Eastwood",
+      "titolo": "Brooklyn",
+      "titoloOriginale": "Brooklyn",
+      "anno": "2016",
+      "uscitaItalia": "2016-03-17",
+      "regia": "John Crowley",
       "generi": [
-        "Guerra",
+        "Dramma",
+        "Storia",
+        "Romance"
+      ],
+      "paesi": [
+        "Canada",
+        "Irlanda",
+        "Regno Unito"
+      ],
+      "durata": 99,
+      "tagline": null,
+      "cast": [
+        "Saoirse Ronan (Eilis Lacey)",
+        "Domhnall Gleeson (Jim Farrell)",
+        "Emory Cohen (Tony Fiorello)",
+        "Jim Broadbent (Father Flood)",
+        "Julie Walters (Madge Kehoe)",
+        "Jessica Paré (Miss Fortini)"
+      ],
+      "tramaTmdb": "Anno 1950. Eilis Lacey, una giovane immigrata irlandese si fa strada nella Brooklyn degli anni ‘50. Attratta dalla promessa dell’America, Eilis lascia l’Irlanda e le comodità della casa materna alla volta della costa di New York. L’inibizione iniziale dovuta alla nostalgia di casa scompare rapidamente con il coinvolgimento in una relazione che catapulta Eilis nel mondo affascinante e inebriante dell’amore. Presto però questo entusiasmo viene spento dal suo passato e la giovane si trova a dover scegliere tra due paesi differenti e le vite che essi comportano.",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "Brooklyn|564|John Crowley"
+    },
+    {
+      "id": "tmdb-583406",
+      "tmdbId": 583406,
+      "imdbId": "tt9784798",
+      "origine": "scoperta",
+      "titolo": "Judas and the Black Messiah",
+      "titoloOriginale": "Judas and the Black Messiah",
+      "anno": "2021",
+      "uscitaItalia": "2021-02-12",
+      "regia": "Shaka King",
+      "generi": [
         "Dramma",
         "Storia"
       ],
       "paesi": [
+        "Canada",
         "USA"
       ],
-      "durata": 132,
-      "tagline": "Ogni eroe ha un soldato al suo fianco",
+      "durata": 126,
+      "tagline": null,
       "cast": [
-        "Ryan Phillippe (John 'Doc' Bradley)",
-        "Jesse Bradford (Rene Gagnon)",
-        "Adam Beach (Ira Hayes)",
-        "John Benjamin Hickey (Keyes Beech)",
-        "John Slattery (Bud Gerber)",
-        "Barry Pepper (Mike Strank)"
+        "Daniel Kaluuya (Fred Hampton)",
+        "LaKeith Stanfield (Bill O'Neal)",
+        "Jesse Plemons (Roy Mitchell)",
+        "Dominique Fishback (Deborah Johnson)",
+        "Ashton Sanders (Jimmy Palmer)",
+        "Algee Smith (Jake Winters)"
       ],
-      "tramaTmdb": "Ci sono immagini che fanno parte della memoria storica, istantanee che hanno letteralmente fatto le guerre. Gli esempi recenti sono piazza Tiennamen, dove il 4 giugno del 1989 lo studente cinese affrontava il carro armato. Oppure la statua di Saddam abbattuta dagli americani nell’aprile del 2003. All’inizio del ’45, ormai sul finire della guerra, sei marines vennero fotografati mentre issavano, sulla cima di una collina dell’isola di Iwo Jima, la bandiera americana. Iwo, territorio vitale e sacro giapponese, fu battaglia cruentissima. Quella fotografia divenne il simbolo dell’azione e del cuor",
+      "tramaTmdb": "A Chicago, verso le fine degli anni Sessanta, il criminale minorenne Bill O'Neal accetta di fare l'informatore per l'FBI dopo il suo arresto. Infiltrato da un agente nell'influente Black Panther Party, O'Neal scala le gerarchie del partito e si avvicina al suo leader Fred Hampton, prima arrestato e poi liberato in attesa dell'appello. Militante di giorno e traditore stipendiato la notte, Bill vive in maniera tormentata la sua doppia natura, da un lato aderendo alla visione politica di Hampton ma dall'altra contribuendo in maniera decisiva alla sua violenta uccisione, avvenuta per mano dell'FBI",
       "motivi": [
-        "guerra: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "impronta": "Flags of Our Fathers|600|Clint Eastwood"
+      "impronta": "Judas and the Black Messiah|600|Shaka King"
     },
     {
-      "id": "tmdb-525",
-      "tmdbId": 525,
-      "imdbId": "tt0080455",
+      "id": "tmdb-140823",
+      "tmdbId": 140823,
+      "imdbId": "tt2140373",
       "origine": "scoperta",
-      "titolo": "The Blues Brothers - I fratelli Blues",
-      "titoloOriginale": "The Blues Brothers",
-      "anno": "1980",
-      "uscitaItalia": "1980-11-13",
-      "regia": "John Landis",
+      "titolo": "Saving Mr. Banks",
+      "titoloOriginale": "Saving Mr. Banks",
+      "anno": "2014",
+      "uscitaItalia": "2014-02-20",
+      "regia": "John Lee Hancock",
       "generi": [
-        "Musica",
         "Commedia",
-        "Crime"
+        "Dramma",
+        "Storia"
       ],
       "paesi": [
-        "USA"
-      ],
-      "durata": 133,
-      "tagline": "Sono in missione per conto di Dio... E nessuno può fermarli!",
-      "cast": [
-        "John Belushi ('Joliet' Jake Blues)",
-        "Dan Aykroyd (Elwood Blues)",
-        "James Brown (Cleophus James)",
-        "Cab Calloway (Curtis)",
-        "Ray Charles (Ray)",
-        "Aretha Franklin (Mrs. Murphy)"
-      ],
-      "tramaTmdb": "Tre anni dopo essere finito dietro le sbarre, il rapinatore armato Jake Blues viene liberato per buona condotta. Ad attenderlo fuori dal carcere c'è il fratello Elwood, una ex fidanzata inferocita, la notizia che l'orfanotrofio dove sono cresciuti sta per essere chiuso e l'illuminazione divina. Convinti di essere in missione per conto di Dio i Blues brothers riuniscono con le buone e le cattive la vecchia band e organizzano un grande concerto benefico mentre fuggono da polizia, una banda di musicisti, il proprietario di un locale e i nazisti dell'Illinois che li vogliono fare fuori.",
-      "motivi": [
-        "crime: tra i più votati"
-      ],
-      "impronta": "The Blues Brothers - I fratelli Blues|589|John Landis"
-    },
-    {
-      "id": "tmdb-454227",
-      "tmdbId": 454227,
-      "imdbId": "tt6679794",
-      "origine": "scoperta",
-      "titolo": "Outlaw King - Il re fuorilegge",
-      "titoloOriginale": "Outlaw King",
-      "anno": "2018",
-      "uscitaItalia": "2018-09-06",
-      "regia": "David Mackenzie",
-      "generi": [
-        "Azione",
-        "Storia",
-        "Guerra"
-      ],
-      "paesi": [
+        "Australia",
         "Regno Unito",
         "USA"
       ],
-      "durata": 121,
-      "tagline": "Basato sulla storia vera non raccontata",
-      "cast": [
-        "Chris Pine (Robert Bruce, Earl of Carrick)",
-        "Aaron Taylor-Johnson (James Douglas, Lord of Douglas)",
-        "Florence Pugh (Elizabeth Burgh)",
-        "Billy Howle (Edward, Prince of Wales)",
-        "Sam Spruell (Aymer de Valence, Earl of Pembroke)",
-        "Tony Curran (Angus Og Macdonald, Lord of Islay)"
-      ],
-      "tramaTmdb": "Il racconto dell'eccezionale anno storico che vede Robert the Bruce incoronato Re di Scozia combattere per riottenere il controllo del territorio, per poi essere sconfitto e dichiarato fuorilegge dopo un attacco a sorpresa del Re d'Inghilterra e delle sue armate.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Outlaw King - Il re fuorilegge|263|David Mackenzie"
-    },
-    {
-      "id": "tmdb-316152",
-      "tmdbId": 316152,
-      "imdbId": "tt1124037",
-      "origine": "scoperta",
-      "titolo": "Free State of Jones",
-      "titoloOriginale": "Free State of Jones",
-      "anno": "2016",
-      "uscitaItalia": "2016-12-01",
-      "regia": "Gary Ross",
-      "generi": [
-        "Azione",
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 139,
+      "durata": 120,
       "tagline": null,
       "cast": [
-        "Matthew McConaughey (Newton Knight)",
-        "Gugu Mbatha-Raw (Rachel)",
-        "Mahershala Ali (Moses Washington)",
-        "Keri Russell (Serena Knight)",
-        "Jacob Lofland (Daniel)",
-        "Sean Bridgers (Sumrall)"
+        "Emma Thompson (P.L. Travers)",
+        "Tom Hanks (Walt Disney)",
+        "Colin Farrell (Travers Robert Goff)",
+        "Paul Giamatti (Ralph)",
+        "Ruth Wilson (Margaret Goff)",
+        "Jason Schwartzman (Richard Sherman)"
       ],
-      "tramaTmdb": "1862: guerra civile americana. L'infermiere dell'esercito sudista Newt Knight, avendo assistito a troppe ingiustizie, decide di disertare per riportare a casa il cadavere del giovane nipote a cui non è stato prestato soccorso dopo che era stato ferito. Giunto a casa è testimone di altri soprusi commessi dai soldati confederati nei confronti della popolazione. Da quel momento Knight comincia a raccogliere intorno a sé uomini e donne di razza bianca e nera pronti ad opporsi alla prepotenza militare. Accade così che la contea Jones del Mississippi si costituisce in uno Stato Libero sotto la guida",
+      "tramaTmdb": "Nel 1961 la scrittrice P.L. Travers viaggia da Londra ad Hollywood per incontrare Walt Disney e discutere del di lui desiderio di realizzare una trasposizione cinematografica di Mary Poppins, best seller mondiale pubblicato dalla Travers nel 1934. Contrariamente ad ogni aspettativa, Disney si ritrova di fronte ad una sessantenne che, con le idee ben chiare sugli intenti commerciali del progetto, non è disposta ad accettare alcun tipo di compromesso. Con molti conti in sospeso con il proprio passato, durante il suo soggiorno in California la Travers comincia a riflettere sull'infanzia vissuta i",
       "motivi": [
-        "guerra: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "impronta": "Free State of Jones|600|Gary Ross"
+      "impronta": "Saving Mr. Banks|600|John Lee Hancock"
     }
   ]
 }

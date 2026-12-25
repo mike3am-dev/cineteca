@@ -1,835 +1,836 @@
 {
-  "aggiornato": "2026-12-24T16:49:58.350Z",
-  "giorno": "2026-12-24",
+  "aggiornato": "2026-12-25T01:44:59.256Z",
+  "giorno": "2026-12-25",
   "film": [
     {
-      "tmdbId": 1327819,
-      "imdbId": "tt26443616",
-      "title": "Jumpers - Un salto tra gli animali",
-      "originalTitle": "Hoppers",
-      "release": "2026-03-05",
+      "tmdbId": 579974,
+      "imdbId": "tt8178634",
+      "title": "RRR",
+      "originalTitle": "రౌద్రం రణం రుధిరం",
+      "release": "2022-03-24",
+      "releaseFonte": "globale",
+      "genres": [
+        "Azione",
+        "Storia",
+        "Dramma"
+      ],
+      "countries": [
+        "India"
+      ],
+      "runtime": 186,
+      "plot": "Una storia immaginaria del viaggio di due leggendari rivoluzionari lontano da casa prima che iniziassero a combattere per il loro paese negli anni '20.",
+      "tagline": null,
+      "poster": "/407eGBeHsTh5CpZbc819XPCohSp.jpg",
+      "backdrop": "/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+      "director": "ఎస్.ఎస్. రాజమౌళి",
+      "cast": [
+        "N.T. Rama Rao Jr.",
+        "రామ్ చరణ్",
+        "Olivia Morris",
+        "Ray Stevenson",
+        "Alison Doody"
+      ],
+      "castDetail": [
+        {
+          "name": "N.T. Rama Rao Jr.",
+          "character": "Komaram Bheem",
+          "profile": "/5ycQgZ3SPUa12bq0yn1jpToBq9X.jpg"
+        },
+        {
+          "name": "రామ్ చరణ్",
+          "character": "Alluri Sitarama Raju",
+          "profile": "/twGqYUCR0Yh33j3TcgRTZRBRhTd.jpg"
+        },
+        {
+          "name": "Olivia Morris",
+          "character": "Jennifer 'Jenny' Buxton",
+          "profile": "/iAzUTXzFWwEkRx6Ygudqnx4DmtW.jpg"
+        },
+        {
+          "name": "Ray Stevenson",
+          "character": "Scott Buxton",
+          "profile": "/msafbswGI6uisRuNvQ8a1wMF5Ca.jpg"
+        },
+        {
+          "name": "Alison Doody",
+          "character": "Cassandra Buxton",
+          "profile": "/q5CpMFAjLP40JHgwS6qWku6arSC.jpg"
+        },
+        {
+          "name": "Ajay Devgan",
+          "character": "Alluri Venkatarama Raju",
+          "profile": "/vnHQQFzTjJ0sv14DGMIoKa3qTxN.jpg"
+        },
+        {
+          "name": "Alia Bhatt",
+          "character": "Sita",
+          "profile": "/ifxfTcn81AD0z0Zaq0MqBG1f4QQ.jpg"
+        },
+        {
+          "name": "Samuthirakani",
+          "character": "Alluri Venkateshwarulu",
+          "profile": "/z8mU71yAUfVLgKWHorsTIsyQwnt.jpg"
+        }
+      ],
+      "tmdbRating": 7.7,
+      "tmdbVotes": 1798,
+      "popularity": 11.5608,
+      "trailer": "https://www.youtube.com/watch?v=i4pjiLGUTtk",
+      "fonte": "azione: tra i più votati",
+      "categoria": "per genere",
+      "perche": "azione: tra i più votati",
+      "motivi": [
+        "azione: tra i più votati"
+      ],
+      "proposto": "2026-12-25"
+    },
+    {
+      "tmdbId": 964980,
+      "imdbId": "tt16419074",
+      "title": "Air - La storia del grande salto",
+      "originalTitle": "Air",
+      "release": "2023-04-06",
       "releaseFonte": "IT",
       "genres": [
-        "Animazione",
+        "Dramma",
+        "Storia"
+      ],
+      "countries": [
+        "USA",
+        "Hong Kong SAR China"
+      ],
+      "runtime": 112,
+      "plot": "Sonny Vaccaro, organizzatore di tornei di pallacanestro di provincia e personaggio apparentemente senza arte né parte, viene assunto negli anni '70 dalla Nike per convincere giocatori e allenatori a diventare rappresentanti del giovane marchio sportivo. Vaccaro sarà l'unica persona in grado di convincere un giovanissimo Michael Jordan a firmare per la Nike, cambiando per sempre la storia dello sport, del marketing e dell'abbigliamento sportivo.",
+      "tagline": "Alcune icone sono nate per volare",
+      "poster": "/2ajQ3QnZ9SxEF3wnRyFiCohlHxa.jpg",
+      "backdrop": "/aT3sRVqgpkyCo23fp9myVfKPWbA.jpg",
+      "director": "Ben Affleck",
+      "cast": [
+        "Matt Damon",
+        "Jason Bateman",
+        "Ben Affleck",
+        "Chris Messina",
+        "Viola Davis"
+      ],
+      "castDetail": [
+        {
+          "name": "Matt Damon",
+          "character": "Sonny Vaccaro",
+          "profile": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
+        },
+        {
+          "name": "Jason Bateman",
+          "character": "Rob Strasser",
+          "profile": "/8e6mt0vGjPo6eW52gqRuXy5YnfN.jpg"
+        },
+        {
+          "name": "Ben Affleck",
+          "character": "Phil Knight",
+          "profile": "/aTcqu8cI4wMohU17xTdqmXKTGrw.jpg"
+        },
+        {
+          "name": "Chris Messina",
+          "character": "David Falk",
+          "profile": "/l9DbQTK5pI6SOGpmfbADGLhdOYS.jpg"
+        },
+        {
+          "name": "Viola Davis",
+          "character": "Deloris Jordan",
+          "profile": "/xDssw6vpYNRjsybvMPRE30e0dPN.jpg"
+        },
+        {
+          "name": "Julius Tennon",
+          "character": "James Jordan",
+          "profile": "/AojbyDoUCCIgMpNCoG8svP8iTW9.jpg"
+        },
+        {
+          "name": "Damian Young",
+          "character": "Michael Jordan",
+          "profile": "/g5OMohYL2i4vt9BzcrIu4dsFhGp.jpg"
+        },
+        {
+          "name": "Chris Tucker",
+          "character": "Howard White",
+          "profile": "/rE5OaSWp45pNpMm2TYbAwLgYoCn.jpg"
+        }
+      ],
+      "tmdbRating": 7.268,
+      "tmdbVotes": 2602,
+      "popularity": 6.6857,
+      "trailer": "https://www.youtube.com/watch?v=xkY6AN3SPW0",
+      "fonte": "storia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "storia: tra i più votati",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "proposto": "2026-12-25"
+    },
+    {
+      "tmdbId": 289222,
+      "imdbId": "tt1730768",
+      "title": "La signora dello zoo di Varsavia",
+      "originalTitle": "The Zookeeper's Wife",
+      "release": "2017-11-16",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Storia",
+        "Guerra"
+      ],
+      "countries": [
+        "Czech Republic",
+        "Regno Unito",
+        "USA"
+      ],
+      "runtime": 126,
+      "plot": "Ispirato alla storia vera di Jan e Antonina Zabinski, La signora dello zoo di Varsavia è un racconto di eroismo civile in tempo di guerra, e insieme una dichiarazione d'amore per la natura e gli animali.  Sul finire del 1939, le truppe naziste bombardano la capitale polacca, riducendo il famoso zoo a un cumulo di macerie. Il direttore della struttura e sua moglie (Jessica Chastain) assistono impotenti all'occupazione del Paese e alla costruzione del ghetto ebraico. Ma con l'inizio delle deportazioni, nel 1942, la coppia si mobilita per nascondere intere famiglie di Ebrei all'interno del giardi",
+      "tagline": "Se puoi salvare la vita di qualcuno è tuo dovere provarci",
+      "poster": "/5PVKANrxlIVSOEjazTJ2R5K6vNL.jpg",
+      "backdrop": "/rE6W3KHdIuTdgRDLOOOMR3gfGgc.jpg",
+      "director": "Niki Caro",
+      "cast": [
+        "Jessica Chastain",
+        "Daniel Brühl",
+        "Johan Heldenbergh",
+        "Michael McElhatton",
+        "Timothy Radford"
+      ],
+      "castDetail": [
+        {
+          "name": "Jessica Chastain",
+          "character": "Antonina Żabińska",
+          "profile": "/lodMzLKSdrPcBry6TdoDsMN3Vge.jpg"
+        },
+        {
+          "name": "Daniel Brühl",
+          "character": "Lutz Heck",
+          "profile": "/3YlmTfiy5qZXkrdKGjaM1uMjGKP.jpg"
+        },
+        {
+          "name": "Johan Heldenbergh",
+          "character": "Jan Żabiński",
+          "profile": "/57IOlWiDfDzBvzMAD3VnwuO60R.jpg"
+        },
+        {
+          "name": "Michael McElhatton",
+          "character": "Jerzyk",
+          "profile": "/aPjuV6N10zAJMr55lAIvnpdsNgE.jpg"
+        },
+        {
+          "name": "Timothy Radford",
+          "character": "Ryszard Żabiński (Younger)",
+          "profile": "/lcvPEmxYqhug1jcgxcmIF1bNcdY.jpg"
+        },
+        {
+          "name": "אפרת דור",
+          "character": "Magda Gross",
+          "profile": "/zFm6FZ7cKq9hODKqfvNc4d4zuRi.jpg"
+        },
+        {
+          "name": "Iddo Goldberg",
+          "character": "Maurycy Fraenkel",
+          "profile": "/dJGHbLmYKxLy87jduKGm5jDtBnR.jpg"
+        },
+        {
+          "name": "Shira Haas",
+          "character": "Urszula",
+          "profile": "/dGOZBEYxZZwxDLbkQY76FvwBdWg.jpg"
+        }
+      ],
+      "tmdbRating": 7.315,
+      "tmdbVotes": 1614,
+      "popularity": 2.8353,
+      "trailer": "https://www.youtube.com/watch?v=iCeW3bUJSqI",
+      "fonte": "storia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "storia: tra i più votati",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "proposto": "2026-12-25"
+    },
+    {
+      "tmdbId": 57212,
+      "imdbId": "tt1568911",
+      "title": "War Horse",
+      "originalTitle": "War Horse",
+      "release": "2012-02-17",
+      "releaseFonte": "IT",
+      "genres": [
+        "Guerra",
+        "Storia",
+        "Dramma"
+      ],
+      "countries": [
+        "USA",
+        "India"
+      ],
+      "runtime": 146,
+      "plot": "Joey è un puledro esuberante, cresciuto libero e selvaggio nella campagna inglese. Separato dalla madre e acquistato da Ted, un ruvido agricoltore, è destinato all'aratro e a risollevare le sorti della famiglia Narracott. Addestrato da Albert, il giovane e ostinato figlio di Ted, Joey ne diventa il compagno di avventura inseparabile, almeno fino a quando i debiti e la guerra non chiederanno il conto. Venduto dal padre per far fronte all'affitto della fattoria, Joey entra a far parte della cavalleria al servizio di un giovane capitano inglese, che promette ad Albert di prendersene cura e di ric",
+      "tagline": "Separati dalla guerra. Temprati dalla battaglia. Uniti dal destino.",
+      "poster": "/b3E5PijrCo4wEVH99ygoJ0Ma9Bd.jpg",
+      "backdrop": "/tcx15vswrQJCGET5lGxESQ4J5LG.jpg",
+      "director": "Steven Spielberg",
+      "cast": [
+        "Jeremy Irvine",
+        "Peter Mullan",
+        "Emily Watson",
+        "Niels Arestrup",
+        "David Thewlis"
+      ],
+      "castDetail": [
+        {
+          "name": "Jeremy Irvine",
+          "character": "Albert Narracott",
+          "profile": "/wnyLs0r9j1IB4zK2QBkgg2TyAzZ.jpg"
+        },
+        {
+          "name": "Peter Mullan",
+          "character": "Ted Narracott",
+          "profile": "/dvu5PWJK6Vv4xnYyMzdMvH73Laj.jpg"
+        },
+        {
+          "name": "Emily Watson",
+          "character": "Rose Narracott",
+          "profile": "/bd0qiJXHoLNpkCqABsh67AKRtjC.jpg"
+        },
+        {
+          "name": "Niels Arestrup",
+          "character": "Grandfather",
+          "profile": "/cGBSXuGCgXNMdXJAQhhLCf4hxAn.jpg"
+        },
+        {
+          "name": "David Thewlis",
+          "character": "Lyons",
+          "profile": "/gJqz8h5AKaVvOLS0hm5Vdvel6JB.jpg"
+        },
+        {
+          "name": "Tom Hiddleston",
+          "character": "Capt. James Nicholls",
+          "profile": "/mclHxMm8aPlCPKptP67257F5GPo.jpg"
+        },
+        {
+          "name": "Benedict Cumberbatch",
+          "character": "Maj. Jamie Stewart",
+          "profile": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+        },
+        {
+          "name": "Celine Buckens",
+          "character": "Emilie",
+          "profile": "/6pGlBFPZ0tErnpr9vi4C8Pe7JJ0.jpg"
+        }
+      ],
+      "tmdbRating": 7.301,
+      "tmdbVotes": 3843,
+      "popularity": 6.0843,
+      "trailer": "https://www.youtube.com/watch?v=vMavLMF5AOU",
+      "fonte": "storia: tra i più votati",
+      "categoria": "per genere",
+      "perche": "storia: tra i più votati",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "proposto": "2026-12-25"
+    },
+    {
+      "tmdbId": 545611,
+      "imdbId": "tt6710474",
+      "title": "Everything Everywhere All at Once",
+      "originalTitle": "Everything Everywhere All at Once",
+      "release": "2022-10-06",
+      "releaseFonte": "IT",
+      "genres": [
+        "Azione",
         "Avventura",
-        "Commedia",
-        "Famiglia",
         "Fantascienza"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 105,
-      "plot": "Gli scienziati hanno scoperto come far “saltare” la coscienza umana in animali robotici realistici, permettendo alle persone di comunicare con gli animali, come animali! L'amante degli animali Mabel coglie l'opportunità per usare la tecnologia, svelando misteri nel mondo animale oltre qualsiasi cosa potesse immaginare.",
-      "tagline": "Sii naturale.",
-      "poster": "/k6gJLmAVZlEkFTv40YcPIaSBGkn.jpg",
-      "backdrop": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
-      "director": "Daniel Chong",
+      "runtime": 140,
+      "plot": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta.  Un controllo fiscale di routine diventa inaspettatamente la porta attraverso cui Evelyn viene trascinata in una avvincente e coloratissima avventura nel multiverso più innovativo e divertente mai visto al cinema. Chiamata a salvare il destino degli universi, dovrà attingere a tutto il suo coraggio per sconfiggere un nemico all’apparenza inarrestabile e riportare l’armonia nella sua famiglia.  Con la sorprendente Stephanie Hsu (S",
+      "tagline": "L'universo è molto più grande di quanto pensi.",
+      "poster": "/4YF4QREw9vUjJSvzypd5uvpDxcT.jpg",
+      "backdrop": "/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "director": "Daniel Scheinert",
       "cast": [
-        "Piper Curda",
-        "Bobby Moynihan",
-        "Jon Hamm",
-        "Kathy Najimy",
-        "Dave Franco"
+        "Michelle Yeoh",
+        "Stephanie Hsu",
+        "Ke Huy Quan",
+        "James Hong",
+        "Jamie Lee Curtis"
       ],
       "castDetail": [
         {
-          "name": "Piper Curda",
-          "character": "Mabel (voice)",
-          "profile": "/oyitEBcracNWMuF8Frhsqkjgzuc.jpg"
+          "name": "Michelle Yeoh",
+          "character": "Evelyn Wang",
+          "profile": "/klATAW2KEfV2Glm5uhWAhJWt2ip.jpg"
         },
         {
-          "name": "Bobby Moynihan",
-          "character": "King George (voice)",
-          "profile": "/gOvwNz5joi5yWJ7dAhuF8WA2aas.jpg"
+          "name": "Stephanie Hsu",
+          "character": "Joy Wang / Jobu Tupaki",
+          "profile": "/8gb3lfIHKQAGOQyeC4ynQPsCiHr.jpg"
         },
         {
-          "name": "Jon Hamm",
-          "character": "Mayor Jerry Generazzo (voice)",
-          "profile": "/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
+          "name": "Ke Huy Quan",
+          "character": "Waymond Wang",
+          "profile": "/iestHyn7PLuVowj5Jaa1SGPboQ4.jpg"
         },
         {
-          "name": "Kathy Najimy",
-          "character": "Dr. Sam (voice)",
-          "profile": "/nqbZF7Igr0SC8Xq8y0jwmx0mLDN.jpg"
+          "name": "James Hong",
+          "character": "Gong Gong",
+          "profile": "/v3lfw5aHOy0paOCx6WHiSnwzbH0.jpg"
         },
         {
-          "name": "Dave Franco",
-          "character": "Insect King (voice)",
-          "profile": "/nMROwyhekhgV5jU9TLQQAsjpNdw.jpg"
+          "name": "Jamie Lee Curtis",
+          "character": "Deirdre Beaubeirdre",
+          "profile": "/eb0lIt32WwrjtCULe5z6l9eBf06.jpg"
         },
         {
-          "name": "Eduardo Franco",
-          "character": "Loaf (voice)",
-          "profile": "/FOnx5Rg8L7xvEWkBhNoXwhELd6.jpg"
+          "name": "Tallie Medel",
+          "character": "Becky Sregor",
+          "profile": "/uPpO4A56hRcJZRZYXrUxNdBZxUc.jpg"
         },
         {
-          "name": "Aparna Nancherla",
-          "character": "Nisha (voice)",
-          "profile": "/vwpktqJnQCAGEfq2EKUjB8ZdnhI.jpg"
+          "name": "Jenny Slate",
+          "character": "Big Nose",
+          "profile": "/mMxsNO6r966ut0sordYzj2iDOb6.jpg"
         },
         {
-          "name": "Tom Law",
-          "character": "Tom Lizard (voice)",
-          "profile": "/3RGKx2yc774fgN2AUxQ1xh2eBCa.jpg"
+          "name": "Harry Shum Jr.",
+          "character": "Chad",
+          "profile": "/xFQsThmdyuOk9jt3zgZL08ixf2b.jpg"
         }
       ],
-      "tmdbRating": 8.09,
-      "tmdbVotes": 2636,
-      "popularity": 18.9372,
-      "trailer": "https://www.youtube.com/watch?v=2uY7k1iStq4",
-      "fonte": "avventura: tra i più votati",
+      "tmdbRating": 7.712,
+      "tmdbVotes": 8881,
+      "popularity": 25.5094,
+      "trailer": "https://www.youtube.com/watch?v=4c54mh9Yu-Q",
+      "fonte": "azione: tra i più votati",
       "categoria": "per genere",
-      "perche": "avventura: tra i più votati",
+      "perche": "azione: tra i più votati",
       "motivi": [
-        "avventura: tra i più votati"
+        "azione: tra i più votati"
       ],
-      "proposto": "2026-12-24"
+      "proposto": "2026-12-25"
     },
     {
-      "tmdbId": 929590,
-      "imdbId": "tt17279496",
-      "title": "Civil War",
-      "originalTitle": "Civil War",
-      "release": "2024-04-18",
-      "releaseFonte": "IT",
+      "tmdbId": 882569,
+      "imdbId": "tt4873118",
+      "title": "The Covenant",
+      "originalTitle": "Guy Ritchie's The Covenant",
+      "release": "2023-04-19",
+      "releaseFonte": "globale",
       "genres": [
         "Guerra",
         "Azione",
-        "Dramma"
+        "Thriller"
       ],
       "countries": [
-        "Finlandia",
         "Regno Unito",
         "USA"
       ],
-      "runtime": 109,
-      "plot": "In un'America sull'orlo del collasso, attraverso terre desolate e città distrutte dall’esplosione di una guerra civile, un gruppo di reporter intraprende un viaggio in condizioni estreme, mettendo a rischio le proprie vite per raccontare la verità.",
-      "tagline": "Benvenuti in prima linea",
-      "poster": "/vST6kIlOO2fJLtkonUErSpU83pk.jpg",
-      "backdrop": "/t2SXZ7KLriaLyf5QT8Iar6fSOGp.jpg",
-      "director": "Alex Garland",
+      "runtime": 123,
+      "plot": "Il sergente John è al suo ultimo turno di servizio in Afghanistan ed è accompagnato dall'interprete locale Ahmed, che rischia la propria vita per portare in salvo il soldato, gravemente ferito, attraverso i chilometri e chilometri di un sentiero remoto ed estenuante.",
+      "tagline": "Un legame. Un pegno. Un impegno.",
+      "poster": "/lXj9JHKDTImSemOykGaHHEAh8zS.jpg",
+      "backdrop": "/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
+      "director": "Guy Ritchie",
       "cast": [
-        "Kirsten Dunst",
-        "Wagner Moura",
-        "Cailee Spaeny",
-        "Stephen McKinley Henderson",
-        "李志傑"
+        "Jake Gyllenhaal",
+        "Dar Salim",
+        "Sean Sagar",
+        "Jason Wong",
+        "Rhys Yates"
       ],
       "castDetail": [
         {
-          "name": "Kirsten Dunst",
-          "character": "Lee",
-          "profile": "/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg"
+          "name": "Jake Gyllenhaal",
+          "character": "Master Sergeant John Kinley",
+          "profile": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
         },
         {
-          "name": "Wagner Moura",
-          "character": "Joel",
-          "profile": "/53IbAed4t1dOWxY3iygbRYZBBnm.jpg"
+          "name": "Dar Salim",
+          "character": "Ahmed",
+          "profile": "/mqIH4exzdXXU47ykPohDTAkZ8tN.jpg"
         },
         {
-          "name": "Cailee Spaeny",
-          "character": "Jessie",
-          "profile": "/iHC2aQL4aRNVvgAbxnpbVtBPQBp.jpg"
+          "name": "Sean Sagar",
+          "character": "Charlie 'Jizzy' Crow",
+          "profile": "/6Q2tNfe4T8SgEcF4r2h69UFi2DF.jpg"
         },
         {
-          "name": "Stephen McKinley Henderson",
-          "character": "Sammy",
-          "profile": "/z2weSPo4sdMNj47tP5o0me41r2z.jpg"
+          "name": "Jason Wong",
+          "character": "Joshua 'JJ' Jung",
+          "profile": "/tt3D1PAoB8Yf4jPCovnhlP4pvL3.jpg"
         },
         {
-          "name": "李志傑",
-          "character": "Tony",
-          "profile": "/3zKvaCGrZnxQLnlUxnCITeMp86K.jpg"
+          "name": "Rhys Yates",
+          "character": "Tom 'Tom Cat' Hancock",
+          "profile": "/9Uq5TopRLZlmcdcUFIIT1VxKsXW.jpg"
         },
         {
-          "name": "Nick Offerman",
-          "character": "President",
-          "profile": "/f6z3mPVtaF40ewfdmZydprAjmYd.jpg"
+          "name": "Christian Ochoa Lavernia",
+          "character": "Eduardo 'Chow Chow' Lopez",
+          "profile": "/cHcw4HlHgHOmzVs4hxUV3J8CNIq.jpg"
         },
         {
-          "name": "Jefferson White",
-          "character": "Dave",
-          "profile": "/8QSrhrWpqTBGJN3rfijXCvmOcb5.jpg"
+          "name": "Bobby Schofield",
+          "character": "Steve Kersher",
+          "profile": "/yql0PpoV2aERmn2BFzx6ESuxXGM.jpg"
         },
         {
-          "name": "Evan Lai",
-          "character": "Bohai",
-          "profile": "/rSDVfjEcWdFKztdWIy8hkRAnDoI.jpg"
+          "name": "Emily Beecham",
+          "character": "Caroline Kinley",
+          "profile": "/u3Jgk4v7L23lKRQ9qxGJYmRkY4m.jpg"
         }
       ],
-      "tmdbRating": 6.84,
-      "tmdbVotes": 4837,
-      "popularity": 10.6575,
-      "trailer": "https://www.youtube.com/watch?v=zyLNVEaOrkM",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.703,
+      "tmdbVotes": 3552,
+      "popularity": 8.9297,
+      "trailer": "https://www.youtube.com/watch?v=02PPMPArNEQ",
+      "fonte": "azione: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "azione: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "azione: tra i più votati"
       ],
-      "proposto": "2026-12-24"
+      "proposto": "2026-12-25"
     },
     {
-      "tmdbId": 13813,
-      "imdbId": "tt1034303",
-      "title": "Defiance - I giorni del coraggio",
-      "originalTitle": "Defiance",
-      "release": "2009-01-23",
+      "tmdbId": 177572,
+      "imdbId": "tt2245084",
+      "title": "Big Hero 6",
+      "originalTitle": "Big Hero 6",
+      "release": "2014-12-18",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
+        "Famiglia",
+        "Animazione",
+        "Azione",
+        "Commedia"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 102,
+      "plot": "Big Hero 6 e' un'avventura ispirata all’omonimo fumetto Marvel che si sviluppa intorno all’amicizia tra il giovane Hiro, un teenager che ha perso la sua strada, e Baymax un robot all’avanguardia progettato per prendersi cura delle persone. Caratterizzato dalla girandola di sentimenti e umorismo che il pubblico si aspetta dai Walt Disney Animation Studios, Big Hero 6 racconta la storia dell’enfant prodige esperto di robot Hiro Hamada, che imparerà a gestire le sue geniali capacità grazie al suo brillante fratello Tadashi e ai suoi amici: l’adrenalica Go Go Tamago, il maniaco dell’ordine Wasabi ",
+      "tagline": "Dai creatori di Frozen - il regno di ghiaccio.",
+      "poster": "/5BmP3oKqStYSPinFYKuJbHvxoA8.jpg",
+      "backdrop": "/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
+      "director": "Chris Williams",
+      "cast": [
+        "Scott Adsit",
+        "Ryan Potter",
+        "Daniel Henney",
+        "T.J. Miller",
+        "Jamie Chung"
+      ],
+      "castDetail": [
+        {
+          "name": "Scott Adsit",
+          "character": "Baymax (voice)",
+          "profile": "/hhFWlYAasLldXD1fvzwmmzo9X43.jpg"
+        },
+        {
+          "name": "Ryan Potter",
+          "character": "Hiro Hamada (voice)",
+          "profile": "/f5AwjHKCWFD5K6YbesbMGSHEchs.jpg"
+        },
+        {
+          "name": "Daniel Henney",
+          "character": "Tadashi Hamada (voice)",
+          "profile": "/elAolohpUG5nS99EZxHZjd44DsS.jpg"
+        },
+        {
+          "name": "T.J. Miller",
+          "character": "Fred (voice)",
+          "profile": "/rRrVvBxOkyYM5XdLXimShHR1Itn.jpg"
+        },
+        {
+          "name": "Jamie Chung",
+          "character": "GoGo Tomago (voice)",
+          "profile": "/yoxsUOngA4foomZVHwponNavQpT.jpg"
+        },
+        {
+          "name": "Damon Wayans Jr.",
+          "character": "Wasabi (voice)",
+          "profile": "/f6gNg71Js9XqCiXUtyFyXXbJ9ni.jpg"
+        },
+        {
+          "name": "Genesis Rodriguez",
+          "character": "Honey Lemon (voice)",
+          "profile": "/gUI9KADVjfHiI8nMc87hkeaWEF3.jpg"
+        },
+        {
+          "name": "James Cromwell",
+          "character": "Professor Robert Callaghan (voice)",
+          "profile": "/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
+        }
+      ],
+      "tmdbRating": 7.723,
+      "tmdbVotes": 17258,
+      "popularity": 20.5159,
+      "trailer": "https://www.youtube.com/watch?v=DlLHLlk84cg",
+      "fonte": "azione: tra i più votati",
+      "categoria": "per genere",
+      "perche": "azione: tra i più votati",
+      "motivi": [
+        "azione: tra i più votati"
+      ],
+      "proposto": "2026-12-25"
+    },
+    {
+      "tmdbId": 167073,
+      "imdbId": "tt2381111",
+      "title": "Brooklyn",
+      "originalTitle": "Brooklyn",
+      "release": "2016-03-17",
       "releaseFonte": "IT",
       "genres": [
         "Dramma",
         "Storia",
-        "Guerra"
+        "Romance"
       ],
       "countries": [
-        "USA"
+        "Canada",
+        "Irlanda",
+        "Regno Unito"
       ],
-      "runtime": 137,
-      "plot": "1941, i nazisti rastrellano l'Europa Orientale a caccia di ebrei da sterminare. I fratelli Bielski, agricoltori bielorussi, sopravvivono al massacro dei genitori e trovano riparo nei boschi dell'entroterra, dove giocavano da bambini. Qui incontrano altri fuggiaschi, ai quali Tuvia, il fratello maggiore, offre spontaneamente protezione. La notizia della loro resistenza e del furore con cui cercano vendetta, richiama nella foresta molti altri ebrei, che hanno bisogno di essere curati e sfamati. Zus, impulsivo e competitivo, non ci sta e si arruola tra i partigiani armati, mentre Tuvia e il giova",
-      "tagline": "La libertà comincia con un gesto di sfida",
-      "poster": "/oVLcRtZgfg9AD2tT3tsu9Zbbyly.jpg",
-      "backdrop": "/cwVwPnsMHrgfM0dkpAJIeU4YEQN.jpg",
-      "director": "Edward Zwick",
+      "runtime": 99,
+      "plot": "Anno 1950. Eilis Lacey, una giovane immigrata irlandese si fa strada nella Brooklyn degli anni ‘50. Attratta dalla promessa dell’America, Eilis lascia l’Irlanda e le comodità della casa materna alla volta della costa di New York. L’inibizione iniziale dovuta alla nostalgia di casa scompare rapidamente con il coinvolgimento in una relazione che catapulta Eilis nel mondo affascinante e inebriante dell’amore. Presto però questo entusiasmo viene spento dal suo passato e la giovane si trova a dover scegliere tra due paesi differenti e le vite che essi comportano.",
+      "tagline": null,
+      "poster": "/cs7W8j5lI7qzRW6tKSj9p1Q0Ze7.jpg",
+      "backdrop": "/2T4bqHgYfzXNQoALJsvhW40kDTg.jpg",
+      "director": "John Crowley",
       "cast": [
-        "Daniel Craig",
-        "Liev Schreiber",
-        "Jamie Bell",
-        "Alexa Davalos",
-        "Allan Corduner"
+        "Saoirse Ronan",
+        "Domhnall Gleeson",
+        "Emory Cohen",
+        "Jim Broadbent",
+        "Julie Walters"
       ],
       "castDetail": [
         {
-          "name": "Daniel Craig",
-          "character": "Tuvia Bielski",
-          "profile": "/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+          "name": "Saoirse Ronan",
+          "character": "Eilis Lacey",
+          "profile": "/4plcgNpHArZUTiYqgpQdGw4PZdT.jpg"
         },
         {
-          "name": "Liev Schreiber",
-          "character": "Zus Bielski",
-          "profile": "/26G7QjSb5ZazgWb9XB2X6SwcILQ.jpg"
+          "name": "Domhnall Gleeson",
+          "character": "Jim Farrell",
+          "profile": "/a63BgOBKzJ9XPaLFyu7u5Ge3REG.jpg"
         },
         {
-          "name": "Jamie Bell",
-          "character": "Asael Bielski",
-          "profile": "/xAfNYOJYOy5ee9PHbBF8Y6xzZ9I.jpg"
+          "name": "Emory Cohen",
+          "character": "Tony Fiorello",
+          "profile": "/mtummZcNxmcJQ1JIoQUcV3Fwb3.jpg"
         },
         {
-          "name": "Alexa Davalos",
-          "character": "Lilka Ticktin",
-          "profile": "/9kgPMNyjc7TTRReF5Gv0d3tMkBk.jpg"
+          "name": "Jim Broadbent",
+          "character": "Father Flood",
+          "profile": "/jTyvGwwR1NFpvgDhcmuWZCM241w.jpg"
         },
         {
-          "name": "Allan Corduner",
-          "character": "Shimon Haretz",
-          "profile": "/9bZTEBUjY02UeooNnghZXxKfiO7.jpg"
+          "name": "Julie Walters",
+          "character": "Madge Kehoe",
+          "profile": "/bCTkV2OUgzbJdQEoCk3GesE4DXq.jpg"
         },
         {
-          "name": "Mark Feuerstein",
-          "character": "Isaac Malbin",
-          "profile": "/1XsbDSx7hqhaY9Sjjx86iTp43S0.jpg"
+          "name": "Jessica Paré",
+          "character": "Miss Fortini",
+          "profile": "/d6Xz1zmV8L0Zt04shYKDy4xOPV.jpg"
         },
         {
-          "name": "Tomas Arana",
-          "character": "Ben Zion Gulkowitz",
-          "profile": "/qMuQWxUQ2sXDiN2d9EDVT5VXHo2.jpg"
+          "name": "Eve Macklin",
+          "character": "Diana Montini",
+          "profile": "/7e1bpd3iTst0PvCk4A7LVfUgNut.jpg"
         },
         {
-          "name": "Jodhi May",
-          "character": "Tamara Skidelsky",
-          "profile": "/iqVk4bZyBkIOOWxaYxiezcApwRG.jpg"
+          "name": "Brid Brennan",
+          "character": "Miss Kelly",
+          "profile": "/8Dgw95jGHm0mwQEBc9KO3BkTGpV.jpg"
         }
       ],
-      "tmdbRating": 6.8,
-      "tmdbVotes": 2023,
-      "popularity": 3.3921,
-      "trailer": "https://www.youtube.com/watch?v=zH0aLy8mm0c",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.289,
+      "tmdbVotes": 3380,
+      "popularity": 4.0674,
+      "trailer": "https://www.youtube.com/watch?v=RDKVCyL-knU",
+      "fonte": "storia: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "storia: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "proposto": "2026-12-24"
+      "proposto": "2026-12-25"
     },
     {
-      "tmdbId": 2649,
-      "imdbId": "tt0119174",
-      "title": "The Game - Nessuna regola",
-      "originalTitle": "The Game",
-      "release": "1998-03-13",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Thriller",
-        "Mistero"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 123,
-      "plot": "Nicholas Van Horton è un uomo d'affari che riscuote molto successo e che è abituato a tenere sotto controllo ogni aspetto dei suoi investimenti. La sua vita, fin troppo ordinata, cambia improvvisamente corso nel momento in cui suo fratello Conrad, in occasione del suo compleanno, gli organizza una sorpresa, un vero e proprio gioco di ruolo. Appena entrato nel gioco Nicholas si rende conto che i rischi sono altissimi e scopre di essere tenuto sotto controllo, perfino dentro casa, da cospiratori sconosciuti che lo vogliono annientare.",
-      "tagline": "Quando il gioco si trasforma in un incubo!",
-      "poster": "/xYPYjPDP1gT4rQTe6QAn6irVK2j.jpg",
-      "backdrop": "/k7GM13qRYSour3lk90Dq1EwdpoW.jpg",
-      "director": "David Fincher",
-      "cast": [
-        "Michael Douglas",
-        "Sean Penn",
-        "Deborah Kara Unger",
-        "James Rebhorn",
-        "Peter Donat"
-      ],
-      "castDetail": [
-        {
-          "name": "Michael Douglas",
-          "character": "Nicholas Van Orton",
-          "profile": "/kVYGPIZowzXLEQfAGUNOqKjAbBb.jpg"
-        },
-        {
-          "name": "Sean Penn",
-          "character": "Conrad Van Orton",
-          "profile": "/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
-        },
-        {
-          "name": "Deborah Kara Unger",
-          "character": "Christine",
-          "profile": "/kPhYhisjduJ9ztFSwYQ6Ke6qeJy.jpg"
-        },
-        {
-          "name": "James Rebhorn",
-          "character": "Jim Feingold",
-          "profile": "/jRdR3q28gTPQU6eWRgiIqzGuMKU.jpg"
-        },
-        {
-          "name": "Peter Donat",
-          "character": "Samuel Sutherland",
-          "profile": "/9oxRUlGgSZCx58I8GKRKDbOIKyC.jpg"
-        },
-        {
-          "name": "Carroll Baker",
-          "character": "Ilsa",
-          "profile": "/ui9gwewS5Ofb2sop0ZWN9G8Yako.jpg"
-        },
-        {
-          "name": "Anna Katarina",
-          "character": "Elizabeth",
-          "profile": "/hnwiiEA975IPOLRf8QwGE5TPTvV.jpg"
-        },
-        {
-          "name": "Armin Mueller-Stahl",
-          "character": "Anson Baer",
-          "profile": "/yDT9hMg3osAbiWl5YZXTYG4SmGj.jpg"
-        }
-      ],
-      "tmdbRating": 7.585,
-      "tmdbVotes": 7859,
-      "popularity": 9.4175,
-      "trailer": "https://www.youtube.com/watch?v=MKjph0BRuqc",
-      "fonte": "mistero: tra i più votati",
-      "categoria": "per genere",
-      "perche": "mistero: tra i più votati",
-      "motivi": [
-        "mistero: tra i più votati"
-      ],
-      "proposto": "2026-12-24"
-    },
-    {
-      "tmdbId": 414906,
-      "imdbId": "tt1877830",
-      "title": "The Batman",
-      "originalTitle": "The Batman",
-      "release": "2022-03-03",
-      "releaseFonte": "IT",
-      "genres": [
-        "Crime",
-        "Mistero",
-        "Thriller"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 176,
-      "plot": "Quando un killer prende di mira l’élite di Gotham con una serie di malvagi stratagemmi, una scia di indizi criptici spinge il più grande detective del mondo a indagare nei bassifondi, incontrando personaggi come Selina Kyle alias Catwoman, Oswald Cobblepot alias il Pinguino, Carmine Falcone e Edward Nashton alias l’Enigmista. Mentre le prove iniziano a condurlo più vicino alla soluzione e la portata dei piani del malfattore diventa chiara, Batman deve stringere nuove alleanze, smascherare il colpevole e rendere giustizia all’abuso di potere e alla corruzione che da tempo affliggono Gotham City",
-      "tagline": "Smaschera la verità.",
-      "poster": "/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
-      "backdrop": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
-      "director": "Matt Reeves",
-      "cast": [
-        "Robert Pattinson",
-        "Zoë Kravitz",
-        "Jeffrey Wright",
-        "Colin Farrell",
-        "Paul Dano"
-      ],
-      "castDetail": [
-        {
-          "name": "Robert Pattinson",
-          "character": "Bruce Wayne / The Batman",
-          "profile": "/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
-        },
-        {
-          "name": "Zoë Kravitz",
-          "character": "Selina Kyle",
-          "profile": "/n0mhAgmY6eJQmA7kaugsTZEJgHo.jpg"
-        },
-        {
-          "name": "Jeffrey Wright",
-          "character": "Lt. James Gordon",
-          "profile": "/yGcuHGW4glqRpOPxgiCvjcren7F.jpg"
-        },
-        {
-          "name": "Colin Farrell",
-          "character": "Oz / The Penguin",
-          "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
-        },
-        {
-          "name": "Paul Dano",
-          "character": "The Riddler",
-          "profile": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
-        },
-        {
-          "name": "John Turturro",
-          "character": "Carmine Falcone",
-          "profile": "/6O9W9cJW0kCqMzYeLupV9oH0ftn.jpg"
-        },
-        {
-          "name": "Andy Serkis",
-          "character": "Alfred",
-          "profile": "/eNGqhebQ4cDssjVeNFrKtUvweV5.jpg"
-        },
-        {
-          "name": "Peter Sarsgaard",
-          "character": "District Attorney Gil Colson",
-          "profile": "/5UANyM4co2nwYPgSEmGeNlZRm7V.jpg"
-        }
-      ],
-      "tmdbRating": 7.7,
-      "tmdbVotes": 13140,
-      "popularity": 37.3938,
-      "trailer": "https://www.youtube.com/watch?v=JKjSqs5czLA",
-      "fonte": "crime: tra i più votati",
-      "categoria": "per genere",
-      "perche": "crime: tra i più votati",
-      "motivi": [
-        "crime: tra i più votati"
-      ],
-      "proposto": "2026-12-24"
-    },
-    {
-      "tmdbId": 441130,
-      "imdbId": "tt5198068",
-      "title": "Wolfwalkers - Il popolo dei lupi",
-      "originalTitle": "Wolfwalkers",
-      "release": "2020-10-26",
+      "tmdbId": 583406,
+      "imdbId": "tt9784798",
+      "title": "Judas and the Black Messiah",
+      "originalTitle": "Judas and the Black Messiah",
+      "release": "2021-02-12",
       "releaseFonte": "globale",
       "genres": [
-        "Animazione",
-        "Famiglia",
-        "Avventura",
-        "Fantasy"
-      ],
-      "countries": [
-        "Francia",
-        "Irlanda",
-        "Luxembourg"
-      ],
-      "runtime": 103,
-      "plot": "Un’apprendista cacciatrice si reca in Irlanda con suo padre per eliminare gli ultimi, temuti, esemplari di lupo. Ma tutto cambia quando fa amicizia con un’altra giovane, uno spirito libero di una misteriosa tribù che di notte, si dice, si trasforma in lupo.",
-      "tagline": "Intrepide. Selvagge. Libere.",
-      "poster": "/do79ygjP00LmvlVCSChhG1SWXqd.jpg",
-      "backdrop": "/3zTbERSBLh7waK9811RTKGAcG86.jpg",
-      "director": "Tomm Moore",
-      "cast": [
-        "Honor Kneafsey",
-        "Eva Whittaker",
-        "Sean Bean",
-        "Simon McBurney",
-        "Tommy Tiernan"
-      ],
-      "castDetail": [
-        {
-          "name": "Honor Kneafsey",
-          "character": "Robyn Goodfellowe (voice)",
-          "profile": "/xce8nauB4HuvwkqWDlIkJbaBSfw.jpg"
-        },
-        {
-          "name": "Eva Whittaker",
-          "character": "Mebh Óg MacTíre (voice)",
-          "profile": null
-        },
-        {
-          "name": "Sean Bean",
-          "character": "Robyn's Father, Bill Goodfellowe (voice)",
-          "profile": "/kTjiABk3TJ3yI0Cto5RsvyT6V3o.jpg"
-        },
-        {
-          "name": "Simon McBurney",
-          "character": "Lord Protector (voice)",
-          "profile": "/h0J9UH1g1C0c8T8x1mjvfUv5X5f.jpg"
-        },
-        {
-          "name": "Tommy Tiernan",
-          "character": "Sean Óg (voice)",
-          "profile": "/x0CGES4ihttp52R7eD3mDjiMYjq.jpg"
-        },
-        {
-          "name": "Maria Doyle Kennedy",
-          "character": "Mebh's Mother, Moll MacTíre (voice)",
-          "profile": "/dlZ5METJ8AKFjjlA6tjQiA9yfK3.jpg"
-        },
-        {
-          "name": "Jon Kenny",
-          "character": "Stringy Woodcutter, Ned (voice)",
-          "profile": "/4wlz0fYI7oWvSjGcZE67vcuDONa.jpg"
-        },
-        {
-          "name": "John Morton",
-          "character": "Stumpy Woodcutter (voice)",
-          "profile": "/fupl0frMxZTPhSLZrrB3eGZ5mna.jpg"
-        }
-      ],
-      "tmdbRating": 8.167,
-      "tmdbVotes": 1522,
-      "popularity": 6.4434,
-      "trailer": "https://www.youtube.com/watch?v=8wI5EyHejBI",
-      "fonte": "avventura: tra i più votati",
-      "categoria": "per genere",
-      "perche": "avventura: tra i più votati",
-      "motivi": [
-        "avventura: tra i più votati"
-      ],
-      "proposto": "2026-12-24"
-    },
-    {
-      "tmdbId": 3683,
-      "imdbId": "tt0418689",
-      "title": "Flags of Our Fathers",
-      "originalTitle": "Flags of Our Fathers",
-      "release": "2006-11-10",
-      "releaseFonte": "IT",
-      "genres": [
-        "Guerra",
         "Dramma",
         "Storia"
       ],
       "countries": [
+        "Canada",
         "USA"
       ],
-      "runtime": 132,
-      "plot": "Ci sono immagini che fanno parte della memoria storica, istantanee che hanno letteralmente fatto le guerre. Gli esempi recenti sono piazza Tiennamen, dove il 4 giugno del 1989 lo studente cinese affrontava il carro armato. Oppure la statua di Saddam abbattuta dagli americani nell’aprile del 2003. All’inizio del ’45, ormai sul finire della guerra, sei marines vennero fotografati mentre issavano, sulla cima di una collina dell’isola di Iwo Jima, la bandiera americana. Iwo, territorio vitale e sacro giapponese, fu battaglia cruentissima. Quella fotografia divenne il simbolo dell’azione e del cuor",
-      "tagline": "Ogni eroe ha un soldato al suo fianco",
-      "poster": "/9hIL87iXkSB65emyEEs3Mgv9cxY.jpg",
-      "backdrop": "/vscsDExaKK0oKqrYBze9Tm2oitf.jpg",
-      "director": "Clint Eastwood",
+      "runtime": 126,
+      "plot": "A Chicago, verso le fine degli anni Sessanta, il criminale minorenne Bill O'Neal accetta di fare l'informatore per l'FBI dopo il suo arresto. Infiltrato da un agente nell'influente Black Panther Party, O'Neal scala le gerarchie del partito e si avvicina al suo leader Fred Hampton, prima arrestato e poi liberato in attesa dell'appello. Militante di giorno e traditore stipendiato la notte, Bill vive in maniera tormentata la sua doppia natura, da un lato aderendo alla visione politica di Hampton ma dall'altra contribuendo in maniera decisiva alla sua violenta uccisione, avvenuta per mano dell'FBI",
+      "tagline": null,
+      "poster": "/iIgr75GoqFxe1X5Wz9siOODGe9u.jpg",
+      "backdrop": "/fatz1aegtBGh7KS0gipcsw9MqUn.jpg",
+      "director": "Shaka King",
       "cast": [
-        "Ryan Phillippe",
-        "Jesse Bradford",
-        "Adam Beach",
-        "John Benjamin Hickey",
-        "John Slattery"
+        "Daniel Kaluuya",
+        "LaKeith Stanfield",
+        "Jesse Plemons",
+        "Dominique Fishback",
+        "Ashton Sanders"
       ],
       "castDetail": [
         {
-          "name": "Ryan Phillippe",
-          "character": "John 'Doc' Bradley",
-          "profile": "/fgneZFXn0fGG1o7tMzJvHqfHHF7.jpg"
+          "name": "Daniel Kaluuya",
+          "character": "Fred Hampton",
+          "profile": "/jj2kZqJobjom36wlhlYhc38nTwN.jpg"
         },
         {
-          "name": "Jesse Bradford",
-          "character": "Rene Gagnon",
-          "profile": "/aT3eZzGDMKrwlYgHtwBH4KHKa64.jpg"
+          "name": "LaKeith Stanfield",
+          "character": "Bill O'Neal",
+          "profile": "/x3k0HCpMNqEtVf2VKQrSCol1ia2.jpg"
         },
         {
-          "name": "Adam Beach",
-          "character": "Ira Hayes",
-          "profile": "/3ZMGfnRc7dYnAPl6ZSbGhqj6LHx.jpg"
+          "name": "Jesse Plemons",
+          "character": "Roy Mitchell",
+          "profile": "/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
         },
         {
-          "name": "John Benjamin Hickey",
-          "character": "Keyes Beech",
-          "profile": "/4sUI0QhpeATA3Ah1R5FQzPLrndC.jpg"
+          "name": "Dominique Fishback",
+          "character": "Deborah Johnson",
+          "profile": "/zduC0PM7xKzFX4F7DH8CCt5gt6O.jpg"
         },
         {
-          "name": "John Slattery",
-          "character": "Bud Gerber",
-          "profile": "/tm7g84OWD5gQRoyfG4hduBphP1j.jpg"
+          "name": "Ashton Sanders",
+          "character": "Jimmy Palmer",
+          "profile": "/2hMKOd6TLQWwLAS6ztUcZj8IZAC.jpg"
         },
         {
-          "name": "Barry Pepper",
-          "character": "Mike Strank",
-          "profile": "/xBvW4dMoz496rItLQU6TGteYCEP.jpg"
+          "name": "Algee Smith",
+          "character": "Jake Winters",
+          "profile": "/8lSjFECJflwHJJGt5e7CqyItXW2.jpg"
         },
         {
-          "name": "Jamie Bell",
-          "character": "Ralph \"Iggy\" Ignatowski",
-          "profile": "/xAfNYOJYOy5ee9PHbBF8Y6xzZ9I.jpg"
+          "name": "Darrell Britt-Gibson",
+          "character": "Bobby Rush",
+          "profile": "/cCfTL6qkctE088J3qr8qtgGrZa1.jpg"
         },
         {
-          "name": "Paul Walker",
-          "character": "Hank Hansen",
-          "profile": "/q2PLqKHYCs35HR7QybaNPH3JT96.jpg"
+          "name": "Lil Rel Howery",
+          "character": "Wayne",
+          "profile": "/9MDi35Fy6ym7SYbO3B04vf1vBnm.jpg"
         }
       ],
-      "tmdbRating": 6.853,
-      "tmdbVotes": 2144,
-      "popularity": 5.6825,
-      "trailer": "https://www.youtube.com/watch?v=IwnlvaBXBBM",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.283,
+      "tmdbVotes": 1811,
+      "popularity": 4.2553,
+      "trailer": "https://www.youtube.com/watch?v=KClP8zozdDM",
+      "fonte": "storia: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "storia: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "proposto": "2026-12-24"
+      "proposto": "2026-12-25"
     },
     {
-      "tmdbId": 525,
-      "imdbId": "tt0080455",
-      "title": "The Blues Brothers - I fratelli Blues",
-      "originalTitle": "The Blues Brothers",
-      "release": "1980-11-13",
+      "tmdbId": 140823,
+      "imdbId": "tt2140373",
+      "title": "Saving Mr. Banks",
+      "originalTitle": "Saving Mr. Banks",
+      "release": "2014-02-20",
       "releaseFonte": "IT",
       "genres": [
-        "Musica",
         "Commedia",
-        "Crime"
+        "Dramma",
+        "Storia"
       ],
       "countries": [
-        "USA"
-      ],
-      "runtime": 133,
-      "plot": "Tre anni dopo essere finito dietro le sbarre, il rapinatore armato Jake Blues viene liberato per buona condotta. Ad attenderlo fuori dal carcere c'è il fratello Elwood, una ex fidanzata inferocita, la notizia che l'orfanotrofio dove sono cresciuti sta per essere chiuso e l'illuminazione divina. Convinti di essere in missione per conto di Dio i Blues brothers riuniscono con le buone e le cattive la vecchia band e organizzano un grande concerto benefico mentre fuggono da polizia, una banda di musicisti, il proprietario di un locale e i nazisti dell'Illinois che li vogliono fare fuori.",
-      "tagline": "Sono in missione per conto di Dio... E nessuno può fermarli!",
-      "poster": "/aEQnyfz2hbSaIwuYrtYVkQnira0.jpg",
-      "backdrop": "/bk2fTuIhQIvdAA3RbnrnvLvuaTc.jpg",
-      "director": "John Landis",
-      "cast": [
-        "John Belushi",
-        "Dan Aykroyd",
-        "James Brown",
-        "Cab Calloway",
-        "Ray Charles"
-      ],
-      "castDetail": [
-        {
-          "name": "John Belushi",
-          "character": "'Joliet' Jake Blues",
-          "profile": "/m31RW4q7gloXp5eW55pge5KdcES.jpg"
-        },
-        {
-          "name": "Dan Aykroyd",
-          "character": "Elwood Blues",
-          "profile": "/iVMmeVJx8IpCEjlGBZWzIWvX5Qo.jpg"
-        },
-        {
-          "name": "James Brown",
-          "character": "Cleophus James",
-          "profile": "/q9Q3c7HsZEEqrwNIY9yDgsJ74uE.jpg"
-        },
-        {
-          "name": "Cab Calloway",
-          "character": "Curtis",
-          "profile": "/nFz0J0hRCqk5NdNYRpBuTXpqQax.jpg"
-        },
-        {
-          "name": "Ray Charles",
-          "character": "Ray",
-          "profile": "/8ZuvBVA6QblT9OxSLDrXaCGhfqQ.jpg"
-        },
-        {
-          "name": "Aretha Franklin",
-          "character": "Mrs. Murphy",
-          "profile": "/arFzDAEdNaObOgnlORXKQAT3Y2p.jpg"
-        },
-        {
-          "name": "Steve Cropper",
-          "character": "Steve 'The Colonel' Cropper",
-          "profile": "/bpM7BVFPrnasFEecozKmeI34714.jpg"
-        },
-        {
-          "name": "Donald 'Duck' Dunn",
-          "character": "Donald 'Duck' Dunn",
-          "profile": "/bKqO2XKlHWpUwcvuK1uqPKGsjjv.jpg"
-        }
-      ],
-      "tmdbRating": 7.714,
-      "tmdbVotes": 4817,
-      "popularity": 7.4724,
-      "trailer": "https://www.youtube.com/watch?v=CMenjc7gQsM",
-      "fonte": "crime: tra i più votati",
-      "categoria": "per genere",
-      "perche": "crime: tra i più votati",
-      "motivi": [
-        "crime: tra i più votati"
-      ],
-      "proposto": "2026-12-24"
-    },
-    {
-      "tmdbId": 454227,
-      "imdbId": "tt6679794",
-      "title": "Outlaw King - Il re fuorilegge",
-      "originalTitle": "Outlaw King",
-      "release": "2018-09-06",
-      "releaseFonte": "globale",
-      "genres": [
-        "Azione",
-        "Storia",
-        "Guerra"
-      ],
-      "countries": [
+        "Australia",
         "Regno Unito",
         "USA"
       ],
-      "runtime": 121,
-      "plot": "Il racconto dell'eccezionale anno storico che vede Robert the Bruce incoronato Re di Scozia combattere per riottenere il controllo del territorio, per poi essere sconfitto e dichiarato fuorilegge dopo un attacco a sorpresa del Re d'Inghilterra e delle sue armate.",
-      "tagline": "Basato sulla storia vera non raccontata",
-      "poster": "/wha0zsZLXJyLbpiHTJzJ19iJWwr.jpg",
-      "backdrop": "/9uIyOsywwi7bDvHxv3QdiimUtd5.jpg",
-      "director": "David Mackenzie",
-      "cast": [
-        "Chris Pine",
-        "Aaron Taylor-Johnson",
-        "Florence Pugh",
-        "Billy Howle",
-        "Sam Spruell"
-      ],
-      "castDetail": [
-        {
-          "name": "Chris Pine",
-          "character": "Robert Bruce, Earl of Carrick",
-          "profile": "/mi00EsvrAebidnEYK7LZxgbKYyH.jpg"
-        },
-        {
-          "name": "Aaron Taylor-Johnson",
-          "character": "James Douglas, Lord of Douglas",
-          "profile": "/pFtHhih2XEaFaD3qOFyQW6q83br.jpg"
-        },
-        {
-          "name": "Florence Pugh",
-          "character": "Elizabeth Burgh",
-          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
-        },
-        {
-          "name": "Billy Howle",
-          "character": "Edward, Prince of Wales",
-          "profile": "/oThU8PRDz0YvsINvN6YD2qAoKy3.jpg"
-        },
-        {
-          "name": "Sam Spruell",
-          "character": "Aymer de Valence, Earl of Pembroke",
-          "profile": "/5xQOHz3uUy20zsUMABaIsAXKFcI.jpg"
-        },
-        {
-          "name": "Tony Curran",
-          "character": "Angus Og Macdonald, Lord of Islay",
-          "profile": "/s50kh2ubcoCV6rvXobebvcyNALE.jpg"
-        },
-        {
-          "name": "Callan Mulvey",
-          "character": "John III Comyn, Lord of Badenoch",
-          "profile": "/wJ8P1yNVmkx1PS1mc6Pi48tphfG.jpg"
-        },
-        {
-          "name": "James Cosmo",
-          "character": "Robert Bruce Senior",
-          "profile": "/4QZnZ3wyGALVuwZ70HdXZk4O14W.jpg"
-        }
-      ],
-      "tmdbRating": 6.84,
-      "tmdbVotes": 1811,
-      "popularity": 3.4898,
-      "trailer": "https://www.youtube.com/watch?v=QPlQAXUOXfk",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2026-12-24"
-    },
-    {
-      "tmdbId": 316152,
-      "imdbId": "tt1124037",
-      "title": "Free State of Jones",
-      "originalTitle": "Free State of Jones",
-      "release": "2016-12-01",
-      "releaseFonte": "IT",
-      "genres": [
-        "Azione",
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 139,
-      "plot": "1862: guerra civile americana. L'infermiere dell'esercito sudista Newt Knight, avendo assistito a troppe ingiustizie, decide di disertare per riportare a casa il cadavere del giovane nipote a cui non è stato prestato soccorso dopo che era stato ferito. Giunto a casa è testimone di altri soprusi commessi dai soldati confederati nei confronti della popolazione. Da quel momento Knight comincia a raccogliere intorno a sé uomini e donne di razza bianca e nera pronti ad opporsi alla prepotenza militare. Accade così che la contea Jones del Mississippi si costituisce in uno Stato Libero sotto la guida",
+      "runtime": 120,
+      "plot": "Nel 1961 la scrittrice P.L. Travers viaggia da Londra ad Hollywood per incontrare Walt Disney e discutere del di lui desiderio di realizzare una trasposizione cinematografica di Mary Poppins, best seller mondiale pubblicato dalla Travers nel 1934. Contrariamente ad ogni aspettativa, Disney si ritrova di fronte ad una sessantenne che, con le idee ben chiare sugli intenti commerciali del progetto, non è disposta ad accettare alcun tipo di compromesso. Con molti conti in sospeso con il proprio passato, durante il suo soggiorno in California la Travers comincia a riflettere sull'infanzia vissuta i",
       "tagline": null,
-      "poster": "/pKPMSVjeB6XcwxuVSBbh8BjRUH0.jpg",
-      "backdrop": "/crVDxx9KgNW7Bm1wyXqBYpzG2TS.jpg",
-      "director": "Gary Ross",
+      "poster": "/q84Etg4TGM5tnCScV2MaKGpUAIq.jpg",
+      "backdrop": "/7jyGyVB72hHPLjPQu4hqDGCaraK.jpg",
+      "director": "John Lee Hancock",
       "cast": [
-        "Matthew McConaughey",
-        "Gugu Mbatha-Raw",
-        "Mahershala Ali",
-        "Keri Russell",
-        "Jacob Lofland"
+        "Emma Thompson",
+        "Tom Hanks",
+        "Colin Farrell",
+        "Paul Giamatti",
+        "Ruth Wilson"
       ],
       "castDetail": [
         {
-          "name": "Matthew McConaughey",
-          "character": "Newton Knight",
-          "profile": "/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
+          "name": "Emma Thompson",
+          "character": "P.L. Travers",
+          "profile": "/zQ0hWHh3tzaOOziPbABQI8s9WCu.jpg"
         },
         {
-          "name": "Gugu Mbatha-Raw",
-          "character": "Rachel",
-          "profile": "/sHAnv0kw5JHzWBOP7gAezwqgl8J.jpg"
+          "name": "Tom Hanks",
+          "character": "Walt Disney",
+          "profile": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
         },
         {
-          "name": "Mahershala Ali",
-          "character": "Moses Washington",
-          "profile": "/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+          "name": "Colin Farrell",
+          "character": "Travers Robert Goff",
+          "profile": "/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
         },
         {
-          "name": "Keri Russell",
-          "character": "Serena Knight",
-          "profile": "/4bLtisDjmCOemk3uC65NAlmdIjz.jpg"
+          "name": "Paul Giamatti",
+          "character": "Ralph",
+          "profile": "/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg"
         },
         {
-          "name": "Jacob Lofland",
-          "character": "Daniel",
-          "profile": "/jU1eW9oOTC4ILfLNFeNUC7Fa5ya.jpg"
+          "name": "Ruth Wilson",
+          "character": "Margaret Goff",
+          "profile": "/fdFVatb9pt5dfT9tDK8tikKWafS.jpg"
         },
         {
-          "name": "Sean Bridgers",
-          "character": "Sumrall",
-          "profile": "/iUxN34HqjjUMgtETexAvrocY0e1.jpg"
+          "name": "Jason Schwartzman",
+          "character": "Richard Sherman",
+          "profile": "/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg"
         },
         {
-          "name": "Brad Carter",
-          "character": "Lieutenant Barbour",
-          "profile": "/xdQINDoQK3nx5ndIJnYU3qKRM4Y.jpg"
+          "name": "Bradley Whitford",
+          "character": "Don DaGradi",
+          "profile": "/oeDv2qZWTxELLaNtOIoeG72leNY.jpg"
         },
         {
-          "name": "Jane McNeill",
-          "character": "Miss Ellie",
-          "profile": "/A5fLMhpA4ytrDZk4zeRmN9NVrUX.jpg"
+          "name": "Annie Rose Buckley",
+          "character": "Ginty",
+          "profile": "/iU9WeHtd90NUcTazNWy1numSXlv.jpg"
         }
       ],
-      "tmdbRating": 6.796,
-      "tmdbVotes": 1744,
-      "popularity": 3.1808,
-      "trailer": "https://www.youtube.com/watch?v=bnayUS1WigM",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.333,
+      "tmdbVotes": 3631,
+      "popularity": 3.5595,
+      "trailer": "https://www.youtube.com/watch?v=MrPpxBb3FXI",
+      "fonte": "storia: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "storia: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "proposto": "2026-12-24"
+      "proposto": "2026-12-25"
     }
   ],
   "storico": {
@@ -1060,6 +1061,7 @@
     "50014": "2026-09-19",
     "50646": "2026-09-19",
     "51608": "2026-10-13",
+    "57212": "2026-12-25",
     "59967": "2026-09-22",
     "63311": "2026-12-22",
     "64690": "2026-09-13",
@@ -1082,6 +1084,7 @@
     "122917": "2026-10-16",
     "131631": "2026-11-27",
     "137113": "2026-09-17",
+    "140823": "2026-12-25",
     "146233": "2026-09-15",
     "149870": "2026-12-16",
     "149871": "2026-10-08",
@@ -1089,6 +1092,8 @@
     "157336": "2026-09-29",
     "166426": "2026-09-26",
     "166428": "2026-09-28",
+    "167073": "2026-12-25",
+    "177572": "2026-12-25",
     "181812": "2026-09-26",
     "181886": "2026-09-22",
     "183011": "2026-09-20",
@@ -1110,6 +1115,7 @@
     "277217": "2026-12-23",
     "283995": "2026-09-21",
     "284053": "2026-10-13",
+    "289222": "2026-12-25",
     "290098": "2026-10-01",
     "290250": "2026-09-18",
     "293670": "2026-12-17",
@@ -1180,12 +1186,15 @@
     "531428": "2026-11-07",
     "533533": "2026-09-24",
     "533535": "2026-10-08",
+    "545611": "2026-12-25",
     "550205": "2026-10-16",
     "554230": "2026-09-28",
     "555604": "2026-12-10",
     "569094": "2026-10-02",
+    "579974": "2026-12-25",
     "581528": "2026-10-07",
     "581734": "2026-09-25",
+    "583406": "2026-12-25",
     "583689": "2026-10-02",
     "585511": "2026-09-19",
     "600354": "2026-10-07",
@@ -1220,6 +1229,7 @@
     "823219": "2026-10-03",
     "843847": "2026-09-13",
     "872585": "2026-12-17",
+    "882569": "2026-12-25",
     "916224": "2026-11-25",
     "929590": "2026-12-24",
     "930094": "2026-12-20",
@@ -1229,6 +1239,7 @@
     "940721": "2026-11-12",
     "950396": "2026-10-11",
     "961323": "2026-09-29",
+    "964980": "2026-12-25",
     "965150": "2026-09-20",
     "969681": "2026-12-16",
     "980431": "2026-09-14",
