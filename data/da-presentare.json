@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-25T16:49:37.148Z",
+  "preparato": "2026-12-26T01:43:06.245Z",
   "film": [
     {
       "id": "tmdb-621304",
@@ -67,354 +67,342 @@
       "impronta": "The Beekeeper 2|213|Timo Tjahjanto"
     },
     {
-      "id": "tmdb-579974",
-      "tmdbId": 579974,
-      "imdbId": "tt8178634",
+      "id": "tmdb-33",
+      "tmdbId": 33,
+      "imdbId": "tt0105695",
       "origine": "scoperta",
-      "titolo": "RRR",
-      "titoloOriginale": "రౌద్రం రణం రుధిరం",
-      "anno": "2022",
-      "uscitaItalia": "2022-03-24",
-      "regia": "ఎస్.ఎస్. రాజమౌళి",
+      "titolo": "Gli spietati",
+      "titoloOriginale": "Unforgiven",
+      "anno": "1993",
+      "uscitaItalia": "1993-02-19",
+      "regia": "Clint Eastwood",
       "generi": [
-        "Azione",
-        "Storia",
-        "Dramma"
+        "Western"
       ],
       "paesi": [
-        "India"
+        "USA"
       ],
-      "durata": 186,
+      "durata": 130,
+      "tagline": "Certe leggende non saranno mai dimenticate. Certi torti non saranno mai perdonati.",
+      "cast": [
+        "Clint Eastwood (William Munny)",
+        "Gene Hackman ('Little' Bill Daggett)",
+        "Morgan Freeman (Ned Logan)",
+        "Jaimz Woolvett (The Schofield Kid)",
+        "Richard Harris (English Bob)",
+        "Saul Rubinek (W.W. Beauchamp)"
+      ],
+      "tramaTmdb": "William Munny è un ex fuorilegge dal passato leggendario, ma da diversi anni ha deciso di dedicarsi alla famiglia e fare l'allevatore. Con la morte della moglie la situazione domestica si fa sempre più difficile, e per questo decide di accettare la proposta di un giovane pistolero: uccidere due cowboy che hanno sfregiato una prostituta e incassare la taglia.",
+      "motivi": [
+        "western: tra i più votati"
+      ],
+      "impronta": "Gli spietati|360|Clint Eastwood"
+    },
+    {
+      "id": "tmdb-938",
+      "tmdbId": 938,
+      "imdbId": "tt0059578",
+      "origine": "scoperta",
+      "titolo": "Per qualche dollaro in più",
+      "titoloOriginale": "Per qualche dollaro in più",
+      "anno": "1965",
+      "uscitaItalia": "1965-12-18",
+      "regia": "Sergio Leone",
+      "generi": [
+        "Western"
+      ],
+      "paesi": [
+        "Germania",
+        "Italia",
+        "Spagna"
+      ],
+      "durata": 132,
       "tagline": null,
       "cast": [
-        "N.T. Rama Rao Jr. (Komaram Bheem)",
-        "రామ్ చరణ్ (Alluri Sitarama Raju)",
-        "Olivia Morris (Jennifer 'Jenny' Buxton)",
-        "Ray Stevenson (Scott Buxton)",
-        "Alison Doody (Cassandra Buxton)",
-        "Ajay Devgan (Alluri Venkatarama Raju)"
+        "Clint Eastwood (Manco)",
+        "Lee Van Cleef (Col. Douglas Mortimer)",
+        "Gian Maria Volonté (El Indio)",
+        "Mara Krupp (Mary)",
+        "Luigi Pistilli (Groggy, Member of Indio's Gang)",
+        "Klaus Kinski (Juan Wild - The Hunchback)"
       ],
-      "tramaTmdb": "Una storia immaginaria del viaggio di due leggendari rivoluzionari lontano da casa prima che iniziassero a combattere per il loro paese negli anni '20.",
+      "tramaTmdb": "Due cacciatori di taglie sulle tracce di un bandito sanguinario e megalomane.Un cacciatore di taglie, poncho sulle spalle ed eterno sigaro in bocca, si associa con un suo collega, molto più distinto ma altrettanto spietato, per dare la caccia all'Indio. Questi è un feroce fuorilegge che, evaso con l'aiuto dei suoi compari, organizza una rapina alla banca di El Paso. Ma non andrà molto lontano. Dopo lo strepitoso successo di  \"Per un pugno di dollari\"  Leone ripropone i suoi personaggi. Eccessivo e barocco, padrone di uno stile immediatamente riconoscibile tra i tanti imitatori già all'opera, L",
+      "motivi": [
+        "western: tra i più votati"
+      ],
+      "impronta": "Per qualche dollaro in più|600|Sergio Leone"
+    },
+    {
+      "id": "tmdb-944401",
+      "tmdbId": 944401,
+      "imdbId": "tt17009348",
+      "origine": "scoperta",
+      "titolo": "Dogman",
+      "titoloOriginale": "Dogman",
+      "anno": "2023",
+      "uscitaItalia": "2023-10-12",
+      "regia": "Luc Besson",
+      "generi": [
+        "Azione",
+        "Dramma",
+        "Crime"
+      ],
+      "paesi": [
+        "Francia",
+        "USA"
+      ],
+      "durata": 113,
+      "tagline": "Ovunque ci sia un infelice, Dio invia un cane.",
+      "cast": [
+        "Caleb Landry Jones (Douglas)",
+        "Jojo T. Gibbs (Evelyn)",
+        "Christopher Denham (Ackerman)",
+        "Clemens Schick (Mike)",
+        "John Charles Aguilar (El Verdugo)",
+        "Grace Palma (Salma)"
+      ],
+      "tramaTmdb": "Cresciuto nel New Jersey tra le violente angherie del padre e del fratello, che lo tengono prigioniero nella gabbia dei cani da combattimento, il giovane Douglas arriva all'età adulta con enormi ferite psicologiche e fisiche, essendo confinato alla sedia a rotelle con il precario uso delle gambe. Solo i suoi adorati cani gli danno sollievo: sono addestrati a rispondere a ogni suo comando, e per conto del loro padrone aiutano i bisognosi e rubano nelle case dei ricchi.",
       "motivi": [
         "azione: tra i più votati"
       ],
-      "impronta": "RRR|151|ఎస్.ఎస్. రాజమౌళి"
+      "impronta": "Dogman|472|Luc Besson"
     },
     {
-      "id": "tmdb-964980",
-      "tmdbId": 964980,
-      "imdbId": "tt16419074",
+      "id": "tmdb-246741",
+      "tmdbId": 246741,
+      "imdbId": "tt3416742",
       "origine": "scoperta",
-      "titolo": "Air - La storia del grande salto",
-      "titoloOriginale": "Air",
-      "anno": "2023",
-      "uscitaItalia": "2023-04-06",
-      "regia": "Ben Affleck",
+      "titolo": "Vita da vampiro - What We Do in the Shadows",
+      "titoloOriginale": "What We Do in the Shadows",
+      "anno": "2014",
+      "uscitaItalia": "2014-06-19",
+      "regia": "Jemaine Clement",
       "generi": [
-        "Dramma",
-        "Storia"
+        "Commedia",
+        "Horror"
       ],
       "paesi": [
-        "USA",
-        "Hong Kong SAR China"
-      ],
-      "durata": 112,
-      "tagline": "Alcune icone sono nate per volare",
-      "cast": [
-        "Matt Damon (Sonny Vaccaro)",
-        "Jason Bateman (Rob Strasser)",
-        "Ben Affleck (Phil Knight)",
-        "Chris Messina (David Falk)",
-        "Viola Davis (Deloris Jordan)",
-        "Julius Tennon (James Jordan)"
-      ],
-      "tramaTmdb": "Sonny Vaccaro, organizzatore di tornei di pallacanestro di provincia e personaggio apparentemente senza arte né parte, viene assunto negli anni '70 dalla Nike per convincere giocatori e allenatori a diventare rappresentanti del giovane marchio sportivo. Vaccaro sarà l'unica persona in grado di convincere un giovanissimo Michael Jordan a firmare per la Nike, cambiando per sempre la storia dello sport, del marketing e dell'abbigliamento sportivo.",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "impronta": "Air - La storia del grande salto|448|Ben Affleck"
-    },
-    {
-      "id": "tmdb-289222",
-      "tmdbId": 289222,
-      "imdbId": "tt1730768",
-      "origine": "scoperta",
-      "titolo": "La signora dello zoo di Varsavia",
-      "titoloOriginale": "The Zookeeper's Wife",
-      "anno": "2017",
-      "uscitaItalia": "2017-11-16",
-      "regia": "Niki Caro",
-      "generi": [
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "paesi": [
-        "Czech Republic",
-        "Regno Unito",
+        "Nuova Zelanda",
         "USA"
       ],
-      "durata": 126,
-      "tagline": "Se puoi salvare la vita di qualcuno è tuo dovere provarci",
+      "durata": 86,
+      "tagline": "Interviste coi vampiri.",
       "cast": [
-        "Jessica Chastain (Antonina Żabińska)",
-        "Daniel Brühl (Lutz Heck)",
-        "Johan Heldenbergh (Jan Żabiński)",
-        "Michael McElhatton (Jerzyk)",
-        "Timothy Radford (Ryszard Żabiński (Younger))",
-        "אפרת דור (Magda Gross)"
+        "Jemaine Clement (Vladislav)",
+        "Taika Waititi (Viago)",
+        "Jonny Brugh (Deacon)",
+        "Cori Gonzalez-Macuer (Nick)",
+        "Stu Rutherford (Stu)",
+        "Ben Fransham (Petyr)"
       ],
-      "tramaTmdb": "Ispirato alla storia vera di Jan e Antonina Zabinski, La signora dello zoo di Varsavia è un racconto di eroismo civile in tempo di guerra, e insieme una dichiarazione d'amore per la natura e gli animali.  Sul finire del 1939, le truppe naziste bombardano la capitale polacca, riducendo il famoso zoo a un cumulo di macerie. Il direttore della struttura e sua moglie (Jessica Chastain) assistono impotenti all'occupazione del Paese e alla costruzione del ghetto ebraico. Ma con l'inizio delle deportazioni, nel 1942, la coppia si mobilita per nascondere intere famiglie di Ebrei all'interno del giardi",
+      "tramaTmdb": "Un gruppo di vampiri con sede in Nuova Zelanda lotta per capire la moderna società e per adattarsi al mutevole mondo che li circonda.",
       "motivi": [
-        "storia: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "La signora dello zoo di Varsavia|600|Niki Caro"
+      "impronta": "Vita da vampiro - What We Do in the Shadows|133|Jemaine Clement"
     },
     {
-      "id": "tmdb-57212",
-      "tmdbId": 57212,
-      "imdbId": "tt1568911",
+      "id": "tmdb-419430",
+      "tmdbId": 419430,
+      "imdbId": "tt5052448",
       "origine": "scoperta",
-      "titolo": "War Horse",
-      "titoloOriginale": "War Horse",
-      "anno": "2012",
-      "uscitaItalia": "2012-02-17",
-      "regia": "Steven Spielberg",
+      "titolo": "Scappa - Get Out",
+      "titoloOriginale": "Get Out",
+      "anno": "2017",
+      "uscitaItalia": "2017-05-18",
+      "regia": "Jordan Peele",
       "generi": [
-        "Guerra",
-        "Storia",
-        "Dramma"
+        "Mistero",
+        "Thriller",
+        "Horror"
       ],
       "paesi": [
-        "USA",
-        "India"
+        "USA"
       ],
-      "durata": 146,
-      "tagline": "Separati dalla guerra. Temprati dalla battaglia. Uniti dal destino.",
+      "durata": 104,
+      "tagline": "Sei stato invitato, ma non sei il benvenuto.",
       "cast": [
-        "Jeremy Irvine (Albert Narracott)",
-        "Peter Mullan (Ted Narracott)",
-        "Emily Watson (Rose Narracott)",
-        "Niels Arestrup (Grandfather)",
-        "David Thewlis (Lyons)",
-        "Tom Hiddleston (Capt. James Nicholls)"
+        "Daniel Kaluuya (Chris Washington)",
+        "Allison Williams (Rose Armitage)",
+        "Catherine Keener (Missy Armitage)",
+        "Bradley Whitford (Dean Armitage)",
+        "Caleb Landry Jones (Jeremy Armitage)",
+        "Marcus Henderson (Walter)"
       ],
-      "tramaTmdb": "Joey è un puledro esuberante, cresciuto libero e selvaggio nella campagna inglese. Separato dalla madre e acquistato da Ted, un ruvido agricoltore, è destinato all'aratro e a risollevare le sorti della famiglia Narracott. Addestrato da Albert, il giovane e ostinato figlio di Ted, Joey ne diventa il compagno di avventura inseparabile, almeno fino a quando i debiti e la guerra non chiederanno il conto. Venduto dal padre per far fronte all'affitto della fattoria, Joey entra a far parte della cavalleria al servizio di un giovane capitano inglese, che promette ad Albert di prendersene cura e di ric",
+      "tramaTmdb": "Quando un giovane afro-americano visita la tenuta di famiglia della sua fidanzata bianca, si scontra con il vero motivo che si cela dietro l’invito.  Ora che Chris e la sua ragazza, Rose, sono arrivati al fatidico incontro con i suoceri, lei lo invita a trascorrere un fine settimana al nord con Missy e Dean.  In un primo momento, Chris legge il comportamento eccessivamente accomodante della famiglia, come un tentativo di gestire il loro imbarazzo verso il rapporto interrazziale della figlia; ma con il passare del tempo, fa una serie di scoperte sempre più inquietanti, che lo portano ad una ver",
       "motivi": [
-        "storia: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "War Horse|600|Steven Spielberg"
+      "impronta": "Scappa - Get Out|600|Jordan Peele"
     },
     {
-      "id": "tmdb-545611",
-      "tmdbId": 545611,
-      "imdbId": "tt6710474",
+      "id": "tmdb-47931",
+      "tmdbId": 47931,
+      "imdbId": "tt1555149",
       "origine": "scoperta",
-      "titolo": "Everything Everywhere All at Once",
-      "titoloOriginale": "Everything Everywhere All at Once",
-      "anno": "2022",
-      "uscitaItalia": "2022-10-06",
-      "regia": "Daniel Scheinert",
+      "titolo": "Tropa de elite 2 - Il nemico ora è un altro",
+      "titoloOriginale": "Tropa de Elite 2",
+      "anno": "2010",
+      "uscitaItalia": "2010-10-08",
+      "regia": "José Padilha",
       "generi": [
+        "Dramma",
         "Azione",
-        "Avventura",
+        "Crime"
+      ],
+      "paesi": [
+        "Brasile"
+      ],
+      "durata": 115,
+      "tagline": null,
+      "cast": [
+        "Wagner Moura (Tenente-Coronel Nascimento)",
+        "Irandhir Santos (Diogo Fraga)",
+        "André Ramiro (André Matias)",
+        "Milhem Cortaz (Tenente-Coronel Fábio)",
+        "Maria Ribeiro (Rosane)",
+        "Seu Jorge (Beirada)"
+      ],
+      "tramaTmdb": "Il capitano Roberto Nascimento viene promosso a capo dell'intelligence militare, mentre l'ufficiale Matias lo sostituisce al comando del BOPE, la squadra speciale che opera nel difficile scenario delle favelas brasiliane.",
+      "motivi": [
+        "azione: tra i più votati"
+      ],
+      "impronta": "Tropa de elite 2 - Il nemico ora è un altro|221|José Padilha"
+    },
+    {
+      "id": "tmdb-948",
+      "tmdbId": 948,
+      "imdbId": "tt0077651",
+      "origine": "scoperta",
+      "titolo": "Halloween - La notte delle streghe",
+      "titoloOriginale": "Halloween",
+      "anno": "1979",
+      "uscitaItalia": "1979-04-14",
+      "regia": "John Carpenter",
+      "generi": [
+        "Horror",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 91,
+      "tagline": "La notte che Lui tornò a casa.",
+      "cast": [
+        "Donald Pleasence (Loomis)",
+        "Jamie Lee Curtis (Laurie)",
+        "Nancy Kyes (Annie)",
+        "P. J. Soles (Lynda)",
+        "Charles Cyphers (Brackett)",
+        "Kyle Richards (Lindsey)"
+      ],
+      "tramaTmdb": "Micheal, a soli 6 anni ammazza la sorella e viene internato ma dopo 15 anni fugge per recarsi al suo paese. E' il 31 Ottobre, e secondo l'antica tradizione americana è la notte in cui si esorcizzano le streghe, grazie a questa concomitanza Micheal può mietere altre vittime.",
+      "motivi": [
+        "horror: tra i più votati"
+      ],
+      "impronta": "Halloween - La notte delle streghe|274|John Carpenter"
+    },
+    {
+      "id": "tmdb-10331",
+      "tmdbId": 10331,
+      "imdbId": "tt0063350",
+      "origine": "scoperta",
+      "titolo": "La notte dei morti viventi",
+      "titoloOriginale": "Night of the Living Dead",
+      "anno": "1970",
+      "uscitaItalia": "1970-08-01",
+      "regia": "George A. Romero",
+      "generi": [
+        "Horror",
         "Fantascienza"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 140,
-      "tagline": "L'universo è molto più grande di quanto pensi.",
+      "durata": 96,
+      "tagline": "Escono la notte dalle loro tombe per divorare gli esseri che vivono.",
       "cast": [
-        "Michelle Yeoh (Evelyn Wang)",
-        "Stephanie Hsu (Joy Wang / Jobu Tupaki)",
-        "Ke Huy Quan (Waymond Wang)",
-        "James Hong (Gong Gong)",
-        "Jamie Lee Curtis (Deirdre Beaubeirdre)",
-        "Tallie Medel (Becky Sregor)"
+        "Judith O'Dea (Barbra)",
+        "Duane Jones (Ben)",
+        "Marilyn Eastman (Helen Cooper)",
+        "Karl Hardman (Harry Cooper)",
+        "Judith Ridley (Judy)",
+        "Keith Wayne (Tom)"
       ],
-      "tramaTmdb": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta.  Un controllo fiscale di routine diventa inaspettatamente la porta attraverso cui Evelyn viene trascinata in una avvincente e coloratissima avventura nel multiverso più innovativo e divertente mai visto al cinema. Chiamata a salvare il destino degli universi, dovrà attingere a tutto il suo coraggio per sconfiggere un nemico all’apparenza inarrestabile e riportare l’armonia nella sua famiglia.  Con la sorprendente Stephanie Hsu (S",
+      "tramaTmdb": "Per motivi poco chiari i morti insepolti tornano in vita con impulsi cannibaleschi. Ogni persona ammazzata si trasforma in uno di loro. Sette persone cercano di resistere, barricandosi in una casa abbandonata.",
       "motivi": [
-        "azione: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Everything Everywhere All at Once|600|Daniel Scheinert"
+      "impronta": "La notte dei morti viventi|209|George A. Romero"
     },
     {
-      "id": "tmdb-882569",
-      "tmdbId": 882569,
-      "imdbId": "tt4873118",
+      "id": "tmdb-273248",
+      "tmdbId": 273248,
+      "imdbId": "tt3460252",
       "origine": "scoperta",
-      "titolo": "The Covenant",
-      "titoloOriginale": "Guy Ritchie's The Covenant",
-      "anno": "2023",
-      "uscitaItalia": "2023-04-19",
-      "regia": "Guy Ritchie",
-      "generi": [
-        "Guerra",
-        "Azione",
-        "Thriller"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 123,
-      "tagline": "Un legame. Un pegno. Un impegno.",
-      "cast": [
-        "Jake Gyllenhaal (Master Sergeant John Kinley)",
-        "Dar Salim (Ahmed)",
-        "Sean Sagar (Charlie 'Jizzy' Crow)",
-        "Jason Wong (Joshua 'JJ' Jung)",
-        "Rhys Yates (Tom 'Tom Cat' Hancock)",
-        "Christian Ochoa Lavernia (Eduardo 'Chow Chow' Lopez)"
-      ],
-      "tramaTmdb": "Il sergente John è al suo ultimo turno di servizio in Afghanistan ed è accompagnato dall'interprete locale Ahmed, che rischia la propria vita per portare in salvo il soldato, gravemente ferito, attraverso i chilometri e chilometri di un sentiero remoto ed estenuante.",
-      "motivi": [
-        "azione: tra i più votati"
-      ],
-      "impronta": "The Covenant|267|Guy Ritchie"
-    },
-    {
-      "id": "tmdb-177572",
-      "tmdbId": 177572,
-      "imdbId": "tt2245084",
-      "origine": "scoperta",
-      "titolo": "Big Hero 6",
-      "titoloOriginale": "Big Hero 6",
-      "anno": "2014",
-      "uscitaItalia": "2014-12-18",
-      "regia": "Chris Williams",
-      "generi": [
-        "Avventura",
-        "Famiglia",
-        "Animazione",
-        "Azione",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 102,
-      "tagline": "Dai creatori di Frozen - il regno di ghiaccio.",
-      "cast": [
-        "Scott Adsit (Baymax (voice))",
-        "Ryan Potter (Hiro Hamada (voice))",
-        "Daniel Henney (Tadashi Hamada (voice))",
-        "T.J. Miller (Fred (voice))",
-        "Jamie Chung (GoGo Tomago (voice))",
-        "Damon Wayans Jr. (Wasabi (voice))"
-      ],
-      "tramaTmdb": "Big Hero 6 e' un'avventura ispirata all’omonimo fumetto Marvel che si sviluppa intorno all’amicizia tra il giovane Hiro, un teenager che ha perso la sua strada, e Baymax un robot all’avanguardia progettato per prendersi cura delle persone. Caratterizzato dalla girandola di sentimenti e umorismo che il pubblico si aspetta dai Walt Disney Animation Studios, Big Hero 6 racconta la storia dell’enfant prodige esperto di robot Hiro Hamada, che imparerà a gestire le sue geniali capacità grazie al suo brillante fratello Tadashi e ai suoi amici: l’adrenalica Go Go Tamago, il maniaco dell’ordine Wasabi ",
-      "motivi": [
-        "azione: tra i più votati"
-      ],
-      "impronta": "Big Hero 6|600|Chris Williams"
-    },
-    {
-      "id": "tmdb-167073",
-      "tmdbId": 167073,
-      "imdbId": "tt2381111",
-      "origine": "scoperta",
-      "titolo": "Brooklyn",
-      "titoloOriginale": "Brooklyn",
+      "titolo": "The Hateful Eight",
+      "titoloOriginale": "The Hateful Eight",
       "anno": "2016",
-      "uscitaItalia": "2016-03-17",
-      "regia": "John Crowley",
+      "uscitaItalia": "2016-01-29",
+      "regia": "Quentin Tarantino",
       "generi": [
         "Dramma",
-        "Storia",
-        "Romance"
+        "Mistero",
+        "Western"
       ],
       "paesi": [
-        "Canada",
-        "Irlanda",
-        "Regno Unito"
-      ],
-      "durata": 99,
-      "tagline": null,
-      "cast": [
-        "Saoirse Ronan (Eilis Lacey)",
-        "Domhnall Gleeson (Jim Farrell)",
-        "Emory Cohen (Tony Fiorello)",
-        "Jim Broadbent (Father Flood)",
-        "Julie Walters (Madge Kehoe)",
-        "Jessica Paré (Miss Fortini)"
-      ],
-      "tramaTmdb": "Anno 1950. Eilis Lacey, una giovane immigrata irlandese si fa strada nella Brooklyn degli anni ‘50. Attratta dalla promessa dell’America, Eilis lascia l’Irlanda e le comodità della casa materna alla volta della costa di New York. L’inibizione iniziale dovuta alla nostalgia di casa scompare rapidamente con il coinvolgimento in una relazione che catapulta Eilis nel mondo affascinante e inebriante dell’amore. Presto però questo entusiasmo viene spento dal suo passato e la giovane si trova a dover scegliere tra due paesi differenti e le vite che essi comportano.",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "impronta": "Brooklyn|564|John Crowley"
-    },
-    {
-      "id": "tmdb-583406",
-      "tmdbId": 583406,
-      "imdbId": "tt9784798",
-      "origine": "scoperta",
-      "titolo": "Judas and the Black Messiah",
-      "titoloOriginale": "Judas and the Black Messiah",
-      "anno": "2021",
-      "uscitaItalia": "2021-02-12",
-      "regia": "Shaka King",
-      "generi": [
-        "Dramma",
-        "Storia"
-      ],
-      "paesi": [
-        "Canada",
         "USA"
       ],
-      "durata": 126,
-      "tagline": null,
+      "durata": 167,
+      "tagline": "Nessuno viene qui senza un'ottima ragione",
       "cast": [
-        "Daniel Kaluuya (Fred Hampton)",
-        "LaKeith Stanfield (Bill O'Neal)",
-        "Jesse Plemons (Roy Mitchell)",
-        "Dominique Fishback (Deborah Johnson)",
-        "Ashton Sanders (Jimmy Palmer)",
-        "Algee Smith (Jake Winters)"
+        "Samuel L. Jackson (Major Marquis Warren)",
+        "Kurt Russell (John 'The Hangman' Ruth)",
+        "Jennifer Jason Leigh (Daisy Domergue)",
+        "Walton Goggins (Sheriff Chris Mannix)",
+        "Demián Bichir (Bob)",
+        "Tim Roth (Oswaldo Mobray)"
       ],
-      "tramaTmdb": "A Chicago, verso le fine degli anni Sessanta, il criminale minorenne Bill O'Neal accetta di fare l'informatore per l'FBI dopo il suo arresto. Infiltrato da un agente nell'influente Black Panther Party, O'Neal scala le gerarchie del partito e si avvicina al suo leader Fred Hampton, prima arrestato e poi liberato in attesa dell'appello. Militante di giorno e traditore stipendiato la notte, Bill vive in maniera tormentata la sua doppia natura, da un lato aderendo alla visione politica di Hampton ma dall'altra contribuendo in maniera decisiva alla sua violenta uccisione, avvenuta per mano dell'FBI",
+      "tramaTmdb": "Alcuni anni dopo la fine della guerra civile il cacciatore di taglie John Ruth (Kurt Russell), chiamato \"Il boia\", scorta la latitante Daisy Domergue (Jennifer Jason Leigh). Nel corso del loro viaggio incontrano due sconosciuti: il Maggiore Marquis Warren (Samuel L. Jackson), un ex soldato di colore dell'Unione diventato un cacciatore di taglie e Chris Mannix (Walton Goggins) un rinnegato del Sud che afferma di essere il nuovo sceriffo della città. A causa di una tormenta di neve sono tutti costretti a rifugiarsi in un negozio chiamato \"Minnie\", dove con l'inganno, vengono attirati in un terre",
       "motivi": [
-        "storia: tra i più votati"
+        "western: tra i più votati"
       ],
-      "impronta": "Judas and the Black Messiah|600|Shaka King"
+      "impronta": "The Hateful Eight|600|Quentin Tarantino"
     },
     {
-      "id": "tmdb-140823",
-      "tmdbId": 140823,
-      "imdbId": "tt2140373",
+      "id": "tmdb-1062722",
+      "tmdbId": 1062722,
+      "imdbId": "tt1312221",
       "origine": "scoperta",
-      "titolo": "Saving Mr. Banks",
-      "titoloOriginale": "Saving Mr. Banks",
-      "anno": "2014",
-      "uscitaItalia": "2014-02-20",
-      "regia": "John Lee Hancock",
+      "titolo": "Frankenstein",
+      "titoloOriginale": "Frankenstein",
+      "anno": "2025",
+      "uscitaItalia": "2025-10-22",
+      "regia": "Guillermo del Toro",
       "generi": [
-        "Commedia",
         "Dramma",
-        "Storia"
+        "Fantasy",
+        "Horror"
       ],
       "paesi": [
-        "Australia",
-        "Regno Unito",
-        "USA"
+        "USA",
+        "Canada"
       ],
-      "durata": 120,
-      "tagline": null,
+      "durata": 149,
+      "tagline": "Solo i mostri giocano a fare Dio",
       "cast": [
-        "Emma Thompson (P.L. Travers)",
-        "Tom Hanks (Walt Disney)",
-        "Colin Farrell (Travers Robert Goff)",
-        "Paul Giamatti (Ralph)",
-        "Ruth Wilson (Margaret Goff)",
-        "Jason Schwartzman (Richard Sherman)"
+        "Oscar Isaac (Victor Frankenstein)",
+        "Jacob Elordi (The Creature)",
+        "Christoph Waltz (Harlander)",
+        "Mia Goth (Elizabeth / Claire Frankenstein)",
+        "Felix Kammerer (William Frankenstein)",
+        "Charles Dance (Leopold Frankenstein)"
       ],
-      "tramaTmdb": "Nel 1961 la scrittrice P.L. Travers viaggia da Londra ad Hollywood per incontrare Walt Disney e discutere del di lui desiderio di realizzare una trasposizione cinematografica di Mary Poppins, best seller mondiale pubblicato dalla Travers nel 1934. Contrariamente ad ogni aspettativa, Disney si ritrova di fronte ad una sessantenne che, con le idee ben chiare sugli intenti commerciali del progetto, non è disposta ad accettare alcun tipo di compromesso. Con molti conti in sospeso con il proprio passato, durante il suo soggiorno in California la Travers comincia a riflettere sull'infanzia vissuta i",
+      "tramaTmdb": "Il dottor Victor Frankenstein, uno scienziato geniale ma egoista, dà vita a una creatura in un mostruoso esperimento che porterà alla rovina sia del creatore che della sua tragica creazione.",
       "motivi": [
-        "storia: tra i più votati"
+        "horror: tra i più votati"
       ],
-      "impronta": "Saving Mr. Banks|600|John Lee Hancock"
+      "impronta": "Frankenstein|190|Guillermo del Toro"
     }
   ]
 }
