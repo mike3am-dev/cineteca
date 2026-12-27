@@ -22,10 +22,6 @@
         "finoAl": "2026-12-27"
       },
       {
-        "titolo": "Il Re dei Re - La più grande storia mai raccontata",
-        "finoAl": "2026-12-27"
-      },
-      {
         "titolo": "Jumanji - Open World",
         "finoAl": "2026-12-27"
       },
@@ -124,14 +120,6 @@
       {
         "titolo": "Scrooge e gli Spiriti del Natale",
         "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Succederà questa notte",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Un Talento per il Crimine",
-        "finoAl": "2026-12-27"
       }
     ],
     "notorious-sesto": [
@@ -169,10 +157,6 @@
       },
       {
         "titolo": "Scrooge e gli Spiriti del Natale",
-        "finoAl": "2026-12-27"
-      },
-      {
-        "titolo": "Un Talento per il Crimine",
         "finoAl": "2026-12-27"
       }
     ]
@@ -874,7 +858,6 @@
         "Dune - Parte Tre",
         "Hexe - Il regno delle streghe",
         "Hunger Games - L'alba sulla mietitura",
-        "Il Re dei Re - La più grande storia mai raccontata",
         "Jumanji - Open World",
         "King",
         "Nella gioia e nel dolore",
@@ -902,9 +885,7 @@
         "Jumanji - Open World",
         "Nella gioia e nel dolore",
         "Salute!",
-        "Scrooge e gli Spiriti del Natale",
-        "Succederà questa notte",
-        "Un Talento per il Crimine"
+        "Scrooge e gli Spiriti del Natale"
       ],
       "notorious-sesto": [
         "Avengers - Doomsday",
@@ -915,8 +896,7 @@
         "Jumanji - Open World",
         "Nella gioia e nel dolore",
         "Salute!",
-        "Scrooge e gli Spiriti del Natale",
-        "Un Talento per il Crimine"
+        "Scrooge e gli Spiriti del Natale"
       ]
     }
   },
@@ -1209,15 +1189,14 @@
       "Dune - Parte Tre": 4,
       "Hexe - Il regno delle streghe": 4,
       "Hunger Games - L'alba sulla mietitura": 3,
-      "Il Re dei Re - La più grande storia mai raccontata": 2,
       "Jumanji - Open World": 4,
       "King": 1,
       "Nella gioia e nel dolore": 4,
       "Salute!": 4,
       "Scrooge e gli Spiriti del Natale": 3,
+      "Il Re dei Re - La più grande storia mai raccontata": 1,
       "Oceania": 1,
-      "Succederà questa notte": 2,
-      "Un Talento per il Crimine": 2
+      "Succederà questa notte": 1
     }
   }
 }
