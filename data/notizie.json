@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-26T15:52:34.121Z",
+  "aggiornato": "2026-12-27T01:00:50.536Z",
   "curatela": true,
   "fonti": [
     "BadTaste",
@@ -20,14 +20,14 @@
   "segnalazioniPrevendita": [],
   "apertura": "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/",
   "ultime": [
+    "https://www.badtaste.it/articoli/fatman-dove-e-stato-girato-il-film-con-mel-gibson-il-natale-piu-insolito-prende-vita-tra-i-paesaggi-innevati",
+    "https://www.badtaste.it/articoli/2-fast-2-furious-le-auto-piu-iconiche-del-film-con-paul-walker-tutti-i-modelli-protagonisti-del-cult",
     "https://www.badtaste.it/articoli/bridgerton-sta-per-tornare-svelata-da-netflix-la-data-di-uscita-della-stagione-5",
+    "https://www.everyeye.it/notizie/mappe-immense-sessioni-brevi-8-gdr-open-world-pensati-chi-zero-libero-918561.html",
     "https://www.badtaste.it/articoli/mad-max-incontra-il-far-west-su-prime-video-un-film-brutale-tra-corse-mortali-e-guerre-per-la-sopravvivenza",
     "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
     "https://www.badtaste.it/articoli/la-cena-di-natale-dove-e-girato-il-film-con-riccardo-scamarcio-la-puglia-sembra-una-cartolina-da-sogno-a-dicembre",
-    "https://www.everyeye.it/notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-918530.html",
-    "https://www.badtaste.it/articoli/non-ci-resta-che-piangere-dove-stato-girato-il-film-con-troisi-e-benigni-la-spiaggia-nasconde-una-sorpresa-in-maremma",
-    "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
-    "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-con-lillo-il-suggestivo-borgo-laziale-che-si-trasforma-in-un-villaggio-di-natale"
+    "https://www.everyeye.it/notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-918530.html"
   ],
   "temi": [
     {
@@ -35,7 +35,7 @@
       "tipo": "film",
       "filmId": null,
       "tmdbId": 1003596,
-      "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
       "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
       "anno": "2026",
       "quante": 4,
@@ -75,10 +75,26 @@
       "quante": 4,
       "testate": 3,
       "link": [
-        "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/",
         "https://www.screenweek.it/addio-a-clint-eastwood-una-colonna-di-hollywood-uno-di-famiglia/",
+        "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/",
         "https://www.badtaste.it/articoli/clint-eastwood-la-causa-della-morte-e-le-parole-della-figlia-che-oggi-assumono-un-altro-significato",
         "https://www.badtaste.it/articoli/il-testamento-di-clint-eastwood-e-un-mistero-otto-figli-e-un-patrimonio-al-limite-del-mezzo-miliardo"
+      ]
+    },
+    {
+      "soggetto": "The Legend of Zelda",
+      "tipo": "film",
+      "filmId": null,
+      "tmdbId": 1177369,
+      "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
+      "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
+      "anno": "2027",
+      "quante": 3,
+      "testate": 3,
+      "link": [
+        "https://fumettologica.it/2026/12/the-legend-of-zelda-film-trailer-uscita-italia/",
+        "https://www.screenweek.it/the-legend-of-zelda-trailer-ufficiale-del-film-sony-pictures/",
+        "https://www.everyeye.it/notizie/the-legend-of-zelda-aspettavano-sentir-parlare-link-mistero-continua-918114.html"
       ]
     },
     {
@@ -89,13 +105,12 @@
       "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
       "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
       "anno": "2026",
-      "quante": 4,
+      "quante": 3,
       "testate": 3,
       "link": [
         "https://www.slashfilm.com/2351767/dune-part-three-box-office-success-explained/",
         "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
-        "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/",
-        "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/"
+        "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/"
       ]
     },
     {
@@ -131,54 +146,38 @@
       ]
     },
     {
-      "soggetto": "Robert Downey Jr.",
-      "tipo": "attore",
+      "soggetto": "Rocky sono io",
+      "tipo": "film",
       "filmId": null,
-      "tmdbId": null,
-      "backdrop": null,
-      "poster": null,
-      "anno": null,
+      "tmdbId": 1286656,
+      "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "poster": "/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
+      "anno": "2026",
       "quante": 2,
       "testate": 2,
       "link": [
-        "https://www.badtaste.it/articoli/iron-man-4-si-fara-indizi-e-indiscrezioni-sul-ritorno-di-robert-downey-jr-ma-non-nei-panni-di-doom",
-        "https://movieplayer.it/news/iron-man-4-marvel-lavorando-silenzio-nuovo-film-robert-downey-jr_172582/"
-      ]
-    },
-    {
-      "soggetto": "Dune",
-      "tipo": "film",
-      "filmId": "tmdb-438631",
-      "tmdbId": 438631,
-      "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-      "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
-      "anno": "2021",
-      "quante": 3,
-      "testate": 1,
-      "link": [
-        "https://www.badtaste.it/articoli/james-bond-robert-pattinson-ha-convinto-denis-villeneuve-sul-set-di-dune-3-grazie-a-una-sua-qualita",
-        "https://www.badtaste.it/articoli/dune-parte-uno-dove-stato-girato-il-deserto-di-abu-dhabi-nasconde-un-segreto-cinematografico",
-        "https://www.badtaste.it/articoli/dune-nessuna-ia-sul-set-villeneuve-svela-perche-ha-rifiutato-la-tecnologia-piu-discussa-di-hollywood"
+        "https://www.cineblog.it/post/i-play-rocky-film-stallone-farrelly",
+        "https://www.screenweek.it/cinquantanni-fa-non-ci-credeva-nessuno-la-storia-vera-dietro-i-play-rocky/"
       ]
     }
   ],
   "radar": [],
   "libreria": [],
   "approfondimenti": [
-    "https://www.screenweek.it/cinquantanni-fa-non-ci-credeva-nessuno-la-storia-vera-dietro-i-play-rocky/",
     "https://movieplayer.it/news/avengers-secret-wars-non-rinviato-fratelli-russo-sicuri-data-uscita_172620/",
     "https://www.badtaste.it/articoli/re-carlo-e-idris-elba-il-nuovo-film-netflix-svela-il-vero-retroscena-della-loro-inaspettata-amicizia",
     "https://www.screenweek.it/not-alone-il-trailer-finale-del-film-illumination/",
     "https://www.badtaste.it/articoli/la-cena-di-natale-come-finisce-il-film-con-riccardo-scamarcio-cosa-accade-dopo-la-vigilia",
-    "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-tra-antiche-mura-montagne-innevate-e-un-curioso-retroscena-su-lillo"
+    "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-tra-antiche-mura-montagne-innevate-e-un-curioso-retroscena-su-lillo",
+    "https://www.badtaste.it/articoli/christmas-doomsday-guida-semiseria-alla-sopravvivenza-del-multiverso-nei-film-di-natale"
   ],
   "curiosita": [
+    "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka",
     "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set",
+    "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-780mila-litri-di-cioccolato-finto-e-40-scoiattoli-addestrati-i-segreti-del-film-di-burton",
     "https://www.badtaste.it/articoli/salute-dove-stato-girato-la-regione-che-forse-non-esiste-fa-da-sfondo-al-nuovo-film-italiano-di-natale",
     "https://www.cineblog.it/post/trieste-film-festival-premi-sncci-2026",
-    "https://www.badtaste.it/articoli/improvvisamente-a-natale-mi-sposo-come-finisce-il-film-con-diego-abatantuono-la-verita-su-serena-e-il-destino-delle-nozze",
-    "https://www.badtaste.it/articoli/avengers-doomsday-gli-account-social-anticipano-secret-wars-e-confermano-alcune-teorie-dei-fan",
-    "https://www.badtaste.it/articoli/tra-seven-e-jackie-brown-su-netflix-brad-pitt-e-un-antieroe-tra-oscar-violenza-e-segreti-di-hollywood"
+    "https://www.badtaste.it/articoli/improvvisamente-a-natale-mi-sposo-come-finisce-il-film-con-diego-abatantuono-la-verita-su-serena-e-il-destino-delle-nozze"
   ],
   "passato": [
     "https://www.badtaste.it/articoli/addio-a-gerardo-scala-morto-lattore-di-cosi-parlo-bellavista-aveva-77-anni",
@@ -187,97 +186,296 @@
     "https://movieplayer.it/news/uomini-donne-armando-barbara-giorgia-elimina-raffaele_172599/"
   ],
   "altre": [
-    "https://www.screenweek.it/the-exorcist-i-martiri-secondo-trailer-ufficiale-del-film/",
-    "https://www.everyeye.it/notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-918173.html",
+    "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
     "https://www.screenweek.it/follemente-capitolo-ii-il-teaser-trailer-del-film-di-paolo-genovese/",
     "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
-    "https://www.screenweek.it/the-legend-of-zelda-trailer-ufficiale-del-film-sony-pictures/",
     "https://www.screenweek.it/elsinore-il-trailer-italiano-del-film-con-andrew-scott-e-oliva-colman/",
-    "https://www.badtaste.it/articoli/bentornati-al-sud-dove-stato-girato-castellabate-e-le-altre-location-con-scorci-mozzafiato",
-    "https://www.badtaste.it/articoli/jumanji-ma-vestito-a-festa-su-prime-video-lavventura-di-the-rock-e-chris-evans-per-salvare-il-natale",
+    "https://www.everyeye.it/notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-918173.html",
     "https://www.screenweek.it/dieci-film-che-potreste-non-avere-visto-nel-2026/",
-    "https://www.badtaste.it/articoli/christmas-doomsday-guida-semiseria-alla-sopravvivenza-del-multiverso-nei-film-di-natale"
+    "https://www.badtaste.it/articoli/non-ci-resta-che-piangere-dove-stato-girato-il-film-con-troisi-e-benigni-la-spiaggia-nasconde-una-sorpresa-in-maremma",
+    "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-con-lillo-il-suggestivo-borgo-laziale-che-si-trasforma-in-un-villaggio-di-natale",
+    "https://www.badtaste.it/articoli/bentornati-al-sud-dove-stato-girato-castellabate-e-le-altre-location-con-scorci-mozzafiato",
+    "https://www.badtaste.it/articoli/jumanji-ma-vestito-a-festa-su-prime-video-lavventura-di-the-rock-e-chris-evans-per-salvare-il-natale"
   ],
   "accaddeOggi": [
     {
-      "tmdbId": 71688,
-      "titolo": "The Iron Lady",
-      "originale": "The Iron Lady",
-      "anno": "2011",
-      "anniFa": 15,
-      "data": "2011-12-26",
-      "poster": "/fx7wpKXOht7WOkeOslvErbrf69Q.jpg",
-      "backdrop": "/8VNXR8SNkz1QiMVmxDkRowvq61r.jpg",
-      "voto": 6.4,
-      "votanti": 1958,
+      "tmdbId": 855,
+      "titolo": "Black Hawk Down - Black Hawk abbattuto",
+      "originale": "Black Hawk Down",
+      "anno": "2001",
+      "anniFa": 25,
+      "data": "2001-12-28",
+      "poster": "/meEHfiL2YaFZdMO2pfq3P9yJCtA.jpg",
+      "backdrop": "/7jaNOECZG8uS1tlq69HsY5xY8P9.jpg",
+      "voto": 7.4,
+      "votanti": 6824,
       "generi": [
-        "Storia",
-        "Dramma"
+        "Azione",
+        "Guerra",
+        "Storia"
       ],
-      "trama": "Chester Square, oggi. L'ottantenne Margaret Thatcher, ex Primo Ministro britannico, affetta da una crescente demenza senile, parla con il marito Denis, morto da anni, mentre resiste alla necessità di liberarsi del guarda",
-      "approssimato": false,
+      "trama": "3 ottobre 1993: nel cuore di una Mogadiscio distrutta dalla guerra civile, una missione di una manciata di minuti si trasforma nella più grande tragedia della storia militare americana dopo il Vietnam. 18 ore di massacro",
+      "approssimato": true,
       "filmId": null
     },
     {
-      "tmdbId": 5279,
-      "titolo": "Gosford Park",
-      "originale": "Gosford Park",
-      "anno": "2001",
-      "anniFa": 25,
-      "data": "2001-12-26",
-      "poster": "/1Vd2bde3Em9QnKushkWz0oHwchV.jpg",
-      "backdrop": "/936dZMmlCejiIzDe5jWsxdTSoOf.jpg",
-      "voto": 6.8,
+      "tmdbId": 1633,
+      "titolo": "Pomodori verdi fritti alla fermata del treno",
+      "originale": "Fried Green Tomatoes",
+      "anno": "1991",
+      "anniFa": 35,
+      "data": "1991-12-27",
+      "poster": "/neCe2O9j3u0lEvgPzCXaiFgUzH9.jpg",
+      "backdrop": "/dSWpzj2ar076se4rcE6ZczgZR0N.jpg",
+      "voto": 7.7,
+      "votanti": 1573,
+      "generi": [
+        "Dramma",
+        "Commedia"
+      ],
+      "trama": "Evelyn, sovrappeso e frustrata dall'indifferenza del marito, fa amicizia in un ospizio con l'anziana Ninny che le racconta, a puntate, una storia di molti anni addietro con protagoniste due amiche, Idgy e Ruth, in un bar",
+      "approssimato": true,
+      "filmId": null
+    },
+    {
+      "tmdbId": 259695,
+      "titolo": "La legge della notte",
+      "originale": "Live by Night",
+      "anno": "2016",
+      "anniFa": 10,
+      "data": "2016-12-25",
+      "poster": "/7UktSbwrMgSoU5Q2c5t7Xm6ygEs.jpg",
+      "backdrop": "/8OCo2aJRWcdnzKkzqplP1V0sgYU.jpg",
+      "voto": 6.3,
+      "votanti": 1472,
+      "generi": [
+        "Crime",
+        "Dramma",
+        "Storia"
+      ],
+      "trama": "Ambientato nei ruggenti anni ’20 quando il proibizionismo non riesce a fermare il fiume d’alcool che invade gli speakeasy della mala. Chiunque con abbastanza ambizione e nervi saldi ha l’opportunità di ottenere rapidamen",
+      "approssimato": true,
+      "filmId": null
+    },
+    {
+      "tmdbId": 1630,
+      "titolo": "Larry Flynt - Oltre lo scandalo",
+      "originale": "The People vs. Larry Flynt",
+      "anno": "1996",
+      "anniFa": 30,
+      "data": "1996-12-25",
+      "poster": "/j6xSib3dazFv9apjgb8mkQ8pmCq.jpg",
+      "backdrop": "/ui8D8I4YKWVs85YR5Dupnv7ykTT.jpg",
+      "voto": 7,
       "votanti": 1347,
       "generi": [
-        "Dramma",
-        "Mistero",
-        "Thriller"
+        "Dramma"
       ],
-      "trama": "In Inghilterra, nel 1932, Sir William McCordie organizza, presso la propria sfarzosa tenuta di Gosford Park, un fine settimana di festa ricco di invitati. In quel frangente vine commesso un delitto: occorre trovare il re",
-      "approssimato": false,
+      "trama": "È la storia vera di Larry Flynt, ancora vivente (fa un'apparizione nei panni di un giudice di Cincinnati) che, uscito da un'infanzia contadina povera, diventa gestore di locali di spogliarello e negli anni '70 direttore ",
+      "approssimato": true,
       "filmId": null
     },
     {
-      "tmdbId": 1365,
-      "titolo": "Monster's Ball - L'ombra della vita",
-      "originale": "Monster's Ball",
-      "anno": "2001",
-      "anniFa": 25,
-      "data": "2001-12-26",
-      "poster": "/6vYetvdmTsK4oGQZnskCtRjBqU1.jpg",
-      "backdrop": "/2lZYvShWuVThLM6Oo8zfakdBMqw.jpg",
-      "voto": 6.8,
-      "votanti": 1159,
+      "tmdbId": 2742,
+      "titolo": "Il pasto nudo",
+      "originale": "Naked Lunch",
+      "anno": "1991",
+      "anniFa": 35,
+      "data": "1991-12-27",
+      "poster": "/m7Wbyq6EywWH5OCptm6YbjBT6s3.jpg",
+      "backdrop": "/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
+      "voto": 7,
+      "votanti": 1303,
       "generi": [
-        "Dramma",
-        "Romance"
+        "Crime",
+        "Dramma"
       ],
-      "trama": "Hans Grotowski lavora nel braccio della morte di una prigione della Georgia, come suo padre prima di lui e come suo figlio Sonny che è stato assunto da poco. I Grotowski sono profondamente razzisti. La moglie di Hans si ",
-      "approssimato": false,
+      "trama": "Bill Lee si ritrova a seguire la moglie nella dipendenza dalla polvere che usa per sterminare gli insetti. Dopo averla uccisa accidentalmente, precipita in un'esistenza allucinata in cui si immagina come un agente segret",
+      "approssimato": true,
       "filmId": null
     },
     {
-      "tmdbId": 14320,
-      "titolo": "Grandi speranze",
-      "originale": "Great Expectations",
-      "anno": "1946",
-      "anniFa": 80,
-      "data": "1946-12-26",
-      "poster": "/wsANkcBHAc1LFTk4O0gvBspDiyg.jpg",
-      "backdrop": "/5SdVucbeGF5xAHT496uPRPZVJD6.jpg",
-      "voto": 7.3,
-      "votanti": 399,
+      "tmdbId": 1125,
+      "titolo": "Dreamgirls",
+      "originale": "Dreamgirls",
+      "anno": "2006",
+      "anniFa": 20,
+      "data": "2006-12-25",
+      "poster": "/aFcTh5cdKESoQ521S2uYOKeDfRL.jpg",
+      "backdrop": "/8wYluVq5AVXhnFFMhUYD9D4rTz5.jpg",
+      "voto": 6.7,
+      "votanti": 1142,
       "generi": [
         "Dramma",
-        "Romance"
+        "Musica"
       ],
-      "trama": "Allevato dalla cupa Miss Havisham, il giovane Pip riesce ad entrare nella migliore società grazie al lascito di uno sconosciuto benefattore. Ritrova qui Estella, conosciuta ai tempi della sua disgraziata infanzia, ma sop",
-      "approssimato": false,
+      "trama": "La storia delle Dreamettes, un promettente trio di cantanti nere il cui talento viene scoperto da un ambiguo manager che offre loro la possibilità di diventare le coriste di un celebre cantante. Nonostante la popolarità ",
+      "approssimato": true,
       "filmId": null
     }
   ],
   "trailer": [
+    {
+      "tmdbId": 1003596,
+      "imdbId": "tt21357150",
+      "title": "Avengers: Doomsday",
+      "originalTitle": "Avengers: Doomsday",
+      "release": "2026-12-16",
+      "releaseFonte": "IT",
+      "genres": [
+        "Fantascienza",
+        "Azione",
+        "Avventura"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 151,
+      "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
+      "tagline": null,
+      "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+      "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "director": "Joe Russo",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd"
+      ],
+      "castDetail": [
+        {
+          "name": "Robert Downey Jr.",
+          "character": "Victor von Doom",
+          "profile": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+        },
+        {
+          "name": "Chris Evans",
+          "character": "Steve Rogers",
+          "profile": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+        },
+        {
+          "name": "Chris Hemsworth",
+          "character": "Thor",
+          "profile": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+        },
+        {
+          "name": "Pedro Pascal",
+          "character": "Reed Richards / Mr. Fantastic",
+          "profile": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
+        },
+        {
+          "name": "Paul Rudd",
+          "character": "Scott Lang / Ant-Man",
+          "profile": "/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
+        },
+        {
+          "name": "Anthony Mackie",
+          "character": "Sam Wilson / Captain America",
+          "profile": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Yelena Belova",
+          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        },
+        {
+          "name": "Vanessa Kirby",
+          "character": "Sue Storm / Invisible Woman",
+          "profile": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
+        }
+      ],
+      "tmdbRating": 6.6,
+      "tmdbVotes": 1421,
+      "popularity": 1120.0965,
+      "trailer": "https://www.youtube.com/watch?v=MZGapaVVriE",
+      "youtube": "MZGapaVVriE",
+      "trailerTipo": "Teaser",
+      "trailerLingua": "en",
+      "trailerPubblicato": "2026-12-26T18:56:02.000Z",
+      "origine": "trending"
+    },
+    {
+      "tmdbId": 1260649,
+      "imdbId": "tt26735127",
+      "title": "Jumanji: Open World",
+      "originalTitle": "Jumanji: Open World",
+      "release": "2026-12-25",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
+        "Commedia",
+        "Fantasy",
+        "Azione"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 121,
+      "plot": "",
+      "tagline": null,
+      "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
+      "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+      "director": "Jake Kasdan",
+      "cast": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black",
+        "Karen Gillan",
+        "Alex Wolff"
+      ],
+      "castDetail": [
+        {
+          "name": "Dwayne Johnson",
+          "character": "Dr. Smolder Bravestone",
+          "profile": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+        },
+        {
+          "name": "Kevin Hart",
+          "character": "Franklin 'Mouse' Finbar",
+          "profile": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
+        },
+        {
+          "name": "Jack Black",
+          "character": "Professor Sheldon 'Shelly' Oberon",
+          "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+        },
+        {
+          "name": "Karen Gillan",
+          "character": "Ruby Roundhouse",
+          "profile": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
+        },
+        {
+          "name": "Alex Wolff",
+          "character": "Spencer Gilpin",
+          "profile": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
+        },
+        {
+          "name": "Morgan Turner",
+          "character": "Martha Kaply",
+          "profile": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
+        },
+        {
+          "name": "Madison Iseman",
+          "character": "Bethany",
+          "profile": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
+        },
+        {
+          "name": "Ser'Darius Blain",
+          "character": "Anthony 'Fridge' Johnson",
+          "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
+        }
+      ],
+      "tmdbRating": 7.35,
+      "tmdbVotes": 60,
+      "popularity": 131.7209,
+      "trailer": "https://www.youtube.com/watch?v=5wFPepAUR3c",
+      "youtube": "5wFPepAUR3c",
+      "trailerTipo": "Teaser",
+      "trailerLingua": "en",
+      "trailerPubblicato": "2026-12-25T09:00:32.000Z",
+      "origine": "trending"
+    },
     {
       "tmdbId": 1300926,
       "imdbId": "tt32557122",
@@ -352,15 +550,15 @@
           "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
         }
       ],
-      "tmdbRating": 7.5,
-      "tmdbVotes": 8,
+      "tmdbRating": 7.4,
+      "tmdbVotes": 9,
       "popularity": 47.8618,
       "trailer": "https://www.youtube.com/watch?v=s4juc20KaWc",
       "youtube": "s4juc20KaWc",
       "trailerTipo": "Teaser",
       "trailerLingua": "en",
       "trailerPubblicato": "2026-12-24T21:00:11.000Z",
-      "origine": "trending"
+      "origine": "in arrivo"
     },
     {
       "tmdbId": 621304,
@@ -524,86 +722,6 @@
       "origine": "in arrivo"
     },
     {
-      "tmdbId": 1003596,
-      "imdbId": "tt21357150",
-      "title": "Avengers: Doomsday",
-      "originalTitle": "Avengers: Doomsday",
-      "release": "2026-12-16",
-      "releaseFonte": "IT",
-      "genres": [
-        "Fantascienza",
-        "Azione",
-        "Avventura"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 151,
-      "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
-      "tagline": null,
-      "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-      "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "director": "Joe Russo",
-      "cast": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Paul Rudd"
-      ],
-      "castDetail": [
-        {
-          "name": "Robert Downey Jr.",
-          "character": "Victor von Doom",
-          "profile": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
-        },
-        {
-          "name": "Chris Evans",
-          "character": "Steve Rogers",
-          "profile": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
-        },
-        {
-          "name": "Chris Hemsworth",
-          "character": "Thor",
-          "profile": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
-        },
-        {
-          "name": "Pedro Pascal",
-          "character": "Reed Richards / Mr. Fantastic",
-          "profile": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-        },
-        {
-          "name": "Paul Rudd",
-          "character": "Scott Lang / Ant-Man",
-          "profile": "/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
-        },
-        {
-          "name": "Anthony Mackie",
-          "character": "Sam Wilson / Captain America",
-          "profile": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
-        },
-        {
-          "name": "Florence Pugh",
-          "character": "Yelena Belova",
-          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
-        },
-        {
-          "name": "Vanessa Kirby",
-          "character": "Sue Storm / Invisible Woman",
-          "profile": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
-        }
-      ],
-      "tmdbRating": 6.58,
-      "tmdbVotes": 1383,
-      "popularity": 1120.0965,
-      "trailer": "https://www.youtube.com/watch?v=wIM2L_3ENKk",
-      "youtube": "wIM2L_3ENKk",
-      "trailerTipo": "Teaser",
-      "trailerLingua": "en",
-      "trailerPubblicato": "2026-12-23T12:30:23.000Z",
-      "origine": "trending"
-    },
-    {
       "tmdbId": 1170608,
       "imdbId": "tt31378509",
       "title": "Dune - Parte tre",
@@ -675,13 +793,94 @@
         }
       ],
       "tmdbRating": 7.442,
-      "tmdbVotes": 763,
+      "tmdbVotes": 782,
       "popularity": 329.9397,
       "trailer": "https://www.youtube.com/watch?v=taN2eGogGWI",
       "youtube": "taN2eGogGWI",
       "trailerTipo": "Teaser",
       "trailerLingua": "en",
       "trailerPubblicato": "2026-12-22T15:00:29.000Z",
+      "origine": "trending"
+    },
+    {
+      "tmdbId": 1177369,
+      "imdbId": "tt29873948",
+      "title": "The Legend of Zelda",
+      "originalTitle": "The Legend of Zelda",
+      "release": "2027-04-29",
+      "releaseFonte": "IT",
+      "genres": [
+        "Azione",
+        "Avventura",
+        "Fantasy"
+      ],
+      "countries": [
+        "Giappone",
+        "USA"
+      ],
+      "runtime": null,
+      "plot": "",
+      "tagline": "Saggezza. Forza. Coraggio.",
+      "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
+      "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
+      "director": "Wes Ball",
+      "cast": [
+        "Benjamin Evan Ainsworth",
+        "Bo Bragason",
+        "Uli Latukefu",
+        "Dichen Lachman",
+        "Simon Helberg"
+      ],
+      "castDetail": [
+        {
+          "name": "Benjamin Evan Ainsworth",
+          "character": "Link",
+          "profile": "/y3AxpGZ2RkBIZmguo3DUH9jh64i.jpg"
+        },
+        {
+          "name": "Bo Bragason",
+          "character": "Princess Zelda",
+          "profile": "/vJzgeYUitRuSigGVs4adJuoYaV2.jpg"
+        },
+        {
+          "name": "Uli Latukefu",
+          "character": "Ganondorf",
+          "profile": "/m0wqEqbNrWkZ5vh6EZKliu86wgY.jpg"
+        },
+        {
+          "name": "Dichen Lachman",
+          "character": "Impa",
+          "profile": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
+        },
+        {
+          "name": "Simon Helberg",
+          "character": "Beedle",
+          "profile": "/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg"
+        },
+        {
+          "name": "Sam Neill",
+          "character": "King Rhoam",
+          "profile": "/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+        },
+        {
+          "name": "Yvonne Strahovski",
+          "character": "",
+          "profile": "/giUmbTd2Kw5BSWHHSFLgVjJqIGl.jpg"
+        },
+        {
+          "name": "Lydia Peckham",
+          "character": "",
+          "profile": "/tcBJklZSsP2JuQIYataJHW3pJXE.jpg"
+        }
+      ],
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "popularity": 33.3991,
+      "trailer": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+      "youtube": "yW3DHx51x-o",
+      "trailerTipo": "Trailer",
+      "trailerLingua": "en",
+      "trailerPubblicato": "2026-12-22T14:15:19.000Z",
       "origine": "trending"
     }
   ],
@@ -720,6 +919,134 @@
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
+    },
+    {
+      "link": "https://fumettologica.it/2026/12/the-legend-of-zelda-film-trailer-uscita-italia/",
+      "titolo": "Il trailer e la data di uscita italiana del film di The Legend of Zelda",
+      "sommario": "Il primo trailer del film live action tratto dalla serie di videogiochi di Nintendo, diretto da Wes Ball e in uscita nei cinema italiani il 29 aprile 2027. Il trailer e la data di uscita italiana del film di The Legend of Zelda leggi l’articolo su Fumettologica .",
+      "fonte": "Fumettologica",
+      "lingua": "it",
+      "data": "2026-12-22T15:01:19.000Z",
+      "immagine": "https://fumettologica.it/wp-content/uploads/2026/12/the-legend-of-zelda-film-2027-trailer-670x377.webp",
+      "categorie": [
+        "Cinema",
+        "News",
+        "Videogiochi",
+        "Nintendo",
+        "The legend of Zelda",
+        "Wes Ball"
+      ],
+      "soggetti": [
+        {
+          "nome": "The Legend of Zelda",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1177369,
+          "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
+          "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "The Legend of Zelda",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 7.8,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.799Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.screenweek.it/the-legend-of-zelda-trailer-ufficiale-del-film-sony-pictures/",
+      "titolo": "The Legend of Zelda: trailer ufficiale del film Sony Pictures",
+      "sommario": "",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-22T14:48:12.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/YnJD-dF5_z4.jpg",
+      "categorie": [
+        "Trailer & Video"
+      ],
+      "soggetti": [
+        {
+          "nome": "The Legend of Zelda",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1177369,
+          "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
+          "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "The Legend of Zelda",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 7.7,
+      "riprese": 0,
+      "vistoIl": "2026-12-22T17:12:13.860Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/i-play-rocky-film-stallone-farrelly",
+      "titolo": "I Play Rocky, Farrelly racconta il mito dietro le quinte di Stallone",
+      "sommario": "I Play Rocky racconta la vera storia di Sylvester Stallone che rifiutò 50.000 dollari pur di recitare nel suo capolavoro. Il film di Farrelly al Toronto Film Festival 202",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-26T22:44:29.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/7bc13238b005462b8d12f0c155099a9e.webp",
+      "categorie": [
+        "Curiosità"
+      ],
+      "soggetti": [
+        {
+          "nome": "Rocky sono io",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1286656,
+          "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+          "poster": "/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Sylvester Stallone",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Rocky sono io",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 7.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.727Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
     },
     {
       "link": "https://www.screenweek.it/cinquantanni-fa-non-ci-credeva-nessuno-la-storia-vera-dietro-i-play-rocky/",
@@ -762,7 +1089,7 @@
       "soggettoTipo": "film",
       "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 7.6,
+      "rilievo": 6.8,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:52:28.929Z",
       "it": null,
@@ -784,7 +1111,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 7.4,
+      "rilievo": 6.6,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:52:28.995Z",
       "it": null,
@@ -806,9 +1133,81 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 7.3,
+      "rilievo": 6.5,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:52:28.939Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka",
+      "titolo": "La Fabbrica di Cioccolato, Johnny Depp e il segreto di Roald Dahl: l'ispirazione nascosta dietro il mondo di Wonka",
+      "sommario": "Scopri l'ispirazione reale de La fabbrica di cioccolato, il film del 2005 con Johnny Depp: i ricordi d'infanzia di Roald Dahl dietro il mondo di Willy Wonka.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T18:00:58.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIzXC8xMlwvYWFhYWJ2bWNyazN3a3MwYWxha21mbmJ3b3lndXBzenVtNHJ4em9xbGhpYnBrbTBuZTc5aG1yaXViZHBxbmxzNGlneHJrdzI4enRzdWJhb2V5bm9kOXFrcGV5ZnJsdXlhejhudXh0dW0uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=d282774acd8c71113580173f1e439f3d5c681c2538df2048bc9187ac005702a9",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Johnny Depp",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Johnny Depp",
+      "soggettoTipo": "attore",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 6.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.751Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/mappe-immense-sessioni-brevi-8-gdr-open-world-pensati-chi-zero-libero-918561.html",
+      "titolo": "Mappe immense, sessioni brevi: 8 GDR Open World pensati per chi ha zero tempo libero",
+      "sommario": "Gli open world possono adattarsi anche a sessioni brevi: giochi diversi permettono di esplorare e progredire seguendo i propri ritmi. Non servono serate intere davanti allo schermo per godersi un buon open world . Alcuni giochi riescono a offrire un senso di progressione anche con sessioni piuttosto brevi, permettendo ",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-26T09:43:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/mappe-immense-sessioni-brevi-8-gdr-open-world-pensati-chi-zero-libero-v6-918561-800x600.webp",
+      "categorie": [
+        "The Legend of Zelda Breath of the Wild"
+      ],
+      "soggetti": [
+        {
+          "nome": "The Legend of Zelda",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": 1177369,
+          "backdrop": "/rQZ8OYKeZFFMktP2t1vhfPd89cr.jpg",
+          "poster": "/w069iIxjzkjfgGuYmzL25EFooFU.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "The Legend of Zelda",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 6.1,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.773Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -841,7 +1240,7 @@
       "soggettoTipo": "attore",
       "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 6.8,
+      "rilievo": 6,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:52:28.939Z",
       "it": null,
@@ -900,7 +1299,7 @@
           "inTitolo": true,
           "filmId": null,
           "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
           "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "profilo": null,
           "trend": true,
@@ -914,41 +1313,6 @@
       "rilievo": 6,
       "riprese": 0,
       "vistoIl": "2026-12-24T12:12:13.366Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-sarebbe-dovuto-essere-kang-dynasty-perche-cambiato_172604/",
-      "titolo": "Avengers: Doomsday sarebbe dovuto essere The Kang Dynasty: perché è cambiato?",
-      "sommario": "Kevin Feige ha fatto chiarezza sulle circostanze che hanno portato alla trasformazione di Avengers: The Kang Dynasty in Doomsday, rivelando che l'interesse per il Dottor Destino era maturato prima del licenziamento di Jonathan Majors. Kang il Conquistatore avrebbe dovuto raccogliere l'eredità di Thanos, diventando il g",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-23T12:00:51.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2025/07/11/robert-downey-jr-presentazione-avengers-doomsday_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 6,
-      "riprese": 0,
-      "vistoIl": "2026-12-23T16:50:59.836Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -990,67 +1354,6 @@
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
-      "titolo": "ILL: un Natale da paura con il nuovo trailer dell'horror in arrivo nel 2027",
-      "sommario": "Team Clout riapre una finestra sulla dimensione a tinte splatter di ILL con uno spaventoso trailer natalizio che ci dà appuntamento al 2027 La violenza allo stato puro dell'ultimo video di ILL fa il paio con le spaventose emozioni restituite dal nuovo trailer confezionato dal Team Clout per augurare buone feste a tutti",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T18:44:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/ill-natale-paura-trailer-dell-horror-arrivo-2027-v3-918526-800x600.webp",
-      "categorie": [
-        "ILL"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.1,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T11:30:31.922Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
-      "titolo": "Capcom, è ora di lasciarci alle spalle Street Fighter e dare vita a Darkstalkers 4!",
-      "sommario": "L'iconico Picchiaduro a base di demoni e vampiri manca dalle scene con un nuovo episodio da quasi 30 anni: è ora di tornare in scena. Street Fighter rappresenta l'eccellenza di casa Capcom : Street Fighter 6 è arrivato all'Anno 4 e in generale è considerato uno dei migliori Picchiaduro in assoluto di questa generazione",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T22:12:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-v5-914953-800x600.webp",
-      "categorie": [
-        "Street Fighter 6"
-      ],
-      "soggetti": [
-        {
-          "nome": "Street Fighter",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1153576",
-          "tmdbId": 1153576,
-          "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-          "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Street Fighter",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 4.9,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T11:30:31.916Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
     },
     {
       "link": "https://www.screenweek.it/jumanji-open-world-il-gioco-invade-il-mondo-reale/",
@@ -1225,6 +1528,168 @@
       "fotoCercata": false
     },
     {
+      "link": "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
+      "titolo": "ILL: un Natale da paura con il nuovo trailer dell'horror in arrivo nel 2027",
+      "sommario": "Team Clout riapre una finestra sulla dimensione a tinte splatter di ILL con uno spaventoso trailer natalizio che ci dà appuntamento al 2027 La violenza allo stato puro dell'ultimo video di ILL fa il paio con le spaventose emozioni restituite dal nuovo trailer confezionato dal Team Clout per augurare buone feste a tutti",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-25T18:44:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/ill-natale-paura-trailer-dell-horror-arrivo-2027-v3-918526-800x600.webp",
+      "categorie": [
+        "ILL"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 4.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T11:30:31.922Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
+      "titolo": "Capcom, è ora di lasciarci alle spalle Street Fighter e dare vita a Darkstalkers 4!",
+      "sommario": "L'iconico Picchiaduro a base di demoni e vampiri manca dalle scene con un nuovo episodio da quasi 30 anni: è ora di tornare in scena. Street Fighter rappresenta l'eccellenza di casa Capcom : Street Fighter 6 è arrivato all'Anno 4 e in generale è considerato uno dei migliori Picchiaduro in assoluto di questa generazione",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-25T22:12:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-v5-914953-800x600.webp",
+      "categorie": [
+        "Street Fighter 6"
+      ],
+      "soggetti": [
+        {
+          "nome": "Street Fighter",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1153576",
+          "tmdbId": 1153576,
+          "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+          "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Street Fighter",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 4.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T11:30:31.916Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/fatman-dove-e-stato-girato-il-film-con-mel-gibson-il-natale-piu-insolito-prende-vita-tra-i-paesaggi-innevati",
+      "titolo": "Fatman, dove è stato girato il film con Mel Gibson: il Natale più insolito prende vita tra i paesaggi innevati",
+      "sommario": "Scopri dove è stato girato Fatman - Caccia mortale a Babbo Natale con Mel Gibson: tutte le location tra Canada e Stati Uniti.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T19:30:21.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMjFcL0ZhdG1hbi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=8a0856a272336f463cb59c5060c72484165cb1ca9545143c80dff746a2047173",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 4,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.739Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/2-fast-2-furious-le-auto-piu-iconiche-del-film-con-paul-walker-tutti-i-modelli-protagonisti-del-cult",
+      "titolo": "2 Fast 2 Furious, le auto più iconiche del film con Paul Walker: tutti i modelli protagonisti del cult",
+      "sommario": "Scopri le auto più iconiche di 2 Fast 2 Furious, dalla Nissan Skyline di Paul Walker alla Honda S2000 di Suki: tutti i modelli del film cult.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T19:00:23.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMTVcLzItRmFzdC0yLWZ1cmlvcy5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=53367b21bf2353188cf5231e3d8a608848b357e25c4391407d1d00f4a53ba638",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 4,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.740Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-780mila-litri-di-cioccolato-finto-e-40-scoiattoli-addestrati-i-segreti-del-film-di-burton",
+      "titolo": "La Fabbrica di Cioccolato, 780mila litri di cioccolato finto e 40 scoiattoli addestrati: i segreti del film di Burton",
+      "sommario": "Scopri i retroscena de La fabbrica di cioccolato: dagli scoiattoli addestrati ai 165 Umpa Lumpa interpretati da un solo attore.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T18:30:50.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIyXC8xMlwvbGEtZmFiYnJpY2EtZGktY2lvY2NvbGF0by1jaGFybGllLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=918a2bdf2d5dc691a3e772ecca5cfced8ef3760166283ac9b37df2cfdf5e18b6",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 4,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.741Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-sarebbe-dovuto-essere-kang-dynasty-perche-cambiato_172604/",
+      "titolo": "Avengers: Doomsday sarebbe dovuto essere The Kang Dynasty: perché è cambiato?",
+      "sommario": "Kevin Feige ha fatto chiarezza sulle circostanze che hanno portato alla trasformazione di Avengers: The Kang Dynasty in Doomsday, rivelando che l'interesse per il Dottor Destino era maturato prima del licenziamento di Jonathan Majors. Kang il Conquistatore avrebbe dovuto raccogliere l'eredità di Thanos, diventando il g",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-23T12:00:51.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2025/07/11/robert-downey-jr-presentazione-avengers-doomsday_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 4,
+      "riprese": 0,
+      "vistoIl": "2026-12-23T16:50:59.836Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
       "link": "https://www.badtaste.it/articoli/re-carlo-e-idris-elba-il-nuovo-film-netflix-svela-il-vero-retroscena-della-loro-inaspettata-amicizia",
       "titolo": "Re Carlo e Idris Elba: il nuovo film Netflix svela il vero retroscena della loro inaspettata amicizia",
       "sommario": "Re Carlo e Idris Elba, Netflix racconta il loro legame speciale e le 1.500 sterline che cambiarono il futuro dell'attore.",
@@ -1238,7 +1703,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 4.4,
+      "rilievo": 3.7,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:52:28.937Z",
       "it": null,
@@ -1260,138 +1725,9 @@
       "soggettoTipo": "nessuno",
       "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 4.1,
+      "rilievo": 3.3,
       "riprese": 0,
       "vistoIl": "2026-12-26T11:30:31.935Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/",
-      "titolo": "Clint Eastwood ha diretto un western sottovalutato che sembra un horror: il suo protagonista è un fantasma?",
-      "sommario": "L'attore e regista, scomparso a 96 anni, ha esplorato il lato più oscuro del West in due film che mescolano il western con atmosfere misteriose e suggestioni soprannaturali. Tra i tanti generi attraversati da Clint Eastwood (scomparso nella notte tra il 22 e il 23 dicembre a 96 anni) nel corso della sua lunghissima car",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-23T12:00:05.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/23/2zmf97ywcr2qfozpdbpyegjsuzy_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Clint Eastwood",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Clint Eastwood",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 4,
-      "riprese": 0,
-      "vistoIl": "2026-12-23T16:50:59.837Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/jumanji-open-world-dove-stato-girato-le-hawaii-e-il-ritorno-in-una-giungla-che-nasconde-una-sorpresa",
-      "titolo": "Jumanji: Open World, dov'è stato girato? Le Hawaii e il ritorno in una giungla che nasconde una sorpresa",
-      "sommario": "Jumanji Open World, da Los Angeles alle Hawaii, ecco le location dell'ultimo film con Dwayne Johnson.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T13:00:13.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk2OTdcL1VuYS1zY2VuYS1kaS1KdW1hbmppLU9wZW4tV29ybGQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=e4b5beae45dfcb758b662505f5650e7f043b610114f236358561f062416d3a13",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Jumanji: Open World",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1260649,
-          "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-          "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Jumanji: Open World",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.9000000000000004,
-      "riprese": 0,
-      "vistoIl": "2026-12-25T16:49:33.089Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-918173.html",
-      "titolo": "Hadouken! My Play Watch trasforma l'orologio in una mini sala giochi da polso con Street Fighter 2",
-      "sommario": "Un gadget da polso che unisce stile rétro e funzioni essenziali: la nuova proposta a tema Street Fighter II punta sulla nostalgia dei fan. Se My Play Watch ATARI vi è piaciuto, questa versione dell'orologio a tema Street Fighter II vi farà impazzire. My Play Watch ha infatti da poco lanciato sul mercato un nuovo orolog",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T10:03:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-v8-918173-800x600.webp",
-      "categorie": [
-        "Retrogaming"
-      ],
-      "soggetti": [
-        {
-          "nome": "Street Fighter",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1153576",
-          "tmdbId": 1153576,
-          "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-          "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Street Fighter",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.9,
-      "riprese": 0,
-      "vistoIl": "2026-12-25T16:49:33.058Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/mad-max-incontra-il-far-west-su-prime-video-un-film-brutale-tra-corse-mortali-e-guerre-per-la-sopravvivenza",
-      "titolo": "Taken al femminile: su Prime Video, il nuovo film in cui una madre diventa un'arma letale",
-      "sommario": "Milla Jovovich è una madre pronta a tutto in un film d'azione su Prime Video tra rapimenti, inseguimenti e vendetta.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T07:00:14.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk3ODNcL1VuYS1zY2VuYS1kaS1Qcm90ZWN0b3IuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=adfcfaf4ffd699d47eff5de4fbccba03c0e3e455ba3649aa1df71418d2090bf5",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.8,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T11:30:31.950Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1440,30 +1776,6 @@
       "rilievo": 3.2,
       "riprese": 0,
       "vistoIl": "2026-12-24T01:50:51.393Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.screenweek.it/the-legend-of-zelda-trailer-ufficiale-del-film-sony-pictures/",
-      "titolo": "The Legend of Zelda: trailer ufficiale del film Sony Pictures",
-      "sommario": "",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-22T14:48:12.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/YnJD-dF5_z4.jpg",
-      "categorie": [
-        "Trailer & Video"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-22T17:12:13.860Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1608,6 +1920,159 @@
       "fotoCercata": true
     },
     {
+      "link": "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/",
+      "titolo": "Clint Eastwood ha diretto un western sottovalutato che sembra un horror: il suo protagonista è un fantasma?",
+      "sommario": "L'attore e regista, scomparso a 96 anni, ha esplorato il lato più oscuro del West in due film che mescolano il western con atmosfere misteriose e suggestioni soprannaturali. Tra i tanti generi attraversati da Clint Eastwood (scomparso nella notte tra il 22 e il 23 dicembre a 96 anni) nel corso della sua lunghissima car",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-23T12:00:05.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/23/2zmf97ywcr2qfozpdbpyegjsuzy_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Clint Eastwood",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Clint Eastwood",
+      "soggettoTipo": "attore",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2,
+      "riprese": 0,
+      "vistoIl": "2026-12-23T16:50:59.837Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/jumanji-open-world-dove-stato-girato-le-hawaii-e-il-ritorno-in-una-giungla-che-nasconde-una-sorpresa",
+      "titolo": "Jumanji: Open World, dov'è stato girato? Le Hawaii e il ritorno in una giungla che nasconde una sorpresa",
+      "sommario": "Jumanji Open World, da Los Angeles alle Hawaii, ecco le location dell'ultimo film con Dwayne Johnson.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-25T13:00:13.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk2OTdcL1VuYS1zY2VuYS1kaS1KdW1hbmppLU9wZW4tV29ybGQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=e4b5beae45dfcb758b662505f5650e7f043b610114f236358561f062416d3a13",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Jumanji: Open World",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1260649,
+          "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+          "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Jumanji: Open World",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.9000000000000004,
+      "riprese": 0,
+      "vistoIl": "2026-12-25T16:49:33.089Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-918173.html",
+      "titolo": "Hadouken! My Play Watch trasforma l'orologio in una mini sala giochi da polso con Street Fighter 2",
+      "sommario": "Un gadget da polso che unisce stile rétro e funzioni essenziali: la nuova proposta a tema Street Fighter II punta sulla nostalgia dei fan. Se My Play Watch ATARI vi è piaciuto, questa versione dell'orologio a tema Street Fighter II vi farà impazzire. My Play Watch ha infatti da poco lanciato sul mercato un nuovo orolog",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-25T10:03:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/hadouken-my-play-watch-trasforma-orologio-mini-sala-giochi-polso-street-fighter-2-v8-918173-800x600.webp",
+      "categorie": [
+        "Retrogaming"
+      ],
+      "soggetti": [
+        {
+          "nome": "Street Fighter",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1153576",
+          "tmdbId": 1153576,
+          "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+          "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Street Fighter",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.9,
+      "riprese": 0,
+      "vistoIl": "2026-12-25T16:49:33.058Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/mad-max-incontra-il-far-west-su-prime-video-un-film-brutale-tra-corse-mortali-e-guerre-per-la-sopravvivenza",
+      "titolo": "Taken al femminile: su Prime Video, il nuovo film in cui una madre diventa un'arma letale",
+      "sommario": "Milla Jovovich è una madre pronta a tutto in un film d'azione su Prime Video tra rapimenti, inseguimenti e vendetta.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T07:00:14.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk3ODNcL1VuYS1zY2VuYS1kaS1Qcm90ZWN0b3IuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=adfcfaf4ffd699d47eff5de4fbccba03c0e3e455ba3649aa1df71418d2090bf5",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.7999999999999998,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T11:30:31.950Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-918530.html",
+      "titolo": "GTA 6 e il futuro tra PC, Online, mod e Roleplay: Take-Two registra il marchio SixM",
+      "sommario": "Take-Two ha depositato il marchio di SixM, un termine che sembrerebbe riallacciarsi a GTA 6 e ai futuri contenuti in arrivo tra PC, Online, mod e Roleplay Dopo aver fermato il principale porting PC non ufficiale di GTA 6 , Take-Two guarda al futuro del fenomeno videoludico del 2026 depositando il marchio di SixM , un t",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-25T19:13:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-v3-918530-800x600.webp",
+      "categorie": [
+        "GTA 6"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T11:30:31.920Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
       "link": "https://www.badtaste.it/articoli/avengers-doomsday-uscira-una-versione-estesa-i-registi-intervengono-sui-rumor-dei-40-minuti-tagliati",
       "titolo": "Avengers Doomsday, uscirà una versione estesa? I registi intervengono sui rumor dei 40 minuti tagliati",
       "sommario": "I Russo e le voci sulla durata di Avengers: Doomsday: il film dura due ore e mezza per scelta di ritmo, non per tagli.",
@@ -1634,219 +2099,9 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.5,
+      "rilievo": 0.5,
       "riprese": 0,
       "vistoIl": "2026-12-25T11:59:05.823Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-918530.html",
-      "titolo": "GTA 6 e il futuro tra PC, Online, mod e Roleplay: Take-Two registra il marchio SixM",
-      "sommario": "Take-Two ha depositato il marchio di SixM, un termine che sembrerebbe riallacciarsi a GTA 6 e ai futuri contenuti in arrivo tra PC, Online, mod e Roleplay Dopo aver fermato il principale porting PC non ufficiale di GTA 6 , Take-Two guarda al futuro del fenomeno videoludico del 2026 depositando il marchio di SixM , un t",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T19:13:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-v3-918530-800x600.webp",
-      "categorie": [
-        "GTA 6"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 2.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T11:30:31.920Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.cineblog.it/post/alien-remake-pattinson-reeves-progetto",
-      "titolo": "Pattinson e Reeves producono il remake di Alien: Scott cede il capolavoro a una nuova visione",
-      "sommario": "Robert Pattinson e Matt Reeves producono il remake di The Hidden, il cult del 1987. Scopri i dettagli del progetto e cosa aspettarsi.",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-19T22:46:49.000Z",
-      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/8c0f4bc44ec3452aa79e10dc5e5d882b.webp",
-      "categorie": [
-        "Notizie"
-      ],
-      "soggetti": [
-        {
-          "nome": "Robert Pattinson",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/cyzRERgdQO1qXDRN8vWnaDXdIi4.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Robert Pattinson",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 1.4,
-      "riprese": 0,
-      "vistoIl": "2026-12-19T23:59:23.167Z",
-      "it": {
-        "titolo": "Robert Pattinson e Matt Reeves producono il remake di The Hidden, cult del 1987",
-        "sommario": "Il progetto rifà il film di fantascienza horror del 1987 The Hidden.",
-        "perche": "Pattinson e Reeves lavorano insieme anche a The Batman Part II."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-cena-di-natale-come-finisce-il-film-con-riccardo-scamarcio-cosa-accade-dopo-la-vigilia",
-      "titolo": "La cena di Natale, come finisce il film con Riccardo Scamarcio: cosa accade dopo la Vigilia",
-      "sommario": "Scopri come finisce La cena di Natale con Riccardo Scamarcio: il finale spiegato tra tradimenti, segreti di famiglia e nuovi inizi a Polignano a Mare.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T20:00:50.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMTNcL0xhLWNlbmEtZGktTmF0YWxlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=29293be4bab49d95457848d32d64dfe470e9961489a1cb799c4706c9970460b8",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 1.2000000000000002,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T01:43:03.280Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-cena-di-natale-dove-e-girato-il-film-con-riccardo-scamarcio-la-puglia-sembra-una-cartolina-da-sogno-a-dicembre",
-      "titolo": "La cena di Natale, dove è stato girato il film con Riccardo Scamarcio: la Puglia sembra una cartolina da sogno a dicembre",
-      "sommario": "Scopri dove è stato girato La cena di Natale: da Polignano a Mare a Monopoli, tutte le suggestive location pugliesi del film di Marco Ponti.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T19:30:45.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMTJcL0xhLWNlbmEtZGktTmF0YWxlLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=b458cdcc5e709efbdd700908d052d3ba54060e955b87a16c2216076b4aa89f55",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 1.2000000000000002,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T01:43:03.281Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/non-ci-resta-che-piangere-dove-stato-girato-il-film-con-troisi-e-benigni-la-spiaggia-nasconde-una-sorpresa-in-maremma",
-      "titolo": "Non ci resta che piangere, dov'è stato girato il film con Troisi e Benigni: la spiaggia nasconde una sorpresa in Maremma",
-      "sommario": "Scopri dove è stato girato Non ci resta che piangere con Troisi e Benigni: dal Lazio alla spiaggia di Cala di Forno, in Maremma.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T19:00:10.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMTFcL05vbi1jaS1yZXN0YS1jaGUtcGlhbmdlcmUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=3731e92ccb1561335a9fa947a318ed3fd03c9dcb871a55ca7b3dfebc410f4e0d",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 1.1,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T01:43:03.281Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-con-lillo-il-suggestivo-borgo-laziale-che-si-trasforma-in-un-villaggio-di-natale",
-      "titolo": "Elf Me, dove è stato girato il film con Lillo? Il suggestivo borgo laziale che si trasforma in un villaggio di Natale",
-      "sommario": "Scopri dove è stato girato Elf Me, la commedia natalizia con Lillo: da Sant'Oreste al Monte Terminillo, tutte le location del film su Prime Video.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T18:00:08.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAyNzZcL0VsZi1tZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=42ee342dc487a217275a8093a29fd813cb1cedca24ae33dad235965eac5f8db0",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 1,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T01:43:03.282Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/bentornati-al-sud-dove-stato-girato-castellabate-e-le-altre-location-con-scorci-mozzafiato",
-      "titolo": "Bentornati al Sud, dov'è stato girato? Castellabate e le altre location con scorci mozzafiato",
-      "sommario": "Dove è stato girato Bentornati al Sud? Da Castellabate a Roma e Milano, ecco tutte le location del film con Claudio Bisio e Alessandro Siani.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T11:00:41.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk2OTVcL1VuYS1zY2VuYS1kaS1CZW50b3JuYXRpLWFsLVN1ZC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=a2b2dabc301876ee6c06bf42ca89c13a3fdd1d140d9c9ea825fa244acde0c5ef",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 1,
-      "riprese": 0,
-      "vistoIl": "2026-12-25T11:59:05.825Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/jumanji-ma-vestito-a-festa-su-prime-video-lavventura-di-the-rock-e-chris-evans-per-salvare-il-natale",
-      "titolo": "Jumanji, ma vestito a festa: su Prime Video, l'avventura di The Rock e Chris Evans per salvare il Natale",
-      "sommario": "Su Prime Video, The Rock e Chris Evans devono salvare Babbo Natale: un'avventura natalizia tra azione e magia.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-25T09:00:34.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk3ODJcL1VuYS1zY2VuYS1kaS1Vbm8tUm9zc28uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=d24a83ef2ee88d1a5a099dad116da7af9d9d4f53e7b4489191d7218052ecbaec",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Chris Evans",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Chris Evans",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0.2999999999999998,
-      "riprese": 0,
-      "vistoIl": "2026-12-25T11:59:05.827Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1900,6 +2155,151 @@
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-cena-di-natale-come-finisce-il-film-con-riccardo-scamarcio-cosa-accade-dopo-la-vigilia",
+      "titolo": "La cena di Natale, come finisce il film con Riccardo Scamarcio: cosa accade dopo la Vigilia",
+      "sommario": "Scopri come finisce La cena di Natale con Riccardo Scamarcio: il finale spiegato tra tradimenti, segreti di famiglia e nuovi inizi a Polignano a Mare.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-25T20:00:50.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMTNcL0xhLWNlbmEtZGktTmF0YWxlLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=29293be4bab49d95457848d32d64dfe470e9961489a1cb799c4706c9970460b8",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T01:43:03.280Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-cena-di-natale-dove-e-girato-il-film-con-riccardo-scamarcio-la-puglia-sembra-una-cartolina-da-sogno-a-dicembre",
+      "titolo": "La cena di Natale, dove è stato girato il film con Riccardo Scamarcio: la Puglia sembra una cartolina da sogno a dicembre",
+      "sommario": "Scopri dove è stato girato La cena di Natale: da Polignano a Mare a Monopoli, tutte le suggestive location pugliesi del film di Marco Ponti.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-25T19:30:45.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMTJcL0xhLWNlbmEtZGktTmF0YWxlLndlYnAiLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=b458cdcc5e709efbdd700908d052d3ba54060e955b87a16c2216076b4aa89f55",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T01:43:03.281Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/non-ci-resta-che-piangere-dove-stato-girato-il-film-con-troisi-e-benigni-la-spiaggia-nasconde-una-sorpresa-in-maremma",
+      "titolo": "Non ci resta che piangere, dov'è stato girato il film con Troisi e Benigni: la spiaggia nasconde una sorpresa in Maremma",
+      "sommario": "Scopri dove è stato girato Non ci resta che piangere con Troisi e Benigni: dal Lazio alla spiaggia di Cala di Forno, in Maremma.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-25T19:00:10.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMTFcL05vbi1jaS1yZXN0YS1jaGUtcGlhbmdlcmUuanBlZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=3731e92ccb1561335a9fa947a318ed3fd03c9dcb871a55ca7b3dfebc410f4e0d",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T01:43:03.281Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-con-lillo-il-suggestivo-borgo-laziale-che-si-trasforma-in-un-villaggio-di-natale",
+      "titolo": "Elf Me, dove è stato girato il film con Lillo? Il suggestivo borgo laziale che si trasforma in un villaggio di Natale",
+      "sommario": "Scopri dove è stato girato Elf Me, la commedia natalizia con Lillo: da Sant'Oreste al Monte Terminillo, tutte le location del film su Prime Video.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-25T18:00:08.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAyNzZcL0VsZi1tZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=42ee342dc487a217275a8093a29fd813cb1cedca24ae33dad235965eac5f8db0",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T01:43:03.282Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/bentornati-al-sud-dove-stato-girato-castellabate-e-le-altre-location-con-scorci-mozzafiato",
+      "titolo": "Bentornati al Sud, dov'è stato girato? Castellabate e le altre location con scorci mozzafiato",
+      "sommario": "Dove è stato girato Bentornati al Sud? Da Castellabate a Roma e Milano, ecco tutte le location del film con Claudio Bisio e Alessandro Siani.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-25T11:00:41.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk2OTVcL1VuYS1zY2VuYS1kaS1CZW50b3JuYXRpLWFsLVN1ZC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=a2b2dabc301876ee6c06bf42ca89c13a3fdd1d140d9c9ea825fa244acde0c5ef",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-25T11:59:05.825Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/jumanji-ma-vestito-a-festa-su-prime-video-lavventura-di-the-rock-e-chris-evans-per-salvare-il-natale",
+      "titolo": "Jumanji, ma vestito a festa: su Prime Video, l'avventura di The Rock e Chris Evans per salvare il Natale",
+      "sommario": "Su Prime Video, The Rock e Chris Evans devono salvare Babbo Natale: un'avventura natalizia tra azione e magia.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-25T09:00:34.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk3ODJcL1VuYS1zY2VuYS1kaS1Vbm8tUm9zc28uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=d24a83ef2ee88d1a5a099dad116da7af9d9d4f53e7b4489191d7218052ecbaec",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Chris Evans",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Chris Evans",
+      "soggettoTipo": "attore",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-25T11:59:05.827Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
     },
     {
       "link": "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-tra-antiche-mura-montagne-innevate-e-un-curioso-retroscena-su-lillo",
@@ -4543,64 +4943,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
-      "titolo": "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”",
-      "sommario": "With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it “wasn’t hard at all” playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II (Nakoa-Wolf Momoa), despite being only 30 in […]",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-19T23:34:37.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB128_5ac81b.jpg",
-      "categorie": [
-        "News",
-        "Dune",
-        "Dune: Part Three",
-        "Ida Brooke",
-        "Nakoa-Wolf Momoa",
-        "Zendaya"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Zendaya",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Dune - Parte tre",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.488Z",
-      "it": {
-        "titolo": "Zendaya: interpretare la madre di due adolescenti in Dune - Parte tre è stato naturale",
-        "sommario": "L'attrice dice di aver sentito un istinto protettivo verso i figli di Chani, dopo il salto temporale del film.",
-        "perche": "Dà un dettaglio sul personaggio di Chani nel capitolo che chiude la trilogia."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
       "titolo": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
       "sommario": "Sandworms are back! As Denis Villeneuve’s “Dune” trilogy concludes, the filmmaker wanted the finale, “Dune: Part Three,” to feel completely new and fresh. That was his directive to the artisans. Production designer Patrice Vermette, who had previously built sandworm skins on motion bases and collaborated with the film’",
@@ -5015,90 +5357,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/",
-      "titolo": "Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”",
-      "sommario": "\"I've been trying to find something to do with Rob for a long time,\" the actress said of boarding Matt Reeves' upcoming DC sequel.",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-19T22:14:46.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/scarjo-rob.jpg?w=1296&h=730&crop=1",
-      "categorie": [
-        "Movie News",
-        "Movies",
-        "Batman",
-        "DC",
-        "Matt Reeves",
-        "Robert Pattinson",
-        "Scarlett Johansson",
-        "The Batman: Part II"
-      ],
-      "soggetti": [
-        {
-          "nome": "The Batman",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-414906",
-          "tmdbId": 414906,
-          "backdrop": "/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
-          "poster": "/kfrNjwHRw0ORsPx8Scr3JJQuy1I.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2022"
-        },
-        {
-          "nome": "The Batman: Part II",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-806704",
-          "tmdbId": 806704,
-          "backdrop": "/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg",
-          "poster": "/r5fl4aMsmTjgc8DdDqQaM84roWp.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2028"
-        },
-        {
-          "nome": "Robert Pattinson",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg",
-          "trend": false,
-          "anno": null
-        },
-        {
-          "nome": "Scarlett Johansson",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "The Batman",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.499Z",
-      "it": {
-        "titolo": "Scarlett Johansson su The Batman Part II: volevo lavorare con Robert Pattinson da anni",
-        "sommario": "L'attrice dice di aver cercato per molto tempo un progetto con Pattinson e che il sequel di Matt Reeves è «forse il nostro momento».",
-        "perche": "Aggiunge un nome al cast di un sequel atteso nel 2028 diretto da Matt Reeves."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
       "link": "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/",
       "titolo": "Aaron Taylor-Johnson Reveals Extreme ‘Werwulf’ Preparation: 500-Calorie Diet, Six-Week Vow of Silence and More",
       "sommario": "The actor detailed the physical and psychological transformation behind his starring role in Robert Eggers' horror film, releasing in theaters on Christmas Day.",
@@ -5211,39 +5469,6 @@
       "vistoIl": "2026-12-21T12:45:05.859Z",
       "it": null,
       "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://deadline.com/2026/12/donnie-darko-sequel-book-three-movies-worth-material-1237255107/",
-      "titolo": "‘Donnie Darko’ Writer/Director Says Sequel Book Has “Three Movies’ Worth Of Material,” Would Bring Back “Entire Original Cast”",
-      "sommario": "After 25 years, Donnie Darko creator Richard Kelly is ready to turn back the doomsday clock for a sequel. The writer/director of the 2001 sci-fi thriller noted that his new follow-up novel, The Philosophy of Time Travel, which he wrote after development on a sequel stalled, contains “three movies’ worth of material” fo",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-20T00:04:33.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/12/MCDDODA_EC041.jpg",
-      "categorie": [
-        "Books",
-        "News",
-        "Donnie Darko",
-        "Jake Gyllenhaal",
-        "Richard Kelly",
-        "The Philosophy of Time Travel"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.487Z",
-      "it": {
-        "titolo": "Richard Kelly: il romanzo sequel di Donnie Darko contiene materiale per tre film",
-        "sommario": "Il regista, a 25 anni dall'uscita, dice che il suo libro The Philosophy of Time Travel potrebbe diventare tre film con tutto il cast originale.",
-        "perche": "Il culto di Donnie Darko potrebbe tornare grazie a un romanzo."
-      },
-      "curato": true,
       "immagineGrande": null,
       "fotoCercata": false
     },
@@ -5409,87 +5634,6 @@
         "perche": "Un anniversario che ricorda un film fondamentale per l'horror moderno."
       },
       "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/gta-6-scena-hotel-scarface-camicia-tony-montana-915468.html",
-      "titolo": "[SPOILER] GTA 6: la scena dell'hotel di Scarface e la camicia di Tony Montana",
-      "sommario": "Le atmosfere del film cult del 1983 con Al Pacino nei panni di Tony Montana riecheggiano in un easter egg di GTA 6 con l'iconica scena dell'hotel La missione segreta degli alieni di GTA 6 è solo uno degli infiniti easter egg che caratterizzano l'esperienza a mondo aperto del nuovo kolossal free roaming di Rockstar Game",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-19T19:02:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/-spoiler-gta-6-scena-dell-hotel-scarface-camicia-tony-montana-v5-915468-800x600.webp",
-      "categorie": [
-        "GTA 6"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "passato",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-19T19:16:23.853Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/una-coppia-esplosiva-come-finisce-il-film-con-jackie-chan-la-battaglia-per-red-hare-e-la-scelta-decisiva-di-luo",
-      "titolo": "Una coppia esplosiva, come finisce il film con Jackie Chan: la battaglia per Red Hare e la scelta decisiva di Luo",
-      "sommario": "Scopri come finisce Una coppia esplosiva con Jackie Chan: il destino di Red Hare, la battaglia per la sua custodia e il riavvicinamento tra Luo e Bao.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-19T20:00:46.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAxMzlcL1VuYS1jb3BwaWEtZXNwbG9zaXZhLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=5793535c2a1d4aedebc4b843cc953efbcb42893b7efa20b5b6e13b1932c074f7",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Jackie Chan",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/nraZoTzwJQPHspAVsKfgl3RXKKa.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Jackie Chan",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-19T23:59:23.258Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/una-tata-magica-dove-e-stato-girato-il-film-con-doris-roberts-tutte-le-location-tra-canada-e-stati-uniti",
-      "titolo": "Una tata magica, dove è stato girato il film con Doris Roberts: tutte le location tra Canada e Stati Uniti",
-      "sommario": "Scopri dove è stato girato Una tata magica, il film del 2009 con Doris Roberts: tutte le location tra Canada e Stati Uniti.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-19T19:00:02.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAxMzhcL1VuYS1UYXRhLU1hZ2ljYS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=8d202bbe8b85154c99a7202294f59dd34ed3456c5c530ee1d88ca364ea9ccb78",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-19T19:16:23.887Z",
-      "it": null,
-      "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
