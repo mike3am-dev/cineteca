@@ -75,6 +75,159 @@
     "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs"
   },
   {
+    "tmdbId": 1339713,
+    "title": "Obsession",
+    "originalTitle": "Obsession",
+    "release": "2026-05-14",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA",
+      "Regno Unito"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Curry Barker",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "cast": [
+      "Michael Johnston",
+      "Inde Navarrette",
+      "Cooper Tomlinson",
+      "Megan Lawless",
+      "Andy Richter",
+      "Haley Fitzgerald",
+      "Darin Toonder",
+      "Anthony Pavone"
+    ],
+    "castDetail": [
+      {
+        "name": "Michael Johnston",
+        "character": "Bear",
+        "profile": "/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg"
+      },
+      {
+        "name": "Inde Navarrette",
+        "character": "Nikki",
+        "profile": "/8mYBaOximzwBgXOYRzbS6eUnoMX.jpg"
+      },
+      {
+        "name": "Cooper Tomlinson",
+        "character": "Ian",
+        "profile": "/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg"
+      },
+      {
+        "name": "Megan Lawless",
+        "character": "Sarah",
+        "profile": "/6qW63YEgB1qro01sM7T2HvhtFkh.jpg"
+      },
+      {
+        "name": "Andy Richter",
+        "character": "Carter",
+        "profile": "/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg"
+      },
+      {
+        "name": "Haley Fitzgerald",
+        "character": "Viola",
+        "profile": "/xbKqZ5Epz0IaSCPLXDnByDACw2X.jpg"
+      },
+      {
+        "name": "Darin Toonder",
+        "character": "Harry",
+        "profile": "/bD7Y9T7Y6XwDXjGJ8Suabyt1ZGo.jpg"
+      },
+      {
+        "name": "Anthony Pavone",
+        "character": "Reggie",
+        "profile": "/hxiqY9gHgwXGYnXSD11Wacm5Nmi.jpg"
+      }
+    ],
+    "runtime": 110,
+    "plot": "Dopo aver spezzato il misterioso bastoncino del desiderio per conquistare il cuore della ragazza che ama un romantico senza speranza ottiene esattamente ciò che ha chiesto ma presto scopre che alcuni desideri hanno un prezzo sinistro e pericoloso.",
+    "poster": "/kwprCwsIV4LvAqJC1dmiTAdZDJ1.jpg",
+    "backdrop": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+    "trailer": "https://www.youtube.com/watch?v=T7bMHs737HQ"
+  },
+  {
+    "tmdbId": 1083381,
+    "title": "Backrooms",
+    "originalTitle": "Backrooms",
+    "release": "2026-05-27",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA",
+      "Canada"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Kane Parsons",
+    "genres": [
+      "Horror",
+      "Mistero",
+      "Fantascienza"
+    ],
+    "cast": [
+      "Chiwetel Ejiofor",
+      "Renate Reinsve",
+      "Finn Bennett",
+      "Lukita Maxwell",
+      "Mark Duplass",
+      "Avan Jogia",
+      "Robert Bobroczkyi",
+      "Ember Ambrose"
+    ],
+    "castDetail": [
+      {
+        "name": "Chiwetel Ejiofor",
+        "character": "Clark",
+        "profile": "/kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg"
+      },
+      {
+        "name": "Renate Reinsve",
+        "character": "Mary",
+        "profile": "/q0ljTd4fyFSJKxPgmcrKtdg3HKo.jpg"
+      },
+      {
+        "name": "Finn Bennett",
+        "character": "Bobby",
+        "profile": "/p4ya77nmLlhS2cyPKUZi9zVD4Mu.jpg"
+      },
+      {
+        "name": "Lukita Maxwell",
+        "character": "Kat",
+        "profile": "/g5g6XxUAtSdPfsJrSoFkl7vH51d.jpg"
+      },
+      {
+        "name": "Mark Duplass",
+        "character": "Phil",
+        "profile": "/lRDf99rAfcdqt8Cqk4LsIT7XSD2.jpg"
+      },
+      {
+        "name": "Avan Jogia",
+        "character": "Naren Warne",
+        "profile": "/7BX0Lg39bHlgtvWZpszTr1YjTAW.jpg"
+      },
+      {
+        "name": "Robert Bobroczkyi",
+        "character": "Pirate Clark",
+        "profile": "/3SK7NuuBKR5PSJwsQ7HO4qHIM9C.jpg"
+      },
+      {
+        "name": "Ember Ambrose",
+        "character": "Young Mary",
+        "profile": "/w7h6l4ltuWaMYanGgzwyhAHGL2y.jpg"
+      }
+    ],
+    "runtime": 127,
+    "plot": "Se non fai attenzione e superi la barriera della realtà, entrerai nelle backrooms. Se finisci lì dentro, resta vigile, perché i passi che echeggiano in quelle stanze potrebbero non essere solo i tuoi…",
+    "poster": "/MIINS3Q31PEYGM7d3mwJE5mV4L.jpg",
+    "backdrop": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Glc2LWw_S5g"
+  },
+  {
     "tmdbId": 1084244,
     "title": "Toy Story 5",
     "originalTitle": "Toy Story 5",
@@ -198,7 +351,7 @@
       {
         "name": "Zendaya",
         "character": "MJ",
-        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
       },
       {
         "name": "Jacob Batalon",
@@ -306,155 +459,78 @@
     "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
   },
   {
-    "tmdbId": 1153576,
-    "title": "Street Fighter",
-    "originalTitle": "Street Fighter",
-    "release": "2026-10-15",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Giappone",
-      "USA"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Kitao Sakurai",
-    "genres": [
-      "Azione",
-      "Fantasy"
-    ],
-    "cast": [
-      "Andrew Koji",
-      "Noah Centineo",
-      "Callina Liang",
-      "David Dastmalchian",
-      "Andrew Schulz",
-      "Cody Rhodes",
-      "Mel Jarnson",
-      "Joe Anoa'i"
-    ],
-    "castDetail": [
-      {
-        "name": "Andrew Koji",
-        "character": "Ryu",
-        "profile": "/oU53nWLQ6wFHzERwSi1fD53LxZB.jpg"
-      },
-      {
-        "name": "Noah Centineo",
-        "character": "Ken Masters",
-        "profile": "/p1bcst401RyxfDGykx2iQLI7CV5.jpg"
-      },
-      {
-        "name": "Callina Liang",
-        "character": "Chun-Li",
-        "profile": "/kEJw8CSNyH3PTGVPOEhDJ1BIMB6.jpg"
-      },
-      {
-        "name": "David Dastmalchian",
-        "character": "M. Bison",
-        "profile": "/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
-      },
-      {
-        "name": "Andrew Schulz",
-        "character": "Dan Hibiki",
-        "profile": "/ioK3vQ8JkL9lqzXKUCua64ixuEm.jpg"
-      },
-      {
-        "name": "Cody Rhodes",
-        "character": "Guile",
-        "profile": "/m9hfLcsQuESprcb7dJUj5lQLWCv.jpg"
-      },
-      {
-        "name": "Mel Jarnson",
-        "character": "Cammy",
-        "profile": "/8m0gnlADmLXkMkvSzDR2OhBfsCB.jpg"
-      },
-      {
-        "name": "Joe Anoa'i",
-        "character": "Akuma",
-        "profile": "/6BKc77eAUBQdL9MmgBorBc4SMdE.jpg"
-      }
-    ],
-    "runtime": 120,
-    "plot": "1993. Un’epoca di sale giochi, monete consumate e leggende nate a colpi di joystick. Ryu (Andrew Koji) e Ken Masters (Noah Centineo), Street Fighters un tempo inseparabili, oggi sono lontani, divisi da scelte e ferite mai rimarginate. Il destino li richiama sul ring quando la misteriosa Chun-Li (Callina Liang) li arruola per il nuovo World Warrior Tournament: un torneo spietato dove i pugni decidono il futuro e la furia riscrive il destino. Ma dietro lo spettacolo della battle royale si muove un’ombra. Una cospirazione letale che costringerà Ryu e Ken non solo a combattere tra loro, ma a guardare in faccia i demoni del passato. Perché qui non esistono seconde possibilità: se perdi, è GAME OVER.",
-    "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
-    "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-    "trailer": "https://www.youtube.com/watch?v=yO7xhQ6VKak"
-  },
-  {
-    "tmdbId": 1154730,
-    "title": "La Gradiva",
-    "originalTitle": "La Gradiva",
+    "tmdbId": 1591675,
+    "title": "Look Back",
+    "originalTitle": "ルックバック",
     "release": "2026-11-12",
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
-      "Francia",
-      "Italia"
+      "Giappone"
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Marine Atlan",
+    "director": "Hirokazu Kore-eda",
     "genres": [
       "Dramma"
     ],
     "cast": [
-      "Colas Quignard",
-      "Antonia Buresi",
-      "Mitia Capellier-Audat",
-      "Suzanne Gerin",
-      "Hadya Fofana",
-      "Rouge Isaac",
-      "Lou-Ann Le Glorennec",
-      "Chamathka Warahena"
+      "出口夏希",
+      "Aju Makita",
+      "七瀬ふうり",
+      "岡田六花",
+      "Masaki Suda",
+      "宮藤官九郎",
+      "野呂佳代",
+      "池田良"
     ],
     "castDetail": [
       {
-        "name": "Colas Quignard",
-        "character": "Toni",
-        "profile": "/vIY4CJLEWSXUfY6cToAN1ksjCV3.jpg"
+        "name": "出口夏希",
+        "character": "Fujino",
+        "profile": "/7Y5m9AE7lH2V9ElY9mYHGirZlUD.jpg"
       },
       {
-        "name": "Antonia Buresi",
-        "character": "Madame Mercier",
-        "profile": "/6lVl1wqOXHxlCkmcn0hyuqQsnb6.jpg"
+        "name": "Aju Makita",
+        "character": "Kyomoto",
+        "profile": "/9CBnODWyQwiEJTI9HM1Uhof4Cbj.jpg"
       },
       {
-        "name": "Mitia Capellier-Audat",
-        "character": "James",
-        "profile": "/x4eF5Bc3MxbGegigdl3aoa2cq4N.jpg"
+        "name": "七瀬ふうり",
+        "character": "Young Fujino",
+        "profile": "/a63bRYidublBCBCJZTLILxsufd.jpg"
       },
       {
-        "name": "Suzanne Gerin",
-        "character": "Suzanne",
-        "profile": "/pizIn0UyhS4W1Yyv9dgalXyhlhl.jpg"
+        "name": "岡田六花",
+        "character": "Young Kyomoto",
+        "profile": "/yNjprZM1tgebW4iNtizEQCWMDQ8.jpg"
       },
       {
-        "name": "Hadya Fofana",
-        "character": "Angela",
-        "profile": null
+        "name": "Masaki Suda",
+        "character": "Maeda",
+        "profile": "/g7gXu0bE9jZ5LHjSqn1zHdNtiA1.jpg"
       },
       {
-        "name": "Rouge Isaac",
-        "character": "Amaury",
-        "profile": null
+        "name": "宮藤官九郎",
+        "character": "Tamai",
+        "profile": "/1cIforKuSiewIYTuH9WKQXUsguu.jpg"
       },
       {
-        "name": "Lou-Ann Le Glorennec",
-        "character": "Constance",
-        "profile": null
+        "name": "野呂佳代",
+        "character": "Akari",
+        "profile": "/7yVoln6lLAidsVKS02LKjiAoCed.jpg"
       },
       {
-        "name": "Chamathka Warahena",
-        "character": "Chamathka",
-        "profile": null
+        "name": "池田良",
+        "character": "Hitoshi",
+        "profile": "/10V2dSAWjGJ2uNk7pXKFTBhTvJQ.jpg"
       }
     ],
-    "runtime": 145,
-    "plot": "Una classe di liceali si reca a Pompei alla scoperta delle rovine e dei corpi pietrificati dal Vesuvio. Il viaggio si trasforma in un momento unico in cui la forza della giovinezza incontra un mondo congelato nel tempo. I loro desideri cominciano ad affiorare con intensità inaspettata, conducendoli verso una frattura irreversibile.",
-    "poster": "/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
-    "backdrop": "/afIh0heLLZ9Yne6zaxP8haQ9CRl.jpg",
-    "trailer": "https://www.youtube.com/watch?v=9vD0Euyk0a4"
+    "runtime": 101,
+    "plot": "Fujino, adolescente determinata e piena di talento, sogna di diventare una mangaka. Kyomoto, schiva e solitaria, vive quasi sempre chiusa nella sua stanza, dedicando ogni istante al disegno. Unite dalla stessa passione, le due ragazze, cresciute in una piccola città, inseguono per tredici anni il sogno di diventare autrici di manga.",
+    "poster": "/7Ou8VlAhPvYmtzRu7UhFdSjJs4j.jpg",
+    "backdrop": "/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
+    "trailer": "https://www.youtube.com/watch?v=i7sRLxcbakE"
   },
   {
     "tmdbId": 1567605,
@@ -528,7 +604,7 @@
     ],
     "runtime": 118,
     "plot": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
-    "poster": "/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
+    "poster": "/drg45KOBksTrv9qQA0EmNuFgHG9.jpg",
     "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
     "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k"
   },
@@ -570,7 +646,7 @@
       {
         "name": "Jesse Plemons",
         "character": "Plutarch Heavensbee",
-        "profile": "/v6WBJbm02mfzLhs8zeUzFRDtoly.jpg"
+        "profile": "/tieweg1VUZujs1du24GT9CMyAMw.jpg"
       },
       {
         "name": "Mckenna Grace",
@@ -687,81 +763,6 @@
     "poster": "/5VAYHj5c4XB3D5o9EP4QUuJbaAi.jpg",
     "backdrop": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
     "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo"
-  },
-  {
-    "tmdbId": 1585239,
-    "title": "Club Kid",
-    "originalTitle": "Club Kid",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/club-kid/",
-    "saga": null,
-    "director": "Jordan Firstman",
-    "genres": [
-      "Dramma",
-      "Commedia"
-    ],
-    "cast": [
-      "Jordan Firstman",
-      "Reggie Absolom",
-      "Cara Delevingne",
-      "Diego Calva",
-      "Kirby Howell-Baptiste",
-      "Colleen Camp",
-      "Vicki Pepperdine",
-      "Nigil Whyte"
-    ],
-    "castDetail": [
-      {
-        "name": "Jordan Firstman",
-        "character": "Peter Green",
-        "profile": "/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
-      },
-      {
-        "name": "Reggie Absolom",
-        "character": "Arlo Baker",
-        "profile": "/yoNpZ3DsIpZmUooqcJmw7pCnspY.jpg"
-      },
-      {
-        "name": "Cara Delevingne",
-        "character": "Sophie",
-        "profile": "/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
-      },
-      {
-        "name": "Diego Calva",
-        "character": "Oscar",
-        "profile": "/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
-      },
-      {
-        "name": "Kirby Howell-Baptiste",
-        "character": "Edison",
-        "profile": "/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
-      },
-      {
-        "name": "Colleen Camp",
-        "character": "Evelyn",
-        "profile": "/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
-      },
-      {
-        "name": "Vicki Pepperdine",
-        "character": "Lydia Chestworth",
-        "profile": "/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
-      },
-      {
-        "name": "Nigil Whyte",
-        "character": "Devon",
-        "profile": "/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
-      }
-    ],
-    "runtime": 122,
-    "plot": "Festaiolo così incallito da trasformare la sua passione in un lavoro come organizzatore di party esclusivi, Peter passa la sua vita muovendosi tra gli angoli più cool della scena gay di New York, in una serata dopo l'altra sempre attraversate da copiose dosi di musica, sesso e stupefacenti. Un giorno però riceve la visita di una donna che vuole affidargli un bambino sui dieci anni, Arlo, a suo dire figlio di Peter. L'uomo è doppiamente incredulo, non solo per la notizia improvvisa ma perché convinto di non essere mai stato con una donna. Per non abbandonare il piccolo Arlo, Peter si mette però di impegno in questa nuova veste genitoriale, cercando di conciliare uno stile di vita edonistico e dissoluto con una responsabilità che non aveva mai avuto.",
-    "poster": "/vsO8WCvIbuurrhGJyNQ7VApArOz.jpg",
-    "backdrop": "/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
-    "trailer": "https://www.youtube.com/watch?v=51EPh6iX0E0"
   },
   {
     "tmdbId": 1181107,
@@ -992,7 +993,7 @@
     "runtime": 151,
     "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
     "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-    "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+    "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
     "trailer": "https://www.youtube.com/watch?v=tdhPMRtwRik"
   },
   {
@@ -1033,7 +1034,7 @@
       {
         "name": "Zendaya",
         "character": "Chani",
-        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
       },
       {
         "name": "Jason Momoa",
@@ -1053,7 +1054,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Scytale",
-        "profile": "/cyzRERgdQO1qXDRN8vWnaDXdIi4.jpg"
+        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
       },
       {
         "name": "Dave Whitehead",
@@ -1145,87 +1146,6 @@
     "poster": "/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "backdrop": "/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
     "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg"
-  },
-  {
-    "tmdbId": 1084409,
-    "title": "Un talento per il crimine",
-    "originalTitle": "A Talent for Murder",
-    "release": "2026-12-17",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Australia",
-      "Ireland",
-      "Regno Unito",
-      "Italia",
-      "Switzerland",
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/un-talento-per-il-crimine/",
-    "saga": null,
-    "director": "Anton Corbijn",
-    "genres": [
-      "Thriller",
-      "Dramma",
-      "Crime"
-    ],
-    "cast": [
-      "Helen Mirren",
-      "Alden Ehrenreich",
-      "Olivia Cooke",
-      "Juliet Stevenson",
-      "James Faulkner",
-      "Brid Brennan",
-      "Maddalena Vallecchi Williams",
-      "Николай Селиковский"
-    ],
-    "castDetail": [
-      {
-        "name": "Helen Mirren",
-        "character": "Patricia Highsmith",
-        "profile": "/y56z4xzud2UEO4uWsiUgUPfXx7t.jpg"
-      },
-      {
-        "name": "Alden Ehrenreich",
-        "character": "Edward Ridgeway",
-        "profile": "/hPbiRySz3k5XEZ3DwJtExnNTKiG.jpg"
-      },
-      {
-        "name": "Olivia Cooke",
-        "character": "Clementine Balfour",
-        "profile": "/wf71ctooNlVmiT8dxx0QmRAzyiX.jpg"
-      },
-      {
-        "name": "Juliet Stevenson",
-        "character": "Peggy",
-        "profile": "/qiS6E7t5EbqRpWToggQwC3xIdDF.jpg"
-      },
-      {
-        "name": "James Faulkner",
-        "character": "Douglas Balfour",
-        "profile": "/969qmhcUDkb0Ms8sduDXIymsqRe.jpg"
-      },
-      {
-        "name": "Brid Brennan",
-        "character": "Kathryn Grierson",
-        "profile": "/8Dgw95jGHm0mwQEBc9KO3BkTGpV.jpg"
-      },
-      {
-        "name": "Maddalena Vallecchi Williams",
-        "character": "Eleanor",
-        "profile": "/qPQSAlBd5zGUGEN2raNtYVZrY6h.jpg"
-      },
-      {
-        "name": "Николай Селиковский",
-        "character": "Doctor",
-        "profile": "/leU4nMagtH84vDGps4qm1Kr4Pi9.jpg"
-      }
-    ],
-    "runtime": 106,
-    "plot": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
-    "poster": "/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
-    "backdrop": "/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-    "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM"
   },
   {
     "tmdbId": 1493004,
@@ -1415,7 +1335,7 @@
       {
         "name": "Anaïs Demoustier",
         "character": "Suzanne",
-        "profile": "/kObYOu3UYkNcQGg1gnl4xitwhNc.jpg"
+        "profile": "/9Gvz4dTR9ieKNXrSRMjEvhY6jrr.jpg"
       },
       {
         "name": "Gilles Lellouche",
@@ -3125,6 +3045,75 @@
     "trailer": "https://www.youtube.com/watch?v=QREXer-Rlkg"
   },
   {
+    "tmdbId": 1426957,
+    "title": "L’ultimo Re del Blues",
+    "originalTitle": "The Loneliest Man in Town",
+    "release": "2027-01-21",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Austria"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/lultimo-re-del-blues/",
+    "saga": null,
+    "director": "Tizza Covi",
+    "genres": [
+      "Musica",
+      "Dramma"
+    ],
+    "cast": [
+      "Alois Koch",
+      "Brigitte Meduna",
+      "Alfred Blechinger",
+      "Flurina Schneider",
+      "Sarah Morrissette",
+      "Natascha Hiermann",
+      "Ingrid Schaffernack"
+    ],
+    "castDetail": [
+      {
+        "name": "Alois Koch",
+        "character": "Al Cook",
+        "profile": "/molS4zdpVlDzrMKh8ifh4B8SHQV.jpg"
+      },
+      {
+        "name": "Brigitte Meduna",
+        "character": "Brigitte",
+        "profile": null
+      },
+      {
+        "name": "Alfred Blechinger",
+        "character": "Fredi",
+        "profile": null
+      },
+      {
+        "name": "Flurina Schneider",
+        "character": "The student",
+        "profile": null
+      },
+      {
+        "name": "Sarah Morrissette",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Natascha Hiermann",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Ingrid Schaffernack",
+        "character": "",
+        "profile": null
+      }
+    ],
+    "runtime": 86,
+    "plot": "Al Cook ha dedicato la sua vita al blues. Nella sua casa a Vienna, tra vinili, chitarre e ricordi, custodisce un'intera esistenza. Ma quando quel mondo rischia di scomparire, il passato riaffiora insieme a un ultimo sogno da inseguire.",
+    "poster": "/9QgomRywtk8abg0d0haaGZyLhCv.jpg",
+    "backdrop": "/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
+    "trailer": "https://www.youtube.com/watch?v=-M4x9qXC71k"
+  },
+  {
     "tmdbId": 1599230,
     "title": "Elsinore",
     "originalTitle": "Elsinore",
@@ -4734,7 +4723,7 @@
       {
         "name": "Brad Pitt",
         "character": "Cliff Booth",
-        "profile": "/8xILyan6Oq4ExyG3doASX7EcGbS.jpg"
+        "profile": "/aaqbRmiOMSs392Tpkfs3mSW4eKg.jpg"
       },
       {
         "name": "Elizabeth Debicki",
@@ -4857,80 +4846,77 @@
     "trailer": "https://www.youtube.com/watch?v=JqMGVVAVYsk"
   },
   {
-    "tmdbId": 1370191,
-    "title": "Tender Loving Care",
-    "originalTitle": "Tender Loving Care",
+    "tmdbId": 1765072,
+    "title": "You Can See Everything",
+    "originalTitle": "You Can See Everything",
     "release": null,
     "releaseFonte": null,
     "suggeribile": false,
     "countries": [
-      "Regno Unito",
-      "USA",
-      "Singapore"
+      "USA"
     ],
     "fonteIt": null,
     "saga": null,
-    "director": "Mike Leigh",
+    "director": "Nathan Fielder",
     "genres": [
-      "Dramma",
-      "Commedia"
+      "Documentario"
     ],
     "cast": [
-      "Marion Bailey",
-      "Paul Jesson",
-      "Kate O'Flynn",
-      "Alice Bailey Johnson",
-      "Tilly Vosburgh",
-      "Alan Williams",
-      "Diveen Henry",
-      "Kaedon Skerritt"
+      "Elizabeth Holmes",
+      "Nathan Fielder",
+      "Billy Evans",
+      "Amanda Seyfried",
+      "Christopher Abbott",
+      "Lance Oppenheim",
+      "Christian Rasmus Holmes IV",
+      "Noel Anne Holmes"
     ],
     "castDetail": [
       {
-        "name": "Marion Bailey",
-        "character": "Birdie",
-        "profile": "/iyPvGc96bD8IfdIPPESYcWrF97g.jpg"
+        "name": "Elizabeth Holmes",
+        "character": "Self",
+        "profile": "/s7ej8dZ7zncd4nPBrkBUbArnTJl.jpg"
       },
       {
-        "name": "Paul Jesson",
-        "character": "Geoff",
-        "profile": "/zh8toYAO0B3e5tgSOxak6qbMIua.jpg"
+        "name": "Nathan Fielder",
+        "character": "Self",
+        "profile": "/x0UOcjml8WnBfnb89QOh0iXM0w0.jpg"
       },
       {
-        "name": "Kate O'Flynn",
-        "character": "Amy",
-        "profile": "/xgQteVK9coyTuXc40WJIyx3TxfU.jpg"
+        "name": "Billy Evans",
+        "character": "Self",
+        "profile": "/tLOCcMkylvIES7ZKFv6Dks6XmD.jpg"
       },
       {
-        "name": "Alice Bailey Johnson",
-        "character": "Rosie",
-        "profile": "/9VREBnqElC2J0sIvcoB4NncVncQ.jpg"
+        "name": "Amanda Seyfried",
+        "character": "Self / Elizabeth Holmes",
+        "profile": "/gPNOoCM0Wk2qzUMAonnFY6hI80a.jpg"
       },
       {
-        "name": "Tilly Vosburgh",
-        "character": "Josie",
-        "profile": "/hWMYSUVwj8VtjlCvsMLFMzCey6v.jpg"
+        "name": "Christopher Abbott",
+        "character": "Billy Evans",
+        "profile": "/bE7zzh60RXydH3p632ZZSmsTlcn.jpg"
       },
       {
-        "name": "Alan Williams",
-        "character": "George",
-        "profile": "/hvfjcPUtKkbBewvJdJ6uGutwS51.jpg"
+        "name": "Lance Oppenheim",
+        "character": "Self",
+        "profile": "/h12zgCaZ24imkZlw0nry9T9mjGD.jpg"
       },
       {
-        "name": "Diveen Henry",
-        "character": "Nurse",
-        "profile": "/qZTtfvexoz9FceMoi19J8ESDMbH.jpg"
+        "name": "Christian Rasmus Holmes IV",
+        "character": "Self",
+        "profile": "/m27JLpdojcJXaRM9gGUaomSUz0a.jpg"
       },
       {
-        "name": "Kaedon Skerritt",
-        "character": "Kadim",
-        "profile": null
+        "name": "Noel Anne Holmes",
+        "character": "Self",
+        "profile": "/ja5uFBObNtfDTCq8ETefkoxoV47.jpg"
       }
     ],
-    "runtime": 108,
-    "plot": "",
-    "poster": "/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
-    "backdrop": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
-    "trailer": "https://www.youtube.com/watch?v=t-yPlxz2i3Y"
+    "runtime": 175,
+    "plot": "Trentaquattro giorni prima di entrare in prigione, Elizabeth Holmes, la controversa fondatrice di una società della Silicon Valley, invita una troupe cinematografica scettica a documentare ogni suo passo. Quello che inizia come un ritratto intimo di una figura enigmatica condannata per frode si trasforma in un sorprendente viaggio di tre anni negli abissi di una realtà sempre più inquietante e difficile da decifrare.",
+    "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+    "backdrop": "/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
+    "trailer": "https://www.youtube.com/watch?v=APL01D_3BRU"
   }
 ]
