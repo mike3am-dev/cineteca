@@ -1,832 +1,828 @@
 {
-  "aggiornato": "2026-12-27T16:36:16.701Z",
-  "giorno": "2026-12-27",
+  "aggiornato": "2026-12-28T01:40:00.797Z",
+  "giorno": "2026-12-28",
   "film": [
     {
-      "tmdbId": 522162,
-      "imdbId": "tt6924650",
-      "title": "Midway",
-      "originalTitle": "Midway",
-      "release": "2019-11-27",
+      "tmdbId": 614934,
+      "imdbId": "tt3704428",
+      "title": "Elvis",
+      "originalTitle": "Elvis",
+      "release": "2022-06-22",
       "releaseFonte": "IT",
       "genres": [
-        "Guerra",
+        "Musica",
         "Storia",
-        "Azione"
-      ],
-      "countries": [
-        "Canada",
-        "Hong Kong SAR China",
-        "USA"
-      ],
-      "runtime": 138,
-      "plot": "La battaglia navale delle Midway, combattuta fra il 4 e il 6 giugno del 1942  vide la marina militare americana respingere la Marina imperiale giapponese.",
-      "tagline": "Vincere una battaglia per vincere la guerra",
-      "poster": "/kvuBaoDMGP2Tqd29Ng9dZUMGzQ3.jpg",
-      "backdrop": "/5xegGPhCSVMKbyh6zeT6Th0BWLB.jpg",
-      "director": "Roland Emmerich",
-      "cast": [
-        "Ed Skrein",
-        "Patrick Wilson",
-        "Woody Harrelson",
-        "Luke Evans",
-        "Mandy Moore"
-      ],
-      "castDetail": [
-        {
-          "name": "Ed Skrein",
-          "character": "Lieutenant Richard 'Dick' Best",
-          "profile": "/btJvbQbWf3ciYM4SM5tMWSJEkXX.jpg"
-        },
-        {
-          "name": "Patrick Wilson",
-          "character": "Rear Admiral Edwin T. Layton",
-          "profile": "/tc1ezEfIY8BhCy85svOUDtpBFPt.jpg"
-        },
-        {
-          "name": "Woody Harrelson",
-          "character": "Admiral Chester W. Nimitz",
-          "profile": "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg"
-        },
-        {
-          "name": "Luke Evans",
-          "character": "Commander Wade McClusky",
-          "profile": "/qUkYJcrDc4M0LHNYASs30luFvw0.jpg"
-        },
-        {
-          "name": "Mandy Moore",
-          "character": "Anne Best",
-          "profile": "/2n0rqUGojRNEHrmtPeCEptHREEY.jpg"
-        },
-        {
-          "name": "Luke Kleintank",
-          "character": "Lieutenant Clarence Earle Dickinson",
-          "profile": "/9iDyOwyeUyXNNjpqNwmXKwmwpTh.jpg"
-        },
-        {
-          "name": "Dennis Quaid",
-          "character": "Vice Admiral William 'Bull' Halsey",
-          "profile": "/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg"
-        },
-        {
-          "name": "Aaron Eckhart",
-          "character": "Lieutenant Colonel Jimmy Doolittle",
-          "profile": "/5EFQvRHlpP1Iaw2e6vjOaBny6DV.jpg"
-        }
-      ],
-      "tmdbRating": 7.099,
-      "tmdbVotes": 2892,
-      "popularity": 6.7692,
-      "trailer": "https://www.youtube.com/watch?v=xj557mtQtaM",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2026-12-27"
-    },
-    {
-      "tmdbId": 1567605,
-      "imdbId": "tt38773219",
-      "title": "Scrooge e gli spiriti del Natale",
-      "originalTitle": "Ebenezer",
-      "release": "2026-11-12",
-      "releaseFonte": "IT",
-      "genres": [
-        "Fantasy",
-        "Commedia"
-      ],
-      "countries": [
-        "USA",
-        "Regno Unito"
-      ],
-      "runtime": 118,
-      "plot": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
-      "tagline": "Pensi di sapere cosa significa essere ghostati? Chiedilo a Scrooge.",
-      "poster": "/nlf6gq2mGlbMmk1fKtp12xOVEvI.jpg",
-      "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "director": "Ti West",
-      "cast": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough"
-      ],
-      "castDetail": [
-        {
-          "name": "Johnny Depp",
-          "character": "Ebenezer Scrooge",
-          "profile": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
-        },
-        {
-          "name": "Rupert Grint",
-          "character": "Bob Cratchit",
-          "profile": "/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
-        },
-        {
-          "name": "Daisy Ridley",
-          "character": "Clara",
-          "profile": "/9XO1HIKhefHCn7t1D568XcAlHyS.jpg"
-        },
-        {
-          "name": "Ian McKellen",
-          "character": "Jacob Marley",
-          "profile": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
-        },
-        {
-          "name": "Andrea Riseborough",
-          "character": "Ghost of Christmas Past",
-          "profile": "/9f975GWIWksWQrSgKaaBQlxBKoh.jpg"
-        },
-        {
-          "name": "Sam Claflin",
-          "character": "Fred",
-          "profile": "/e5CU4tjCNZFfm7ITmZfzjZse2Bb.jpg"
-        },
-        {
-          "name": "Tramell Tillman",
-          "character": "Ghost of Christmas Present",
-          "profile": "/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
-        },
-        {
-          "name": "Arthur Conti",
-          "character": "Young Ebenezer",
-          "profile": "/pnO8qBwvLJfN54UaKsy0QQlAc8u.jpg"
-        }
-      ],
-      "tmdbRating": 7.541,
-      "tmdbVotes": 407,
-      "popularity": 78.1833,
-      "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "proposto": "2026-12-27"
-    },
-    {
-      "tmdbId": 409,
-      "imdbId": "tt0116209",
-      "title": "Il paziente inglese",
-      "originalTitle": "The English Patient",
-      "release": "1997-02-28",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Romance",
-        "Guerra"
-      ],
-      "countries": [
-        "Regno Unito",
-        "USA"
-      ],
-      "runtime": 162,
-      "plot": "Toscana, fine Seconda Guerra Mondiale. In un casolare l’infermiera canadese Hana, innamorata di un soldato indiano, si occupa di un misterioso paziente inglese del quale si ripercorre, grazie alla presenza dell’enigmatico Caravaggio, la grande e tragica passione per l’affascinante Katherine.",
-      "tagline": null,
-      "poster": "/5QgZDuUCNdOkpcYy7xOYFDczZ43.jpg",
-      "backdrop": "/gUFLTHhqOms6RmJajNvHgl8Gjus.jpg",
-      "director": "Anthony Minghella",
-      "cast": [
-        "Ralph Fiennes",
-        "Juliette Binoche",
-        "Willem Dafoe",
-        "Kristin Scott Thomas",
-        "Naveen Andrews"
-      ],
-      "castDetail": [
-        {
-          "name": "Ralph Fiennes",
-          "character": "Almásy",
-          "profile": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
-        },
-        {
-          "name": "Juliette Binoche",
-          "character": "Hana",
-          "profile": "/htdZZIroEyJaeHQAUTqokNfkPgl.jpg"
-        },
-        {
-          "name": "Willem Dafoe",
-          "character": "David Caravaggio",
-          "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
-        },
-        {
-          "name": "Kristin Scott Thomas",
-          "character": "Katharine Clifton",
-          "profile": "/axksw0vAjBPSW02ZqpcC0V8rPD7.jpg"
-        },
-        {
-          "name": "Naveen Andrews",
-          "character": "Sikh Kip",
-          "profile": "/9b1hxbOZnfofDKSo2tcD1FMPGmx.jpg"
-        },
-        {
-          "name": "Colin Firth",
-          "character": "Geoffrey Clifton",
-          "profile": "/z6wxnkqSTnzO1tcBui0ss7ehdm9.jpg"
-        },
-        {
-          "name": "Julian Wadham",
-          "character": "Madox",
-          "profile": "/xV74ywhz6EjjD8yp4VMUIAVuuKJ.jpg"
-        },
-        {
-          "name": "Torri Higginson",
-          "character": "Mary",
-          "profile": "/tiF16AOXSAO8iQb8ZT1hb5egXTf.jpg"
-        }
-      ],
-      "tmdbRating": 7.129,
-      "tmdbVotes": 2548,
-      "popularity": 8.0641,
-      "trailer": "https://www.youtube.com/watch?v=1m0kyd3ncxs",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2026-12-27"
-    },
-    {
-      "tmdbId": 9277,
-      "imdbId": "tt0070735",
-      "title": "La stangata",
-      "originalTitle": "The Sting",
-      "release": "1974-06-20",
-      "releaseFonte": "IT",
-      "genres": [
-        "Commedia",
-        "Crime",
         "Dramma"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 122,
-      "plot": "Johnny Hooker e il suo amico Luther Coleman sono due truffatori di strada. Dopo aver raggirato il corriere del potente gangster Doyle Lonnegan, Luther viene ucciso per ritorsione e Hooker è costretto a fuggire e a nascondersi. Desiderando vendicare Luther, il giovane chiede aiuto ad un vecchio amico del defunto, Henry Gondorff, uno dei più bravi ed esperti truffatori degli Stati Uniti. Insieme organizzano una \"stangata\" ai danni di Lonnegan, creando una finta agenzia di scommesse in cui il boss crede di poter vincere facilmente delle ingenti somme di denaro, grazie a informazioni riservate.",
-      "tagline": null,
-      "poster": "/jnD4EA8uULiNGxk96jfheznoEwz.jpg",
-      "backdrop": "/1r9lH3DaSWKGyvZaoo6BF5STOk5.jpg",
-      "director": "George Roy Hill",
-      "cast": [
-        "Paul Newman",
-        "Robert Redford",
-        "Robert Shaw",
-        "Charles Durning",
-        "Ray Walston"
-      ],
-      "castDetail": [
-        {
-          "name": "Paul Newman",
-          "character": "Henry Gondorff",
-          "profile": "/5K9gQEzuQ0DeNO6KKEb5xK8iOVD.jpg"
-        },
-        {
-          "name": "Robert Redford",
-          "character": "Johnny Hooker",
-          "profile": "/m5ayL8ASLdaaFYzqJZNYvrKRuhD.jpg"
-        },
-        {
-          "name": "Robert Shaw",
-          "character": "Doyle Lonnegan",
-          "profile": "/c8SIbGEmGIfhD9bObSf4FELUEns.jpg"
-        },
-        {
-          "name": "Charles Durning",
-          "character": "Lt. Wm. Snyder",
-          "profile": "/bozKytaYVKoIbptxkMFWepK09U5.jpg"
-        },
-        {
-          "name": "Ray Walston",
-          "character": "J.J. Singleton",
-          "profile": "/pRVUmhdc9nxflBI5GJvokz0nPPb.jpg"
-        },
-        {
-          "name": "Eileen Brennan",
-          "character": "Billie",
-          "profile": "/b3hP3bHhDqWQfiuZWqhcIUUsPKT.jpg"
-        },
-        {
-          "name": "Harold Gould",
-          "character": "Kid Twist",
-          "profile": "/34OhfMWScEyQpy0bdnhta9mUvqV.jpg"
-        },
-        {
-          "name": "John Heffernan",
-          "character": "Eddie Niles",
-          "profile": "/xqd1XspCgVpWZ7jEZyBbFzZfxan.jpg"
-        }
-      ],
-      "tmdbRating": 8.016,
-      "tmdbVotes": 3245,
-      "popularity": 7.4935,
-      "trailer": "https://www.youtube.com/watch?v=5-Fh2pMLFOM",
-      "fonte": "commedia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "commedia: tra i più votati",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "proposto": "2026-12-27"
-    },
-    {
-      "tmdbId": 8619,
-      "imdbId": "tt0311113",
-      "title": "Master & Commander - Sfida ai confini del mare",
-      "originalTitle": "Master and Commander: The Far Side of the World",
-      "release": "2003-12-19",
-      "releaseFonte": "IT",
-      "genres": [
-        "Avventura",
-        "Dramma",
-        "Guerra"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 138,
-      "plot": "La storia Jack Aubrey, un capitano il cui amato vascello, la 'Surprise', viene improvvisamente attaccato da una nave nemica. Aubrey prende una grave decisione: nonostante la 'Surprise' sia gravemente danneggiata, e malgrado il suo leale equipaggio, mette le vele per una caccia altamente pericolosa attraverso due oceani per inseguire e catturare il loro nemico. E' una missione che potrebbe decidere il destino di una nazione - o distruggere lui e il suo equipaggio.",
-      "tagline": "Il coraggio di fare l'impossibile risiede nel cuore degli uomini.",
-      "poster": "/6J8Cpjaan2KfLGglruBZE7MoTo7.jpg",
-      "backdrop": "/zMHyNxNt4zhL939XX8QLBW3gWfu.jpg",
-      "director": "Peter Weir",
-      "cast": [
-        "Russell Crowe",
-        "Paul Bettany",
-        "James D'Arcy",
-        "Robert Pugh",
-        "David Threlfall"
-      ],
-      "castDetail": [
-        {
-          "name": "Russell Crowe",
-          "character": "Captain Jack Aubrey",
-          "profile": "/3IBZF0qCZMZ7zJYlgrH0sQzNZV.jpg"
-        },
-        {
-          "name": "Paul Bettany",
-          "character": "Dr. Stephen Maturin",
-          "profile": "/awlH20l93cgHOIDPNP6FCnGuIJy.jpg"
-        },
-        {
-          "name": "James D'Arcy",
-          "character": "1st Lt. Thomas Pullings",
-          "profile": "/6CInTvBeLwXLx2id9TgaULaVEO4.jpg"
-        },
-        {
-          "name": "Robert Pugh",
-          "character": "Mr. Allen, Master",
-          "profile": "/rHThJc9AxpeoOkPuAHixVfN9AqV.jpg"
-        },
-        {
-          "name": "David Threlfall",
-          "character": "Preserved Killick, Captain's Steward",
-          "profile": "/9wPLuPJOTCtNddJYNV5GyLkcYD.jpg"
-        },
-        {
-          "name": "Lee Ingleby",
-          "character": "Midshipman Hollom",
-          "profile": "/vgLBNxTIC9DjfIJZVS83bbyzQOU.jpg"
-        },
-        {
-          "name": "Max Pirkis",
-          "character": "Midshipman Blakeney",
-          "profile": "/eZn9hZvzzQOyrDT6oOq7bK4VLiZ.jpg"
-        },
-        {
-          "name": "Max Benitz",
-          "character": "Midshipman Calamy",
-          "profile": "/ja6aUnrNsLd1qnCl56K4f5lrllq.jpg"
-        }
-      ],
-      "tmdbRating": 7.215,
-      "tmdbVotes": 3814,
-      "popularity": 7.461,
-      "trailer": "https://www.youtube.com/watch?v=SAI88g49JTw",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2026-12-27"
-    },
-    {
-      "tmdbId": 1286656,
-      "imdbId": "tt11995650",
-      "title": "Rocky sono io",
-      "originalTitle": "I Play Rocky",
-      "release": "2026-12-31",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Storia"
-      ],
-      "countries": [
-        "USA",
-        "Australia"
-      ],
-      "runtime": 128,
-      "plot": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
-      "tagline": "Nessuno ci credeva. Tranne lui",
-      "poster": "/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
-      "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "director": "Peter Farrelly",
-      "cast": [
-        "Anthony Ippolito",
-        "AnnaSophia Robb",
-        "P.J. Byrne",
-        "Toby Kebbell",
-        "Jay Duplass"
-      ],
-      "castDetail": [
-        {
-          "name": "Anthony Ippolito",
-          "character": "Sylvester Stallone",
-          "profile": "/a5wHhLA0HwOHnoajmFGpMRtY6OT.jpg"
-        },
-        {
-          "name": "AnnaSophia Robb",
-          "character": "Sasha Czack",
-          "profile": "/okjWYbypCkPWvTxdKrv0Kyh3atX.jpg"
-        },
-        {
-          "name": "P.J. Byrne",
-          "character": "Irwin Winkler",
-          "profile": "/1JVBaxRy3OxkHymD3nwBd5kVWWL.jpg"
-        },
-        {
-          "name": "Toby Kebbell",
-          "character": "Robert Chartoff",
-          "profile": "/mlYytYJvoEHmhDH2enLtES1098Q.jpg"
-        },
-        {
-          "name": "Jay Duplass",
-          "character": "John Avildsen",
-          "profile": "/eUY0JDlqzf5pE9pmdvv4IPU3NYn.jpg"
-        },
-        {
-          "name": "Tracy Letts",
-          "character": "Sandy Maddox",
-          "profile": "/x318yEddF10ASORC5U958C2kowf.jpg"
-        },
-        {
-          "name": "Matt Dillon",
-          "character": "Frank Stallone Sr.",
-          "profile": "/wVoSUexYH79igPgxIXKWRlV2uBk.jpg"
-        },
-        {
-          "name": "Stephan James",
-          "character": "Carl Weathers",
-          "profile": "/itWiVFI7uE8s4QQjcQBbVO0hY7K.jpg"
-        }
-      ],
-      "tmdbRating": 8.104,
-      "tmdbVotes": 316,
-      "popularity": 70.5831,
-      "trailer": "https://www.youtube.com/watch?v=Z9LyVOPt9iM",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "proposto": "2026-12-27"
-    },
-    {
-      "tmdbId": 671,
-      "imdbId": "tt0241527",
-      "title": "Harry Potter e la pietra filosofale",
-      "originalTitle": "Harry Potter and the Philosopher's Stone",
-      "release": "2001-12-06",
-      "releaseFonte": "IT",
-      "genres": [
-        "Avventura",
-        "Fantasy"
-      ],
-      "countries": [
-        "Regno Unito",
-        "USA"
-      ],
-      "runtime": 152,
-      "plot": "Harry Potter vive con gli zii e il cuginetto sin dalla più tenera età dopo la morte dei suoi genitori. I parenti non lo amano per nulla. Harry sta ormai per compiere undici anni e viene guardato male anche per alcune sue capacità 'magiche'. Che sono effettive perché Harry è figlio di maghi e comincia a ricevere lettere, regolarmente sequestrate, portate da gufi. Dovrà giungere il gigantesco Hagrid a recapitargliene personalmente una perché possa apprendere di essere stato ammesso a frequentare la Scuola di Magia e Stregoneria di Hogwarts. Gli zii a questo punto non possono far più nulla e Harr",
-      "tagline": "La magia ha inizio.",
-      "poster": "/4PBGbvbZKYBuTv5segH7i96sl9X.jpg",
-      "backdrop": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-      "director": "Chris Columbus",
-      "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Richard Harris",
-        "Tom Felton"
-      ],
-      "castDetail": [
-        {
-          "name": "Daniel Radcliffe",
-          "character": "Harry Potter",
-          "profile": "/uUFfo8RANo7tuckB6AZAnESne55.jpg"
-        },
-        {
-          "name": "Rupert Grint",
-          "character": "Ron Weasley",
-          "profile": "/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
-        },
-        {
-          "name": "Emma Watson",
-          "character": "Hermione Granger",
-          "profile": "/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
-        },
-        {
-          "name": "Richard Harris",
-          "character": "Albus Dumbledore",
-          "profile": "/oJIS8QUOCfLUhsfK7kROkLHVyJh.jpg"
-        },
-        {
-          "name": "Tom Felton",
-          "character": "Draco Malfoy",
-          "profile": "/etmtUBzJ1i1XJTLS6MkotJFE1se.jpg"
-        },
-        {
-          "name": "Alan Rickman",
-          "character": "Severus Snape",
-          "profile": "/1EearzPgXkmYFKvECfWNrctIFT9.jpg"
-        },
-        {
-          "name": "Robbie Coltrane",
-          "character": "Hagrid",
-          "profile": "/kK4YIz7SUdhbPndApdi12CsZ43K.jpg"
-        },
-        {
-          "name": "Maggie Smith",
-          "character": "Professor McGonagall",
-          "profile": "/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg"
-        }
-      ],
-      "tmdbRating": 7.902,
-      "tmdbVotes": 30926,
-      "popularity": 81.2978,
-      "trailer": "https://www.youtube.com/watch?v=rQLfqdLZ49A",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "proposto": "2026-12-27"
-    },
-    {
-      "tmdbId": 504949,
-      "imdbId": "tt7984766",
-      "title": "Il re",
-      "originalTitle": "The King",
-      "release": "2019-10-11",
-      "releaseFonte": "globale",
-      "genres": [
-        "Dramma",
-        "Storia",
-        "Guerra"
       ],
       "countries": [
         "Australia",
         "USA"
       ],
-      "runtime": 140,
-      "plot": "Il principe ribelle Hal sale sul trono inglese alla morte del padre. Dovrà vedersela con le insidie di palazzo, le guerre e il caos ereditati.",
-      "tagline": null,
-      "poster": "/aa5kau6K2ek59T5jFMcAEF2j1vP.jpg",
-      "backdrop": "/pmwTANjISHvxOmO3iz5kRGAArso.jpg",
-      "director": "David Michôd",
+      "runtime": 159,
+      "plot": "Nascita, crescita, apoteosi e inizio di declino di Elvis Aaron Presley, il mito di più generazioni, vengono raccontati e riletti dal punto di vista del suo manager di tutta una vita: il Colonnello Tom Parker. È lui che accompagna, con voce narrante e presenza in scena, la dirompente ascesa di un'icona assoluta della musica e del costume mentre si impegna, apertamente ma anche in segretezza, per condizionarne la vita con il fine di salvaguardare la propria.",
+      "tagline": "L'uomo. La leggenda. Il Re del Rock & Roll.",
+      "poster": "/qBOKWqAFbveZ4ryjJJwbie6tXkQ.jpg",
+      "backdrop": "/rLo9T9jEg67UZPq3midjLnTUYYi.jpg",
+      "director": "Baz Luhrmann",
       "cast": [
-        "Timothée Chalamet",
-        "Joel Edgerton",
-        "Sean Harris",
-        "Tom Glynn-Carney",
-        "Lily-Rose Depp"
+        "Austin Butler",
+        "Tom Hanks",
+        "Olivia DeJonge",
+        "Helen Thomson",
+        "Richard Roxburgh"
       ],
       "castDetail": [
         {
-          "name": "Timothée Chalamet",
-          "character": "Hal",
-          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+          "name": "Austin Butler",
+          "character": "Elvis Presley",
+          "profile": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
         },
         {
-          "name": "Joel Edgerton",
-          "character": "Falstaff",
-          "profile": "/r2TTDZ8cG5wrZqx7Drz1M95S9z3.jpg"
+          "name": "Tom Hanks",
+          "character": "Colonel Tom Parker",
+          "profile": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
         },
         {
-          "name": "Sean Harris",
-          "character": "William",
-          "profile": "/jouyaTu0UuZMNBrADRRkCQX1VX1.jpg"
+          "name": "Olivia DeJonge",
+          "character": "Priscilla",
+          "profile": "/gQ43hkgb3jJRBjCtRwx7zEHexic.jpg"
         },
         {
-          "name": "Tom Glynn-Carney",
-          "character": "Hotspur",
-          "profile": "/jJ3KqUW8ySGBwHXOCN3x2Wxjm5W.jpg"
+          "name": "Helen Thomson",
+          "character": "Gladys Presley",
+          "profile": "/uTKMoAEGLbkCHWCuBKbKMM3mR80.jpg"
         },
         {
-          "name": "Lily-Rose Depp",
-          "character": "Catherine",
-          "profile": "/9aMdogNDAHEbbB8suqRTdTN5loF.jpg"
+          "name": "Richard Roxburgh",
+          "character": "Vernon Presley",
+          "profile": "/de1XpxnOuW4v4fFWFEjmBqmHaRf.jpg"
         },
         {
-          "name": "Thomasin McKenzie",
-          "character": "Philippa, Queen of Denmark",
-          "profile": "/WOpnEFG5Q8LWxP81MtUrskmVox.jpg"
+          "name": "Kelvin Harrison Jr.",
+          "character": "B.B. King",
+          "profile": "/eZzlQfYpvDc649h17tXpKKQusnt.jpg"
         },
         {
-          "name": "Robert Pattinson",
-          "character": "The Dauphin",
-          "profile": "/cyzRERgdQO1qXDRN8vWnaDXdIi4.jpg"
+          "name": "David Wenham",
+          "character": "Hank Snow",
+          "profile": "/F7CWSqUE75HtrcdqIQ7UMZ9aTX.jpg"
         },
         {
-          "name": "Ben Mendelsohn",
-          "character": "King Henry IV",
-          "profile": "/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
+          "name": "Kodi Smit-McPhee",
+          "character": "Jimmie Rodgers Snow",
+          "profile": "/sesCWba9NwPDYDZzbVLs7OgLOti.jpg"
         }
       ],
-      "tmdbRating": 7.16,
-      "tmdbVotes": 3781,
-      "popularity": 6.6505,
-      "trailer": "https://www.youtube.com/watch?v=YNTYo9ogE8Q",
+      "tmdbRating": 7.424,
+      "tmdbVotes": 4169,
+      "popularity": 8.7839,
+      "trailer": "https://www.youtube.com/watch?v=QO1_4KC3_n4",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2026-12-28"
+    },
+    {
+      "tmdbId": 69,
+      "imdbId": "tt0358273",
+      "title": "Quando l'amore brucia l'anima - Walk the Line",
+      "originalTitle": "Walk the Line",
+      "release": "2006-02-17",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Musica",
+        "Romance"
+      ],
+      "countries": [
+        "Germania",
+        "USA"
+      ],
+      "runtime": 153,
+      "plot": "La storia del giovane Johnny Cash e del suo turbolento rapporto d’amore con June Carter ha inizio in Arkansas durante l’epoca della Depressione e mostra le origini del suono di Cash, quando era ancora semplicemente il figlio di un mezzadro, passando poi attraverso i suoi tour scatenati con pionieri del rock and roll come Elvis Presley, Carl Perkins, Roy Orbison, Jerry Lee Lewis e Waylon Jennings, per terminare infine la sua corsa con l’indimenticabile concerto del 1968 alla prigione di Folsom.",
+      "tagline": null,
+      "poster": "/l8GaTEIxkUNEKQcijpZS4LSEFbC.jpg",
+      "backdrop": "/pMBKzEotLUzk3NuQiyVjZEDlH70.jpg",
+      "director": "James Mangold",
+      "cast": [
+        "Joaquin Phoenix",
+        "Reese Witherspoon",
+        "Ginnifer Goodwin",
+        "Robert Patrick",
+        "Dallas Roberts"
+      ],
+      "castDetail": [
+        {
+          "name": "Joaquin Phoenix",
+          "character": "John R. Cash",
+          "profile": "/u38k3hQBDwNX0VA22aQceDp9Iyv.jpg"
+        },
+        {
+          "name": "Reese Witherspoon",
+          "character": "June Carter",
+          "profile": "/tOaoxTHESPPaiUq6JdasFGlaBP9.jpg"
+        },
+        {
+          "name": "Ginnifer Goodwin",
+          "character": "Vivian Cash",
+          "profile": "/eByMpalFhQxUYuzA0srCN8rnfOZ.jpg"
+        },
+        {
+          "name": "Robert Patrick",
+          "character": "Ray Cash",
+          "profile": "/qRv2Es9rZoloullTbzss3I5j1Mp.jpg"
+        },
+        {
+          "name": "Dallas Roberts",
+          "character": "Sam Phillips",
+          "profile": "/b7jMTaNJ9aBTXXy7gdwqn9jb6EF.jpg"
+        },
+        {
+          "name": "Dan John Miller",
+          "character": "Luther Perkins",
+          "profile": "/8hMyA2do8GLluDpulLFt1NESgHV.jpg"
+        },
+        {
+          "name": "Larry Bagby",
+          "character": "Marshall Grant",
+          "profile": "/43N0fBlRV7NFnggRsIQ1s7McFMO.jpg"
+        },
+        {
+          "name": "Shelby Lynne",
+          "character": "Carrie Cash",
+          "profile": "/3tSaHrZXYcs4lfyTWt4iT5OQHdz.jpg"
+        }
+      ],
+      "tmdbRating": 7.488,
+      "tmdbVotes": 3298,
+      "popularity": 4.7919,
+      "trailer": "https://www.youtube.com/watch?v=sulQa710b1w",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2026-12-28"
+    },
+    {
+      "tmdbId": 853,
+      "imdbId": "tt0215750",
+      "title": "Il nemico alle porte",
+      "originalTitle": "Enemy at the Gates",
+      "release": "2001-04-20",
+      "releaseFonte": "IT",
+      "genres": [
+        "Guerra",
+        "Storia"
+      ],
+      "countries": [
+        "USA",
+        "Francia",
+        "Germania"
+      ],
+      "runtime": 131,
+      "plot": "Stalingrado è stretta nella morsa nazista e ogni metro di terreno viene conteso armi in pugno. Il tiratore scelto Vassili Zaitsev abbatte uno dopo l'altro i tedeschi. Il commissario politico Danilov fa di lui un potente mezzo di propaganda. È l'eroe sovietico per eccellenza che non sbaglia un colpo. Un maggiore tedesco, König, decide di sfidarlo sul suo stesso terreno: la precisione nella mira. I due danno inizio a un inseguimento che porterà allo scontro finale.",
+      "tagline": "Un singolo proiettile può cambiare la storia.",
+      "poster": "/5Bn5BOSVeqcNT1WYXw0Upzm6xF9.jpg",
+      "backdrop": "/wSMaPDDwqfYbwg1GX9B5MaMnmxe.jpg",
+      "director": "Jean-Jacques Annaud",
+      "cast": [
+        "Jude Law",
+        "Joseph Fiennes",
+        "Rachel Weisz",
+        "Ed Harris",
+        "Bob Hoskins"
+      ],
+      "castDetail": [
+        {
+          "name": "Jude Law",
+          "character": "Vassili Zaitsev",
+          "profile": "/6UadpSbfC39WMChAcdnNunzwDxv.jpg"
+        },
+        {
+          "name": "Joseph Fiennes",
+          "character": "Commisar Danilov",
+          "profile": "/fcqZXeEyL6z5vkidPtsMu99JtpB.jpg"
+        },
+        {
+          "name": "Rachel Weisz",
+          "character": "Tania Chernova",
+          "profile": "/9tfHL5tholha1YF6bSKt422ETPM.jpg"
+        },
+        {
+          "name": "Ed Harris",
+          "character": "Major König",
+          "profile": "/kUbUA70WPiosPT4kBJMWtGk0ASd.jpg"
+        },
+        {
+          "name": "Bob Hoskins",
+          "character": "Nikita Khrushchev",
+          "profile": "/qOeE7bVHAsNTbP77Qk6TwrrWHZc.jpg"
+        },
+        {
+          "name": "Ron Perlman",
+          "character": "Koulikov",
+          "profile": "/nfky6J9ueey1gMdWMNU9k9YdfGP.jpg"
+        },
+        {
+          "name": "Eva Mattes",
+          "character": "Mother Filipov",
+          "profile": "/63ET2xZ3ezbDGKwXxz2eqwX0pxB.jpg"
+        },
+        {
+          "name": "Gabriel Thomson",
+          "character": "Sacha Filipov",
+          "profile": "/sHYTSj8VuVeqhJkBk55O1ovS4kC.jpg"
+        }
+      ],
+      "tmdbRating": 7.428,
+      "tmdbVotes": 4325,
+      "popularity": 12.1597,
+      "trailer": "https://www.youtube.com/watch?v=-KL076_Vj6U",
       "fonte": "guerra: tra i più votati",
       "categoria": "per genere",
       "perche": "guerra: tra i più votati",
       "motivi": [
         "guerra: tra i più votati"
       ],
-      "proposto": "2026-12-27"
+      "proposto": "2026-12-28"
     },
     {
-      "tmdbId": 10590,
-      "imdbId": "tt0277434",
-      "title": "We Were Soldiers - Fino all'ultimo uomo",
-      "originalTitle": "We Were Soldiers",
-      "release": "2002-08-23",
+      "tmdbId": 4476,
+      "imdbId": "tt0110322",
+      "title": "Vento di passioni",
+      "originalTitle": "Legends of the Fall",
+      "release": "1995-03-24",
       "releaseFonte": "IT",
       "genres": [
-        "Azione",
+        "Dramma",
+        "Western",
+        "Romance",
+        "Guerra"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 133,
+      "plot": "Il colonnello William Ludlow, deluso dal comportamento del governo degli Stati Uniti circa la soluzione della questione indiana, si è ritirato in un ranch di montagna con la famiglia per condurre un'esistenza autonoma di allevatore. Mentre la moglie non sopporta quella rude vita e lo lascia, egli alleva nelle sue idee i tre figli. Alfred, il maggiore e il più avveduto; Tristan, il secondo, si distingue per temerarietà e ferocia; il terzo, Samuel, è romantico e generoso e l'arrivo della sua fidanzata, Susannah Finncannon, sconvolge la famiglia. Alfred e Tristan s'innamorano della giovane; poi i",
+      "tagline": "Gli uomini della famiglia Ludlow. Il fascino di una donna li avvicinò. La sua passione li divise.",
+      "poster": "/rT7mikxhALBM0URgWh5o0uCQgHl.jpg",
+      "backdrop": "/5WekrOWpzSsxcWfsIEgacw9ze5E.jpg",
+      "director": "Edward Zwick",
+      "cast": [
+        "Brad Pitt",
+        "Anthony Hopkins",
+        "Aidan Quinn",
+        "Julia Ormond",
+        "Henry Thomas"
+      ],
+      "castDetail": [
+        {
+          "name": "Brad Pitt",
+          "character": "Tristan Ludlow",
+          "profile": "/8xILyan6Oq4ExyG3doASX7EcGbS.jpg"
+        },
+        {
+          "name": "Anthony Hopkins",
+          "character": "Col. William Ludlow",
+          "profile": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
+        },
+        {
+          "name": "Aidan Quinn",
+          "character": "Alfred Ludlow",
+          "profile": "/viUuUmhiGdsfoQh0IpO5N312qNd.jpg"
+        },
+        {
+          "name": "Julia Ormond",
+          "character": "Susannah Fincannon Ludlow",
+          "profile": "/uvBvjxCpLDo8ZMH757ubQtR50Wt.jpg"
+        },
+        {
+          "name": "Henry Thomas",
+          "character": "Samuel Ludlow",
+          "profile": "/tyTcpTMIAyIIy30u8N59G0PI06f.jpg"
+        },
+        {
+          "name": "Karina Lombard",
+          "character": "Isabel Two Decker Ludlow",
+          "profile": "/yiRO0bdHkPccjQDA3HdEPmJUEA7.jpg"
+        },
+        {
+          "name": "Gordon Tootoosis",
+          "character": "One Stab",
+          "profile": "/ls9gOUs7nSZyutuL5MULC1PZftN.jpg"
+        },
+        {
+          "name": "John Novak",
+          "character": "James O'Banion",
+          "profile": "/xh8EyWCDggvZkyAlNGsTvH6KarE.jpg"
+        }
+      ],
+      "tmdbRating": 7.395,
+      "tmdbVotes": 3039,
+      "popularity": 9.9778,
+      "trailer": "https://www.youtube.com/watch?v=LmU5POEYDY0",
+      "fonte": "guerra: tra i più votati",
+      "categoria": "per genere",
+      "perche": "guerra: tra i più votati",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "proposto": "2026-12-28"
+    },
+    {
+      "tmdbId": 5723,
+      "imdbId": "tt0907657",
+      "title": "Once",
+      "originalTitle": "Once",
+      "release": "2007-03-23",
+      "releaseFonte": "globale",
+      "genres": [
+        "Dramma",
+        "Musica",
+        "Romance"
+      ],
+      "countries": [
+        "Irlanda",
+        "USA"
+      ],
+      "runtime": 85,
+      "plot": "Sulla strada di Dublino un busker rivendica l'amore perduto cantando canzoni a una lei fedifraga e distante, sognando il contratto discografico e una vita a Londra. Sulla stessa strada incontra una giovane immigrata ceca, instancabile lavoratrice, ragazza madre responsabile e pianista di talento. Uniti dalla passione per la musica i due sconosciuti iniziano a raccontarsi e aprirsi fino a toccarsi (nell'anima) attraverso i testi delle canzoni.",
+      "tagline": "Quanto spesso trovi la persona giusta?",
+      "poster": "/hDCvJX8WgsEhvNSjocsmxqCyrbZ.jpg",
+      "backdrop": "/p1XSyBriqz7oBWoVcRqYlB6Kve3.jpg",
+      "director": "John Carney",
+      "cast": [
+        "Glen Hansard",
+        "Markéta Irglová",
+        "Hugh Walsh",
+        "Gerard Hendrick",
+        "Alaistair Foley"
+      ],
+      "castDetail": [
+        {
+          "name": "Glen Hansard",
+          "character": "Guy",
+          "profile": "/pakY1aGMATKzebPUmGuzXeK4zOG.jpg"
+        },
+        {
+          "name": "Markéta Irglová",
+          "character": "Girl",
+          "profile": "/9EHdhk4NNja86qSdlDGrgFS6O08.jpg"
+        },
+        {
+          "name": "Hugh Walsh",
+          "character": "Timmy Drummer",
+          "profile": null
+        },
+        {
+          "name": "Gerard Hendrick",
+          "character": "Lead Guitarist",
+          "profile": null
+        },
+        {
+          "name": "Alaistair Foley",
+          "character": "Bassist",
+          "profile": null
+        },
+        {
+          "name": "Geoff Minogue",
+          "character": "Eamon",
+          "profile": "/m1YAlawbJEm09DQyAPTromopjpZ.jpg"
+        },
+        {
+          "name": "Bill Hodnett",
+          "character": "Guy's Dad",
+          "profile": null
+        },
+        {
+          "name": "Danuse Ktrestova",
+          "character": "Girl's Mother",
+          "profile": null
+        }
+      ],
+      "tmdbRating": 7.433,
+      "tmdbVotes": 1548,
+      "popularity": 5.4561,
+      "trailer": "https://www.youtube.com/watch?v=xShpOGCB82Y",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2026-12-28"
+    },
+    {
+      "tmdbId": 1677,
+      "imdbId": "tt0350258",
+      "title": "Ray",
+      "originalTitle": "Ray",
+      "release": "2005-01-21",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Musica"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 152,
+      "plot": "Una vita e una lunga carriera ricca di successi. La storia di Ray Charles, the 'Genius' della musica: la gloria raggiunta dopo anni di battaglie e sofferenza contro la cecità, contro il Sud Razzista e le sue barriere sociali e artistiche, contro la droga. Il suo regalo al mondo: un nuovo modo di fare e sentire la musica.",
+      "tagline": null,
+      "poster": "/y3uZT1FRXbQ0bnjTOqFrdBUCYb2.jpg",
+      "backdrop": "/f2Bht7P7KgGg7GfTJK2OVMtRw4H.jpg",
+      "director": "Taylor Hackford",
+      "cast": [
+        "Jamie Foxx",
+        "Kerry Washington",
+        "Regina King",
+        "Clifton Powell",
+        "Aunjanue Ellis-Taylor"
+      ],
+      "castDetail": [
+        {
+          "name": "Jamie Foxx",
+          "character": "Ray Charles",
+          "profile": "/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
+        },
+        {
+          "name": "Kerry Washington",
+          "character": "Della Bea Robinson",
+          "profile": "/zgyjYlxmHG6Ntbg16JcTp8Vu8M3.jpg"
+        },
+        {
+          "name": "Regina King",
+          "character": "Margie Hendricks",
+          "profile": "/fEIz0ljk9CBrp3AitM5nwjfoGVu.jpg"
+        },
+        {
+          "name": "Clifton Powell",
+          "character": "Jeff Brown",
+          "profile": "/izC5jQtlWL58JJMAFu7A4kqBynj.jpg"
+        },
+        {
+          "name": "Aunjanue Ellis-Taylor",
+          "character": "Mary Ann Fisher",
+          "profile": "/e54DfgDyS67xdtomYODFule6Ofa.jpg"
+        },
+        {
+          "name": "Harry Lennix",
+          "character": "Joe Adams",
+          "profile": "/kNGiizWpetf4pyAkINkjkWacmCL.jpg"
+        },
+        {
+          "name": "Terrence Howard",
+          "character": "Gossie McGee",
+          "profile": "/eZ6uRZOYWZAyjNmWpDKGdLL6WUC.jpg"
+        },
+        {
+          "name": "Larenz Tate",
+          "character": "Quincy Jones",
+          "profile": "/6BWajF1sbuwsvXHmdQDxP5MfZ5R.jpg"
+        }
+      ],
+      "tmdbRating": 7.454,
+      "tmdbVotes": 2384,
+      "popularity": 5.766,
+      "trailer": "https://www.youtube.com/watch?v=jVHCQfcugdw",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2026-12-28"
+    },
+    {
+      "tmdbId": 8741,
+      "imdbId": "tt0120863",
+      "title": "La sottile linea rossa",
+      "originalTitle": "The Thin Red Line",
+      "release": "1999-02-19",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
         "Storia",
         "Guerra"
       ],
       "countries": [
-        "Germania",
-        "USA",
-        "Regno Unito"
+        "USA"
       ],
-      "runtime": 138,
-      "plot": "Vietnam 1965. Il colonnello Hal Moore viene chiamato per addestrare e condurre il Primo Battaglione del 7º Reggimento Cavalleria, formato da 450 paracadutisti, in territorio ostile per combattere contro 2000 Vietcong",
-      "tagline": "400 paracadutisti americani. 4.000 soldati vietnamiti. 12.000 miglia lontano da casa. 1 uomo li condusse in battaglia.",
-      "poster": "/pxzfUq61YBSjm6ccKdu5J5rA4l7.jpg",
-      "backdrop": "/sGDXh6QU6CRqHVXfoYOBwqEnBVO.jpg",
-      "director": "Randall Wallace",
+      "runtime": 170,
+      "plot": "Il film è tratto dall'omonimo romanzo di James Jones, vero reduce della guerra nel Pacifico ambientata durante la campagna americana a Guadalcanal tra il 1942 e il 1943, e che ha per protagonista la Compagnia C dei fucilieri dell'esercito. Il film è ambientato durante la grande battaglia sull'isola di Guadalcanal, durante la quale gli uomini della Compagnia Charlie cercano di conquistare una roccaforte giapponese, una collina denominata 210. La storia, ricostruita con estrema e cruda fedeltà comincia al momento dell'approdo sull'isola, ripercorre i mesi dei sanguinosi ed estenuanti combattimen",
+      "tagline": "Ogni uomo combatte la sua guerra",
+      "poster": "/kFyUFXX9dx5sXRYCqjXaM6z1zii.jpg",
+      "backdrop": "/hsDyfAk2ml82IrpPC4AHvxvuTsn.jpg",
+      "director": "Terrence Malick",
       "cast": [
-        "Mel Gibson",
-        "Madeleine Stowe",
-        "Greg Kinnear",
-        "Sam Elliott",
-        "Chris Klein"
+        "Jim Caviezel",
+        "Nick Nolte",
+        "Sean Penn",
+        "Ben Chaplin",
+        "Elias Koteas"
       ],
       "castDetail": [
         {
-          "name": "Mel Gibson",
-          "character": "Lt. Col. Hal Moore",
-          "profile": "/jnqHMaOslt8cef2atSmOpGRvNla.jpg"
+          "name": "Jim Caviezel",
+          "character": "Pvt. Robert Witt",
+          "profile": "/3dwavYsGYA6zzzipfdLIHbudIZW.jpg"
         },
         {
-          "name": "Madeleine Stowe",
-          "character": "Julie Moore",
-          "profile": "/u86lNd3YTKqIVZb49DqbNtd1nOZ.jpg"
+          "name": "Nick Nolte",
+          "character": "Lt. Col. Gordon Tall",
+          "profile": "/jpYzFBi6zfn8CHVaXmqgiOTas4V.jpg"
         },
         {
-          "name": "Greg Kinnear",
-          "character": "Maj. Bruce 'Snake' Crandall",
-          "profile": "/iJezGc9XjY0DFPs00SypkuKImFK.jpg"
+          "name": "Sean Penn",
+          "character": "1st Sgt. Edward Welsh",
+          "profile": "/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
         },
         {
-          "name": "Sam Elliott",
-          "character": "Sgt. Maj. Basil Plumley",
-          "profile": "/zE1fpXlIUo7fcujlVlGvHdDiCv6.jpg"
+          "name": "Ben Chaplin",
+          "character": "Pvt. Jack Bell",
+          "profile": "/oJc9gA7cRvRg1v4tgeAmpkaqFxO.jpg"
         },
         {
-          "name": "Chris Klein",
-          "character": "2nd Lt. Jack Geoghegan",
-          "profile": "/56kCtPVfvjm5IRPa2GyaQHTPIOy.jpg"
+          "name": "Elias Koteas",
+          "character": "Capt. James Staros",
+          "profile": "/luevjlGy0tYQbAbcz0mVxCYqegH.jpg"
         },
         {
-          "name": "Keri Russell",
-          "character": "Barbara Geoghegan",
-          "profile": "/4bLtisDjmCOemk3uC65NAlmdIjz.jpg"
+          "name": "John Cusack",
+          "character": "Capt. John Gaff",
+          "profile": "/aCwCx6JU7Jxbg6Q1ygcnLY750le.jpg"
         },
         {
-          "name": "Barry Pepper",
-          "character": "Joe Galloway",
-          "profile": "/xBvW4dMoz496rItLQU6TGteYCEP.jpg"
+          "name": "Dash Mihok",
+          "character": "Pfc. Don Doll",
+          "profile": "/jnruNUJv57nNtO66SR3oJ5tQuM5.jpg"
         },
         {
-          "name": "Đơn Dương",
-          "character": "Lt. Col. Nguyen Huu An",
-          "profile": "/8J7ekjASe85or26TyFRyUS5Bwad.jpg"
+          "name": "John C. Reilly",
+          "character": "Sgt. Maynard Storm",
+          "profile": "/iDQ8w4qcxU3le5ZWoCKpHs1QNok.jpg"
         }
       ],
-      "tmdbRating": 7.154,
-      "tmdbVotes": 2439,
-      "popularity": 5.3294,
-      "trailer": "https://www.youtube.com/watch?v=E2nz0YJqUgo",
+      "tmdbRating": 7.448,
+      "tmdbVotes": 3540,
+      "popularity": 9.1363,
+      "trailer": "https://www.youtube.com/watch?v=ejm0XvT3rB8",
       "fonte": "guerra: tra i più votati",
       "categoria": "per genere",
       "perche": "guerra: tra i più votati",
       "motivi": [
         "guerra: tra i più votati"
       ],
-      "proposto": "2026-12-27"
+      "proposto": "2026-12-28"
     },
     {
-      "tmdbId": 120467,
-      "imdbId": "tt2278388",
-      "title": "Grand Budapest Hotel",
-      "originalTitle": "The Grand Budapest Hotel",
-      "release": "2014-04-10",
+      "tmdbId": 688,
+      "imdbId": "tt0112579",
+      "title": "I ponti di Madison County",
+      "originalTitle": "The Bridges of Madison County",
+      "release": "1995-10-27",
       "releaseFonte": "IT",
       "genres": [
-        "Commedia",
-        "Dramma"
+        "Dramma",
+        "Romance"
       ],
       "countries": [
-        "USA",
-        "Germania"
+        "USA"
       ],
-      "runtime": 99,
-      "plot": "Una ragazza depone una chiave di una stanza d'hotel ai piedi del busto dedicato a uno scrittore scomparso. Lo stesso scrittore racconta delle origini del suo romanzo. Un uomo oramai anziano e stanco racconta in un albergo semi deserto ad un giovane scrittore la storia di Gustave H., il leggendario concierge del Grand Budapest Hotel, e del suo giovane protetto Zero, alle prese con il furto e il recupero di un dipinto rinascimentale inestimabile e la battaglia per un enorme patrimonio di famiglia.",
-      "tagline": null,
-      "poster": "/tY8gmrOOzhJxfBLQNOxjbuSR52b.jpg",
-      "backdrop": "/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
-      "director": "Wes Anderson",
+      "runtime": 135,
+      "plot": "Francesca Johnson, moglie e madre irreprensibile, si trova sola a casa per quattro giorni, senza famiglia. L'imprevisto si materializza; Robert Kincaid, fotografo di passaggio, si ferma alla sua fattoria per chiedere un'indicazione. Due vite si incontrano e, nel breve spazio di quattro giorni, si stravolgono completamente. Nasce una passione sconfinata, dall'incredibile dolcezza, che il destino racchiuderà nel piccolo spazio di un fascio di lettere...",
+      "tagline": "I vecchi sogni erano bei sogni...",
+      "poster": "/m6DhRPNUCrUkDYQwU0AroM6bQ3m.jpg",
+      "backdrop": "/70N7NT8JPiOD2gr9BzRX8uXwcng.jpg",
+      "director": "Clint Eastwood",
       "cast": [
-        "Ralph Fiennes",
-        "F. Murray Abraham",
-        "Tony Revolori",
-        "Adrien Brody",
-        "Willem Dafoe"
+        "Meryl Streep",
+        "Clint Eastwood",
+        "Annie Corley",
+        "Victor Slezak",
+        "Jim Haynie"
       ],
       "castDetail": [
         {
-          "name": "Ralph Fiennes",
-          "character": "M. Gustave",
-          "profile": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+          "name": "Meryl Streep",
+          "character": "Francesca Johnson",
+          "profile": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
         },
         {
-          "name": "F. Murray Abraham",
-          "character": "Mr. Moustafa",
-          "profile": "/p2RYVGdrcP0m70BkkiKcwyrDeim.jpg"
+          "name": "Clint Eastwood",
+          "character": "Robert Kincaid",
+          "profile": "/tphaDw3WOWetygIxMl5VtBtp5Xh.jpg"
         },
         {
-          "name": "Tony Revolori",
-          "character": "Zero",
-          "profile": "/tSF6XmXDikrKZbFUeoDnafXxKjT.jpg"
+          "name": "Annie Corley",
+          "character": "Caroline Johnson",
+          "profile": "/rz72CxdBciMiyqY38Ik6C6dMB3I.jpg"
         },
         {
-          "name": "Adrien Brody",
-          "character": "Dmitri",
-          "profile": "/1dBItgLFBNGEXnI48VvnnN2vFaX.jpg"
+          "name": "Victor Slezak",
+          "character": "Michael Johnson",
+          "profile": "/ePiUGZJP5sVpk0I7oEEy9OuLgMD.jpg"
         },
         {
-          "name": "Willem Dafoe",
-          "character": "Jopling",
-          "profile": "/ui8e4sgZAwMPi3hzEO53jyBJF9B.jpg"
+          "name": "Jim Haynie",
+          "character": "Richard Johnson",
+          "profile": "/xOOfHlwhjY9OKeLeUCJ2oiSz8gn.jpg"
         },
         {
-          "name": "Mathieu Amalric",
-          "character": "Serge X.",
-          "profile": "/fMhfoTbjlXQy2Iojp7oYx49hLQl.jpg"
+          "name": "Sarah Zahn",
+          "character": "Young Carolyn",
+          "profile": "/jd7M8l7EnohLYAdEQrBMwBaFvXg.jpg"
         },
         {
-          "name": "Jeff Goldblum",
-          "character": "Deputy Kovacs",
-          "profile": "/ceSmXnD0FUSTaq2WIrnZu9caL0t.jpg"
+          "name": "Christopher Kroon",
+          "character": "Young Michael",
+          "profile": null
         },
         {
-          "name": "Harvey Keitel",
-          "character": "Ludwig",
-          "profile": "/7P30hza1neYWW3r7rSQOC736K2Z.jpg"
+          "name": "Phyllis Lyons",
+          "character": "Betty",
+          "profile": "/kwTghQ6UTz5FAm1CEb6QOYi4RBC.jpg"
         }
       ],
-      "tmdbRating": 8.026,
-      "tmdbVotes": 16962,
-      "popularity": 24.6715,
-      "trailer": "https://www.youtube.com/watch?v=6bdLeEEOEXA",
-      "fonte": "commedia: tra i più votati",
+      "tmdbRating": 7.719,
+      "tmdbVotes": 2519,
+      "popularity": 18.4367,
+      "trailer": "https://www.youtube.com/watch?v=ZoJJkAQV0Bg",
+      "fonte": "romance: tra i più votati",
       "categoria": "per genere",
-      "perche": "commedia: tra i più votati",
+      "perche": "romance: tra i più votati",
       "motivi": [
-        "commedia: tra i più votati"
+        "romance: tra i più votati"
       ],
-      "proposto": "2026-12-27"
+      "proposto": "2026-12-28"
+    },
+    {
+      "tmdbId": 772,
+      "imdbId": "tt0104431",
+      "title": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York",
+      "originalTitle": "Home Alone 2: Lost in New York",
+      "release": "1992-12-18",
+      "releaseFonte": "IT",
+      "genres": [
+        "Commedia",
+        "Famiglia",
+        "Avventura"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 120,
+      "plot": "Per le feste di Natale il piccolo Kevin dovrebbe partire per la Florida insieme alla sua famiglia. Purtroppo il bambino sbaglia aereo e finisce a New York. Inizialmente si diverte a fare shopping con la carta di credito di suo padre, ma poi incontra i due ladruncoli che lo avevano assediato a casa sua nel precedente episodio.",
+      "tagline": "Lui è ancora sveglio in una città che non dorme mai.",
+      "poster": "/eYKQJmrEyANdUcE7nJ7PQ6XARaO.jpg",
+      "backdrop": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+      "director": "Chris Columbus",
+      "cast": [
+        "Macaulay Culkin",
+        "Joe Pesci",
+        "Daniel Stern",
+        "Catherine O'Hara",
+        "John Heard"
+      ],
+      "castDetail": [
+        {
+          "name": "Macaulay Culkin",
+          "character": "Kevin",
+          "profile": "/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
+        },
+        {
+          "name": "Joe Pesci",
+          "character": "Harry",
+          "profile": "/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
+        },
+        {
+          "name": "Daniel Stern",
+          "character": "Marv",
+          "profile": "/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
+        },
+        {
+          "name": "Catherine O'Hara",
+          "character": "Kate",
+          "profile": "/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
+        },
+        {
+          "name": "John Heard",
+          "character": "Peter",
+          "profile": "/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
+        },
+        {
+          "name": "Brenda Fricker",
+          "character": "Pigeon Lady",
+          "profile": "/qE1d7gjcH0dvrS5RViNmagCjb85.jpg"
+        },
+        {
+          "name": "Tim Curry",
+          "character": "Concierge",
+          "profile": "/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg"
+        },
+        {
+          "name": "Devin Ratray",
+          "character": "Buzz",
+          "profile": "/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg"
+        }
+      ],
+      "tmdbRating": 6.816,
+      "tmdbVotes": 11320,
+      "popularity": 86.7414,
+      "trailer": "https://www.youtube.com/watch?v=k0kJieJ1k6k",
+      "fonte": "se ne parla adesso",
+      "categoria": "di tendenza",
+      "perche": "se ne parla adesso",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "proposto": "2026-12-28"
+    },
+    {
+      "tmdbId": 11031,
+      "imdbId": "tt0088258",
+      "title": "This Is Spinal Tap",
+      "originalTitle": "This Is Spinal Tap",
+      "release": "1984-03-02",
+      "releaseFonte": "globale",
+      "genres": [
+        "Commedia",
+        "Musica"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 82,
+      "plot": "Gli Spinal Tap, band inglese di hard rock sulle scene ormai da molti anni, partono per una tournée negli USA. Con loro è un documentarista intenzionato a catturare ogni momento delle loro giornata per cogliere \"l'odore del rock'n'roll\". Ma la tournée deve affrontare diverse difficoltà: il tempo del successo è passato, molte date vengono cancellate, il nuovo disco ha una copertina ignobile che viene censurata. Come non bastasse tra i due leader del gruppo, il cantante e il chitarrista solista, insieme sin da quando erano bambini, iniziano i dissapori anche a causa delle frequenti intromissioni ",
+      "tagline": null,
+      "poster": "/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
+      "backdrop": "/a3FaHEGActk76BeCBingyOvEqnm.jpg",
+      "director": "Rob Reiner",
+      "cast": [
+        "Christopher Guest",
+        "Michael McKean",
+        "Harry Shearer",
+        "Rob Reiner",
+        "June Chadwick"
+      ],
+      "castDetail": [
+        {
+          "name": "Christopher Guest",
+          "character": "Nigel Tufnel",
+          "profile": "/mYLWc2YebHI9uzru4Fkc3OgBPfG.jpg"
+        },
+        {
+          "name": "Michael McKean",
+          "character": "David St. Hubbins",
+          "profile": "/xuEZeuylzznJcf0nDs1RlvuzaPr.jpg"
+        },
+        {
+          "name": "Harry Shearer",
+          "character": "Derek Smalls",
+          "profile": "/7PnGZGVKJNDTUv3DkbaMEnCseT0.jpg"
+        },
+        {
+          "name": "Rob Reiner",
+          "character": "Marty DiBergi",
+          "profile": "/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg"
+        },
+        {
+          "name": "June Chadwick",
+          "character": "Jeanine Pettibone",
+          "profile": "/oxAQeQrgj5c231CLWioA4TIjDVy.jpg"
+        },
+        {
+          "name": "Tony Hendra",
+          "character": "Ian Faith",
+          "profile": "/clFWUwXg6cyvZndvJwJVptUTusJ.jpg"
+        },
+        {
+          "name": "Bruno Kirby",
+          "character": "Tommy Pischedda",
+          "profile": "/rCYOMk34rqf28KusLKi002RNbFg.jpg"
+        },
+        {
+          "name": "Ed Begley Jr.",
+          "character": "John 'Stumpy' Pepys",
+          "profile": "/cdS6hZVabhpQ3UdIK0HNvYXj5IM.jpg"
+        }
+      ],
+      "tmdbRating": 7.393,
+      "tmdbVotes": 1776,
+      "popularity": 9.6739,
+      "trailer": "https://www.youtube.com/watch?v=_9leMez8sQ8",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2026-12-28"
     }
   ],
   "storico": {
@@ -841,6 +837,7 @@
     "38": "2026-10-06",
     "62": "2026-09-18",
     "68": "2026-09-27",
+    "69": "2026-12-28",
     "73": "2026-09-17",
     "77": "2026-10-05",
     "78": "2026-10-10",
@@ -933,11 +930,13 @@
     "679": "2026-09-22",
     "680": "2026-09-23",
     "686": "2026-12-18",
+    "688": "2026-12-28",
     "694": "2026-10-21",
     "752": "2026-10-07",
     "762": "2026-12-15",
     "769": "2026-09-30",
     "771": "2026-12-11",
+    "772": "2026-12-28",
     "775": "2026-09-17",
     "782": "2026-10-08",
     "797": "2026-09-24",
@@ -948,6 +947,7 @@
     "829": "2026-09-26",
     "832": "2026-09-21",
     "843": "2026-10-07",
+    "853": "2026-12-28",
     "857": "2026-10-04",
     "862": "2026-12-20",
     "871": "2026-10-09",
@@ -973,6 +973,7 @@
     "1585": "2026-10-03",
     "1592": "2026-12-18",
     "1632": "2026-09-20",
+    "1677": "2026-12-28",
     "1700": "2026-09-16",
     "1726": "2026-09-27",
     "1813": "2026-12-22",
@@ -987,9 +988,11 @@
     "3082": "2026-10-03",
     "3683": "2026-12-24",
     "4232": "2026-12-17",
+    "4476": "2026-12-28",
     "4935": "2026-10-11",
     "4977": "2026-09-23",
     "5156": "2026-09-14",
+    "5723": "2026-12-28",
     "5915": "2026-12-09",
     "5925": "2026-10-04",
     "6114": "2026-12-22",
@@ -998,6 +1001,7 @@
     "8290": "2026-12-20",
     "8587": "2026-10-03",
     "8619": "2026-12-27",
+    "8741": "2026-12-28",
     "8871": "2026-09-28",
     "9016": "2026-10-08",
     "9023": "2026-12-21",
@@ -1020,6 +1024,7 @@
     "10681": "2026-09-12",
     "10775": "2026-09-27",
     "10925": "2026-12-19",
+    "11031": "2026-12-28",
     "11036": "2026-10-02",
     "11216": "2026-10-06",
     "11324": "2026-11-01",
@@ -1213,6 +1218,7 @@
     "603692": "2026-11-27",
     "606856": "2026-10-03",
     "610150": "2026-10-02",
+    "614934": "2026-12-28",
     "615469": "2026-09-29",
     "617126": "2026-12-19",
     "618344": "2026-10-03",

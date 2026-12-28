@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-27T16:36:16.702Z",
+  "preparato": "2026-12-28T01:40:00.799Z",
   "film": [
     {
       "id": "tmdb-621304",
@@ -67,350 +67,346 @@
       "impronta": "The Beekeeper 2|213|Timo Tjahjanto"
     },
     {
-      "id": "tmdb-522162",
-      "tmdbId": 522162,
-      "imdbId": "tt6924650",
+      "id": "tmdb-614934",
+      "tmdbId": 614934,
+      "imdbId": "tt3704428",
       "origine": "scoperta",
-      "titolo": "Midway",
-      "titoloOriginale": "Midway",
-      "anno": "2019",
-      "uscitaItalia": "2019-11-27",
-      "regia": "Roland Emmerich",
+      "titolo": "Elvis",
+      "titoloOriginale": "Elvis",
+      "anno": "2022",
+      "uscitaItalia": "2022-06-22",
+      "regia": "Baz Luhrmann",
       "generi": [
-        "Guerra",
+        "Musica",
         "Storia",
-        "Azione"
-      ],
-      "paesi": [
-        "Canada",
-        "Hong Kong SAR China",
-        "USA"
-      ],
-      "durata": 138,
-      "tagline": "Vincere una battaglia per vincere la guerra",
-      "cast": [
-        "Ed Skrein (Lieutenant Richard 'Dick' Best)",
-        "Patrick Wilson (Rear Admiral Edwin T. Layton)",
-        "Woody Harrelson (Admiral Chester W. Nimitz)",
-        "Luke Evans (Commander Wade McClusky)",
-        "Mandy Moore (Anne Best)",
-        "Luke Kleintank (Lieutenant Clarence Earle Dickinson)"
-      ],
-      "tramaTmdb": "La battaglia navale delle Midway, combattuta fra il 4 e il 6 giugno del 1942  vide la marina militare americana respingere la Marina imperiale giapponese.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Midway|154|Roland Emmerich"
-    },
-    {
-      "id": "tmdb-1567605",
-      "tmdbId": 1567605,
-      "imdbId": "tt38773219",
-      "origine": "scoperta",
-      "titolo": "Scrooge e gli spiriti del Natale",
-      "titoloOriginale": "Ebenezer",
-      "anno": "2026",
-      "uscitaItalia": "2026-11-12",
-      "regia": "Ti West",
-      "generi": [
-        "Fantasy",
-        "Commedia"
-      ],
-      "paesi": [
-        "USA",
-        "Regno Unito"
-      ],
-      "durata": 118,
-      "tagline": "Pensi di sapere cosa significa essere ghostati? Chiedilo a Scrooge.",
-      "cast": [
-        "Johnny Depp (Ebenezer Scrooge)",
-        "Rupert Grint (Bob Cratchit)",
-        "Daisy Ridley (Clara)",
-        "Ian McKellen (Jacob Marley)",
-        "Andrea Riseborough (Ghost of Christmas Past)",
-        "Sam Claflin (Fred)"
-      ],
-      "tramaTmdb": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Scrooge e gli spiriti del Natale|279|Ti West"
-    },
-    {
-      "id": "tmdb-409",
-      "tmdbId": 409,
-      "imdbId": "tt0116209",
-      "origine": "scoperta",
-      "titolo": "Il paziente inglese",
-      "titoloOriginale": "The English Patient",
-      "anno": "1997",
-      "uscitaItalia": "1997-02-28",
-      "regia": "Anthony Minghella",
-      "generi": [
-        "Dramma",
-        "Romance",
-        "Guerra"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 162,
-      "tagline": null,
-      "cast": [
-        "Ralph Fiennes (Almásy)",
-        "Juliette Binoche (Hana)",
-        "Willem Dafoe (David Caravaggio)",
-        "Kristin Scott Thomas (Katharine Clifton)",
-        "Naveen Andrews (Sikh Kip)",
-        "Colin Firth (Geoffrey Clifton)"
-      ],
-      "tramaTmdb": "Toscana, fine Seconda Guerra Mondiale. In un casolare l’infermiera canadese Hana, innamorata di un soldato indiano, si occupa di un misterioso paziente inglese del quale si ripercorre, grazie alla presenza dell’enigmatico Caravaggio, la grande e tragica passione per l’affascinante Katherine.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Il paziente inglese|292|Anthony Minghella"
-    },
-    {
-      "id": "tmdb-9277",
-      "tmdbId": 9277,
-      "imdbId": "tt0070735",
-      "origine": "scoperta",
-      "titolo": "La stangata",
-      "titoloOriginale": "The Sting",
-      "anno": "1974",
-      "uscitaItalia": "1974-06-20",
-      "regia": "George Roy Hill",
-      "generi": [
-        "Commedia",
-        "Crime",
         "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 122,
-      "tagline": null,
-      "cast": [
-        "Paul Newman (Henry Gondorff)",
-        "Robert Redford (Johnny Hooker)",
-        "Robert Shaw (Doyle Lonnegan)",
-        "Charles Durning (Lt. Wm. Snyder)",
-        "Ray Walston (J.J. Singleton)",
-        "Eileen Brennan (Billie)"
-      ],
-      "tramaTmdb": "Johnny Hooker e il suo amico Luther Coleman sono due truffatori di strada. Dopo aver raggirato il corriere del potente gangster Doyle Lonnegan, Luther viene ucciso per ritorsione e Hooker è costretto a fuggire e a nascondersi. Desiderando vendicare Luther, il giovane chiede aiuto ad un vecchio amico del defunto, Henry Gondorff, uno dei più bravi ed esperti truffatori degli Stati Uniti. Insieme organizzano una \"stangata\" ai danni di Lonnegan, creando una finta agenzia di scommesse in cui il boss crede di poter vincere facilmente delle ingenti somme di denaro, grazie a informazioni riservate.",
-      "motivi": [
-        "commedia: tra i più votati"
-      ],
-      "impronta": "La stangata|597|George Roy Hill"
-    },
-    {
-      "id": "tmdb-8619",
-      "tmdbId": 8619,
-      "imdbId": "tt0311113",
-      "origine": "scoperta",
-      "titolo": "Master & Commander - Sfida ai confini del mare",
-      "titoloOriginale": "Master and Commander: The Far Side of the World",
-      "anno": "2003",
-      "uscitaItalia": "2003-12-19",
-      "regia": "Peter Weir",
-      "generi": [
-        "Avventura",
-        "Dramma",
-        "Guerra"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 138,
-      "tagline": "Il coraggio di fare l'impossibile risiede nel cuore degli uomini.",
-      "cast": [
-        "Russell Crowe (Captain Jack Aubrey)",
-        "Paul Bettany (Dr. Stephen Maturin)",
-        "James D'Arcy (1st Lt. Thomas Pullings)",
-        "Robert Pugh (Mr. Allen, Master)",
-        "David Threlfall (Preserved Killick, Captain's Steward)",
-        "Lee Ingleby (Midshipman Hollom)"
-      ],
-      "tramaTmdb": "La storia Jack Aubrey, un capitano il cui amato vascello, la 'Surprise', viene improvvisamente attaccato da una nave nemica. Aubrey prende una grave decisione: nonostante la 'Surprise' sia gravemente danneggiata, e malgrado il suo leale equipaggio, mette le vele per una caccia altamente pericolosa attraverso due oceani per inseguire e catturare il loro nemico. E' una missione che potrebbe decidere il destino di una nazione - o distruggere lui e il suo equipaggio.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Master & Commander - Sfida ai confini del mare|467|Peter Weir"
-    },
-    {
-      "id": "tmdb-1286656",
-      "tmdbId": 1286656,
-      "imdbId": "tt11995650",
-      "origine": "scoperta",
-      "titolo": "Rocky sono io",
-      "titoloOriginale": "I Play Rocky",
-      "anno": "2026",
-      "uscitaItalia": "2026-12-31",
-      "regia": "Peter Farrelly",
-      "generi": [
-        "Dramma",
-        "Storia"
-      ],
-      "paesi": [
-        "USA",
-        "Australia"
-      ],
-      "durata": 128,
-      "tagline": "Nessuno ci credeva. Tranne lui",
-      "cast": [
-        "Anthony Ippolito (Sylvester Stallone)",
-        "AnnaSophia Robb (Sasha Czack)",
-        "P.J. Byrne (Irwin Winkler)",
-        "Toby Kebbell (Robert Chartoff)",
-        "Jay Duplass (John Avildsen)",
-        "Tracy Letts (Sandy Maddox)"
-      ],
-      "tramaTmdb": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa. Dopo aver ricevuto rifiuti a ogni passo, scommette tutto su se stesso e non cede sul desiderio di interpretare il protagonista, contro ogni previsione.",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Rocky sono io|316|Peter Farrelly"
-    },
-    {
-      "id": "tmdb-671",
-      "tmdbId": 671,
-      "imdbId": "tt0241527",
-      "origine": "scoperta",
-      "titolo": "Harry Potter e la pietra filosofale",
-      "titoloOriginale": "Harry Potter and the Philosopher's Stone",
-      "anno": "2001",
-      "uscitaItalia": "2001-12-06",
-      "regia": "Chris Columbus",
-      "generi": [
-        "Avventura",
-        "Fantasy"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 152,
-      "tagline": "La magia ha inizio.",
-      "cast": [
-        "Daniel Radcliffe (Harry Potter)",
-        "Rupert Grint (Ron Weasley)",
-        "Emma Watson (Hermione Granger)",
-        "Richard Harris (Albus Dumbledore)",
-        "Tom Felton (Draco Malfoy)",
-        "Alan Rickman (Severus Snape)"
-      ],
-      "tramaTmdb": "Harry Potter vive con gli zii e il cuginetto sin dalla più tenera età dopo la morte dei suoi genitori. I parenti non lo amano per nulla. Harry sta ormai per compiere undici anni e viene guardato male anche per alcune sue capacità 'magiche'. Che sono effettive perché Harry è figlio di maghi e comincia a ricevere lettere, regolarmente sequestrate, portate da gufi. Dovrà giungere il gigantesco Hagrid a recapitargliene personalmente una perché possa apprendere di essere stato ammesso a frequentare la Scuola di Magia e Stregoneria di Hogwarts. Gli zii a questo punto non possono far più nulla e Harr",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "impronta": "Harry Potter e la pietra filosofale|600|Chris Columbus"
-    },
-    {
-      "id": "tmdb-504949",
-      "tmdbId": 504949,
-      "imdbId": "tt7984766",
-      "origine": "scoperta",
-      "titolo": "Il re",
-      "titoloOriginale": "The King",
-      "anno": "2019",
-      "uscitaItalia": "2019-10-11",
-      "regia": "David Michôd",
-      "generi": [
-        "Dramma",
-        "Storia",
-        "Guerra"
       ],
       "paesi": [
         "Australia",
         "USA"
       ],
-      "durata": 140,
+      "durata": 159,
+      "tagline": "L'uomo. La leggenda. Il Re del Rock & Roll.",
+      "cast": [
+        "Austin Butler (Elvis Presley)",
+        "Tom Hanks (Colonel Tom Parker)",
+        "Olivia DeJonge (Priscilla)",
+        "Helen Thomson (Gladys Presley)",
+        "Richard Roxburgh (Vernon Presley)",
+        "Kelvin Harrison Jr. (B.B. King)"
+      ],
+      "tramaTmdb": "Nascita, crescita, apoteosi e inizio di declino di Elvis Aaron Presley, il mito di più generazioni, vengono raccontati e riletti dal punto di vista del suo manager di tutta una vita: il Colonnello Tom Parker. È lui che accompagna, con voce narrante e presenza in scena, la dirompente ascesa di un'icona assoluta della musica e del costume mentre si impegna, apertamente ma anche in segretezza, per condizionarne la vita con il fine di salvaguardare la propria.",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "impronta": "Elvis|460|Baz Luhrmann"
+    },
+    {
+      "id": "tmdb-69",
+      "tmdbId": 69,
+      "imdbId": "tt0358273",
+      "origine": "scoperta",
+      "titolo": "Quando l'amore brucia l'anima - Walk the Line",
+      "titoloOriginale": "Walk the Line",
+      "anno": "2006",
+      "uscitaItalia": "2006-02-17",
+      "regia": "James Mangold",
+      "generi": [
+        "Dramma",
+        "Musica",
+        "Romance"
+      ],
+      "paesi": [
+        "Germania",
+        "USA"
+      ],
+      "durata": 153,
       "tagline": null,
       "cast": [
-        "Timothée Chalamet (Hal)",
-        "Joel Edgerton (Falstaff)",
-        "Sean Harris (William)",
-        "Tom Glynn-Carney (Hotspur)",
-        "Lily-Rose Depp (Catherine)",
-        "Thomasin McKenzie (Philippa, Queen of Denmark)"
+        "Joaquin Phoenix (John R. Cash)",
+        "Reese Witherspoon (June Carter)",
+        "Ginnifer Goodwin (Vivian Cash)",
+        "Robert Patrick (Ray Cash)",
+        "Dallas Roberts (Sam Phillips)",
+        "Dan John Miller (Luther Perkins)"
       ],
-      "tramaTmdb": "Il principe ribelle Hal sale sul trono inglese alla morte del padre. Dovrà vedersela con le insidie di palazzo, le guerre e il caos ereditati.",
+      "tramaTmdb": "La storia del giovane Johnny Cash e del suo turbolento rapporto d’amore con June Carter ha inizio in Arkansas durante l’epoca della Depressione e mostra le origini del suono di Cash, quando era ancora semplicemente il figlio di un mezzadro, passando poi attraverso i suoi tour scatenati con pionieri del rock and roll come Elvis Presley, Carl Perkins, Roy Orbison, Jerry Lee Lewis e Waylon Jennings, per terminare infine la sua corsa con l’indimenticabile concerto del 1968 alla prigione di Folsom.",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "impronta": "Quando l'amore brucia l'anima - Walk the Line|498|James Mangold"
+    },
+    {
+      "id": "tmdb-853",
+      "tmdbId": 853,
+      "imdbId": "tt0215750",
+      "origine": "scoperta",
+      "titolo": "Il nemico alle porte",
+      "titoloOriginale": "Enemy at the Gates",
+      "anno": "2001",
+      "uscitaItalia": "2001-04-20",
+      "regia": "Jean-Jacques Annaud",
+      "generi": [
+        "Guerra",
+        "Storia"
+      ],
+      "paesi": [
+        "USA",
+        "Francia",
+        "Germania"
+      ],
+      "durata": 131,
+      "tagline": "Un singolo proiettile può cambiare la storia.",
+      "cast": [
+        "Jude Law (Vassili Zaitsev)",
+        "Joseph Fiennes (Commisar Danilov)",
+        "Rachel Weisz (Tania Chernova)",
+        "Ed Harris (Major König)",
+        "Bob Hoskins (Nikita Khrushchev)",
+        "Ron Perlman (Koulikov)"
+      ],
+      "tramaTmdb": "Stalingrado è stretta nella morsa nazista e ogni metro di terreno viene conteso armi in pugno. Il tiratore scelto Vassili Zaitsev abbatte uno dopo l'altro i tedeschi. Il commissario politico Danilov fa di lui un potente mezzo di propaganda. È l'eroe sovietico per eccellenza che non sbaglia un colpo. Un maggiore tedesco, König, decide di sfidarlo sul suo stesso terreno: la precisione nella mira. I due danno inizio a un inseguimento che porterà allo scontro finale.",
       "motivi": [
         "guerra: tra i più votati"
       ],
-      "impronta": "Il re|142|David Michôd"
+      "impronta": "Il nemico alle porte|467|Jean-Jacques Annaud"
     },
     {
-      "id": "tmdb-10590",
-      "tmdbId": 10590,
-      "imdbId": "tt0277434",
+      "id": "tmdb-4476",
+      "tmdbId": 4476,
+      "imdbId": "tt0110322",
       "origine": "scoperta",
-      "titolo": "We Were Soldiers - Fino all'ultimo uomo",
-      "titoloOriginale": "We Were Soldiers",
-      "anno": "2002",
-      "uscitaItalia": "2002-08-23",
-      "regia": "Randall Wallace",
+      "titolo": "Vento di passioni",
+      "titoloOriginale": "Legends of the Fall",
+      "anno": "1995",
+      "uscitaItalia": "1995-03-24",
+      "regia": "Edward Zwick",
       "generi": [
-        "Azione",
+        "Dramma",
+        "Western",
+        "Romance",
+        "Guerra"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 133,
+      "tagline": "Gli uomini della famiglia Ludlow. Il fascino di una donna li avvicinò. La sua passione li divise.",
+      "cast": [
+        "Brad Pitt (Tristan Ludlow)",
+        "Anthony Hopkins (Col. William Ludlow)",
+        "Aidan Quinn (Alfred Ludlow)",
+        "Julia Ormond (Susannah Fincannon Ludlow)",
+        "Henry Thomas (Samuel Ludlow)",
+        "Karina Lombard (Isabel Two Decker Ludlow)"
+      ],
+      "tramaTmdb": "Il colonnello William Ludlow, deluso dal comportamento del governo degli Stati Uniti circa la soluzione della questione indiana, si è ritirato in un ranch di montagna con la famiglia per condurre un'esistenza autonoma di allevatore. Mentre la moglie non sopporta quella rude vita e lo lascia, egli alleva nelle sue idee i tre figli. Alfred, il maggiore e il più avveduto; Tristan, il secondo, si distingue per temerarietà e ferocia; il terzo, Samuel, è romantico e generoso e l'arrivo della sua fidanzata, Susannah Finncannon, sconvolge la famiglia. Alfred e Tristan s'innamorano della giovane; poi i",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Vento di passioni|600|Edward Zwick"
+    },
+    {
+      "id": "tmdb-5723",
+      "tmdbId": 5723,
+      "imdbId": "tt0907657",
+      "origine": "scoperta",
+      "titolo": "Once",
+      "titoloOriginale": "Once",
+      "anno": "2007",
+      "uscitaItalia": "2007-03-23",
+      "regia": "John Carney",
+      "generi": [
+        "Dramma",
+        "Musica",
+        "Romance"
+      ],
+      "paesi": [
+        "Irlanda",
+        "USA"
+      ],
+      "durata": 85,
+      "tagline": "Quanto spesso trovi la persona giusta?",
+      "cast": [
+        "Glen Hansard (Guy)",
+        "Markéta Irglová (Girl)",
+        "Hugh Walsh (Timmy Drummer)",
+        "Gerard Hendrick (Lead Guitarist)",
+        "Alaistair Foley (Bassist)",
+        "Geoff Minogue (Eamon)"
+      ],
+      "tramaTmdb": "Sulla strada di Dublino un busker rivendica l'amore perduto cantando canzoni a una lei fedifraga e distante, sognando il contratto discografico e una vita a Londra. Sulla stessa strada incontra una giovane immigrata ceca, instancabile lavoratrice, ragazza madre responsabile e pianista di talento. Uniti dalla passione per la musica i due sconosciuti iniziano a raccontarsi e aprirsi fino a toccarsi (nell'anima) attraverso i testi delle canzoni.",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "impronta": "Once|446|John Carney"
+    },
+    {
+      "id": "tmdb-1677",
+      "tmdbId": 1677,
+      "imdbId": "tt0350258",
+      "origine": "scoperta",
+      "titolo": "Ray",
+      "titoloOriginale": "Ray",
+      "anno": "2005",
+      "uscitaItalia": "2005-01-21",
+      "regia": "Taylor Hackford",
+      "generi": [
+        "Dramma",
+        "Musica"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 152,
+      "tagline": null,
+      "cast": [
+        "Jamie Foxx (Ray Charles)",
+        "Kerry Washington (Della Bea Robinson)",
+        "Regina King (Margie Hendricks)",
+        "Clifton Powell (Jeff Brown)",
+        "Aunjanue Ellis-Taylor (Mary Ann Fisher)",
+        "Harry Lennix (Joe Adams)"
+      ],
+      "tramaTmdb": "Una vita e una lunga carriera ricca di successi. La storia di Ray Charles, the 'Genius' della musica: la gloria raggiunta dopo anni di battaglie e sofferenza contro la cecità, contro il Sud Razzista e le sue barriere sociali e artistiche, contro la droga. Il suo regalo al mondo: un nuovo modo di fare e sentire la musica.",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "impronta": "Ray|322|Taylor Hackford"
+    },
+    {
+      "id": "tmdb-8741",
+      "tmdbId": 8741,
+      "imdbId": "tt0120863",
+      "origine": "scoperta",
+      "titolo": "La sottile linea rossa",
+      "titoloOriginale": "The Thin Red Line",
+      "anno": "1999",
+      "uscitaItalia": "1999-02-19",
+      "regia": "Terrence Malick",
+      "generi": [
+        "Dramma",
         "Storia",
         "Guerra"
       ],
       "paesi": [
-        "Germania",
-        "USA",
-        "Regno Unito"
+        "USA"
       ],
-      "durata": 138,
-      "tagline": "400 paracadutisti americani. 4.000 soldati vietnamiti. 12.000 miglia lontano da casa. 1 uomo li condusse in battaglia.",
+      "durata": 170,
+      "tagline": "Ogni uomo combatte la sua guerra",
       "cast": [
-        "Mel Gibson (Lt. Col. Hal Moore)",
-        "Madeleine Stowe (Julie Moore)",
-        "Greg Kinnear (Maj. Bruce 'Snake' Crandall)",
-        "Sam Elliott (Sgt. Maj. Basil Plumley)",
-        "Chris Klein (2nd Lt. Jack Geoghegan)",
-        "Keri Russell (Barbara Geoghegan)"
+        "Jim Caviezel (Pvt. Robert Witt)",
+        "Nick Nolte (Lt. Col. Gordon Tall)",
+        "Sean Penn (1st Sgt. Edward Welsh)",
+        "Ben Chaplin (Pvt. Jack Bell)",
+        "Elias Koteas (Capt. James Staros)",
+        "John Cusack (Capt. John Gaff)"
       ],
-      "tramaTmdb": "Vietnam 1965. Il colonnello Hal Moore viene chiamato per addestrare e condurre il Primo Battaglione del 7º Reggimento Cavalleria, formato da 450 paracadutisti, in territorio ostile per combattere contro 2000 Vietcong",
+      "tramaTmdb": "Il film è tratto dall'omonimo romanzo di James Jones, vero reduce della guerra nel Pacifico ambientata durante la campagna americana a Guadalcanal tra il 1942 e il 1943, e che ha per protagonista la Compagnia C dei fucilieri dell'esercito. Il film è ambientato durante la grande battaglia sull'isola di Guadalcanal, durante la quale gli uomini della Compagnia Charlie cercano di conquistare una roccaforte giapponese, una collina denominata 210. La storia, ricostruita con estrema e cruda fedeltà comincia al momento dell'approdo sull'isola, ripercorre i mesi dei sanguinosi ed estenuanti combattimen",
       "motivi": [
         "guerra: tra i più votati"
       ],
-      "impronta": "We Were Soldiers - Fino all'ultimo uomo|216|Randall Wallace"
+      "impronta": "La sottile linea rossa|600|Terrence Malick"
     },
     {
-      "id": "tmdb-120467",
-      "tmdbId": 120467,
-      "imdbId": "tt2278388",
+      "id": "tmdb-688",
+      "tmdbId": 688,
+      "imdbId": "tt0112579",
       "origine": "scoperta",
-      "titolo": "Grand Budapest Hotel",
-      "titoloOriginale": "The Grand Budapest Hotel",
-      "anno": "2014",
-      "uscitaItalia": "2014-04-10",
-      "regia": "Wes Anderson",
+      "titolo": "I ponti di Madison County",
+      "titoloOriginale": "The Bridges of Madison County",
+      "anno": "1995",
+      "uscitaItalia": "1995-10-27",
+      "regia": "Clint Eastwood",
       "generi": [
-        "Commedia",
-        "Dramma"
+        "Dramma",
+        "Romance"
       ],
       "paesi": [
-        "USA",
-        "Germania"
+        "USA"
       ],
-      "durata": 99,
+      "durata": 135,
+      "tagline": "I vecchi sogni erano bei sogni...",
+      "cast": [
+        "Meryl Streep (Francesca Johnson)",
+        "Clint Eastwood (Robert Kincaid)",
+        "Annie Corley (Caroline Johnson)",
+        "Victor Slezak (Michael Johnson)",
+        "Jim Haynie (Richard Johnson)",
+        "Sarah Zahn (Young Carolyn)"
+      ],
+      "tramaTmdb": "Francesca Johnson, moglie e madre irreprensibile, si trova sola a casa per quattro giorni, senza famiglia. L'imprevisto si materializza; Robert Kincaid, fotografo di passaggio, si ferma alla sua fattoria per chiedere un'indicazione. Due vite si incontrano e, nel breve spazio di quattro giorni, si stravolgono completamente. Nasce una passione sconfinata, dall'incredibile dolcezza, che il destino racchiuderà nel piccolo spazio di un fascio di lettere...",
+      "motivi": [
+        "romance: tra i più votati"
+      ],
+      "impronta": "I ponti di Madison County|455|Clint Eastwood"
+    },
+    {
+      "id": "tmdb-772",
+      "tmdbId": 772,
+      "imdbId": "tt0104431",
+      "origine": "scoperta",
+      "titolo": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York",
+      "titoloOriginale": "Home Alone 2: Lost in New York",
+      "anno": "1992",
+      "uscitaItalia": "1992-12-18",
+      "regia": "Chris Columbus",
+      "generi": [
+        "Commedia",
+        "Famiglia",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 120,
+      "tagline": "Lui è ancora sveglio in una città che non dorme mai.",
+      "cast": [
+        "Macaulay Culkin (Kevin)",
+        "Joe Pesci (Harry)",
+        "Daniel Stern (Marv)",
+        "Catherine O'Hara (Kate)",
+        "John Heard (Peter)",
+        "Brenda Fricker (Pigeon Lady)"
+      ],
+      "tramaTmdb": "Per le feste di Natale il piccolo Kevin dovrebbe partire per la Florida insieme alla sua famiglia. Purtroppo il bambino sbaglia aereo e finisce a New York. Inizialmente si diverte a fare shopping con la carta di credito di suo padre, ma poi incontra i due ladruncoli che lo avevano assediato a casa sua nel precedente episodio.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York|327|Chris Columbus"
+    },
+    {
+      "id": "tmdb-11031",
+      "tmdbId": 11031,
+      "imdbId": "tt0088258",
+      "origine": "scoperta",
+      "titolo": "This Is Spinal Tap",
+      "titoloOriginale": "This Is Spinal Tap",
+      "anno": "1984",
+      "uscitaItalia": "1984-03-02",
+      "regia": "Rob Reiner",
+      "generi": [
+        "Commedia",
+        "Musica"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 82,
       "tagline": null,
       "cast": [
-        "Ralph Fiennes (M. Gustave)",
-        "F. Murray Abraham (Mr. Moustafa)",
-        "Tony Revolori (Zero)",
-        "Adrien Brody (Dmitri)",
-        "Willem Dafoe (Jopling)",
-        "Mathieu Amalric (Serge X.)"
+        "Christopher Guest (Nigel Tufnel)",
+        "Michael McKean (David St. Hubbins)",
+        "Harry Shearer (Derek Smalls)",
+        "Rob Reiner (Marty DiBergi)",
+        "June Chadwick (Jeanine Pettibone)",
+        "Tony Hendra (Ian Faith)"
       ],
-      "tramaTmdb": "Una ragazza depone una chiave di una stanza d'hotel ai piedi del busto dedicato a uno scrittore scomparso. Lo stesso scrittore racconta delle origini del suo romanzo. Un uomo oramai anziano e stanco racconta in un albergo semi deserto ad un giovane scrittore la storia di Gustave H., il leggendario concierge del Grand Budapest Hotel, e del suo giovane protetto Zero, alle prese con il furto e il recupero di un dipinto rinascimentale inestimabile e la battaglia per un enorme patrimonio di famiglia.",
+      "tramaTmdb": "Gli Spinal Tap, band inglese di hard rock sulle scene ormai da molti anni, partono per una tournée negli USA. Con loro è un documentarista intenzionato a catturare ogni momento delle loro giornata per cogliere \"l'odore del rock'n'roll\". Ma la tournée deve affrontare diverse difficoltà: il tempo del successo è passato, molte date vengono cancellate, il nuovo disco ha una copertina ignobile che viene censurata. Come non bastasse tra i due leader del gruppo, il cantante e il chitarrista solista, insieme sin da quando erano bambini, iniziano i dissapori anche a causa delle frequenti intromissioni ",
       "motivi": [
-        "commedia: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "impronta": "Grand Budapest Hotel|500|Wes Anderson"
+      "impronta": "This Is Spinal Tap|600|Rob Reiner"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-27T16:36:16.266Z",
+  "aggiornato": "2026-12-28T01:40:00.156Z",
   "curatela": true,
   "fonti": [
     "BadTaste",
@@ -20,12 +20,11 @@
   "segnalazioniPrevendita": [],
   "apertura": "https://www.badtaste.it/articoli/benicio-del-toro-su-prime-video-prima-di-sicario-il-thriller-da-4-oscar-che-conquisto-hollywood",
   "ultime": [
+    "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita",
     "https://www.badtaste.it/articoli/se-hai-amato-elf-su-prime-video-ce-un-film-con-tom-hanks-da-riscoprire-una-toccante-favola-natalizia",
     "https://www.badtaste.it/articoli/fatman-dove-e-stato-girato-il-film-con-mel-gibson-il-natale-piu-insolito-prende-vita-tra-i-paesaggi-innevati",
     "https://www.badtaste.it/articoli/2-fast-2-furious-le-auto-piu-iconiche-del-film-con-paul-walker-tutti-i-modelli-protagonisti-del-cult",
-    "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/",
-    "https://www.badtaste.it/articoli/bridgerton-sta-per-tornare-svelata-da-netflix-la-data-di-uscita-della-stagione-5",
-    "https://www.badtaste.it/articoli/mad-max-incontra-il-far-west-su-prime-video-un-film-brutale-tra-corse-mortali-e-guerre-per-la-sopravvivenza"
+    "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/"
   ],
   "temi": [
     {
@@ -33,14 +32,14 @@
       "tipo": "film",
       "filmId": null,
       "tmdbId": 1003596,
-      "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
       "anno": "2026",
       "quante": 4,
       "testate": 2,
       "link": [
-        "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
         "https://www.badtaste.it/articoli/avengers-doomsday-i-russo-spiegano-la-scena-di-steve-rogers-con-il-martello-di-thor-e-insinuano-un-dubbio",
+        "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
         "https://movieplayer.it/news/avengers-doomsday-joe-russo-replica-recensioni-negative-film-bambini_172619/",
         "https://www.badtaste.it/articoli/avengers-doomsday-uscira-una-versione-estesa-i-registi-intervengono-sui-rumor-dei-40-minuti-tagliati"
       ]
@@ -60,22 +59,6 @@
         "https://www.badtaste.it/articoli/clint-eastwood-la-causa-della-morte-e-le-parole-della-figlia-che-oggi-assumono-un-altro-significato",
         "https://www.badtaste.it/articoli/il-testamento-di-clint-eastwood-e-un-mistero-otto-figli-e-un-patrimonio-al-limite-del-mezzo-miliardo",
         "https://movieplayer.it/news/clint-eastwood-western-horror-sottovalutato-fantasma_172607/"
-      ]
-    },
-    {
-      "soggetto": "Dune - Parte tre",
-      "tipo": "film",
-      "filmId": "tmdb-1170608",
-      "tmdbId": 1170608,
-      "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-      "anno": "2026",
-      "quante": 3,
-      "testate": 3,
-      "link": [
-        "https://www.slashfilm.com/2351767/dune-part-three-box-office-success-explained/",
-        "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
-        "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/"
       ]
     },
     {
@@ -155,24 +138,40 @@
         "https://www.badtaste.it/articoli/iron-man-4-si-fara-indizi-e-indiscrezioni-sul-ritorno-di-robert-downey-jr-ma-non-nei-panni-di-doom",
         "https://movieplayer.it/news/iron-man-4-marvel-lavorando-silenzio-nuovo-film-robert-downey-jr_172582/"
       ]
+    },
+    {
+      "soggetto": "Dune",
+      "tipo": "film",
+      "filmId": "tmdb-438631",
+      "tmdbId": 438631,
+      "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
+      "anno": "2021",
+      "quante": 3,
+      "testate": 1,
+      "link": [
+        "https://www.badtaste.it/articoli/james-bond-robert-pattinson-ha-convinto-denis-villeneuve-sul-set-di-dune-3-grazie-a-una-sua-qualita",
+        "https://www.badtaste.it/articoli/dune-parte-uno-dove-stato-girato-il-deserto-di-abu-dhabi-nasconde-un-segreto-cinematografico",
+        "https://www.badtaste.it/articoli/dune-nessuna-ia-sul-set-villeneuve-svela-perche-ha-rifiutato-la-tecnologia-piu-discussa-di-hollywood"
+      ]
     }
   ],
   "radar": [],
   "libreria": [],
   "approfondimenti": [
-    "https://www.badtaste.it/recensioni/bentornati-al-sud-la-recensione-un-ritorno-in-sala-salvato-dalle-sue-stelle",
     "https://movieplayer.it/news/avengers-secret-wars-non-rinviato-fratelli-russo-sicuri-data-uscita_172620/",
+    "https://www.badtaste.it/recensioni/bentornati-al-sud-la-recensione-un-ritorno-in-sala-salvato-dalle-sue-stelle",
     "https://www.screenweek.it/not-alone-il-trailer-finale-del-film-illumination/",
     "https://www.badtaste.it/articoli/re-carlo-e-idris-elba-il-nuovo-film-netflix-svela-il-vero-retroscena-della-loro-inaspettata-amicizia",
     "https://www.badtaste.it/articoli/la-cena-di-natale-come-finisce-il-film-con-riccardo-scamarcio-cosa-accade-dopo-la-vigilia",
     "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-tra-antiche-mura-montagne-innevate-e-un-curioso-retroscena-su-lillo"
   ],
   "curiosita": [
+    "https://www.cineblog.it/post/trieste-film-festival-premi-sncci-2026",
     "https://www.badtaste.it/articoli/in-a-holidaze-dove-stato-girato-la-baita-in-canada-che-ha-commosso-persino-le-autrici-del-romanzo",
     "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka",
-    "https://www.cineblog.it/post/trieste-film-festival-premi-sncci-2026",
-    "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set",
     "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-780mila-litri-di-cioccolato-finto-e-40-scoiattoli-addestrati-i-segreti-del-film-di-burton",
+    "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set",
     "https://www.badtaste.it/articoli/salute-dove-stato-girato-la-regione-che-forse-non-esiste-fa-da-sfondo-al-nuovo-film-italiano-di-natale"
   ],
   "passato": [
@@ -184,14 +183,14 @@
   "altre": [
     "https://www.screenweek.it/follemente-capitolo-ii-il-teaser-trailer-del-film-di-paolo-genovese/",
     "https://www.screenweek.it/anything-but-ghosts-il-trailer-del-nuovo-film-di-curry-barker/",
+    "https://www.badtaste.it/articoli/bridgerton-sta-per-tornare-svelata-da-netflix-la-data-di-uscita-della-stagione-5",
+    "https://www.badtaste.it/articoli/mad-max-incontra-il-far-west-su-prime-video-un-film-brutale-tra-corse-mortali-e-guerre-per-la-sopravvivenza",
     "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
-    "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
     "https://www.badtaste.it/articoli/la-cena-di-natale-dove-e-girato-il-film-con-riccardo-scamarcio-la-puglia-sembra-una-cartolina-da-sogno-a-dicembre",
     "https://www.everyeye.it/notizie/gta-6-futuro-pc-online-mod-roleplay-take-two-registra-marchio-sixm-918530.html",
     "https://www.badtaste.it/articoli/non-ci-resta-che-piangere-dove-stato-girato-il-film-con-troisi-e-benigni-la-spiaggia-nasconde-una-sorpresa-in-maremma",
-    "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-con-lillo-il-suggestivo-borgo-laziale-che-si-trasforma-in-un-villaggio-di-natale",
-    "https://www.badtaste.it/articoli/christmas-doomsday-guida-semiseria-alla-sopravvivenza-del-multiverso-nei-film-di-natale",
-    "https://www.badtaste.it/articoli/bentornati-al-sud-dove-stato-girato-castellabate-e-le-altre-location-con-scorci-mozzafiato"
+    "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
+    "https://www.badtaste.it/articoli/elf-me-dove-e-stato-girato-il-film-con-lillo-il-suggestivo-borgo-laziale-che-si-trasforma-in-un-villaggio-di-natale"
   ],
   "accaddeOggi": [
     {
@@ -204,109 +203,71 @@
       "poster": "/meEHfiL2YaFZdMO2pfq3P9yJCtA.jpg",
       "backdrop": "/7jaNOECZG8uS1tlq69HsY5xY8P9.jpg",
       "voto": 7.4,
-      "votanti": 6827,
+      "votanti": 6831,
       "generi": [
         "Azione",
         "Guerra",
         "Storia"
       ],
       "trama": "3 ottobre 1993: nel cuore di una Mogadiscio distrutta dalla guerra civile, una missione di una manciata di minuti si trasforma nella più grande tragedia della storia militare americana dopo il Vietnam. 18 ore di massacro",
-      "approssimato": true,
+      "approssimato": false,
       "filmId": null
     },
     {
-      "tmdbId": 1633,
-      "titolo": "Pomodori verdi fritti alla fermata del treno",
-      "originale": "Fried Green Tomatoes",
-      "anno": "1991",
-      "anniFa": 35,
-      "data": "1991-12-27",
-      "poster": "/neCe2O9j3u0lEvgPzCXaiFgUzH9.jpg",
-      "backdrop": "/dSWpzj2ar076se4rcE6ZczgZR0N.jpg",
-      "voto": 7.7,
-      "votanti": 1574,
+      "tmdbId": 10950,
+      "titolo": "Mi chiamo Sam",
+      "originale": "I Am Sam",
+      "anno": "2001",
+      "anniFa": 25,
+      "data": "2001-12-28",
+      "poster": "/o62PH2542CiESWJDZ6OJRLS0jo9.jpg",
+      "backdrop": "/1NoEfcNxGIIOXZNVK4lAGTLW7tL.jpg",
+      "voto": 7.6,
+      "votanti": 2651,
       "generi": [
-        "Dramma",
-        "Commedia"
+        "Dramma"
       ],
-      "trama": "Evelyn, sovrappeso e frustrata dall'indifferenza del marito, fa amicizia in un ospizio con l'anziana Ninny che le racconta, a puntate, una storia di molti anni addietro con protagoniste due amiche, Idgy e Ruth, in un bar",
-      "approssimato": true,
+      "trama": "Sam Dawson, un uomo costretto a crescere sua figlia da solo poiché la mamma della bambina li ha abbandonati, soffre di un lieve ritardo mentale che non gli permette di essere alla pari con le altre persone. Le abilità de",
+      "approssimato": false,
       "filmId": null
     },
     {
-      "tmdbId": 259695,
-      "titolo": "La legge della notte",
-      "originale": "Live by Night",
+      "tmdbId": 342737,
+      "titolo": "Le donne della mia vita",
+      "originale": "20th Century Women",
       "anno": "2016",
       "anniFa": 10,
-      "data": "2016-12-25",
-      "poster": "/7UktSbwrMgSoU5Q2c5t7Xm6ygEs.jpg",
-      "backdrop": "/8OCo2aJRWcdnzKkzqplP1V0sgYU.jpg",
-      "voto": 6.3,
-      "votanti": 1472,
-      "generi": [
-        "Crime",
-        "Dramma",
-        "Storia"
-      ],
-      "trama": "Ambientato nei ruggenti anni ’20 quando il proibizionismo non riesce a fermare il fiume d’alcool che invade gli speakeasy della mala. Chiunque con abbastanza ambizione e nervi saldi ha l’opportunità di ottenere rapidamen",
-      "approssimato": true,
-      "filmId": null
-    },
-    {
-      "tmdbId": 1630,
-      "titolo": "Larry Flynt - Oltre lo scandalo",
-      "originale": "The People vs. Larry Flynt",
-      "anno": "1996",
-      "anniFa": 30,
-      "data": "1996-12-25",
-      "poster": "/j6xSib3dazFv9apjgb8mkQ8pmCq.jpg",
-      "backdrop": "/ui8D8I4YKWVs85YR5Dupnv7ykTT.jpg",
-      "voto": 7,
-      "votanti": 1347,
+      "data": "2016-12-28",
+      "poster": "/xkN3bV9BMJlKLdX32FRgVVeC2P9.jpg",
+      "backdrop": "/5eZ8kRSlD8P8a42y9GEGl1yAqOb.jpg",
+      "voto": 7.3,
+      "votanti": 1284,
       "generi": [
         "Dramma"
       ],
-      "trama": "È la storia vera di Larry Flynt, ancora vivente (fa un'apparizione nei panni di un giudice di Cincinnati) che, uscito da un'infanzia contadina povera, diventa gestore di locali di spogliarello e negli anni '70 direttore ",
-      "approssimato": true,
+      "trama": "A Santa Barbara, Dorothea Fields è una determinata madre single che a metà degli anni Cinquanta, in un momento pieno di cambiamenti culturali e ribellione, sta crescendo da sola il figlio adolescente Jamie. Per la sua ed",
+      "approssimato": false,
       "filmId": null
     },
     {
-      "tmdbId": 2742,
-      "titolo": "Il pasto nudo",
-      "originale": "Naked Lunch",
-      "anno": "1991",
-      "anniFa": 35,
-      "data": "1991-12-27",
-      "poster": "/m7Wbyq6EywWH5OCptm6YbjBT6s3.jpg",
-      "backdrop": "/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
-      "voto": 7,
-      "votanti": 1303,
-      "generi": [
-        "Crime",
-        "Dramma"
-      ],
-      "trama": "Bill Lee si ritrova a seguire la moglie nella dipendenza dalla polvere che usa per sterminare gli insetti. Dopo averla uccisa accidentalmente, precipita in un'esistenza allucinata in cui si immagina come un agente segret",
-      "approssimato": true,
-      "filmId": null
-    },
-    {
-      "tmdbId": 1125,
-      "titolo": "Dreamgirls",
-      "originale": "Dreamgirls",
+      "tmdbId": 13060,
+      "titolo": "Stu - Anche un alieno può sbagliare",
+      "originale": "Lifted",
       "anno": "2006",
       "anniFa": 20,
-      "data": "2006-12-25",
-      "poster": "/aFcTh5cdKESoQ521S2uYOKeDfRL.jpg",
-      "backdrop": "/8wYluVq5AVXhnFFMhUYD9D4rTz5.jpg",
-      "voto": 6.7,
-      "votanti": 1142,
+      "data": "2006-12-28",
+      "poster": "/iwI3R8ZR3MQ5dnTx9tHSiS81i4W.jpg",
+      "backdrop": "/13CqQIOwZ0dkAxgzL7W4VcJLDAg.jpg",
+      "voto": 7.4,
+      "votanti": 867,
       "generi": [
-        "Dramma",
-        "Musica"
+        "Famiglia",
+        "Animazione",
+        "Fantascienza",
+        "Commedia"
       ],
-      "trama": "La storia delle Dreamettes, un promettente trio di cantanti nere il cui talento viene scoperto da un ambiguo manager che offre loro la possibilità di diventare le coriste di un celebre cantante. Nonostante la popolarità ",
-      "approssimato": true,
+      "trama": "In una casa isolata di campagna, un ragazzo dorme tranquillo nella sua stanza. Ad un tratto un violento raggio verde lo avvolge ed inizia a librarlo in aria, finché - nel tentativo di volare via - non finisce sbattendo s",
+      "approssimato": false,
       "filmId": null
     }
   ],
@@ -330,7 +291,7 @@
       "plot": "Gli universi collidono e la Saga del Multiverso dà inizio al suo capitolo finale in Avengers: Doomsday dei Marvel Studios. Amati eroi di tre universi distinti saranno messi su una rotta di collisione mortale e dovranno affrontare una minaccia esistenziale diversa da qualsiasi cosa abbiano mai incontrato. Questo epico film getterà le basi per il futuro del Marvel Cinematic Universe.",
       "tagline": null,
       "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-      "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+      "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "director": "Joe Russo",
       "cast": [
         "Robert Downey Jr.",
@@ -381,8 +342,8 @@
           "profile": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
         }
       ],
-      "tmdbRating": 6.56,
-      "tmdbVotes": 1466,
+      "tmdbRating": 6.553,
+      "tmdbVotes": 1499,
       "popularity": 1070.6685,
       "trailer": "https://www.youtube.com/watch?v=MZGapaVVriE",
       "youtube": "MZGapaVVriE",
@@ -462,9 +423,9 @@
           "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
         }
       ],
-      "tmdbRating": 7.147,
-      "tmdbVotes": 68,
-      "popularity": 164.0736,
+      "tmdbRating": 6.931,
+      "tmdbVotes": 87,
+      "popularity": 190.3464,
       "trailer": "https://www.youtube.com/watch?v=5wFPepAUR3c",
       "youtube": "5wFPepAUR3c",
       "trailerTipo": "Teaser",
@@ -546,7 +507,7 @@
           "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
         }
       ],
-      "tmdbRating": 6.909,
+      "tmdbRating": 6.9,
       "tmdbVotes": 11,
       "popularity": 49.048,
       "trailer": "https://www.youtube.com/watch?v=s4juc20KaWc",
@@ -755,7 +716,7 @@
         {
           "name": "Zendaya",
           "character": "Chani",
-          "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
+          "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
         },
         {
           "name": "Jason Momoa",
@@ -788,8 +749,8 @@
           "profile": "/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
         }
       ],
-      "tmdbRating": 7.4,
-      "tmdbVotes": 832,
+      "tmdbRating": 7.43,
+      "tmdbVotes": 843,
       "popularity": 324.5137,
       "trailer": "https://www.youtube.com/watch?v=taN2eGogGWI",
       "youtube": "taN2eGogGWI",
@@ -800,53 +761,6 @@
     }
   ],
   "notizie": [
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
-      "titolo": "Avengers: Doomsday, chi è vivo e chi è morto? Il post di Robert Downey Jr. potrebbe avere la risposta",
-      "sommario": "Un curioso post natalizio condiviso da Robert Downey Jr. potrebbe aver anticipato il destino di alcuni personaggi di Avengers: Doomsday in vista di Secret Wars.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-27T07:15:49.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDYxMjZcL1JvYmVydC1Eb3duZXktSnItbmVpLXBhbm5pLWRpLURvdHRvci1Eb29tLWluLXVuYS1zdmVudGEtZGktQXZlbmdlcnMtRG9vbXNkYXktRm9udGUtTWFydmVsLVN0dWRpb3MuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=2581c6e1879ffe8ec0cfd13046eb895c6a4e81690d7c84ff053985940c29c2d6",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Robert Downey Jr.",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 9.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-27T11:39:02.801Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
     {
       "link": "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
       "titolo": "Il box office nel 2026 raggiunge un importante traguardo, tra Avengers e Spider-Man",
@@ -898,7 +812,7 @@
           "inTitolo": true,
           "filmId": null,
           "tmdbId": 1003596,
-          "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
           "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "profilo": null,
           "trend": true,
@@ -909,7 +823,7 @@
       "soggettoTipo": "film",
       "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 8.3,
+      "rilievo": 7.5,
       "riprese": 0,
       "vistoIl": "2026-12-27T11:39:02.799Z",
       "it": null,
@@ -918,62 +832,50 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
-      "titolo": "You Can See Everything torna al cinema a gennaio",
-      "sommario": "You Can See Everything torna al cinema dal 21 gennaio al 2 febbraio 2027. Il documentario di Fielder e Oppenheim riprogrammato dopo il successo di 21.400 spettatori.",
-      "fonte": "Cineblog",
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-chi-e-vivo-e-chi-e-morto-il-post-di-robert-downey-jr-potrebbe-avere-la-risposta",
+      "titolo": "Avengers: Doomsday, chi è vivo e chi è morto? Il post di Robert Downey Jr. potrebbe avere la risposta",
+      "sommario": "Un curioso post natalizio condiviso da Robert Downey Jr. potrebbe aver anticipato il destino di alcuni personaggi di Avengers: Doomsday in vista di Secret Wars.",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-27T13:41:50.000Z",
-      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/229243d9de124c828917768d28f00cbe.webp",
-      "categorie": [
-        "Box Office"
-      ],
+      "data": "2026-12-27T07:15:49.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDYxMjZcL1JvYmVydC1Eb3duZXktSnItbmVpLXBhbm5pLWRpLURvdHRvci1Eb29tLWluLXVuYS1zdmVudGEtZGktQXZlbmdlcnMtRG9vbXNkYXktRm9udGUtTWFydmVsLVN0dWRpb3MuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=2581c6e1879ffe8ec0cfd13046eb895c6a4e81690d7c84ff053985940c29c2d6",
+      "categorie": [],
       "soggetti": [
         {
-          "nome": "You Can See Everything",
+          "nome": "Avengers: Doomsday",
           "tipo": "film",
           "inTitolo": true,
           "filmId": null,
-          "tmdbId": 1765072,
-          "backdrop": "/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
-          "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+          "tmdbId": 1003596,
+          "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
           "profilo": null,
           "trend": true,
           "anno": "2026"
+        },
+        {
+          "nome": "Robert Downey Jr.",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+          "trend": false,
+          "anno": null
         }
       ],
-      "soggetto": "You Can See Everything",
+      "soggetto": "Avengers: Doomsday",
       "soggettoTipo": "film",
-      "sezione": "passato",
+      "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 7.2,
+      "rilievo": 7.199999999999999,
       "riprese": 0,
-      "vistoIl": "2026-12-27T16:36:12.630Z",
+      "vistoIl": "2026-12-27T11:39:02.801Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/benicio-del-toro-su-prime-video-prima-di-sicario-il-thriller-da-4-oscar-che-conquisto-hollywood",
-      "titolo": "Benicio Del Toro su Prime Video: prima di Sicario, il thriller da 4 Oscar che conquistò Hollywood",
-      "sommario": "Tre prospettive sul narcotraffico, un cast stellare e una produzione travagliata: il film di Soderbergh su Prime Video.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-27T13:00:07.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk5MjJcL1VuYS1zY2VuYS1kaS1UcmFmZmljLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=fe96b073e17faba004358f728f7eb5942c6aa09447276bb25803cd3a8d47b41b",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 7.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-27T16:36:12.687Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk5MjJcL1VuYS1zY2VuYS1kaS1UcmFmZmljLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=fe96b073e17faba004358f728f7eb5942c6aa09447276bb25803cd3a8d47b41b",
       "fotoCercata": false
     },
     {
@@ -1024,6 +926,100 @@
       "fotoCercata": false
     },
     {
+      "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
+      "titolo": "You Can See Everything torna al cinema a gennaio",
+      "sommario": "You Can See Everything torna al cinema dal 21 gennaio al 2 febbraio 2027. Il documentario di Fielder e Oppenheim riprogrammato dopo il successo di 21.400 spettatori.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-27T13:41:50.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/229243d9de124c828917768d28f00cbe.webp",
+      "categorie": [
+        "Box Office"
+      ],
+      "soggetti": [
+        {
+          "nome": "You Can See Everything",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1765072,
+          "backdrop": "/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
+          "poster": "/lX8xPx054bii3UFju5W8SExD7ie.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "You Can See Everything",
+      "soggettoTipo": "film",
+      "sezione": "passato",
+      "prevendite": false,
+      "rilievo": 6.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T16:36:12.630Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/benicio-del-toro-su-prime-video-prima-di-sicario-il-thriller-da-4-oscar-che-conquisto-hollywood",
+      "titolo": "Benicio Del Toro su Prime Video: prima di Sicario, il thriller da 4 Oscar che conquistò Hollywood",
+      "sommario": "Tre prospettive sul narcotraffico, un cast stellare e una produzione travagliata: il film di Soderbergh su Prime Video.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-27T13:00:07.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk5MjJcL1VuYS1zY2VuYS1kaS1UcmFmZmljLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=fe96b073e17faba004358f728f7eb5942c6aa09447276bb25803cd3a8d47b41b",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 6.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T16:36:12.687Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk5MjJcL1VuYS1zY2VuYS1kaS1UcmFmZmljLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=fe96b073e17faba004358f728f7eb5942c6aa09447276bb25803cd3a8d47b41b",
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-joe-russo-replica-recensioni-negative-film-bambini_172619/",
+      "titolo": "Avengers: Doomsday, Joe Russo replica alle recensioni negative: \"Dimenticate che sono film per bambini\"",
+      "sommario": "Di fronte alla fredda accoglienza della critica, Joe Russo ha difeso le scelte narrative di Avengers: Doomsday ricordando la natura dei cinecomic Marvel. Le sue dichiarazioni hanno però alimentato un'ulteriore polemica. Prima il film Marvel più adulto mai realizzato, ora un film destinato soprattutto a risvegliare il b",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-24T10:00:17.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/08/xft2760_comp_ilm_v00081027_jpeg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 6,
+      "riprese": 0,
+      "vistoIl": "2026-12-24T12:12:13.366Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
       "link": "https://www.badtaste.it/articoli/se-hai-amato-elf-su-prime-video-ce-un-film-con-tom-hanks-da-riscoprire-una-toccante-favola-natalizia",
       "titolo": "Se hai amato Elf, su Prime Video c'è un film con Tom Hanks da riscoprire: una toccante favola natalizia",
       "sommario": "Su Prime Video un'avventura natalizia con Tom Hanks: un viaggio al Polo Nord da vivere con tutta la famiglia.",
@@ -1050,7 +1046,7 @@
       "soggettoTipo": "attore",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 6.5,
+      "rilievo": 5.8,
       "riprese": 0,
       "vistoIl": "2026-12-27T11:39:02.797Z",
       "it": null,
@@ -1059,39 +1055,65 @@
       "fotoCercata": false
     },
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-joe-russo-replica-recensioni-negative-film-bambini_172619/",
-      "titolo": "Avengers: Doomsday, Joe Russo replica alle recensioni negative: \"Dimenticate che sono film per bambini\"",
-      "sommario": "Di fronte alla fredda accoglienza della critica, Joe Russo ha difeso le scelte narrative di Avengers: Doomsday ricordando la natura dei cinecomic Marvel. Le sue dichiarazioni hanno però alimentato un'ulteriore polemica. Prima il film Marvel più adulto mai realizzato, ora un film destinato soprattutto a risvegliare il b",
-      "fonte": "MoviePlayer",
+      "link": "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita",
+      "titolo": "Love Me Love Me 2 ufficiale: poster e data di uscita svelati",
+      "sommario": "Prime Video ha ufficializzato il sequel del film Love Me Love Me con la pubblicazione di un poster ufficiale e la conferma della finestra di uscita: il sec",
+      "fonte": "Cineblog",
       "lingua": "it",
-      "data": "2026-12-24T10:00:17.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/08/xft2760_comp_ilm_v00081027_jpeg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
+      "data": "2026-12-27T22:44:10.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/dabe78da5e84458aa072386be50dd948.webp",
+      "categorie": [
+        "Notizie"
       ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 6,
+      "rilievo": 5.7,
       "riprese": 0,
-      "vistoIl": "2026-12-24T12:12:13.366Z",
+      "vistoIl": "2026-12-28T01:39:57.578Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
-      "fotoCercata": false
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.screenweek.it/the-exorcist-i-martiri-secondo-trailer-ufficiale-del-film/",
+      "titolo": "The Exorcist - I Martiri: secondo trailer ufficiale del film",
+      "sommario": "",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-21T17:45:15.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/iOOBruYykt0.jpg",
+      "categorie": [
+        "Trailer & Video"
+      ],
+      "soggetti": [
+        {
+          "nome": "The Exorcist: Martyrs",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1297467",
+          "tmdbId": 1297467,
+          "backdrop": "/sxQeWzikY9ybw2VRhPXcPz2ng76.jpg",
+          "poster": "/12wPeK1ygpcEdgNiOXrLfB5VZ0e.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2027"
+        }
+      ],
+      "soggetto": "The Exorcist: Martyrs",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 5.7,
+      "riprese": 0,
+      "vistoIl": "2026-12-21T19:25:02.054Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
     },
     {
       "link": "https://www.cineblog.it/post/i-play-rocky-film-stallone-farrelly",
@@ -1134,46 +1156,9 @@
       "soggettoTipo": "film",
       "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 5.9,
+      "rilievo": 5.2,
       "riprese": 0,
       "vistoIl": "2026-12-27T01:00:45.727Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.screenweek.it/the-exorcist-i-martiri-secondo-trailer-ufficiale-del-film/",
-      "titolo": "The Exorcist - I Martiri: secondo trailer ufficiale del film",
-      "sommario": "",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-21T17:45:15.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/iOOBruYykt0.jpg",
-      "categorie": [
-        "Trailer & Video"
-      ],
-      "soggetti": [
-        {
-          "nome": "The Exorcist: Martyrs",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1297467",
-          "tmdbId": 1297467,
-          "backdrop": "/sxQeWzikY9ybw2VRhPXcPz2ng76.jpg",
-          "poster": "/12wPeK1ygpcEdgNiOXrLfB5VZ0e.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2027"
-        }
-      ],
-      "soggetto": "The Exorcist: Martyrs",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.7,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T19:25:02.054Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1220,35 +1205,13 @@
       "soggettoTipo": "film",
       "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 5.5,
+      "rilievo": 4.8,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:52:28.929Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
-    },
-    {
-      "link": "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/",
-      "titolo": "Bentornati al Sud batte gli Avengers al box office di Natale (ma il confronto con Checco Zalone è spietato)",
-      "sommario": "Vittoria netta per la nuova commedia con Claudio Bisio e Alessandro Siani, terzo capitolo della saga 'Sud vs Nord', che batte sia Jumanji che gli Avengers, ma è lontana dal record assoluto che conquistò Checco Zalone un anno fa Il Natale 2026 porta poche sorprese, tutto sommato, al box office italiano. È infatti Bentor",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-26T14:15:26.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/26/bentornati_al_sud_1_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.3,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T15:52:28.995Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
     },
     {
       "link": "https://www.screenweek.it/jumanji-open-world-il-gioco-invade-il-mondo-reale/",
@@ -1413,22 +1376,22 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.badtaste.it/recensioni/bentornati-al-sud-la-recensione-un-ritorno-in-sala-salvato-dalle-sue-stelle",
-      "titolo": "Bentornati al Sud, la recensione: un ritorno in sala salvato dalle sue stelle",
-      "sommario": "Alessandro Siani e Claudio Bisio tornano al cinema sotto le feste con Bentornati al Sud, la chiusura di un cerchio che si regge interamente sulle loro performance.",
-      "fonte": "BadTaste",
+      "link": "https://movieplayer.it/news/bentornati-al-sud-batte-avengers-box-office-natale-2026_172635/",
+      "titolo": "Bentornati al Sud batte gli Avengers al box office di Natale (ma il confronto con Checco Zalone è spietato)",
+      "sommario": "Vittoria netta per la nuova commedia con Claudio Bisio e Alessandro Siani, terzo capitolo della saga 'Sud vs Nord', che batte sia Jumanji che gli Avengers, ma è lontana dal record assoluto che conquistò Checco Zalone un anno fa Il Natale 2026 porta poche sorprese, tutto sommato, al box office italiano. È infatti Bentor",
+      "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-27T16:13:03.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzNjVcL2JlbnRvcm5hdGktYWwtc3VkLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=248e733233d70d773bcebffe75c15f997d9b7c8e3f90fa5b4406ed9a8f92f00f",
+      "data": "2026-12-26T14:15:26.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/26/bentornati_al_sud_1_jpg_1280x720_q85.jpg",
       "categorie": [],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
-      "sezione": "approfondimento",
+      "sezione": "notizia",
       "prevendite": false,
       "rilievo": 4.5,
       "riprese": 0,
-      "vistoIl": "2026-12-27T16:36:12.686Z",
+      "vistoIl": "2026-12-26T15:52:28.995Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1457,57 +1420,22 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.badtaste.it/articoli/in-a-holidaze-dove-stato-girato-la-baita-in-canada-che-ha-commosso-persino-le-autrici-del-romanzo",
-      "titolo": "In a Holidaze, dov'è stato girato? La baita in Canada che ha commosso persino le autrici del romanzo",
-      "sommario": "In a Holidaze, la baita dello Utah nasconde un segreto: ecco le location canadesi del film natalizio Netflix.",
+      "link": "https://www.badtaste.it/recensioni/bentornati-al-sud-la-recensione-un-ritorno-in-sala-salvato-dalle-sue-stelle",
+      "titolo": "Bentornati al Sud, la recensione: un ritorno in sala salvato dalle sue stelle",
+      "sommario": "Alessandro Siani e Claudio Bisio tornano al cinema sotto le feste con Bentornati al Sud, la chiusura di un cerchio che si regge interamente sulle loro performance.",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-27T07:00:46.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk2OTZcL1VuYS1zY2VuYS1kaS1Vbi1OYXRhbGUtdHV0dG8tZGEtcmlmYXJlLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=371af9eb7fa70332982fc3b02ef3bff3f4d511338d854a511c1bf39dd50e32a5",
+      "data": "2026-12-27T16:13:03.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzNjVcL2JlbnRvcm5hdGktYWwtc3VkLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=248e733233d70d773bcebffe75c15f997d9b7c8e3f90fa5b4406ed9a8f92f00f",
       "categorie": [],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
-      "sezione": "curiosita",
+      "sezione": "approfondimento",
       "prevendite": false,
       "rilievo": 3.7,
       "riprese": 0,
-      "vistoIl": "2026-12-27T11:39:02.802Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka",
-      "titolo": "La Fabbrica di Cioccolato, Johnny Depp e il segreto di Roald Dahl: l'ispirazione nascosta dietro il mondo di Wonka",
-      "sommario": "Scopri l'ispirazione reale de La fabbrica di cioccolato, il film del 2005 con Johnny Depp: i ricordi d'infanzia di Roald Dahl dietro il mondo di Willy Wonka.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T18:00:58.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIzXC8xMlwvYWFhYWJ2bWNyazN3a3MwYWxha21mbmJ3b3lndXBzenVtNHJ4em9xbGhpYnBrbTBuZTc5aG1yaXViZHBxbmxzNGlneHJrdzI4enRzdWJhb2V5bm9kOXFrcGV5ZnJsdXlhejhudXh0dW0uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=d282774acd8c71113580173f1e439f3d5c681c2538df2048bc9187ac005702a9",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Johnny Depp",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Johnny Depp",
-      "soggettoTipo": "attore",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 3.5,
-      "riprese": 0,
-      "vistoIl": "2026-12-27T01:00:45.751Z",
+      "vistoIl": "2026-12-27T16:36:12.686Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1696,6 +1624,63 @@
       "fotoCercata": true
     },
     {
+      "link": "https://www.badtaste.it/articoli/in-a-holidaze-dove-stato-girato-la-baita-in-canada-che-ha-commosso-persino-le-autrici-del-romanzo",
+      "titolo": "In a Holidaze, dov'è stato girato? La baita in Canada che ha commosso persino le autrici del romanzo",
+      "sommario": "In a Holidaze, la baita dello Utah nasconde un segreto: ecco le location canadesi del film natalizio Netflix.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-27T07:00:46.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDk2OTZcL1VuYS1zY2VuYS1kaS1Vbi1OYXRhbGUtdHV0dG8tZGEtcmlmYXJlLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=371af9eb7fa70332982fc3b02ef3bff3f4d511338d854a511c1bf39dd50e32a5",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 1.7000000000000002,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T11:39:02.802Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-johnny-depp-e-il-segreto-di-roald-dahl-lispirazione-nascosta-dietro-il-mondo-di-wonka",
+      "titolo": "La Fabbrica di Cioccolato, Johnny Depp e il segreto di Roald Dahl: l'ispirazione nascosta dietro il mondo di Wonka",
+      "sommario": "Scopri l'ispirazione reale de La fabbrica di cioccolato, il film del 2005 con Johnny Depp: i ricordi d'infanzia di Roald Dahl dietro il mondo di Willy Wonka.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T18:00:58.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIzXC8xMlwvYWFhYWJ2bWNyazN3a3MwYWxha21mbmJ3b3lndXBzenVtNHJ4em9xbGhpYnBrbTBuZTc5aG1yaXViZHBxbmxzNGlneHJrdzI4enRzdWJhb2V5bm9kOXFrcGV5ZnJsdXlhejhudXh0dW0uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=d282774acd8c71113580173f1e439f3d5c681c2538df2048bc9187ac005702a9",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Johnny Depp",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Johnny Depp",
+      "soggettoTipo": "attore",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 1.5,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.751Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
       "link": "https://www.badtaste.it/articoli/fatman-dove-e-stato-girato-il-film-con-mel-gibson-il-natale-piu-insolito-prende-vita-tra-i-paesaggi-innevati",
       "titolo": "Fatman, dove è stato girato il film con Mel Gibson: il Natale più insolito prende vita tra i paesaggi innevati",
       "sommario": "Scopri dove è stato girato Fatman - Caccia mortale a Babbo Natale con Mel Gibson: tutte le location tra Canada e Stati Uniti.",
@@ -1709,7 +1694,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.7,
+      "rilievo": 0.7000000000000002,
       "riprese": 0,
       "vistoIl": "2026-12-27T01:00:45.739Z",
       "it": null,
@@ -1731,7 +1716,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.7,
+      "rilievo": 0.7000000000000002,
       "riprese": 0,
       "vistoIl": "2026-12-27T01:00:45.740Z",
       "it": null,
@@ -1753,127 +1738,9 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.5,
+      "rilievo": 0.5,
       "riprese": 0,
       "vistoIl": "2026-12-26T15:52:28.939Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set",
-      "titolo": "Trump rivendica il suo cameo in Mamma ho riperso l'aereo, Macaulay Culkin svela la verità dal set",
-      "sommario": "Alla vigilia di Natale Trump rivendica il cameo in Mamma, ho riperso l'aereo. Culkin racconta cosa accadde sul set, mentre Columbus e Trump danno versioni opposte.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T13:14:04.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC80XC8yMDIxXC8wMVwvaWwtc2FnLWFmdHJhLXByb250by1hZC1lc3BlbGxlcmUtZG9uYWxkLXRydW1wLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=5195b2d4ef69d9d85d6cd7f4f8f141185bf68e73f79b36f7477030d07aca49da",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Macaulay Culkin",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Macaulay Culkin",
-      "soggettoTipo": "attore",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 2,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T15:52:28.939Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
-      "titolo": "Capcom, è ora di lasciarci alle spalle Street Fighter e dare vita a Darkstalkers 4!",
-      "sommario": "L'iconico Picchiaduro a base di demoni e vampiri manca dalle scene con un nuovo episodio da quasi 30 anni: è ora di tornare in scena. Street Fighter rappresenta l'eccellenza di casa Capcom : Street Fighter 6 è arrivato all'Anno 4 e in generale è considerato uno dei migliori Picchiaduro in assoluto di questa generazione",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T22:12:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-v5-914953-800x600.webp",
-      "categorie": [
-        "Street Fighter 6"
-      ],
-      "soggetti": [
-        {
-          "nome": "Street Fighter",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1153576",
-          "tmdbId": 1153576,
-          "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-          "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Street Fighter",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 1.4,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T11:30:31.916Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-780mila-litri-di-cioccolato-finto-e-40-scoiattoli-addestrati-i-segreti-del-film-di-burton",
-      "titolo": "La Fabbrica di Cioccolato, 780mila litri di cioccolato finto e 40 scoiattoli addestrati: i segreti del film di Burton",
-      "sommario": "Scopri i retroscena de La fabbrica di cioccolato: dagli scoiattoli addestrati ai 165 Umpa Lumpa interpretati da un solo attore.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-26T18:30:50.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIyXC8xMlwvbGEtZmFiYnJpY2EtZGktY2lvY2NvbGF0by1jaGFybGllLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=918a2bdf2d5dc691a3e772ecca5cfced8ef3760166283ac9b37df2cfdf5e18b6",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 1.1,
-      "riprese": 0,
-      "vistoIl": "2026-12-27T01:00:45.741Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
-      "titolo": "ILL: un Natale da paura con il nuovo trailer dell'horror in arrivo nel 2027",
-      "sommario": "Team Clout riapre una finestra sulla dimensione a tinte splatter di ILL con uno spaventoso trailer natalizio che ci dà appuntamento al 2027 La violenza allo stato puro dell'ultimo video di ILL fa il paio con le spaventose emozioni restituite dal nuovo trailer confezionato dal Team Clout per augurare buone feste a tutti",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-25T18:44:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/ill-natale-paura-trailer-dell-horror-arrivo-2027-v3-918526-800x600.webp",
-      "categorie": [
-        "ILL"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0.40000000000000036,
-      "riprese": 0,
-      "vistoIl": "2026-12-26T11:30:31.922Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1927,6 +1794,124 @@
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set",
+      "titolo": "Trump rivendica il suo cameo in Mamma ho riperso l'aereo, Macaulay Culkin svela la verità dal set",
+      "sommario": "Alla vigilia di Natale Trump rivendica il cameo in Mamma, ho riperso l'aereo. Culkin racconta cosa accadde sul set, mentre Columbus e Trump danno versioni opposte.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T13:14:04.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC80XC8yMDIxXC8wMVwvaWwtc2FnLWFmdHJhLXByb250by1hZC1lc3BlbGxlcmUtZG9uYWxkLXRydW1wLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=5195b2d4ef69d9d85d6cd7f4f8f141185bf68e73f79b36f7477030d07aca49da",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Macaulay Culkin",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Macaulay Culkin",
+      "soggettoTipo": "attore",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T15:52:28.939Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-914953.html",
+      "titolo": "Capcom, è ora di lasciarci alle spalle Street Fighter e dare vita a Darkstalkers 4!",
+      "sommario": "L'iconico Picchiaduro a base di demoni e vampiri manca dalle scene con un nuovo episodio da quasi 30 anni: è ora di tornare in scena. Street Fighter rappresenta l'eccellenza di casa Capcom : Street Fighter 6 è arrivato all'Anno 4 e in generale è considerato uno dei migliori Picchiaduro in assoluto di questa generazione",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-25T22:12:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/capcom-lasciarci-spalle-street-fighter-dare-darkstalkers-4-v5-914953-800x600.webp",
+      "categorie": [
+        "Street Fighter 6"
+      ],
+      "soggetti": [
+        {
+          "nome": "Street Fighter",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": "tmdb-1153576",
+          "tmdbId": 1153576,
+          "backdrop": "/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
+          "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+          "profilo": null,
+          "trend": false,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Street Fighter",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T11:30:31.916Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/la-fabbrica-di-cioccolato-780mila-litri-di-cioccolato-finto-e-40-scoiattoli-addestrati-i-segreti-del-film-di-burton",
+      "titolo": "La Fabbrica di Cioccolato, 780mila litri di cioccolato finto e 40 scoiattoli addestrati: i segreti del film di Burton",
+      "sommario": "Scopri i retroscena de La fabbrica di cioccolato: dagli scoiattoli addestrati ai 165 Umpa Lumpa interpretati da un solo attore.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-26T18:30:50.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIyXC8xMlwvbGEtZmFiYnJpY2EtZGktY2lvY2NvbGF0by1jaGFybGllLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=918a2bdf2d5dc691a3e772ecca5cfced8ef3760166283ac9b37df2cfdf5e18b6",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-27T01:00:45.741Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/ill-natale-paura-trailer-horror-arrivo-2027-918526.html",
+      "titolo": "ILL: un Natale da paura con il nuovo trailer dell'horror in arrivo nel 2027",
+      "sommario": "Team Clout riapre una finestra sulla dimensione a tinte splatter di ILL con uno spaventoso trailer natalizio che ci dà appuntamento al 2027 La violenza allo stato puro dell'ultimo video di ILL fa il paio con le spaventose emozioni restituite dal nuovo trailer confezionato dal Team Clout per augurare buone feste a tutti",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-25T18:44:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/ill-natale-paura-trailer-dell-horror-arrivo-2027-v3-918526-800x600.webp",
+      "categorie": [
+        "ILL"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 0,
+      "riprese": 0,
+      "vistoIl": "2026-12-26T11:30:31.922Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
     },
     {
       "link": "https://movieplayer.it/news/avengers-doomsday-sarebbe-dovuto-essere-kang-dynasty-perche-cambiato_172604/",
@@ -3895,74 +3880,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.slashfilm.com/2351767/dune-part-three-box-office-success-explained/",
-      "titolo": "5 Reasons Why Dune: Part Three Was A Big Box Office Hit",
-      "sommario": "Denis Villeneuve's Dune: Part Three had a triumphant opening weekend at the box office, despite serious competition from Avengers: Doomsday.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-20T23:12:46.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/5-reasons-why-dune-part-three-was-a-big-box-office-hit/l-intro-1797807653.jpg",
-      "categorie": [
-        "Movie News",
-        "Action & Adventure Movies",
-        "Drama Movies",
-        "Science Fiction Movies"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Dune",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-438631",
-          "tmdbId": 438631,
-          "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-          "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2021"
-        },
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Dune - Parte tre",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.514Z",
-      "it": {
-        "titolo": "Perché Dune - Parte tre ha tenuto al botteghino nonostante Avengers: Doomsday",
-        "sommario": "Secondo /Film il capitolo finale di Villeneuve ha avuto un debutto trionfale, pur con la concorrenza diretta del film Marvel uscito lo stesso weekend.",
-        "perche": "Spiega come un blockbuster d'autore regga accanto a un kolossal da record."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://movieplayer.it/news/avengers-doomsday-cuore-mondo-fondamentale-secret-wars_172561/",
       "titolo": "Avengers: Doomsday, cos'è il Cuore del Mondo e perché sarà fondamentale per Secret Wars?",
       "sommario": "Il nuovo film dei fratelli Russo introduce un elemento inedito nella mitologia del MCU, strettamente legato al destino di Loki e alla creazione di Battleworld. Ma quali sono le differenze rispetto ai fumetti Marvel? Non sono le Gemme dell'Infinito a conferire a Doctor Doom il potere necessario per riscrivere l'esistenz",
@@ -4181,89 +4098,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://deadline.com/2026/12/indie-film-box-office-the-debut-tops-one-million-dollars-1237255235/",
-      "titolo": "‘The Debut’ Tops $1 Million On Second Weekend In Limited Release — Specialty Box Office",
-      "sommario": "A24’s The Debut continued its terrific limited run in week two with $258k on five screens, topping $1 million (at $1,000,865). The Jesse Eisenberg community theater comedy starring Julianne Moore and Paul Giamatti, which had the year’s best limited opening last weekend, is Certified Fresh on Rotten Tomatoes, with stell",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-20T18:21:56.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/09/The-Debut.jpg",
-      "categorie": [
-        "News",
-        "Club Kid",
-        "Jospehine",
-        "La Gradiva",
-        "Specialty Box Office",
-        "Tender Loving Care",
-        "The Debut"
-      ],
-      "soggetti": [
-        {
-          "nome": "Club Kid",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": 1585239,
-          "backdrop": "/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-          "poster": "/bf6WZ3fxnI7wqr3cjHooEAzUrdE.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "The Debut - La grande occasione",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1391239,
-          "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-          "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2027"
-        },
-        {
-          "nome": "Tender Loving Care",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": 1370191,
-          "backdrop": "/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
-          "poster": "/4QEeGzS06NwbzvqUWVdyKjsQCrK.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "La Gradiva",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": 1154730,
-          "backdrop": "/afIh0heLLZ9Yne6zaxP8haQ9CRl.jpg",
-          "poster": "/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "The Debut - La grande occasione",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.480Z",
-      "it": {
-        "titolo": "The Debut di A24 supera il milione di dollari in due weekend con soli cinque cinema",
-        "sommario": "La commedia di Jesse Eisenberg con Julianne Moore e Paul Giamatti incassa 258mila dollari su cinque schermi nel secondo fine settimana, arrivando a 1.000.865 dollari.",
-        "perche": "Un piccolo film d'autore che funziona in sala: da tenere d'occhio per l'uscita italiana."
-      },
-      "curato": true,
-      "immagineGrande": "https://deadline.com/wp-content/uploads/2026/09/The-Debut.jpg",
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.everyeye.it/notizie/star-wars-resident-evil-giochi-2026-conquistato-910695.html",
       "titolo": "Da Star Wars a Resident Evil: i giochi del 2026 che mi hanno conquistato",
       "sommario": "Il 2026 videoludico ha regalato esperienze di alto livello: tra i titoli più apprezzati spiccano corse, GDR, avventure e nuove IP. Il 2026 è ormai prossimo alla conclusione e, guardandoci alle spalle, non è stato un anno da buttare, videoludicamente parlando. Anzi. Molti dei titoli usciti in questi undici mesi ci hanno",
@@ -4395,51 +4229,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.slashfilm.com/2351673/avengers-doomsday-box-office-success-explained/",
-      "titolo": "5 Reasons Why Avengers: Doomsday Dominated The Box Office",
-      "sommario": "Despite poor reviews and disappointed audiences, Avengers: Doomsday dominated the box office and broke records on its opening weekend.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-20T18:51:45.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/5-reasons-why-avengers-doomsday-dominated-the-box-office/l-intro-1797792404.jpg",
-      "categorie": [
-        "Movie News",
-        "Action & Adventure Movies",
-        "Fantasy Movies",
-        "Science Fiction Movies",
-        "Superhero Movies"
-      ],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.517Z",
-      "it": {
-        "titolo": "Cinque ragioni del successo al botteghino di Avengers: Doomsday nonostante le critiche",
-        "sommario": "/Film analizza perché il film Marvel ha battuto record d'esordio pur tra recensioni negative e spettatori delusi.",
-        "perche": "Aiuta a capire il divario tra giudizio critico e pubblico nei grandi franchise."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.badtaste.it/articoli/dune-3-chi-e-il-personaggio-di-robert-pattinson-le-differenze-con-il-libro-e-cio-che-il-film-non-spiega",
       "titolo": "Dune 3, chi è il personaggio di Robert Pattinson: le differenze con il libro e ciò che il film non spiega",
       "sommario": "Dune Parte 3, chi è Scytale, il Danzatore del Volto di Robert Pattinson: poteri, piano contro Paul, morte di Chani e differenze dal romanzo.",
@@ -4557,175 +4346,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-record-biggest-weekend-box-office-1236973849/",
-      "titolo": "‘Avengers: Doomsday’ and ‘Dune 3’ Obliterate Record for Biggest Weekend in Box Office History With $465 Million",
-      "sommario": "Three cheers for “Dunesday.” “Avengers: Doomsday” and “Dune: Part Three” just powered the biggest collective weekend in box office history with an estimated $465 million across all movies, according to Rentrak. The combined force of these two blockbusters has obliterated the prior record, set earlier this year as “Spid",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-20T17:00:02.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2024/02/Dune-3.jpg",
-      "categorie": [
-        "Box Office",
-        "Avengers: Doomsday",
-        "Dune: Part Three"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.345Z",
-      "it": {
-        "titolo": "Dunesday: weekend record da 465 milioni con Avengers: Doomsday e Dune - Parte tre",
-        "sommario": "Secondo le stime di Variety è il miglior weekend collettivo di sempre al box office, grazie ai due film usciti insieme.",
-        "perche": "Fotografa un fine settimana che ha riportato il pubblico in sala in massa."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-      "titolo": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
-      "sommario": "The Avengers are rewriting box office record books… again. Over the weekend, Disney and Marvel’s “Avengers: Doomsday” delivered a staggering, unprecedented $365 million from 4,020 North American theaters. It’s the biggest debut in domestic box office history, beating the record set earlier this year by another Marvel s",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-20T16:38:43.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD057_f40f84.jpg",
-      "categorie": [
-        "Box Office",
-        "Avengers: Doomsday",
-        "Dune: Part Three"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.474Z",
-      "it": {
-        "titolo": "Avengers: Doomsday apre con 365 milioni di dollari, Dune - Parte tre con 78",
-        "sommario": "Nelle 4.020 sale nordamericane il film Marvel segna il record d'esordio assoluto, mentre il film di Villeneuve debutta a 78 milioni.",
-        "perche": "I numeri dicono come si sono divisi gli spettatori nel weekend più atteso dell'anno."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/",
-      "titolo": "Denis Villeneuve Used “No AI” In Making ‘Dune: Part Three’ But Says “I Don’t Judge Filmmakers” Who Do",
-      "sommario": "As Hollywood continues to embrace AI, Denis Villeneuve opted to complete his Dune trilogy the old-fashioned way. While discussing Dune: Part Three, the 4x Oscar nominee ensured that although there’s “a lot of computer-generated images” in the concluding installment of his cinematic saga, “there’s no AI in the film.” “I",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-20T17:20:22.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/12/Dune-Three.jpg",
-      "categorie": [
-        "News",
-        "AI",
-        "Artificial Intelligence",
-        "Denis Villeneuve",
-        "Dune",
-        "Dune: Part Three",
-        "gen AI"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Dune",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-438631",
-          "tmdbId": 438631,
-          "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-          "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2021"
-        }
-      ],
-      "soggetto": "Dune - Parte tre",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.485Z",
-      "it": {
-        "titolo": "Villeneuve: nessuna IA in Dune - Parte tre, ma non giudico chi la usa",
-        "sommario": "Il regista dice di aver completato la trilogia senza intelligenza artificiale e di non giudicare i colleghi che la adottano.",
-        "perche": "Una posizione chiara di un autore centrale della fantascienza contemporanea sul tema del momento."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.badtaste.it/articoli/dune-arrakis-e-il-significato-del-titolo-perche-il-pianeta-del-film-ha-due-nomi-e-cosa-cambia",
       "titolo": "Dune, Arrakis e il significato del titolo: perché il pianeta del film ha due nomi e cosa cambia",
       "sommario": "Scopri perché il pianeta di Dune si chiama anche Arrakis, cosa significa il titolo del film e il ruolo della spezia nell'universo creato da Frank Herbert.",
@@ -4744,205 +4364,6 @@
       "vistoIl": "2026-12-22T02:51:21.937Z",
       "it": null,
       "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
-      "titolo": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
-      "sommario": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-20T23:26:47.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1",
-      "categorie": [
-        "Movie News",
-        "Movies",
-        "Avengers: Doomsday",
-        "Disney",
-        "marvel"
-      ],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.494Z",
-      "it": {
-        "titolo": "Un cinema di New York ricrea la scena post-credit di Avengers: Doomsday dopo le polemiche",
-        "sommario": "Disney ha riservato la scena ai cinema Infinity Vision, causando proteste: una sala ha risposto con una sua versione ironica.",
-        "perche": "Mostra le polemiche sulla distribuzione differenziata dei contenuti nei grandi film."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
-      "titolo": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
-      "sommario": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebast",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-20T21:47:02.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
-      "categorie": [
-        "News",
-        "Avengers: Doomsday",
-        "Russo Brothers"
-      ],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.334Z",
-      "it": {
-        "titolo": "Avengers: Doomsday, gli attori: i fratelli Russo davano indicazioni opposte sul set",
-        "sommario": "Joe e Anthony Russo, registi del film, avrebbero dato istruzioni contrastanti sul set: uno chiedeva di fare una cosa sola, l'altro di non ascoltarlo.",
-        "perche": "Un retroscena sul metodo di lavoro dei due registi dietro il maggior debutto di sempre."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://variety.com/2026/film/news/avengers-doomsday-marvel-fans-rotten-tomatoes-reactions-1236980603/",
-      "titolo": "Marvel Fans Push Back Against ‘Avengers: Doomsday’ Earning the MCU’s Lowest Rotten Tomatoes Score: ‘Don’t Believe These Critics’",
-      "sommario": "Ask any Marvel fan going to see “Avengers: Doomsday” this weekend about their most exhilarating moviegoing experience, and you’ll find that the answer is almost a foregone conclusion. They’ll speak in the same cadence as one might describe a spiritual awakening when recounting their first time seeing 2019’s “Avengers: ",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-20T19:23:22.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055_0229ed.jpg",
-      "categorie": [
-        "News",
-        "Avengers: Doomsday",
-        "Chris Evans",
-        "Marvel",
-        "Robert Downey Jr."
-      ],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Robert Downey Jr.",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.335Z",
-      "it": {
-        "titolo": "Avengers: Doomsday ha il voto più basso dell'MCU su Rotten Tomatoes, i fan reagiscono",
-        "sommario": "Variety racconta la risposta dei fan Marvel al punteggio critico più basso della saga: molti invitano a non fidarsi dei recensori.",
-        "perche": "Spiega la frattura tra pubblico e critica attorno al film più discusso del momento."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
-      "titolo": "‘Dune: Part Three’ Artisans Built a 300-Foot Sandworm in the Abu Dhabi Desert",
-      "sommario": "Sandworms are back! As Denis Villeneuve’s “Dune” trilogy concludes, the filmmaker wanted the finale, “Dune: Part Three,” to feel completely new and fresh. That was his directive to the artisans. Production designer Patrice Vermette, who had previously built sandworm skins on motion bases and collaborated with the film’",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-20T18:24:00.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/rev-1-DUN3-29530_High_Res_JPEG.jpeg",
-      "categorie": [
-        "Features",
-        "Dune: Part Three"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Dune",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-438631",
-          "tmdbId": 438631,
-          "backdrop": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-          "poster": "/zolKD2yscZd86GviNa6pBPc6N9o.jpg",
-          "profilo": null,
-          "trend": false,
-          "anno": "2021"
-        }
-      ],
-      "soggetto": "Dune - Parte tre",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.341Z",
-      "it": {
-        "titolo": "Dune - Parte tre: nel deserto di Abu Dhabi costruito un verme delle sabbie di 90 metri",
-        "sommario": "Per il finale Villeneuve ha chiesto ai reparti di rendere il film nuovo e originale: gli artigiani hanno realizzato un verme alto circa 300 piedi nel deserto di Abu Dhabi.",
-        "perche": "Un dettaglio di lavorazione che mostra quanto la trilogia punti sul fatto in scena più che sul digitale."
-      },
-      "curato": true,
       "immagineGrande": null,
       "fotoCercata": false
     },
@@ -5013,51 +4434,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.slashfilm.com/2351711/avengers-doomsday-first-marvel-movie-doctor-doom-right/",
-      "titolo": "Is Avengers: Doomsday The First Marvel Movie To Get Doctor Doom Right?",
-      "sommario": "Avengers: Doomsday marks the latest attempt to bring one of Marvel Comics' best villains to the big screen. Does it finally get Doctor Doom right?",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-20T20:57:03.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/is-avengers-doomsday-the-first-marvel-movie-to-get-doctor-doom-right/l-intro-1797798400.jpg",
-      "categorie": [
-        "Movie News",
-        "Action & Adventure Movies",
-        "Fantasy Movies",
-        "Science Fiction Movies",
-        "Superhero Movies"
-      ],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.515Z",
-      "it": {
-        "titolo": "Avengers: Doomsday ha finalmente reso giustizia al Dottor Destino?",
-        "sommario": "/Film valuta se il film riesca a portare al cinema uno dei grandi cattivi dei fumetti Marvel dopo i precedenti tentativi.",
-        "perche": "Utile a chi legge i fumetti e vuole capire come è stato adattato il personaggio."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.badtaste.it/articoli/pierluigi-diaco-rinviato-lincontro-con-la-rai-cosa-succede-ora-a-bellama-e-quale-sara-il-suo-futuro",
       "titolo": "Pierluigi Diaco, rinviato l'incontro con la Rai: cosa succede ora a BellaMa' e quale sarà il suo futuro?",
       "sommario": "Pierluigi Diaco, rinviato il confronto con la direzione Rai: cosa sta succedendo a BellaMa' e quali sono gli scenari per il futuro del programma su Rai 2?",
@@ -5124,50 +4500,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.slashfilm.com/2351076/avengers-doomsday-best-moments-marvel-focus-future/",
-      "titolo": "Avengers: Doomsday's Best Moments Reveal Where Marvel's Real Focus Should Lie",
-      "sommario": "Avengers: Doomsday is a long film with lots of characters, but the few moments when it pops should light the way for Marvel's path in the future.",
-      "fonte": "/Film",
-      "lingua": "en",
-      "data": "2026-12-20T17:00:00.000Z",
-      "immagine": "https://www.slashfilm.com/img/gallery/avengers-doomsdays-best-moments-reveal-where-marvels-real-focus-should-lie/l-intro-1797628535.jpg",
-      "categorie": [
-        "Opinion",
-        "Movie News",
-        "Action & Adventure Movies",
-        "Superhero Movies"
-      ],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.520Z",
-      "it": {
-        "titolo": "Avengers: Doomsday, i momenti migliori indicano la strada futura della Marvel",
-        "sommario": "Per /Film il film è lungo e affollato, ma le poche scene che funzionano mostrano dove dovrebbe concentrarsi lo studio.",
-        "perche": "Un parere critico che guarda al futuro del franchise."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.badtaste.it/articoli/ballando-con-le-stelle-quanto-hanno-guadagnato-noemi-bocchi-e-giovanni-pernice-il-premio-e-i-cachet",
       "titolo": "Ballando con le Stelle, quanto hanno guadagnato Noemi Bocchi e Giovanni Pernice? Il premio e i cachet",
       "sommario": "Quanto guadagnano i vincitori di Ballando con le Stelle? Dal premio conquistato da Noemi Bocchi e Giovanni Pernice alle cifre che circolano sui cachet dei concorrenti, dei maestri e dei giudici.",
@@ -5186,75 +4518,6 @@
       "vistoIl": "2026-12-21T12:45:05.859Z",
       "it": null,
       "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
-      "titolo": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”",
-      "sommario": "As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support. The 3x Golden Globe winner participated in the Dunesday opening weekend madness, posing at the entrances of Dune: Part Three and Avengers: Doomsday with his tickets in hand. “Dunesday. Let the holidays begin,” w",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-20T23:42:14.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/12/Dunesday-Tom-Cruise.jpg",
-      "categorie": [
-        "News",
-        "Avengers: Doomsday",
-        "Dune: Part Three",
-        "Dunesday",
-        "Tom Cruise"
-      ],
-      "soggetti": [
-        {
-          "nome": "Dune - Parte tre",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "tmdb-1170608",
-          "tmdbId": 1170608,
-          "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        },
-        {
-          "nome": "Tom Cruise",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Tom Cruise",
-      "soggettoTipo": "attore",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.478Z",
-      "it": {
-        "titolo": "Tom Cruise celebra il Dunesday con una doppietta al cinema: «Ci sono dentro»",
-        "sommario": "L'attore ha partecipato al weekend di apertura vedendo entrambi i film e posando davanti alla sala.",
-        "perche": "Un gesto a sostegno della sala in un weekend record."
-      },
-      "curato": true,
       "immagineGrande": null,
       "fotoCercata": false
     },
@@ -5373,93 +4636,6 @@
       "vistoIl": "2026-12-21T12:45:05.859Z",
       "it": null,
       "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325/",
-      "titolo": "Jennifer Aniston Wraps Olivia Wilde’s ‘Naughty’, Teases “Wild & Wacky Christmas Ride”",
-      "sommario": "Christmas came early for Olivia Wilde’s upcoming holiday movie Naughty, which is celebrating a different kind of wrapping. On Sunday, Jennifer Aniston revealed that she’d wrapped filming on the Universal Pictures/LuckyChap film directed by Wilde, which is scheduled to premiere Nov. 5, 2027. “That’s a wrap on NAUGHTY,” ",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-20T20:42:48.000Z",
-      "immagine": "https://deadline.com/wp-content/uploads/2026/12/Naughty-Wrap.jpg",
-      "categorie": [
-        "News",
-        "Jennifer Aniston",
-        "Naughty",
-        "Olivia Wilde",
-        "Peter Dinklage"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.479Z",
-      "it": {
-        "titolo": "Jennifer Aniston chiude le riprese di Naughty di Olivia Wilde",
-        "sommario": "L'attrice ha annunciato di aver finito il film natalizio di Olivia Wilde, prodotto da Universal, promettendo «una corsa natalizia folle».",
-        "perche": "Un nuovo film natalizio con una regista in crescita."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://variety.com/2026/film/news/kat-dennings-nick-norahs-infinite-playlist-costume-fat-1236980610/",
-      "titolo": "Kat Dennings Says a Studio Exec Oversaw Her ‘Nick & Norah’s Infinite Playlist’ Costume Fitting to ‘Make Sure I Didn’t Look Too Fat’: ‘They Didn’t Want’ My ‘Upper Arms’ On Screen",
-      "sommario": "“2 Broke Girls” star Kat Dennings recently revealed that while filming the 2008 rom-com “Nick & Norah’s Infinite Playlist,” a studio executive was “instructed” to oversee her wardrobe fitting to “make sure” the actresses “didn’t look too fat.” In the film, Dennings starred opposite Michael Cera as two music-obsessed te",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-20T18:49:40.000Z",
-      "immagine": "https://variety.com/wp-content/uploads/2026/12/MCDNIAN_EC056.jpg",
-      "categorie": [
-        "News",
-        "Kat Dennings"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-21T06:17:33.340Z",
-      "it": {
-        "titolo": "Kat Dennings: per Nick & Norah un dirigente controllò il guardaroba «perché non sembrassi grassa»",
-        "sommario": "L'attrice racconta che durante la lavorazione del film del 2008 uno studio volle controllare la prova costumi per nascondere le sue braccia.",
-        "perche": "Racconta un retroscena di pressione sul corpo delle attrici a Hollywood."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/il-treno-dei-bambini-la-storia-e-vera-la-vicenda-dei-70mila-bambini-e-il-ricordo-della-nonna-di-serena-rossi",
-      "titolo": "Il treno dei bambini, la storia è vera? La vicenda dei 70mila bambini e il ricordo della nonna di Serena Rossi",
-      "sommario": "Scopri la storia vera dietro Il treno dei bambini, il film Netflix con Serena Rossi: dai 70mila piccoli partiti dal Sud al ricordo di sua nonna.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-20T19:30:19.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAxNDFcL0lsLXRyZW5vLWRlaS1iYW1iaW5pLi5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=aea57bd4cd6f1d11d65a455c0f9c499d9d7ceb578a40f2ce35a16fd94f1fc42a",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-20T19:34:05.034Z",
-      "it": {
-        "titolo": "Il treno dei bambini: la storia vera dei 70mila piccoli partiti dal Sud",
-        "sommario": "BadTaste spiega la vicenda reale dietro il film Netflix con Serena Rossi, tra i bambini mandati al Nord e il ricordo della nonna dell'attrice.",
-        "perche": "Un film tratto da una pagina storica italiana poco raccontata."
-      },
-      "curato": true,
       "immagineGrande": null,
       "fotoCercata": false
     },
