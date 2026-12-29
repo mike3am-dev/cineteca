@@ -75,6 +75,81 @@
     "trailer": "https://www.youtube.com/watch?v=tVbbaQDN5zs"
   },
   {
+    "tmdbId": 693134,
+    "title": "Dune - Parte due",
+    "originalTitle": "Dune: Part Two",
+    "release": "2024-02-28",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": "Dune - Collezione",
+    "director": "Denis Villeneuve",
+    "genres": [
+      "Fantascienza",
+      "Avventura"
+    ],
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson",
+      "Javier Bardem",
+      "Josh Brolin",
+      "Austin Butler",
+      "Florence Pugh",
+      "Dave Bautista"
+    ],
+    "castDetail": [
+      {
+        "name": "Timothée Chalamet",
+        "character": "Paul Atreides",
+        "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+      },
+      {
+        "name": "Zendaya",
+        "character": "Chani",
+        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+      },
+      {
+        "name": "Rebecca Ferguson",
+        "character": "Jessica",
+        "profile": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+      },
+      {
+        "name": "Javier Bardem",
+        "character": "Stilgar",
+        "profile": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      },
+      {
+        "name": "Josh Brolin",
+        "character": "Gurney Halleck",
+        "profile": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "name": "Austin Butler",
+        "character": "Feyd-Rautha",
+        "profile": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
+      },
+      {
+        "name": "Florence Pugh",
+        "character": "Princess Irulan",
+        "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+      },
+      {
+        "name": "Dave Bautista",
+        "character": "Beast Rabban",
+        "profile": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+      }
+    ],
+    "runtime": 167,
+    "plot": "Paul Atreides si unisce a Chani e ai Fremen mentre è sul sentiero di guerra per vendicarsi dei cospiratori che hanno annientato la sua famiglia. Di fronte a una scelta tra l'amore della sua vita e il destino dell'universo conosciuto, Paul si sforza di prevenire un terribile futuro che solo lui può prevedere.",
+    "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
+    "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+    "trailer": "https://www.youtube.com/watch?v=Q9LIrwAFLeA"
+  },
+  {
     "tmdbId": 1339713,
     "title": "Obsession",
     "originalTitle": "Obsession",
@@ -374,89 +449,11 @@
         "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
       }
     ],
-    "runtime": 144,
+    "runtime": 152,
     "plot": "Sono trascorsi quattro anni dagli eventi di No Way Home e Peter è ormai un adulto che vive completamente da solo, essendosi volontariamente cancellato dalla vita e dai ricordi di coloro che ama. Combattendo il crimine in una New York che non conosce più il suo nome, si è dedicato interamente alla protezione della sua città. Uno Spider-Man a tempo pieno. Ma con l'intensificarsi delle richieste, la pressione innesca una sorprendente evoluzione fisica che minaccia la sua stessa esistenza, mentre, una strana nuova serie di crimini, dà origine a una delle minacce più potenti che abbia mai affrontato.",
     "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
     "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
     "trailer": "https://www.youtube.com/watch?v=W2OheZ8Pj74"
-  },
-  {
-    "tmdbId": 1423191,
-    "title": "Resident Evil",
-    "originalTitle": "Resident Evil",
-    "release": "2026-09-17",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA",
-      "Germania",
-      "Francia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Zach Cregger",
-    "genres": [
-      "Horror",
-      "Fantascienza",
-      "Avventura"
-    ],
-    "cast": [
-      "Austin Abrams",
-      "Zach Cherry",
-      "Kali Reis",
-      "Paul Walter Hauser",
-      "Will Merrick",
-      "Andrea Miltner",
-      "Karel Dobrý",
-      "Zoé Bellas"
-    ],
-    "castDetail": [
-      {
-        "name": "Austin Abrams",
-        "character": "Bryan",
-        "profile": "/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
-      },
-      {
-        "name": "Zach Cherry",
-        "character": "Carl",
-        "profile": "/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
-      },
-      {
-        "name": "Kali Reis",
-        "character": "Maxine",
-        "profile": "/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg"
-      },
-      {
-        "name": "Paul Walter Hauser",
-        "character": "Paul",
-        "profile": "/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
-      },
-      {
-        "name": "Will Merrick",
-        "character": "Dave",
-        "profile": "/zqyH01TJ9WW6TaAULCG2ChSbNwI.jpg"
-      },
-      {
-        "name": "Andrea Miltner",
-        "character": "Pedestrian",
-        "profile": "/oBdyio9RROvtUgauXJH6kE2dWEY.jpg"
-      },
-      {
-        "name": "Karel Dobrý",
-        "character": "Farmer",
-        "profile": "/mcvTqsqIPTVZiT4saALPljNUQ5B.jpg"
-      },
-      {
-        "name": "Zoé Bellas",
-        "character": "Birdie",
-        "profile": "/3nw4EhStA4IcJQxz4Yevm25u5ov.jpg"
-      }
-    ],
-    "runtime": 94,
-    "plot": "Bryan, un corriere medico, si ritrova involontariamente coinvolto in una frenetica sfida contro il tempo per sopravvivere, mentre una notte sconvolgente e orribile sprofonda nel caos intorno a lui.",
-    "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
-    "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-    "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
   },
   {
     "tmdbId": 1591675,
@@ -1049,7 +1046,7 @@
       {
         "name": "Anya Taylor-Joy",
         "character": "Alia Atreides",
-        "profile": "/jxAbDJWvz4p1hoFpJYG5vY2dQmq.jpg"
+        "profile": "/qYNofOjlRke2MlJVihmJmEdQI4v.jpg"
       },
       {
         "name": "Robert Pattinson",
@@ -1146,6 +1143,87 @@
     "poster": "/3JMWodmlFZj0SFzQ1z03pHFlh3A.jpg",
     "backdrop": "/ugJZz21COQ53EPyI44PVuCA15OG.jpg",
     "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg"
+  },
+  {
+    "tmdbId": 1084409,
+    "title": "Un talento per il crimine",
+    "originalTitle": "A Talent for Murder",
+    "release": "2026-12-17",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Australia",
+      "Ireland",
+      "Regno Unito",
+      "Italia",
+      "Switzerland",
+      "USA"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/un-talento-per-il-crimine/",
+    "saga": null,
+    "director": "Anton Corbijn",
+    "genres": [
+      "Thriller",
+      "Dramma",
+      "Crime"
+    ],
+    "cast": [
+      "Helen Mirren",
+      "Alden Ehrenreich",
+      "Olivia Cooke",
+      "Juliet Stevenson",
+      "James Faulkner",
+      "Brid Brennan",
+      "Maddalena Vallecchi Williams",
+      "Николай Селиковский"
+    ],
+    "castDetail": [
+      {
+        "name": "Helen Mirren",
+        "character": "Patricia Highsmith",
+        "profile": "/y56z4xzud2UEO4uWsiUgUPfXx7t.jpg"
+      },
+      {
+        "name": "Alden Ehrenreich",
+        "character": "Edward Ridgeway",
+        "profile": "/hPbiRySz3k5XEZ3DwJtExnNTKiG.jpg"
+      },
+      {
+        "name": "Olivia Cooke",
+        "character": "Clementine Balfour",
+        "profile": "/wf71ctooNlVmiT8dxx0QmRAzyiX.jpg"
+      },
+      {
+        "name": "Juliet Stevenson",
+        "character": "Peggy",
+        "profile": "/qiS6E7t5EbqRpWToggQwC3xIdDF.jpg"
+      },
+      {
+        "name": "James Faulkner",
+        "character": "Douglas Balfour",
+        "profile": "/969qmhcUDkb0Ms8sduDXIymsqRe.jpg"
+      },
+      {
+        "name": "Brid Brennan",
+        "character": "Kathryn Grierson",
+        "profile": "/8Dgw95jGHm0mwQEBc9KO3BkTGpV.jpg"
+      },
+      {
+        "name": "Maddalena Vallecchi Williams",
+        "character": "Eleanor",
+        "profile": "/qPQSAlBd5zGUGEN2raNtYVZrY6h.jpg"
+      },
+      {
+        "name": "Николай Селиковский",
+        "character": "Doctor",
+        "profile": "/leU4nMagtH84vDGps4qm1Kr4Pi9.jpg"
+      }
+    ],
+    "runtime": 106,
+    "plot": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
+    "poster": "/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
+    "backdrop": "/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+    "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM"
   },
   {
     "tmdbId": 1493004,
@@ -1657,7 +1735,7 @@
     "runtime": 105,
     "plot": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale. Spinta da un regista deciso a far emergere il suo talento, Mona scoprirà una passione inaspettata per la recitazione, trasformandosi in un'attrice determinata a difendere il proprio ruolo e la propria visione artistica.",
     "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
-    "backdrop": "/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+    "backdrop": "/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
     "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU"
   },
   {
@@ -1781,7 +1859,7 @@
     "runtime": 120,
     "plot": "Nella Gran Bretagna medievale, una creatura misteriosa si aggira per la campagna nebbiosa, trasformando il folklore locale in una realtà terrificante mentre gli abitanti del villaggio affrontano un'antica minaccia soprannaturale.",
     "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
-    "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "backdrop": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
     "trailer": "https://www.youtube.com/watch?v=fjmWhgB4ZFk"
   },
   {
@@ -2366,6 +2444,50 @@
     "trailer": "https://www.youtube.com/watch?v=A7p7KeGDaKg"
   },
   {
+    "tmdbId": 1581932,
+    "title": "Il primo giorno di vita di Leonardo Revelli, figlio unico",
+    "originalTitle": "Il primo giorno di vita di Leonardo Revelli, figlio unico",
+    "release": "2027-01-14",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Stefano Grasso",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Valerio Mastandrea",
+      "Francesco Gheghi",
+      "Valeria Bruni Tedeschi"
+    ],
+    "castDetail": [
+      {
+        "name": "Valerio Mastandrea",
+        "character": "",
+        "profile": "/tE7JkSuyv2N8vtEN0YypsCAxW9B.jpg"
+      },
+      {
+        "name": "Francesco Gheghi",
+        "character": "",
+        "profile": "/ijMU09ddrl1odYYBLEwUGnH7o7t.jpg"
+      },
+      {
+        "name": "Valeria Bruni Tedeschi",
+        "character": "",
+        "profile": "/ioMCjkUWngWjS0nXWYLqvBsm4mI.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Leonardo Revelli ha tutto per essere felice: il primo film che ha scritto in uscita al cinema, l’amore di una ragazza francese che lui ricambia con trasporto, due genitori che fin da bambino lo hanno sempre fatto sentire speciale. Talmente speciale che Leonardo ha finito per crederci, figlio unico in entrambe le accezioni. Giovanni e Laura, affermati psicanalisti di Torino, hanno costruito intorno a lui un nucleo familiare tenuto insieme da una mitologia ben precisa: ogni forma di mediocrità non è contemplata e il dolore è bandito. Quando Laura viene colpita da una grave malattia, il marito cade in uno sconforto che lo rende irriconoscibile e senza freni inibitori si rivela per quello che è: un disadattato nella vita pratica e emotiva. Leonardo allora si ritrova improvvisamente senza certezze né punti di riferimento, in una relazione a due con suo padre che a specchio gli mostra di essere uno come tanti.",
+    "poster": "/kKVANCATSh6qpBzogETebP3HRcD.jpg",
+    "backdrop": "/4i8i0GjAudehZbBUtdqKcltSfdb.jpg",
+    "trailer": null
+  },
+  {
     "tmdbId": 621304,
     "title": "Il regno di Orïsha",
     "originalTitle": "Children of Blood and Bone",
@@ -2670,6 +2792,108 @@
     "trailer": "https://www.youtube.com/watch?v=5HK3wimDxBI"
   },
   {
+    "tmdbId": 1788418,
+    "title": "La stanza degli altri",
+    "originalTitle": "La stanza degli altri",
+    "release": "2027-01-19",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia",
+      "Switzerland"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/la-stanza-degli-altri/",
+    "saga": null,
+    "director": "Enrico Maisto",
+    "genres": [
+      "Documentario"
+    ],
+    "cast": [],
+    "castDetail": [],
+    "runtime": 79,
+    "plot": "",
+    "poster": "/ituVNYJosbPFcFma9l0vllCROBQ.jpg",
+    "backdrop": "/8r04FqkrgJ5kcd2XCwMYqXa32h.jpg",
+    "trailer": "https://www.youtube.com/watch?v=W2n2h3UAwUo"
+  },
+  {
+    "tmdbId": 989246,
+    "title": "Il canto segreto",
+    "originalTitle": "Le Secret des mésanges",
+    "release": "2027-01-20",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Belgium",
+      "Francia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Antoine Lanciaux",
+    "genres": [
+      "Famiglia",
+      "Animazione",
+      "Avventura"
+    ],
+    "cast": [
+      "Lucie Léontiadis",
+      "Anton Souverbie-Giorgis",
+      "Marina Le Guennec",
+      "Yannick Jaulin",
+      "François Marthouret",
+      "Hélène Friren",
+      "Thierry Buenafuente",
+      "Roseline Guinet"
+    ],
+    "castDetail": [
+      {
+        "name": "Lucie Léontiadis",
+        "character": "Lucie (voice)",
+        "profile": "/nEhDmDiCt3CvMczRzosnPXgHMAy.jpg"
+      },
+      {
+        "name": "Anton Souverbie-Giorgis",
+        "character": "Yann (voice)",
+        "profile": "/5aK98cqhzDVYERJmbhiZNZrGewJ.jpg"
+      },
+      {
+        "name": "Marina Le Guennec",
+        "character": "Caro (voice)",
+        "profile": "/18lqBGW3gdGbC40Pt6LvsCJ9DJF.jpg"
+      },
+      {
+        "name": "Yannick Jaulin",
+        "character": "Pierrot / Papi Jeannot (voice)",
+        "profile": null
+      },
+      {
+        "name": "François Marthouret",
+        "character": "Le vieil homme (voice)",
+        "profile": "/cJSWfaxfFrGeFISkDJ3PVZqdZBe.jpg"
+      },
+      {
+        "name": "Hélène Friren",
+        "character": "Mamie Cléo / La dame au chien (voice)",
+        "profile": "/eN9nI7N9naCRJdis6gEG703USpA.jpg"
+      },
+      {
+        "name": "Thierry Buenafuente",
+        "character": "Tom (voice)",
+        "profile": "/xWhl9vUWpFTUyAdxhNOnFZPdGNS.jpg"
+      },
+      {
+        "name": "Roseline Guinet",
+        "character": "La cheffe de gare / La cheffe des pompiers (voice)",
+        "profile": null
+      }
+    ],
+    "runtime": 76,
+    "plot": "Quando la piccola Lucie arriva in campagna per le vacanze, non ha idea delle avventure che l’aspettano. Sua madre, Caroline, sta conducendo uno scavo archeologico nella regione con il suo collega Pierrot. Bectoile è anche la città in cui Caroline è cresciuta e il luogo di un segreto di famiglia… che Lucie sta per svelare! Con l’aiuto del suo nuovo amico Yann e di una coppia molto speciale di uccelli canterini, Lucie è determinata a scavare nella storia della sua famiglia.",
+    "poster": "/cHfWWEJH53YV8IvCQZR6kdochTL.jpg",
+    "backdrop": "/25Z6XXXPe4v63HPOje0yyYWKWfz.jpg",
+    "trailer": "https://www.youtube.com/watch?v=2ALNL2F7P2M"
+  },
+  {
     "tmdbId": 1508220,
     "title": "Bianco",
     "originalTitle": "Bianco",
@@ -2972,7 +3196,7 @@
     "plot": "Dalla Preistoria alle grandi civiltà del passato, i personaggi de I Soliti Idioti cambiano abiti, ruoli e secoli, ma conservano intatti vizi, ossessioni e idiosincrasie: volti familiari immersi ogni volta in mondi completamente nuovi. A tenere insieme questo viaggio c’è il ritorno di Ruggero De Ceglie e Gianluca, padre e figlio nuovamente protagonisti e questa volta alle prese con qualcosa di decisamente più grande di loro: un viaggio nel tempo. È da qui che prende forma un percorso imprevedibile attraverso i secoli, nel quale la storia cambia continuamente scenario mentre una cosa sembra rimanere sorprendentemente immutata: l’idiozia umana.",
     "poster": "/aOEQGpKbpSBz5cx6dHK7pfdR4t4.jpg",
     "backdrop": "/jPu9yr1b1pq83Q5i18RGR0Zxje1.jpg",
-    "trailer": null
+    "trailer": "https://www.youtube.com/watch?v=NWtCRnRo4J4"
   },
   {
     "tmdbId": 680770,
@@ -3631,6 +3855,80 @@
     "trailer": "https://www.youtube.com/watch?v=XQxxIeqOI10"
   },
   {
+    "tmdbId": 1563610,
+    "title": "Il profilo dell'altra",
+    "originalTitle": "Il profilo dell'altra",
+    "release": "2027-02-04",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/il-profilo-dellaltra/",
+    "saga": null,
+    "director": "Francesco Bruni",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Pilar Fogliati",
+      "Ginevra Francesconi",
+      "Raffaella Lebboroni",
+      "Giulia Ercolini",
+      "Cora Marcaccio",
+      "Fabrizio Costella",
+      "Silvia Degrandi",
+      "Aisha Meki"
+    ],
+    "castDetail": [
+      {
+        "name": "Pilar Fogliati",
+        "character": "Antonia",
+        "profile": "/yO3HJiRbySpZxOIbnzhHEHNvw6K.jpg"
+      },
+      {
+        "name": "Ginevra Francesconi",
+        "character": "Cecilia",
+        "profile": "/a6u01g8JNURXrFKKRLfFgcFYZwJ.jpg"
+      },
+      {
+        "name": "Raffaella Lebboroni",
+        "character": "",
+        "profile": "/4ExMBh5s6eonU4yyZp3Gq20fgBW.jpg"
+      },
+      {
+        "name": "Giulia Ercolini",
+        "character": "",
+        "profile": "/nNI53ghV7R7X49LkX8DZ7Kqgmni.jpg"
+      },
+      {
+        "name": "Cora Marcaccio",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Fabrizio Costella",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Silvia Degrandi",
+        "character": "",
+        "profile": "/1k2vyHL2hYzrdFrR9NJfyYXr0Rz.jpg"
+      },
+      {
+        "name": "Aisha Meki",
+        "character": "",
+        "profile": null
+      }
+    ],
+    "runtime": 105,
+    "plot": "Antonia e Cecilia non potrebbero essere più diverse. Antonia è una trentenne colta; pochi anni fa ha pubblicato un libro molto apprezzato dalla critica che ha ricevuto premi importanti, ma poi improvvisamente, senza una spiegazione, ha smesso di scrivere e ora fa la cameriera in un bar di Milano. Cecilia è una diciottenne della Milano bene, ma è anche una content creator, ha milioni di follower e una nonna elegante e severa che la segue nella sua ascesa sui social. Antonia e Cecilia svilupperanno una relazione travolgente e simbiotica, che le farà amare, soffrire e maturare, rendendole persone, donne, diverse.",
+    "poster": "/8K8gxRdxGzY1ABQooytrysgHb5H.jpg",
+    "backdrop": "/sQQW17sEMsB8dca2APpKNJAS90E.jpg",
+    "trailer": "https://www.youtube.com/watch?v=pupIuyNIrCw"
+  },
+  {
     "tmdbId": 1384758,
     "title": "L’era glaciale - Punto di ebollizione",
     "originalTitle": "Ice Age: Boiling Point",
@@ -3704,7 +4002,7 @@
     "runtime": 88,
     "plot": "L’Era Glaciale: Punto di Ebollizione è il sesto film della saga d’animazione L’era glaciale. In questo nuovo capitolo tornano gli amatissimi animali preistorici Sid, Manny, Ellie, Diego e Buck, pronti per vivere una nuova avventura sul nostro pianeta primitivo.",
     "poster": "/1FbSL4wkqd90tNQvs5YuaQhas0w.jpg",
-    "backdrop": "/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+    "backdrop": "/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
     "trailer": "https://www.youtube.com/watch?v=IEbUiVPvggs"
   },
   {
@@ -3862,7 +4160,7 @@
     "runtime": 0,
     "plot": "Quando il solitario architetto Tate Gordon si trasferisce in una piccola cittadina costiera per completare il suo ultimo progetto, incontra un'affascinante giovane donna che lo fa uscire dal suo guscio e lo trascina al centro di un mistero mortale che incombe sulla città.",
     "poster": "/5qIj4WhbiQHXWN1veARe7ejJ4HC.jpg",
-    "backdrop": "/v7kL3an4ornAOWOxZucZilfTDbR.jpg",
+    "backdrop": "/tWUizVQOYarekT6JRqPtQogIY3s.jpg",
     "trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4"
   },
   {
@@ -3939,6 +4237,69 @@
     "poster": "/flnb7COkqD4dZNZiCacNkai22vz.jpg",
     "backdrop": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
     "trailer": "https://www.youtube.com/watch?v=KrmkNoxS6t4"
+  },
+  {
+    "tmdbId": 1705487,
+    "title": "L’Unicorno",
+    "originalTitle": "L’Unicorno",
+    "release": "2027-02-10",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2027/lunicorno/",
+    "saga": null,
+    "director": "Michele Alhaique",
+    "genres": [
+      "Dramma",
+      "Thriller"
+    ],
+    "cast": [
+      "Alessandro Borghi",
+      "Kim Rossi Stuart",
+      "Fausto Russo Alesi",
+      "Katie McGovern",
+      "Pier Luigi Pasino",
+      "Alberto Brosio"
+    ],
+    "castDetail": [
+      {
+        "name": "Alessandro Borghi",
+        "character": "",
+        "profile": "/cRnm7HQ84Ls6b91BONx0BrTUQXy.jpg"
+      },
+      {
+        "name": "Kim Rossi Stuart",
+        "character": "",
+        "profile": "/hrv0rI4OKKufipR87vfF0Zdxe0K.jpg"
+      },
+      {
+        "name": "Fausto Russo Alesi",
+        "character": "",
+        "profile": "/3ur2kwquax7vJujGXpWIzjHa4Ao.jpg"
+      },
+      {
+        "name": "Katie McGovern",
+        "character": "",
+        "profile": "/erVtg4Nn4ovmvEKTrdQeD8WPY2.jpg"
+      },
+      {
+        "name": "Pier Luigi Pasino",
+        "character": "",
+        "profile": "/qV2bJvJIwEUYBivQARVZ0uUO88f.jpg"
+      },
+      {
+        "name": "Alberto Brosio",
+        "character": "",
+        "profile": "/mxupXHfribGw9K16aNcK1DnlOzt.jpg"
+      }
+    ],
+    "runtime": 0,
+    "plot": "Marco, cresciuto in campagna col sogno della grandezza, scommette tutto sul PHA, un polimero biodegradabile rivoluzionario. Dieci anni dopo la sua startup è un unicorno finanziario da oltre un miliardo in borsa e lui è il re del mondo. Fino a quando Gabriele, short seller glaciale e infallibile di New York, non decide di abbatterlo. Specializzato nel far crollare titoli gonfiati, Gabriele pubblica un video-denuncia in cui accusa l'azienda di Marco di essere solo una truffa.  Per Marco è l'inizio di un incubo. Ne nasce uno scontro feroce e personalissimo fatto di dossier, droni, detective e un faccia a faccia in streaming che tiene l'Italia col fiato sospeso. Due uomini speculari e ossessionati che si distruggono a vicenda per lo stesso miraggio.",
+    "poster": "/f7Q6jR41tblgauuPhf7srUw8SFk.jpg",
+    "backdrop": "/e7gflkyxqJR33cPLLKJM3xNzS3W.jpg",
+    "trailer": null
   },
   {
     "tmdbId": 1147572,
@@ -4663,7 +5024,7 @@
       {
         "name": "Dichen Lachman",
         "character": "Impa",
-        "profile": "/ySRHqthzU1gcEhV5rt7awZCzcwd.jpg"
+        "profile": "/yLrpMHBNtuUAu3M9EjaYHnn5EEY.jpg"
       },
       {
         "name": "Simon Helberg",
@@ -4733,7 +5094,7 @@
       {
         "name": "Scott Caan",
         "character": "Charlie Peters",
-        "profile": "/67V8YrMglGzvuTOZGpqygDhNK1z.jpg"
+        "profile": "/5FTSlCoVeGIygE6Ikq5ExjHA3ZU.jpg"
       },
       {
         "name": "Yahya Abdul-Mateen II",
