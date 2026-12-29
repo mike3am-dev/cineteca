@@ -1,5 +1,5 @@
 {
-  "preparato": "2026-12-28T20:18:11.205Z",
+  "preparato": "2026-12-29T03:58:32.631Z",
   "film": [
     {
       "id": "tmdb-1440769",
@@ -67,346 +67,348 @@
       "impronta": "Il regno di Orïsha|424|Gina Prince-Bythewood"
     },
     {
-      "id": "tmdb-614934",
-      "tmdbId": 614934,
-      "imdbId": "tt3704428",
+      "id": "tmdb-379170",
+      "tmdbId": 379170,
+      "imdbId": "tt5284492",
       "origine": "scoperta",
-      "titolo": "Elvis",
-      "titoloOriginale": "Elvis",
-      "anno": "2022",
-      "uscitaItalia": "2022-06-22",
-      "regia": "Baz Luhrmann",
+      "titolo": "Sherlock - L'abominevole sposa",
+      "titoloOriginale": "Sherlock: The Abominable Bride",
+      "anno": "2016",
+      "uscitaItalia": "2016-02-12",
+      "regia": "Douglas Mackinnon",
       "generi": [
-        "Musica",
-        "Storia",
+        "Crime",
+        "Dramma",
+        "Mistero",
+        "Thriller",
+        "televisione film"
+      ],
+      "paesi": [
+        "Regno Unito"
+      ],
+      "durata": 90,
+      "tagline": null,
+      "cast": [
+        "Benedict Cumberbatch (Sherlock Holmes)",
+        "Martin Freeman (Dr. John Watson)",
+        "Mark Gatiss (Mycroft Holmes)",
+        "Andrew Scott (Professor Moriarty)",
+        "Una Stubbs (Mrs. Hudson)",
+        "Rupert Graves (DI Lestrade)"
+      ],
+      "tramaTmdb": "Londra, 1881. In una dimensione apparentemente parallela a quella dello Sherlock del 2014, John Watson e Sherlock Holmes si conoscono e iniziano la loro collaborazione sul caso dell'Abominevole Sposa. Per Scotland Yard è un mistero senza soluzione, contornato di paure soprannaturali; per Sherlock un delitto assai concreto e reale, frutto di un'astuta messinscena. Ma cosa c'entra tutto ciò con l'annunciato ritorno dalla morte dell'arcinemico Moriarty nel 2014?",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "impronta": "Sherlock - L'abominevole sposa|463|Douglas Mackinnon"
+    },
+    {
+      "id": "tmdb-5924",
+      "tmdbId": 5924,
+      "imdbId": "tt0070511",
+      "origine": "scoperta",
+      "titolo": "Papillon",
+      "titoloOriginale": "Papillon",
+      "anno": "1974",
+      "uscitaItalia": "1974-02-21",
+      "regia": "Franklin J. Schaffner",
+      "generi": [
+        "Crime",
         "Dramma"
       ],
       "paesi": [
-        "Australia",
-        "USA"
+        "USA",
+        "Francia"
       ],
-      "durata": 159,
-      "tagline": "L'uomo. La leggenda. Il Re del Rock & Roll.",
+      "durata": 144,
+      "tagline": "La più grande avventura di fuga!",
       "cast": [
-        "Austin Butler (Elvis Presley)",
-        "Tom Hanks (Colonel Tom Parker)",
-        "Olivia DeJonge (Priscilla)",
-        "Helen Thomson (Gladys Presley)",
-        "Richard Roxburgh (Vernon Presley)",
-        "Kelvin Harrison Jr. (B.B. King)"
+        "Steve McQueen (Henri \"Papillon\" Charriere)",
+        "Dustin Hoffman (Louis Dega)",
+        "Victor Jory (Indian Chief)",
+        "Don Gordon (Julot)",
+        "Anthony Zerbe (Toussaint)",
+        "Robert Deman (Maturette)"
       ],
-      "tramaTmdb": "Nascita, crescita, apoteosi e inizio di declino di Elvis Aaron Presley, il mito di più generazioni, vengono raccontati e riletti dal punto di vista del suo manager di tutta una vita: il Colonnello Tom Parker. È lui che accompagna, con voce narrante e presenza in scena, la dirompente ascesa di un'icona assoluta della musica e del costume mentre si impegna, apertamente ma anche in segretezza, per condizionarne la vita con il fine di salvaguardare la propria.",
+      "tramaTmdb": "Papillon è condannato per omicidio e recluso nel carcere dell'Isola del Diavolo, nella Guiana. Diventa amico di Dega, un falsario relegato con lui in una giungla paludosa. Qui le condizioni di vita sono così insostenibili, che Papillon tenta di fuggire, ma viene riacciuffato. Riesce a rimanere in vita solo grazie a Dega, e tenta di fuggire di nuovo, insieme all'amico e a un altro compagno. Papillon viene nuovamente catturato, in Venezuela. Riportato all'Isola del Diavolo, diventato un relitto umano, vi ritrova Dega in preda alla follia. Ma l'ansia di libertà è più forte.",
       "motivi": [
-        "musica: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "impronta": "Elvis|460|Baz Luhrmann"
+      "impronta": "Papillon|577|Franklin J. Schaffner"
     },
     {
-      "id": "tmdb-69",
-      "tmdbId": 69,
-      "imdbId": "tt0358273",
+      "id": "tmdb-244",
+      "tmdbId": 244,
+      "imdbId": "tt0024216",
       "origine": "scoperta",
-      "titolo": "Quando l'amore brucia l'anima - Walk the Line",
-      "titoloOriginale": "Walk the Line",
-      "anno": "2006",
-      "uscitaItalia": "2006-02-17",
-      "regia": "James Mangold",
+      "titolo": "King Kong",
+      "titoloOriginale": "King Kong",
+      "anno": "1933",
+      "uscitaItalia": "1933-12-02",
+      "regia": "Merian C. Cooper",
       "generi": [
-        "Dramma",
-        "Musica",
-        "Romance"
+        "Avventura",
+        "Fantasy",
+        "Horror"
       ],
       "paesi": [
-        "Germania",
         "USA"
       ],
-      "durata": 153,
-      "tagline": null,
+      "durata": 100,
+      "tagline": "La storia più strana mai concepita dall'uomo.",
       "cast": [
-        "Joaquin Phoenix (John R. Cash)",
-        "Reese Witherspoon (June Carter)",
-        "Ginnifer Goodwin (Vivian Cash)",
-        "Robert Patrick (Ray Cash)",
-        "Dallas Roberts (Sam Phillips)",
-        "Dan John Miller (Luther Perkins)"
+        "Robert Armstrong (Carl Denham)",
+        "Fay Wray (Ann Darrow)",
+        "Bruce Cabot (Jack Driscoll)",
+        "Frank Reicher (Captain Englehorn)",
+        "Victor Wong (Ship's Cook Charlie)",
+        "James Flavin (Mate Briggs)"
       ],
-      "tramaTmdb": "La storia del giovane Johnny Cash e del suo turbolento rapporto d’amore con June Carter ha inizio in Arkansas durante l’epoca della Depressione e mostra le origini del suono di Cash, quando era ancora semplicemente il figlio di un mezzadro, passando poi attraverso i suoi tour scatenati con pionieri del rock and roll come Elvis Presley, Carl Perkins, Roy Orbison, Jerry Lee Lewis e Waylon Jennings, per terminare infine la sua corsa con l’indimenticabile concerto del 1968 alla prigione di Folsom.",
+      "tramaTmdb": "Carl Denham è un avventuroso produttore di documentari. Insieme a una giovane disoccupata di New York, Ann, parte alla volta di un'isola tropicale, Skull Island, abitata da un gigantesco e leggendario gorilla, King Kong. Il gorilla s'innamora della bella Ann e, preso in trappola, viene catturato da Denham. Portato a New York in catene, viene esibito. Ma King Kong riesce a liberarsi e a fuggire in cerca della sua amata Ann. Lo uccideranno sulla vetta dell'Empire State Building, dove si è rifugiato con la giovane donna, mitragliato da aerei da guerra.",
       "motivi": [
-        "musica: tra i più votati"
+        "fantasy: tra i più votati"
       ],
-      "impronta": "Quando l'amore brucia l'anima - Walk the Line|498|James Mangold"
+      "impronta": "King Kong|555|Merian C. Cooper"
     },
     {
-      "id": "tmdb-853",
-      "tmdbId": 853,
-      "imdbId": "tt0215750",
+      "id": "tmdb-522212",
+      "tmdbId": 522212,
+      "imdbId": "tt4916630",
       "origine": "scoperta",
-      "titolo": "Il nemico alle porte",
-      "titoloOriginale": "Enemy at the Gates",
-      "anno": "2001",
-      "uscitaItalia": "2001-04-20",
-      "regia": "Jean-Jacques Annaud",
+      "titolo": "Il diritto di opporsi",
+      "titoloOriginale": "Just Mercy",
+      "anno": "2020",
+      "uscitaItalia": "2020-01-30",
+      "regia": "Destin Daniel Cretton",
       "generi": [
-        "Guerra",
+        "Dramma",
+        "Crime",
         "Storia"
       ],
       "paesi": [
-        "USA",
-        "Francia",
-        "Germania"
-      ],
-      "durata": 131,
-      "tagline": "Un singolo proiettile può cambiare la storia.",
-      "cast": [
-        "Jude Law (Vassili Zaitsev)",
-        "Joseph Fiennes (Commisar Danilov)",
-        "Rachel Weisz (Tania Chernova)",
-        "Ed Harris (Major König)",
-        "Bob Hoskins (Nikita Khrushchev)",
-        "Ron Perlman (Koulikov)"
-      ],
-      "tramaTmdb": "Stalingrado è stretta nella morsa nazista e ogni metro di terreno viene conteso armi in pugno. Il tiratore scelto Vassili Zaitsev abbatte uno dopo l'altro i tedeschi. Il commissario politico Danilov fa di lui un potente mezzo di propaganda. È l'eroe sovietico per eccellenza che non sbaglia un colpo. Un maggiore tedesco, König, decide di sfidarlo sul suo stesso terreno: la precisione nella mira. I due danno inizio a un inseguimento che porterà allo scontro finale.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Il nemico alle porte|467|Jean-Jacques Annaud"
-    },
-    {
-      "id": "tmdb-4476",
-      "tmdbId": 4476,
-      "imdbId": "tt0110322",
-      "origine": "scoperta",
-      "titolo": "Vento di passioni",
-      "titoloOriginale": "Legends of the Fall",
-      "anno": "1995",
-      "uscitaItalia": "1995-03-24",
-      "regia": "Edward Zwick",
-      "generi": [
-        "Dramma",
-        "Western",
-        "Romance",
-        "Guerra"
-      ],
-      "paesi": [
         "USA"
       ],
-      "durata": 133,
-      "tagline": "Gli uomini della famiglia Ludlow. Il fascino di una donna li avvicinò. La sua passione li divise.",
+      "durata": 136,
+      "tagline": "Basato su una storia di vera ingiustizia",
       "cast": [
-        "Brad Pitt (Tristan Ludlow)",
-        "Anthony Hopkins (Col. William Ludlow)",
-        "Aidan Quinn (Alfred Ludlow)",
-        "Julia Ormond (Susannah Fincannon Ludlow)",
-        "Henry Thomas (Samuel Ludlow)",
-        "Karina Lombard (Isabel Two Decker Ludlow)"
+        "Michael B. Jordan (Bryan Stevenson)",
+        "Brie Larson (Eva Ansley)",
+        "Jamie Foxx (Walter McMillian)",
+        "O'Shea Jackson Jr. (Anthony Ray Hinton)",
+        "Rafe Spall (Tommy Champan)",
+        "Rob Morgan (Herbert Richardson)"
       ],
-      "tramaTmdb": "Il colonnello William Ludlow, deluso dal comportamento del governo degli Stati Uniti circa la soluzione della questione indiana, si è ritirato in un ranch di montagna con la famiglia per condurre un'esistenza autonoma di allevatore. Mentre la moglie non sopporta quella rude vita e lo lascia, egli alleva nelle sue idee i tre figli. Alfred, il maggiore e il più avveduto; Tristan, il secondo, si distingue per temerarietà e ferocia; il terzo, Samuel, è romantico e generoso e l'arrivo della sua fidanzata, Susannah Finncannon, sconvolge la famiglia. Alfred e Tristan s'innamorano della giovane; poi i",
+      "tramaTmdb": "Il film segue il giovane avvocato Bryan Stevenson e la sua storica battaglia per la giustizia. Dopo essersi laureato ad Harvard, Bryan avrebbe potuto scegliere di svolgere fin da subito dei lavori redditizi. Al contrario, si dirige in Alabama con l'intento di difendere persone condannate ingiustamente, con il sostegno dell'avvocatessa locale Eva Ansley.  Uno dei suoi primi casi, nonché il più controverso, è quello di Walter McMillian, che nel 1987 viene condannato a morte per il famoso omicidio di una ragazza di 18 anni, nonostante la preponderanza di prove che dimostrano la sua innocenza, e i",
       "motivi": [
-        "guerra: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "impronta": "Vento di passioni|600|Edward Zwick"
+      "impronta": "Il diritto di opporsi|600|Destin Daniel Cretton"
     },
     {
-      "id": "tmdb-5723",
-      "tmdbId": 5723,
-      "imdbId": "tt0907657",
+      "id": "tmdb-16",
+      "tmdbId": 16,
+      "imdbId": "tt0168629",
       "origine": "scoperta",
-      "titolo": "Once",
-      "titoloOriginale": "Once",
-      "anno": "2007",
-      "uscitaItalia": "2007-03-23",
-      "regia": "John Carney",
+      "titolo": "Dancer in the Dark",
+      "titoloOriginale": "Dancer in the Dark",
+      "anno": "2000",
+      "uscitaItalia": "2000-10-18",
+      "regia": "Lars von Trier",
       "generi": [
         "Dramma",
-        "Musica",
-        "Romance"
+        "Crime"
       ],
       "paesi": [
-        "Irlanda",
-        "USA"
+        "Danimarca",
+        "Finlandia",
+        "Francia"
       ],
-      "durata": 85,
-      "tagline": "Quanto spesso trovi la persona giusta?",
+      "durata": 140,
+      "tagline": "In un mondo di ombre trovò la luce della vita",
       "cast": [
-        "Glen Hansard (Guy)",
-        "Markéta Irglová (Girl)",
-        "Hugh Walsh (Timmy Drummer)",
-        "Gerard Hendrick (Lead Guitarist)",
-        "Alaistair Foley (Bassist)",
-        "Geoff Minogue (Eamon)"
+        "Björk (Selma Jezkova)",
+        "Catherine Deneuve (Kathy)",
+        "David Morse (Bill Houston)",
+        "Peter Stormare (Jeff)",
+        "Joel Grey (Oldrich Novy)",
+        "Cara Seymour (Linda Houston)"
       ],
-      "tramaTmdb": "Sulla strada di Dublino un busker rivendica l'amore perduto cantando canzoni a una lei fedifraga e distante, sognando il contratto discografico e una vita a Londra. Sulla stessa strada incontra una giovane immigrata ceca, instancabile lavoratrice, ragazza madre responsabile e pianista di talento. Uniti dalla passione per la musica i due sconosciuti iniziano a raccontarsi e aprirsi fino a toccarsi (nell'anima) attraverso i testi delle canzoni.",
+      "tramaTmdb": "E' il 1964, Selma è emigrata con suo figlio dall'Europa dell'Est in America. Lavora notte e giorno per salvare suo figlio dalla stessa malattia che affligge lei e che la renderà cieca. Il segreto della sua energia di vivere è il suo amore per i musical. Quando la vita è troppo dura, le basta fingere di trovarsi nel meraviglioso mondo dei musical, dove riesce a trovare la felicità che il mondo non le riesce a dare.",
       "motivi": [
-        "musica: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "impronta": "Once|446|John Carney"
+      "impronta": "Dancer in the Dark|417|Lars von Trier"
     },
     {
-      "id": "tmdb-1677",
-      "tmdbId": 1677,
-      "imdbId": "tt0350258",
+      "id": "tmdb-508439",
+      "tmdbId": 508439,
+      "imdbId": "tt7146812",
       "origine": "scoperta",
-      "titolo": "Ray",
-      "titoloOriginale": "Ray",
-      "anno": "2005",
-      "uscitaItalia": "2005-01-21",
-      "regia": "Taylor Hackford",
+      "titolo": "Onward - Oltre la magia",
+      "titoloOriginale": "Onward",
+      "anno": "2020",
+      "uscitaItalia": "2020-04-16",
+      "regia": "Dan Scanlon",
       "generi": [
-        "Dramma",
-        "Musica"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 152,
-      "tagline": null,
-      "cast": [
-        "Jamie Foxx (Ray Charles)",
-        "Kerry Washington (Della Bea Robinson)",
-        "Regina King (Margie Hendricks)",
-        "Clifton Powell (Jeff Brown)",
-        "Aunjanue Ellis-Taylor (Mary Ann Fisher)",
-        "Harry Lennix (Joe Adams)"
-      ],
-      "tramaTmdb": "Una vita e una lunga carriera ricca di successi. La storia di Ray Charles, the 'Genius' della musica: la gloria raggiunta dopo anni di battaglie e sofferenza contro la cecità, contro il Sud Razzista e le sue barriere sociali e artistiche, contro la droga. Il suo regalo al mondo: un nuovo modo di fare e sentire la musica.",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "impronta": "Ray|322|Taylor Hackford"
-    },
-    {
-      "id": "tmdb-8741",
-      "tmdbId": 8741,
-      "imdbId": "tt0120863",
-      "origine": "scoperta",
-      "titolo": "La sottile linea rossa",
-      "titoloOriginale": "The Thin Red Line",
-      "anno": "1999",
-      "uscitaItalia": "1999-02-19",
-      "regia": "Terrence Malick",
-      "generi": [
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 170,
-      "tagline": "Ogni uomo combatte la sua guerra",
-      "cast": [
-        "Jim Caviezel (Pvt. Robert Witt)",
-        "Nick Nolte (Lt. Col. Gordon Tall)",
-        "Sean Penn (1st Sgt. Edward Welsh)",
-        "Ben Chaplin (Pvt. Jack Bell)",
-        "Elias Koteas (Capt. James Staros)",
-        "John Cusack (Capt. John Gaff)"
-      ],
-      "tramaTmdb": "Il film è tratto dall'omonimo romanzo di James Jones, vero reduce della guerra nel Pacifico ambientata durante la campagna americana a Guadalcanal tra il 1942 e il 1943, e che ha per protagonista la Compagnia C dei fucilieri dell'esercito. Il film è ambientato durante la grande battaglia sull'isola di Guadalcanal, durante la quale gli uomini della Compagnia Charlie cercano di conquistare una roccaforte giapponese, una collina denominata 210. La storia, ricostruita con estrema e cruda fedeltà comincia al momento dell'approdo sull'isola, ripercorre i mesi dei sanguinosi ed estenuanti combattimen",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "La sottile linea rossa|600|Terrence Malick"
-    },
-    {
-      "id": "tmdb-688",
-      "tmdbId": 688,
-      "imdbId": "tt0112579",
-      "origine": "scoperta",
-      "titolo": "I ponti di Madison County",
-      "titoloOriginale": "The Bridges of Madison County",
-      "anno": "1995",
-      "uscitaItalia": "1995-10-27",
-      "regia": "Clint Eastwood",
-      "generi": [
-        "Dramma",
-        "Romance"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 135,
-      "tagline": "I vecchi sogni erano bei sogni...",
-      "cast": [
-        "Meryl Streep (Francesca Johnson)",
-        "Clint Eastwood (Robert Kincaid)",
-        "Annie Corley (Caroline Johnson)",
-        "Victor Slezak (Michael Johnson)",
-        "Jim Haynie (Richard Johnson)",
-        "Sarah Zahn (Young Carolyn)"
-      ],
-      "tramaTmdb": "Francesca Johnson, moglie e madre irreprensibile, si trova sola a casa per quattro giorni, senza famiglia. L'imprevisto si materializza; Robert Kincaid, fotografo di passaggio, si ferma alla sua fattoria per chiedere un'indicazione. Due vite si incontrano e, nel breve spazio di quattro giorni, si stravolgono completamente. Nasce una passione sconfinata, dall'incredibile dolcezza, che il destino racchiuderà nel piccolo spazio di un fascio di lettere...",
-      "motivi": [
-        "romance: tra i più votati"
-      ],
-      "impronta": "I ponti di Madison County|455|Clint Eastwood"
-    },
-    {
-      "id": "tmdb-772",
-      "tmdbId": 772,
-      "imdbId": "tt0104431",
-      "origine": "scoperta",
-      "titolo": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York",
-      "titoloOriginale": "Home Alone 2: Lost in New York",
-      "anno": "1992",
-      "uscitaItalia": "1992-12-18",
-      "regia": "Chris Columbus",
-      "generi": [
+        "Avventura",
+        "Animazione",
         "Commedia",
         "Famiglia",
-        "Avventura"
+        "Fantasy"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 120,
-      "tagline": "Lui è ancora sveglio in una città che non dorme mai.",
+      "durata": 114,
+      "tagline": "Ricordare il passato per lanciarsi verso il futuro.",
       "cast": [
-        "Macaulay Culkin (Kevin)",
-        "Joe Pesci (Harry)",
-        "Daniel Stern (Marv)",
-        "Catherine O'Hara (Kate)",
-        "John Heard (Peter)",
-        "Brenda Fricker (Pigeon Lady)"
+        "Tom Holland (Ian Lightfoot (voice))",
+        "Chris Pratt (Barley Lightfoot (voice))",
+        "Julia Louis-Dreyfus (Laurel Lightfoot (voice))",
+        "Octavia Spencer (The Manticore (voice))",
+        "Mel Rodriguez (Officer Colt Bronco (voice))",
+        "Kyle Bornheimer (Wilden Lightfoot (voice))"
       ],
-      "tramaTmdb": "Per le feste di Natale il piccolo Kevin dovrebbe partire per la Florida insieme alla sua famiglia. Purtroppo il bambino sbaglia aereo e finisce a New York. Inizialmente si diverte a fare shopping con la carta di credito di suo padre, ma poi incontra i due ladruncoli che lo avevano assediato a casa sua nel precedente episodio.",
+      "tramaTmdb": "In un mondo fantasy suburbano, due giovani fratelli elfi (Holland e Pratt) si imbarcano verso una straordinaria ricerca per scoprire se c’è ancora un po’ di magia rimasta nel mondo. Hanno perso il padre quando erano molto piccoli e scopriranno qualcosa su di lui durante il loro viaggio.",
       "motivi": [
-        "se ne parla adesso"
+        "fantasy: tra i più votati"
       ],
-      "impronta": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York|327|Chris Columbus"
+      "impronta": "Onward - Oltre la magia|287|Dan Scanlon"
     },
     {
-      "id": "tmdb-11031",
-      "tmdbId": 11031,
-      "imdbId": "tt0088258",
+      "id": "tmdb-4922",
+      "tmdbId": 4922,
+      "imdbId": "tt0421715",
       "origine": "scoperta",
-      "titolo": "This Is Spinal Tap",
-      "titoloOriginale": "This Is Spinal Tap",
-      "anno": "1984",
-      "uscitaItalia": "1984-03-02",
-      "regia": "Rob Reiner",
+      "titolo": "Il curioso caso di Benjamin Button",
+      "titoloOriginale": "The Curious Case of Benjamin Button",
+      "anno": "2009",
+      "uscitaItalia": "2009-02-13",
+      "regia": "David Fincher",
       "generi": [
-        "Commedia",
-        "Musica"
+        "Dramma",
+        "Fantasy",
+        "Romance"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 82,
-      "tagline": null,
+      "durata": 166,
+      "tagline": "La vita non si misura in minuti, ma in momenti.",
       "cast": [
-        "Christopher Guest (Nigel Tufnel)",
-        "Michael McKean (David St. Hubbins)",
-        "Harry Shearer (Derek Smalls)",
-        "Rob Reiner (Marty DiBergi)",
-        "June Chadwick (Jeanine Pettibone)",
-        "Tony Hendra (Ian Faith)"
+        "Brad Pitt (Benjamin Button)",
+        "Cate Blanchett (Daisy Fuller)",
+        "Taraji P. Henson (Queenie)",
+        "Julia Ormond (Caroline Fuller)",
+        "Jason Flemyng (Thomas Button)",
+        "Tilda Swinton (Elizabeth Abbott)"
       ],
-      "tramaTmdb": "Gli Spinal Tap, band inglese di hard rock sulle scene ormai da molti anni, partono per una tournée negli USA. Con loro è un documentarista intenzionato a catturare ogni momento delle loro giornata per cogliere \"l'odore del rock'n'roll\". Ma la tournée deve affrontare diverse difficoltà: il tempo del successo è passato, molte date vengono cancellate, il nuovo disco ha una copertina ignobile che viene censurata. Come non bastasse tra i due leader del gruppo, il cantante e il chitarrista solista, insieme sin da quando erano bambini, iniziano i dissapori anche a causa delle frequenti intromissioni ",
+      "tramaTmdb": "Benjamin Button è un individuo molto particolare: nato con l'aspetto di un centenario, anziché invecchiare, ringiovanisce con gli anni. Innamoratosi di una donna di trent'anni, continua a diventare sempre più giovane mentre lei invecchia normalmente.",
       "motivi": [
-        "musica: tra i più votati"
+        "fantasy: tra i più votati"
       ],
-      "impronta": "This Is Spinal Tap|600|Rob Reiner"
+      "impronta": "Il curioso caso di Benjamin Button|250|David Fincher"
+    },
+    {
+      "id": "tmdb-83533",
+      "tmdbId": 83533,
+      "imdbId": "tt1757678",
+      "origine": "scoperta",
+      "titolo": "Avatar: Fuoco e cenere",
+      "titoloOriginale": "Avatar: Fire and Ash",
+      "anno": "2025",
+      "uscitaItalia": "2025-12-19",
+      "regia": "James Cameron",
+      "generi": [
+        "Fantascienza",
+        "Avventura",
+        "Fantasy"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 197,
+      "tagline": "Il mondo di Pandora cambierà per sempre.",
+      "cast": [
+        "Sam Worthington (Jake)",
+        "Zoe Saldaña (Neytiri)",
+        "Sigourney Weaver (Kiri)",
+        "Stephen Lang (Quaritch)",
+        "Oona Chaplin (Varang)",
+        "Jack Champion (Spider)"
+      ],
+      "tramaTmdb": "In seguito alla devastante guerra contro la RDA e alla perdita del loro figlio maggiore, Jake Sully e Neytiri affrontano una nuova minaccia su Pandora: il Popolo della Cenere, una tribù Na'vi violenta e assetata di potere guidata dagli spietati Varang. La famiglia di Jake deve lottare per la propria sopravvivenza e per il futuro di Pandora in un conflitto che li spinge ai loro limiti emotivi e fisici.",
+      "motivi": [
+        "fantasy: tra i più votati"
+      ],
+      "impronta": "Avatar: Fuoco e cenere|404|James Cameron"
+    },
+    {
+      "id": "tmdb-6075",
+      "tmdbId": 6075,
+      "imdbId": "tt0106519",
+      "origine": "scoperta",
+      "titolo": "Carlito's Way",
+      "titoloOriginale": "Carlito's Way",
+      "anno": "1993",
+      "uscitaItalia": "1993-12-22",
+      "regia": "Brian De Palma",
+      "generi": [
+        "Crime",
+        "Dramma",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 144,
+      "tagline": "Ha un buon futuro se può vivere oltre la prossima settimana.",
+      "cast": [
+        "Al Pacino (Carlito Brigante)",
+        "Sean Penn (David Kleinfeld)",
+        "Penelope Ann Miller (Gail)",
+        "John Leguizamo (Benny Blanco)",
+        "Ingrid Rogers (Steffie)",
+        "Luis Guzmán (Pachanga)"
+      ],
+      "tramaTmdb": "Appena uscito di prigione, Carlito Brigante decide di restare lontano dal traffico di droga e apre un night club, cercando di mettere da parte i fondi necessari a trasferirsi alle Bahamas. Ma il passato torna a tentarlo e a tormentarlo...",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "impronta": "Carlito's Way|238|Brian De Palma"
+    },
+    {
+      "id": "tmdb-107",
+      "tmdbId": 107,
+      "imdbId": "tt0208092",
+      "origine": "scoperta",
+      "titolo": "Snatch - Lo strappo",
+      "titoloOriginale": "Snatch",
+      "anno": "2001",
+      "uscitaItalia": "2001-03-16",
+      "regia": "Guy Ritchie",
+      "generi": [
+        "Crime",
+        "Commedia"
+      ],
+      "paesi": [
+        "Regno Unito"
+      ],
+      "durata": 104,
+      "tagline": "Rubano pietre e spaccano ossa",
+      "cast": [
+        "Jason Statham (Turkish)",
+        "Alan Ford (Brick Top)",
+        "Stephen Graham (Tommy)",
+        "Brad Pitt (Mickey O'Neil)",
+        "Dennis Farina (Avi)",
+        "Robbie Gee (Vinny)"
+      ],
+      "tramaTmdb": "Franky, Quattrodita, viene spedito da Anversa a New York per consegnare un diamante di ingente valore ad Avi, un boss mafioso. Fa una sosta a Londra per smerciare altre pietre di poco valore. Viene avvicinato da Boris, Lametta, e convinto a puntare su un incontro di boxe illegale. Si tratta di una trappola per poterlo rapinare. Intanto il Turco e Tommy stanno organizzando con Testarossa, il pericoloso boss locale, un incontro truccato. Quando Mickey O' Neil manda al tappeto un loro pugile lo convincono a prendere parte all'incontro. Deve andare giù alla quarta ripresa. Mickey accetta ma quando",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "impronta": "Snatch - Lo strappo|600|Guy Ritchie"
     }
   ]
 }

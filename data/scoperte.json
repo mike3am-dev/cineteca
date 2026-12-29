@@ -1,833 +1,836 @@
 {
-  "aggiornato": "2026-12-28T20:18:11.204Z",
-  "giorno": "2026-12-28",
+  "aggiornato": "2026-12-29T03:58:32.629Z",
+  "giorno": "2026-12-29",
   "film": [
     {
-      "tmdbId": 614934,
-      "imdbId": "tt3704428",
-      "title": "Elvis",
-      "originalTitle": "Elvis",
-      "release": "2022-06-22",
+      "tmdbId": 379170,
+      "imdbId": "tt5284492",
+      "title": "Sherlock - L'abominevole sposa",
+      "originalTitle": "Sherlock: The Abominable Bride",
+      "release": "2016-02-12",
       "releaseFonte": "IT",
       "genres": [
-        "Musica",
-        "Storia",
+        "Crime",
+        "Dramma",
+        "Mistero",
+        "Thriller",
+        "televisione film"
+      ],
+      "countries": [
+        "Regno Unito"
+      ],
+      "runtime": 90,
+      "plot": "Londra, 1881. In una dimensione apparentemente parallela a quella dello Sherlock del 2014, John Watson e Sherlock Holmes si conoscono e iniziano la loro collaborazione sul caso dell'Abominevole Sposa. Per Scotland Yard è un mistero senza soluzione, contornato di paure soprannaturali; per Sherlock un delitto assai concreto e reale, frutto di un'astuta messinscena. Ma cosa c'entra tutto ciò con l'annunciato ritorno dalla morte dell'arcinemico Moriarty nel 2014?",
+      "tagline": null,
+      "poster": "/2ub32LpCnTMJYgABe2L8x71MH4u.jpg",
+      "backdrop": "/gGeoc8rFfPRIakXNttoFU85YVwv.jpg",
+      "director": "Douglas Mackinnon",
+      "cast": [
+        "Benedict Cumberbatch",
+        "Martin Freeman",
+        "Mark Gatiss",
+        "Andrew Scott",
+        "Una Stubbs"
+      ],
+      "castDetail": [
+        {
+          "name": "Benedict Cumberbatch",
+          "character": "Sherlock Holmes",
+          "profile": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+        },
+        {
+          "name": "Martin Freeman",
+          "character": "Dr. John Watson",
+          "profile": "/nrO54AzrxiNgCjBUOSz6ebyxDZY.jpg"
+        },
+        {
+          "name": "Mark Gatiss",
+          "character": "Mycroft Holmes",
+          "profile": "/rkZKKDRbnGqqg2fjd5iPYDS4syy.jpg"
+        },
+        {
+          "name": "Andrew Scott",
+          "character": "Professor Moriarty",
+          "profile": "/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+        },
+        {
+          "name": "Una Stubbs",
+          "character": "Mrs. Hudson",
+          "profile": "/bz23ewpBlZNgSwCLqKPaa8ulKfQ.jpg"
+        },
+        {
+          "name": "Rupert Graves",
+          "character": "DI Lestrade",
+          "profile": "/6tS8XMuTS04xXTfeWFjJED6SFBF.jpg"
+        },
+        {
+          "name": "Louise Brealey",
+          "character": "Molly Hooper",
+          "profile": "/l7j5q2r4LNp0VOtfr3C9JbtaC8a.jpg"
+        },
+        {
+          "name": "Catherine McCormack",
+          "character": "Lady Carmichael",
+          "profile": "/vYyMCGKeIUTZMdEgVwQCgX7q1T3.jpg"
+        }
+      ],
+      "tmdbRating": 7.828,
+      "tmdbVotes": 2411,
+      "popularity": 4.4572,
+      "trailer": "https://www.youtube.com/watch?v=g8oxmIyCVOM",
+      "fonte": "crime: tra i più votati",
+      "categoria": "per genere",
+      "perche": "crime: tra i più votati",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "proposto": "2026-12-29"
+    },
+    {
+      "tmdbId": 5924,
+      "imdbId": "tt0070511",
+      "title": "Papillon",
+      "originalTitle": "Papillon",
+      "release": "1974-02-21",
+      "releaseFonte": "IT",
+      "genres": [
+        "Crime",
         "Dramma"
       ],
       "countries": [
-        "Australia",
-        "USA"
+        "USA",
+        "Francia"
       ],
-      "runtime": 159,
-      "plot": "Nascita, crescita, apoteosi e inizio di declino di Elvis Aaron Presley, il mito di più generazioni, vengono raccontati e riletti dal punto di vista del suo manager di tutta una vita: il Colonnello Tom Parker. È lui che accompagna, con voce narrante e presenza in scena, la dirompente ascesa di un'icona assoluta della musica e del costume mentre si impegna, apertamente ma anche in segretezza, per condizionarne la vita con il fine di salvaguardare la propria.",
-      "tagline": "L'uomo. La leggenda. Il Re del Rock & Roll.",
-      "poster": "/qBOKWqAFbveZ4ryjJJwbie6tXkQ.jpg",
-      "backdrop": "/rLo9T9jEg67UZPq3midjLnTUYYi.jpg",
-      "director": "Baz Luhrmann",
+      "runtime": 144,
+      "plot": "Papillon è condannato per omicidio e recluso nel carcere dell'Isola del Diavolo, nella Guiana. Diventa amico di Dega, un falsario relegato con lui in una giungla paludosa. Qui le condizioni di vita sono così insostenibili, che Papillon tenta di fuggire, ma viene riacciuffato. Riesce a rimanere in vita solo grazie a Dega, e tenta di fuggire di nuovo, insieme all'amico e a un altro compagno. Papillon viene nuovamente catturato, in Venezuela. Riportato all'Isola del Diavolo, diventato un relitto umano, vi ritrova Dega in preda alla follia. Ma l'ansia di libertà è più forte.",
+      "tagline": "La più grande avventura di fuga!",
+      "poster": "/ceRevMUeUAm8xCAXUEo73cwOq0C.jpg",
+      "backdrop": "/fmd17jnQxHanXC6wqqXRLocm60O.jpg",
+      "director": "Franklin J. Schaffner",
       "cast": [
-        "Austin Butler",
-        "Tom Hanks",
-        "Olivia DeJonge",
-        "Helen Thomson",
-        "Richard Roxburgh"
+        "Steve McQueen",
+        "Dustin Hoffman",
+        "Victor Jory",
+        "Don Gordon",
+        "Anthony Zerbe"
       ],
       "castDetail": [
         {
-          "name": "Austin Butler",
-          "character": "Elvis Presley",
-          "profile": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
+          "name": "Steve McQueen",
+          "character": "Henri \"Papillon\" Charriere",
+          "profile": "/xUxg7SAM17eEc0rF90gz59Ap0w1.jpg"
         },
         {
-          "name": "Tom Hanks",
-          "character": "Colonel Tom Parker",
-          "profile": "/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+          "name": "Dustin Hoffman",
+          "character": "Louis Dega",
+          "profile": "/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg"
         },
         {
-          "name": "Olivia DeJonge",
-          "character": "Priscilla",
-          "profile": "/gQ43hkgb3jJRBjCtRwx7zEHexic.jpg"
+          "name": "Victor Jory",
+          "character": "Indian Chief",
+          "profile": "/6H3Qr1HcKNEp9p3ZNUqs1YQ1aeW.jpg"
         },
         {
-          "name": "Helen Thomson",
-          "character": "Gladys Presley",
-          "profile": "/uTKMoAEGLbkCHWCuBKbKMM3mR80.jpg"
+          "name": "Don Gordon",
+          "character": "Julot",
+          "profile": "/sZLQxv3LvUiRaf9XoaTuTbn3fjB.jpg"
         },
         {
-          "name": "Richard Roxburgh",
-          "character": "Vernon Presley",
-          "profile": "/de1XpxnOuW4v4fFWFEjmBqmHaRf.jpg"
+          "name": "Anthony Zerbe",
+          "character": "Toussaint",
+          "profile": "/ctp83m2ntqbz69jOU8W5aU4sBtI.jpg"
         },
         {
-          "name": "Kelvin Harrison Jr.",
-          "character": "B.B. King",
-          "profile": "/eZzlQfYpvDc649h17tXpKKQusnt.jpg"
+          "name": "Robert Deman",
+          "character": "Maturette",
+          "profile": "/6igqyMCg9hIbMuwyuUK7QFR8E28.jpg"
         },
         {
-          "name": "David Wenham",
-          "character": "Hank Snow",
-          "profile": "/F7CWSqUE75HtrcdqIQ7UMZ9aTX.jpg"
+          "name": "Woodrow Parfrey",
+          "character": "Clusiot",
+          "profile": "/qYyOcB01LJBuaQr8piWEtVddq07.jpg"
         },
         {
-          "name": "Kodi Smit-McPhee",
-          "character": "Jimmie Rodgers Snow",
-          "profile": "/sesCWba9NwPDYDZzbVLs7OgLOti.jpg"
+          "name": "Bill Mumy",
+          "character": "Lariot",
+          "profile": "/pxjz9MOh1PMGV2SYu2hw7cmpO9e.jpg"
         }
       ],
-      "tmdbRating": 7.424,
-      "tmdbVotes": 4169,
-      "popularity": 8.7839,
-      "trailer": "https://www.youtube.com/watch?v=QO1_4KC3_n4",
-      "fonte": "musica: tra i più votati",
+      "tmdbRating": 7.828,
+      "tmdbVotes": 2260,
+      "popularity": 6.9191,
+      "trailer": "https://www.youtube.com/watch?v=uJ3BOD7bcRc",
+      "fonte": "crime: tra i più votati",
       "categoria": "per genere",
-      "perche": "musica: tra i più votati",
+      "perche": "crime: tra i più votati",
       "motivi": [
-        "musica: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "proposto": "2026-12-28"
+      "proposto": "2026-12-29"
     },
     {
-      "tmdbId": 69,
-      "imdbId": "tt0358273",
-      "title": "Quando l'amore brucia l'anima - Walk the Line",
-      "originalTitle": "Walk the Line",
-      "release": "2006-02-17",
+      "tmdbId": 244,
+      "imdbId": "tt0024216",
+      "title": "King Kong",
+      "originalTitle": "King Kong",
+      "release": "1933-12-02",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
+        "Fantasy",
+        "Horror"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 100,
+      "plot": "Carl Denham è un avventuroso produttore di documentari. Insieme a una giovane disoccupata di New York, Ann, parte alla volta di un'isola tropicale, Skull Island, abitata da un gigantesco e leggendario gorilla, King Kong. Il gorilla s'innamora della bella Ann e, preso in trappola, viene catturato da Denham. Portato a New York in catene, viene esibito. Ma King Kong riesce a liberarsi e a fuggire in cerca della sua amata Ann. Lo uccideranno sulla vetta dell'Empire State Building, dove si è rifugiato con la giovane donna, mitragliato da aerei da guerra.",
+      "tagline": "La storia più strana mai concepita dall'uomo.",
+      "poster": "/lHlnxKL5GbgRibyRFI7n1Ey850i.jpg",
+      "backdrop": "/lYfHa1AtkUMtplrKx7SRLHpwonW.jpg",
+      "director": "Merian C. Cooper",
+      "cast": [
+        "Robert Armstrong",
+        "Fay Wray",
+        "Bruce Cabot",
+        "Frank Reicher",
+        "Victor Wong"
+      ],
+      "castDetail": [
+        {
+          "name": "Robert Armstrong",
+          "character": "Carl Denham",
+          "profile": "/5dZFHqLd8bJri8MpSSjpSOG1Dju.jpg"
+        },
+        {
+          "name": "Fay Wray",
+          "character": "Ann Darrow",
+          "profile": "/zE36ekZdFQ53Bvk5JauwIeOeKlR.jpg"
+        },
+        {
+          "name": "Bruce Cabot",
+          "character": "Jack Driscoll",
+          "profile": "/gWG4ECOOHeQWLEI4nwFlLSFiUpd.jpg"
+        },
+        {
+          "name": "Frank Reicher",
+          "character": "Captain Englehorn",
+          "profile": "/5q5kXKMDiBg7MrdcSdU5CZSQTgS.jpg"
+        },
+        {
+          "name": "Victor Wong",
+          "character": "Ship's Cook Charlie",
+          "profile": "/fHqvxkA2vqGjDOfCQnGI4ak2Ect.jpg"
+        },
+        {
+          "name": "James Flavin",
+          "character": "Mate Briggs",
+          "profile": "/zF6D2GWaLx2TyRm4qDTqwCk6JWg.jpg"
+        },
+        {
+          "name": "Sam Hardy",
+          "character": "Charles Weston",
+          "profile": "/u0hirR29HoOSr8duXR3ntNjrtP0.jpg"
+        },
+        {
+          "name": "Noble Johnson",
+          "character": "Skull Island Native Chief",
+          "profile": "/ktN2dIxPBTdt7RqpFoWD0upCbUp.jpg"
+        }
+      ],
+      "tmdbRating": 7.586,
+      "tmdbVotes": 1724,
+      "popularity": 7.8243,
+      "trailer": "https://www.youtube.com/watch?v=scQqFQd7m7w",
+      "fonte": "fantasy: tra i più votati",
+      "categoria": "per genere",
+      "perche": "fantasy: tra i più votati",
+      "motivi": [
+        "fantasy: tra i più votati"
+      ],
+      "proposto": "2026-12-29"
+    },
+    {
+      "tmdbId": 522212,
+      "imdbId": "tt4916630",
+      "title": "Il diritto di opporsi",
+      "originalTitle": "Just Mercy",
+      "release": "2020-01-30",
       "releaseFonte": "IT",
       "genres": [
         "Dramma",
-        "Musica",
-        "Romance"
-      ],
-      "countries": [
-        "Germania",
-        "USA"
-      ],
-      "runtime": 153,
-      "plot": "La storia del giovane Johnny Cash e del suo turbolento rapporto d’amore con June Carter ha inizio in Arkansas durante l’epoca della Depressione e mostra le origini del suono di Cash, quando era ancora semplicemente il figlio di un mezzadro, passando poi attraverso i suoi tour scatenati con pionieri del rock and roll come Elvis Presley, Carl Perkins, Roy Orbison, Jerry Lee Lewis e Waylon Jennings, per terminare infine la sua corsa con l’indimenticabile concerto del 1968 alla prigione di Folsom.",
-      "tagline": null,
-      "poster": "/l8GaTEIxkUNEKQcijpZS4LSEFbC.jpg",
-      "backdrop": "/pMBKzEotLUzk3NuQiyVjZEDlH70.jpg",
-      "director": "James Mangold",
-      "cast": [
-        "Joaquin Phoenix",
-        "Reese Witherspoon",
-        "Ginnifer Goodwin",
-        "Robert Patrick",
-        "Dallas Roberts"
-      ],
-      "castDetail": [
-        {
-          "name": "Joaquin Phoenix",
-          "character": "John R. Cash",
-          "profile": "/u38k3hQBDwNX0VA22aQceDp9Iyv.jpg"
-        },
-        {
-          "name": "Reese Witherspoon",
-          "character": "June Carter",
-          "profile": "/tOaoxTHESPPaiUq6JdasFGlaBP9.jpg"
-        },
-        {
-          "name": "Ginnifer Goodwin",
-          "character": "Vivian Cash",
-          "profile": "/eByMpalFhQxUYuzA0srCN8rnfOZ.jpg"
-        },
-        {
-          "name": "Robert Patrick",
-          "character": "Ray Cash",
-          "profile": "/qRv2Es9rZoloullTbzss3I5j1Mp.jpg"
-        },
-        {
-          "name": "Dallas Roberts",
-          "character": "Sam Phillips",
-          "profile": "/b7jMTaNJ9aBTXXy7gdwqn9jb6EF.jpg"
-        },
-        {
-          "name": "Dan John Miller",
-          "character": "Luther Perkins",
-          "profile": "/8hMyA2do8GLluDpulLFt1NESgHV.jpg"
-        },
-        {
-          "name": "Larry Bagby",
-          "character": "Marshall Grant",
-          "profile": "/43N0fBlRV7NFnggRsIQ1s7McFMO.jpg"
-        },
-        {
-          "name": "Shelby Lynne",
-          "character": "Carrie Cash",
-          "profile": "/3tSaHrZXYcs4lfyTWt4iT5OQHdz.jpg"
-        }
-      ],
-      "tmdbRating": 7.488,
-      "tmdbVotes": 3298,
-      "popularity": 4.7919,
-      "trailer": "https://www.youtube.com/watch?v=sulQa710b1w",
-      "fonte": "musica: tra i più votati",
-      "categoria": "per genere",
-      "perche": "musica: tra i più votati",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "proposto": "2026-12-28"
-    },
-    {
-      "tmdbId": 853,
-      "imdbId": "tt0215750",
-      "title": "Il nemico alle porte",
-      "originalTitle": "Enemy at the Gates",
-      "release": "2001-04-20",
-      "releaseFonte": "IT",
-      "genres": [
-        "Guerra",
+        "Crime",
         "Storia"
       ],
       "countries": [
-        "USA",
-        "Francia",
-        "Germania"
+        "USA"
       ],
-      "runtime": 131,
-      "plot": "Stalingrado è stretta nella morsa nazista e ogni metro di terreno viene conteso armi in pugno. Il tiratore scelto Vassili Zaitsev abbatte uno dopo l'altro i tedeschi. Il commissario politico Danilov fa di lui un potente mezzo di propaganda. È l'eroe sovietico per eccellenza che non sbaglia un colpo. Un maggiore tedesco, König, decide di sfidarlo sul suo stesso terreno: la precisione nella mira. I due danno inizio a un inseguimento che porterà allo scontro finale.",
-      "tagline": "Un singolo proiettile può cambiare la storia.",
-      "poster": "/5Bn5BOSVeqcNT1WYXw0Upzm6xF9.jpg",
-      "backdrop": "/wSMaPDDwqfYbwg1GX9B5MaMnmxe.jpg",
-      "director": "Jean-Jacques Annaud",
+      "runtime": 136,
+      "plot": "Il film segue il giovane avvocato Bryan Stevenson e la sua storica battaglia per la giustizia. Dopo essersi laureato ad Harvard, Bryan avrebbe potuto scegliere di svolgere fin da subito dei lavori redditizi. Al contrario, si dirige in Alabama con l'intento di difendere persone condannate ingiustamente, con il sostegno dell'avvocatessa locale Eva Ansley.  Uno dei suoi primi casi, nonché il più controverso, è quello di Walter McMillian, che nel 1987 viene condannato a morte per il famoso omicidio di una ragazza di 18 anni, nonostante la preponderanza di prove che dimostrano la sua innocenza, e i",
+      "tagline": "Basato su una storia di vera ingiustizia",
+      "poster": "/kepGFT1Hg04zDywjcGxToUC2eHw.jpg",
+      "backdrop": "/wfabrzHzfYTdCj3iSCY7OEQbND0.jpg",
+      "director": "Destin Daniel Cretton",
       "cast": [
-        "Jude Law",
-        "Joseph Fiennes",
-        "Rachel Weisz",
-        "Ed Harris",
-        "Bob Hoskins"
+        "Michael B. Jordan",
+        "Brie Larson",
+        "Jamie Foxx",
+        "O'Shea Jackson Jr.",
+        "Rafe Spall"
       ],
       "castDetail": [
         {
-          "name": "Jude Law",
-          "character": "Vassili Zaitsev",
-          "profile": "/6UadpSbfC39WMChAcdnNunzwDxv.jpg"
+          "name": "Michael B. Jordan",
+          "character": "Bryan Stevenson",
+          "profile": "/515xNvaMC6xOEOlo0sFqW69ZqUH.jpg"
         },
         {
-          "name": "Joseph Fiennes",
-          "character": "Commisar Danilov",
-          "profile": "/fcqZXeEyL6z5vkidPtsMu99JtpB.jpg"
+          "name": "Brie Larson",
+          "character": "Eva Ansley",
+          "profile": "/xSGvMwNNJcEQvVcjiIUTyxyMfkZ.jpg"
         },
         {
-          "name": "Rachel Weisz",
-          "character": "Tania Chernova",
-          "profile": "/9tfHL5tholha1YF6bSKt422ETPM.jpg"
+          "name": "Jamie Foxx",
+          "character": "Walter McMillian",
+          "profile": "/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
         },
         {
-          "name": "Ed Harris",
-          "character": "Major König",
-          "profile": "/kUbUA70WPiosPT4kBJMWtGk0ASd.jpg"
+          "name": "O'Shea Jackson Jr.",
+          "character": "Anthony Ray Hinton",
+          "profile": "/kXJ02sXvnExbGNJ11piC6d6WMOc.jpg"
         },
         {
-          "name": "Bob Hoskins",
-          "character": "Nikita Khrushchev",
-          "profile": "/qOeE7bVHAsNTbP77Qk6TwrrWHZc.jpg"
+          "name": "Rafe Spall",
+          "character": "Tommy Champan",
+          "profile": "/zcqUqAvO7RQnitcCNNfTVPaiQtS.jpg"
         },
         {
-          "name": "Ron Perlman",
-          "character": "Koulikov",
-          "profile": "/nfky6J9ueey1gMdWMNU9k9YdfGP.jpg"
+          "name": "Rob Morgan",
+          "character": "Herbert Richardson",
+          "profile": "/ps6wR3JZnk6MY9tbtOLORgadqs6.jpg"
         },
         {
-          "name": "Eva Mattes",
-          "character": "Mother Filipov",
-          "profile": "/63ET2xZ3ezbDGKwXxz2eqwX0pxB.jpg"
+          "name": "Tim Blake Nelson",
+          "character": "Ralph Myers",
+          "profile": "/rWuTGiAMaaHIJ30eRkQS23LbRSW.jpg"
         },
         {
-          "name": "Gabriel Thomson",
-          "character": "Sacha Filipov",
-          "profile": "/sHYTSj8VuVeqhJkBk55O1ovS4kC.jpg"
+          "name": "Rhoda Griffis",
+          "character": "Judge Pamela Bachab",
+          "profile": "/jO50PgihnZ0gAlJDulpzxMoLgRB.jpg"
         }
       ],
-      "tmdbRating": 7.428,
-      "tmdbVotes": 4325,
-      "popularity": 12.1597,
-      "trailer": "https://www.youtube.com/watch?v=-KL076_Vj6U",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.833,
+      "tmdbVotes": 2602,
+      "popularity": 6.0978,
+      "trailer": "https://www.youtube.com/watch?v=cINYOOs8rJg",
+      "fonte": "crime: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "crime: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "proposto": "2026-12-28"
+      "proposto": "2026-12-29"
     },
     {
-      "tmdbId": 4476,
-      "imdbId": "tt0110322",
-      "title": "Vento di passioni",
-      "originalTitle": "Legends of the Fall",
-      "release": "1995-03-24",
+      "tmdbId": 16,
+      "imdbId": "tt0168629",
+      "title": "Dancer in the Dark",
+      "originalTitle": "Dancer in the Dark",
+      "release": "2000-10-18",
       "releaseFonte": "IT",
       "genres": [
         "Dramma",
-        "Western",
-        "Romance",
-        "Guerra"
+        "Crime"
+      ],
+      "countries": [
+        "Danimarca",
+        "Finlandia",
+        "Francia"
+      ],
+      "runtime": 140,
+      "plot": "E' il 1964, Selma è emigrata con suo figlio dall'Europa dell'Est in America. Lavora notte e giorno per salvare suo figlio dalla stessa malattia che affligge lei e che la renderà cieca. Il segreto della sua energia di vivere è il suo amore per i musical. Quando la vita è troppo dura, le basta fingere di trovarsi nel meraviglioso mondo dei musical, dove riesce a trovare la felicità che il mondo non le riesce a dare.",
+      "tagline": "In un mondo di ombre trovò la luce della vita",
+      "poster": "/yi3TJZewx5QbmaqLm6mPlZ3hEwj.jpg",
+      "backdrop": "/vxvzf0cGtFY2Vpw5ULWumCIW6Ri.jpg",
+      "director": "Lars von Trier",
+      "cast": [
+        "Björk",
+        "Catherine Deneuve",
+        "David Morse",
+        "Peter Stormare",
+        "Joel Grey"
+      ],
+      "castDetail": [
+        {
+          "name": "Björk",
+          "character": "Selma Jezkova",
+          "profile": "/Ahc3TWomYakLcbqZRVBDdf3rhMR.jpg"
+        },
+        {
+          "name": "Catherine Deneuve",
+          "character": "Kathy",
+          "profile": "/7NS1KuwxTIzyMcpNGKBGlSV0Hqo.jpg"
+        },
+        {
+          "name": "David Morse",
+          "character": "Bill Houston",
+          "profile": "/A6zGbkFjM3uajIakgsSeNTmSKqY.jpg"
+        },
+        {
+          "name": "Peter Stormare",
+          "character": "Jeff",
+          "profile": "/1rtpuUqBV29jDc1huUhtjGDbEwn.jpg"
+        },
+        {
+          "name": "Joel Grey",
+          "character": "Oldrich Novy",
+          "profile": "/JTvL1BdxNErOj0r5HOCiYdEjuc.jpg"
+        },
+        {
+          "name": "Cara Seymour",
+          "character": "Linda Houston",
+          "profile": "/dYzhA0tw1OPU50vtXsfgSGKSwpf.jpg"
+        },
+        {
+          "name": "Vladica Kostic",
+          "character": "Gene Jezkova",
+          "profile": null
+        },
+        {
+          "name": "Jean-Marc Barr",
+          "character": "Norman",
+          "profile": "/65aLM2ZvBjJu2JWGSrTGHqXyc8w.jpg"
+        }
+      ],
+      "tmdbRating": 7.824,
+      "tmdbVotes": 2155,
+      "popularity": 6.0357,
+      "trailer": "https://www.youtube.com/watch?v=tR_CyNIRuqY",
+      "fonte": "crime: tra i più votati",
+      "categoria": "per genere",
+      "perche": "crime: tra i più votati",
+      "motivi": [
+        "crime: tra i più votati"
+      ],
+      "proposto": "2026-12-29"
+    },
+    {
+      "tmdbId": 508439,
+      "imdbId": "tt7146812",
+      "title": "Onward - Oltre la magia",
+      "originalTitle": "Onward",
+      "release": "2020-04-16",
+      "releaseFonte": "IT",
+      "genres": [
+        "Avventura",
+        "Animazione",
+        "Commedia",
+        "Famiglia",
+        "Fantasy"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 133,
-      "plot": "Il colonnello William Ludlow, deluso dal comportamento del governo degli Stati Uniti circa la soluzione della questione indiana, si è ritirato in un ranch di montagna con la famiglia per condurre un'esistenza autonoma di allevatore. Mentre la moglie non sopporta quella rude vita e lo lascia, egli alleva nelle sue idee i tre figli. Alfred, il maggiore e il più avveduto; Tristan, il secondo, si distingue per temerarietà e ferocia; il terzo, Samuel, è romantico e generoso e l'arrivo della sua fidanzata, Susannah Finncannon, sconvolge la famiglia. Alfred e Tristan s'innamorano della giovane; poi i",
-      "tagline": "Gli uomini della famiglia Ludlow. Il fascino di una donna li avvicinò. La sua passione li divise.",
-      "poster": "/rT7mikxhALBM0URgWh5o0uCQgHl.jpg",
-      "backdrop": "/5WekrOWpzSsxcWfsIEgacw9ze5E.jpg",
-      "director": "Edward Zwick",
+      "runtime": 114,
+      "plot": "In un mondo fantasy suburbano, due giovani fratelli elfi (Holland e Pratt) si imbarcano verso una straordinaria ricerca per scoprire se c’è ancora un po’ di magia rimasta nel mondo. Hanno perso il padre quando erano molto piccoli e scopriranno qualcosa su di lui durante il loro viaggio.",
+      "tagline": "Ricordare il passato per lanciarsi verso il futuro.",
+      "poster": "/33Qh1gJzxBdaBZ5MOrLZ39CZAQc.jpg",
+      "backdrop": "/bcT8CaBIj086WVD7K529h78eujb.jpg",
+      "director": "Dan Scanlon",
+      "cast": [
+        "Tom Holland",
+        "Chris Pratt",
+        "Julia Louis-Dreyfus",
+        "Octavia Spencer",
+        "Mel Rodriguez"
+      ],
+      "castDetail": [
+        {
+          "name": "Tom Holland",
+          "character": "Ian Lightfoot (voice)",
+          "profile": "/5OK84Wn1bIEIThFKcVoaN087mLj.jpg"
+        },
+        {
+          "name": "Chris Pratt",
+          "character": "Barley Lightfoot (voice)",
+          "profile": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg"
+        },
+        {
+          "name": "Julia Louis-Dreyfus",
+          "character": "Laurel Lightfoot (voice)",
+          "profile": "/iEfHQNrVbVFesDPjdySom9nqsFg.jpg"
+        },
+        {
+          "name": "Octavia Spencer",
+          "character": "The Manticore (voice)",
+          "profile": "/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg"
+        },
+        {
+          "name": "Mel Rodriguez",
+          "character": "Officer Colt Bronco (voice)",
+          "profile": "/wwvthcEDo6WHOHumcoh1tT1IaoB.jpg"
+        },
+        {
+          "name": "Kyle Bornheimer",
+          "character": "Wilden Lightfoot (voice)",
+          "profile": "/79KUwXqB2FdKqxsAMppkJ8Aa78e.jpg"
+        },
+        {
+          "name": "Lena Waithe",
+          "character": "Officer Spector (voice)",
+          "profile": "/yidK25mjpxTTYCICmZnxgks6utx.jpg"
+        },
+        {
+          "name": "Ali Wong",
+          "character": "Officer Gore (voice)",
+          "profile": "/vpVDlzPIIzgwdO23MbbwvfmPtXQ.jpg"
+        }
+      ],
+      "tmdbRating": 7.62,
+      "tmdbVotes": 6873,
+      "popularity": 11.2269,
+      "trailer": "https://www.youtube.com/watch?v=TxMLNzpn66o",
+      "fonte": "fantasy: tra i più votati",
+      "categoria": "per genere",
+      "perche": "fantasy: tra i più votati",
+      "motivi": [
+        "fantasy: tra i più votati"
+      ],
+      "proposto": "2026-12-29"
+    },
+    {
+      "tmdbId": 4922,
+      "imdbId": "tt0421715",
+      "title": "Il curioso caso di Benjamin Button",
+      "originalTitle": "The Curious Case of Benjamin Button",
+      "release": "2009-02-13",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Fantasy",
+        "Romance"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 166,
+      "plot": "Benjamin Button è un individuo molto particolare: nato con l'aspetto di un centenario, anziché invecchiare, ringiovanisce con gli anni. Innamoratosi di una donna di trent'anni, continua a diventare sempre più giovane mentre lei invecchia normalmente.",
+      "tagline": "La vita non si misura in minuti, ma in momenti.",
+      "poster": "/ooTcYy4FrrFCBlOx7h7KDhpZvR8.jpg",
+      "backdrop": "/oJdr0FHoLGRVNjzIkJAsYUzadad.jpg",
+      "director": "David Fincher",
       "cast": [
         "Brad Pitt",
-        "Anthony Hopkins",
-        "Aidan Quinn",
+        "Cate Blanchett",
+        "Taraji P. Henson",
         "Julia Ormond",
-        "Henry Thomas"
+        "Jason Flemyng"
       ],
       "castDetail": [
         {
           "name": "Brad Pitt",
-          "character": "Tristan Ludlow",
-          "profile": "/8xILyan6Oq4ExyG3doASX7EcGbS.jpg"
+          "character": "Benjamin Button",
+          "profile": "/aaqbRmiOMSs392Tpkfs3mSW4eKg.jpg"
         },
         {
-          "name": "Anthony Hopkins",
-          "character": "Col. William Ludlow",
-          "profile": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
+          "name": "Cate Blanchett",
+          "character": "Daisy Fuller",
+          "profile": "/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
         },
         {
-          "name": "Aidan Quinn",
-          "character": "Alfred Ludlow",
-          "profile": "/viUuUmhiGdsfoQh0IpO5N312qNd.jpg"
+          "name": "Taraji P. Henson",
+          "character": "Queenie",
+          "profile": "/jUU2X9mDwJaAniEmJOfvImBS9qb.jpg"
         },
         {
           "name": "Julia Ormond",
-          "character": "Susannah Fincannon Ludlow",
+          "character": "Caroline Fuller",
           "profile": "/uvBvjxCpLDo8ZMH757ubQtR50Wt.jpg"
         },
         {
-          "name": "Henry Thomas",
-          "character": "Samuel Ludlow",
-          "profile": "/tyTcpTMIAyIIy30u8N59G0PI06f.jpg"
+          "name": "Jason Flemyng",
+          "character": "Thomas Button",
+          "profile": "/nYl0180ACnLzVlGbaAfuPtdGr9K.jpg"
         },
         {
-          "name": "Karina Lombard",
-          "character": "Isabel Two Decker Ludlow",
-          "profile": "/yiRO0bdHkPccjQDA3HdEPmJUEA7.jpg"
+          "name": "Tilda Swinton",
+          "character": "Elizabeth Abbott",
+          "profile": "/dzjT4LKgs7eOma84GsPy78DsGNH.jpg"
         },
         {
-          "name": "Gordon Tootoosis",
-          "character": "One Stab",
-          "profile": "/ls9gOUs7nSZyutuL5MULC1PZftN.jpg"
+          "name": "Mahershala Ali",
+          "character": "Tizzy Weathers",
+          "profile": "/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
         },
         {
-          "name": "John Novak",
-          "character": "James O'Banion",
-          "profile": "/xh8EyWCDggvZkyAlNGsTvH6KarE.jpg"
+          "name": "Jared Harris",
+          "character": "Captain Mike",
+          "profile": "/r9nIq0jPz1oBm4WwtlZhqlsX8p0.jpg"
         }
       ],
-      "tmdbRating": 7.395,
-      "tmdbVotes": 3039,
-      "popularity": 9.9778,
-      "trailer": "https://www.youtube.com/watch?v=LmU5POEYDY0",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.608,
+      "tmdbVotes": 14415,
+      "popularity": 16.0286,
+      "trailer": "https://www.youtube.com/watch?v=fV48HByutJc",
+      "fonte": "fantasy: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "fantasy: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "fantasy: tra i più votati"
       ],
-      "proposto": "2026-12-28"
+      "proposto": "2026-12-29"
     },
     {
-      "tmdbId": 5723,
-      "imdbId": "tt0907657",
-      "title": "Once",
-      "originalTitle": "Once",
-      "release": "2007-03-23",
-      "releaseFonte": "globale",
+      "tmdbId": 83533,
+      "imdbId": "tt1757678",
+      "title": "Avatar: Fuoco e cenere",
+      "originalTitle": "Avatar: Fire and Ash",
+      "release": "2025-12-19",
+      "releaseFonte": "IT",
       "genres": [
-        "Dramma",
-        "Musica",
-        "Romance"
+        "Fantascienza",
+        "Avventura",
+        "Fantasy"
       ],
       "countries": [
-        "Irlanda",
         "USA"
       ],
-      "runtime": 85,
-      "plot": "Sulla strada di Dublino un busker rivendica l'amore perduto cantando canzoni a una lei fedifraga e distante, sognando il contratto discografico e una vita a Londra. Sulla stessa strada incontra una giovane immigrata ceca, instancabile lavoratrice, ragazza madre responsabile e pianista di talento. Uniti dalla passione per la musica i due sconosciuti iniziano a raccontarsi e aprirsi fino a toccarsi (nell'anima) attraverso i testi delle canzoni.",
-      "tagline": "Quanto spesso trovi la persona giusta?",
-      "poster": "/hDCvJX8WgsEhvNSjocsmxqCyrbZ.jpg",
-      "backdrop": "/p1XSyBriqz7oBWoVcRqYlB6Kve3.jpg",
-      "director": "John Carney",
+      "runtime": 197,
+      "plot": "In seguito alla devastante guerra contro la RDA e alla perdita del loro figlio maggiore, Jake Sully e Neytiri affrontano una nuova minaccia su Pandora: il Popolo della Cenere, una tribù Na'vi violenta e assetata di potere guidata dagli spietati Varang. La famiglia di Jake deve lottare per la propria sopravvivenza e per il futuro di Pandora in un conflitto che li spinge ai loro limiti emotivi e fisici.",
+      "tagline": "Il mondo di Pandora cambierà per sempre.",
+      "poster": "/kvivMhuEuzXuaj0UMjAAmrXVvWn.jpg",
+      "backdrop": "/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
+      "director": "James Cameron",
       "cast": [
-        "Glen Hansard",
-        "Markéta Irglová",
-        "Hugh Walsh",
-        "Gerard Hendrick",
-        "Alaistair Foley"
+        "Sam Worthington",
+        "Zoe Saldaña",
+        "Sigourney Weaver",
+        "Stephen Lang",
+        "Oona Chaplin"
       ],
       "castDetail": [
         {
-          "name": "Glen Hansard",
-          "character": "Guy",
-          "profile": "/pakY1aGMATKzebPUmGuzXeK4zOG.jpg"
+          "name": "Sam Worthington",
+          "character": "Jake",
+          "profile": "/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
         },
         {
-          "name": "Markéta Irglová",
-          "character": "Girl",
-          "profile": "/9EHdhk4NNja86qSdlDGrgFS6O08.jpg"
+          "name": "Zoe Saldaña",
+          "character": "Neytiri",
+          "profile": "/vQBwmsSOAd0JDaEcZ5p43J9xzsY.jpg"
         },
         {
-          "name": "Hugh Walsh",
-          "character": "Timmy Drummer",
-          "profile": null
+          "name": "Sigourney Weaver",
+          "character": "Kiri",
+          "profile": "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
         },
         {
-          "name": "Gerard Hendrick",
-          "character": "Lead Guitarist",
-          "profile": null
+          "name": "Stephen Lang",
+          "character": "Quaritch",
+          "profile": "/gnO5VfkDgA2fsHweD0622LUY3Hu.jpg"
         },
         {
-          "name": "Alaistair Foley",
-          "character": "Bassist",
-          "profile": null
+          "name": "Oona Chaplin",
+          "character": "Varang",
+          "profile": "/uYnBSVKcFgw48Wxts01Dh5Gxlar.jpg"
         },
         {
-          "name": "Geoff Minogue",
-          "character": "Eamon",
-          "profile": "/m1YAlawbJEm09DQyAPTromopjpZ.jpg"
+          "name": "Jack Champion",
+          "character": "Spider",
+          "profile": "/7qgRRgap16cVI85WsBdzFLOzYiP.jpg"
         },
         {
-          "name": "Bill Hodnett",
-          "character": "Guy's Dad",
-          "profile": null
+          "name": "Kate Winslet",
+          "character": "Ronal",
+          "profile": "/cPRq7uH3PIFcHilP15BrMKunink.jpg"
         },
         {
-          "name": "Danuse Ktrestova",
-          "character": "Girl's Mother",
-          "profile": null
+          "name": "Cliff Curtis",
+          "character": "Tonowari",
+          "profile": "/dfaElGoyJWseFWxXwEMLL9WTi7V.jpg"
         }
       ],
-      "tmdbRating": 7.433,
-      "tmdbVotes": 1548,
-      "popularity": 5.4561,
-      "trailer": "https://www.youtube.com/watch?v=xShpOGCB82Y",
-      "fonte": "musica: tra i più votati",
+      "tmdbRating": 7.62,
+      "tmdbVotes": 4898,
+      "popularity": 32.9354,
+      "trailer": "https://www.youtube.com/watch?v=J00FN6ZF31k",
+      "fonte": "fantasy: tra i più votati",
       "categoria": "per genere",
-      "perche": "musica: tra i più votati",
+      "perche": "fantasy: tra i più votati",
       "motivi": [
-        "musica: tra i più votati"
+        "fantasy: tra i più votati"
       ],
-      "proposto": "2026-12-28"
+      "proposto": "2026-12-29"
     },
     {
-      "tmdbId": 1677,
-      "imdbId": "tt0350258",
-      "title": "Ray",
-      "originalTitle": "Ray",
-      "release": "2005-01-21",
+      "tmdbId": 6075,
+      "imdbId": "tt0106519",
+      "title": "Carlito's Way",
+      "originalTitle": "Carlito's Way",
+      "release": "1993-12-22",
       "releaseFonte": "IT",
       "genres": [
+        "Crime",
         "Dramma",
-        "Musica"
+        "Thriller"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 152,
-      "plot": "Una vita e una lunga carriera ricca di successi. La storia di Ray Charles, the 'Genius' della musica: la gloria raggiunta dopo anni di battaglie e sofferenza contro la cecità, contro il Sud Razzista e le sue barriere sociali e artistiche, contro la droga. Il suo regalo al mondo: un nuovo modo di fare e sentire la musica.",
-      "tagline": null,
-      "poster": "/y3uZT1FRXbQ0bnjTOqFrdBUCYb2.jpg",
-      "backdrop": "/f2Bht7P7KgGg7GfTJK2OVMtRw4H.jpg",
-      "director": "Taylor Hackford",
+      "runtime": 144,
+      "plot": "Appena uscito di prigione, Carlito Brigante decide di restare lontano dal traffico di droga e apre un night club, cercando di mettere da parte i fondi necessari a trasferirsi alle Bahamas. Ma il passato torna a tentarlo e a tormentarlo...",
+      "tagline": "Ha un buon futuro se può vivere oltre la prossima settimana.",
+      "poster": "/adDfvNJVrkA7UPBhMxJpXEqygwd.jpg",
+      "backdrop": "/9s4ZDw0j6qByLgwJtUsRcepBXSw.jpg",
+      "director": "Brian De Palma",
       "cast": [
-        "Jamie Foxx",
-        "Kerry Washington",
-        "Regina King",
-        "Clifton Powell",
-        "Aunjanue Ellis-Taylor"
-      ],
-      "castDetail": [
-        {
-          "name": "Jamie Foxx",
-          "character": "Ray Charles",
-          "profile": "/zD8Nsy4Xrghp7WunwpCj5JKBPeU.jpg"
-        },
-        {
-          "name": "Kerry Washington",
-          "character": "Della Bea Robinson",
-          "profile": "/zgyjYlxmHG6Ntbg16JcTp8Vu8M3.jpg"
-        },
-        {
-          "name": "Regina King",
-          "character": "Margie Hendricks",
-          "profile": "/fEIz0ljk9CBrp3AitM5nwjfoGVu.jpg"
-        },
-        {
-          "name": "Clifton Powell",
-          "character": "Jeff Brown",
-          "profile": "/izC5jQtlWL58JJMAFu7A4kqBynj.jpg"
-        },
-        {
-          "name": "Aunjanue Ellis-Taylor",
-          "character": "Mary Ann Fisher",
-          "profile": "/e54DfgDyS67xdtomYODFule6Ofa.jpg"
-        },
-        {
-          "name": "Harry Lennix",
-          "character": "Joe Adams",
-          "profile": "/kNGiizWpetf4pyAkINkjkWacmCL.jpg"
-        },
-        {
-          "name": "Terrence Howard",
-          "character": "Gossie McGee",
-          "profile": "/eZ6uRZOYWZAyjNmWpDKGdLL6WUC.jpg"
-        },
-        {
-          "name": "Larenz Tate",
-          "character": "Quincy Jones",
-          "profile": "/6BWajF1sbuwsvXHmdQDxP5MfZ5R.jpg"
-        }
-      ],
-      "tmdbRating": 7.454,
-      "tmdbVotes": 2384,
-      "popularity": 5.766,
-      "trailer": "https://www.youtube.com/watch?v=jVHCQfcugdw",
-      "fonte": "musica: tra i più votati",
-      "categoria": "per genere",
-      "perche": "musica: tra i più votati",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "proposto": "2026-12-28"
-    },
-    {
-      "tmdbId": 8741,
-      "imdbId": "tt0120863",
-      "title": "La sottile linea rossa",
-      "originalTitle": "The Thin Red Line",
-      "release": "1999-02-19",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 170,
-      "plot": "Il film è tratto dall'omonimo romanzo di James Jones, vero reduce della guerra nel Pacifico ambientata durante la campagna americana a Guadalcanal tra il 1942 e il 1943, e che ha per protagonista la Compagnia C dei fucilieri dell'esercito. Il film è ambientato durante la grande battaglia sull'isola di Guadalcanal, durante la quale gli uomini della Compagnia Charlie cercano di conquistare una roccaforte giapponese, una collina denominata 210. La storia, ricostruita con estrema e cruda fedeltà comincia al momento dell'approdo sull'isola, ripercorre i mesi dei sanguinosi ed estenuanti combattimen",
-      "tagline": "Ogni uomo combatte la sua guerra",
-      "poster": "/kFyUFXX9dx5sXRYCqjXaM6z1zii.jpg",
-      "backdrop": "/hsDyfAk2ml82IrpPC4AHvxvuTsn.jpg",
-      "director": "Terrence Malick",
-      "cast": [
-        "Jim Caviezel",
-        "Nick Nolte",
+        "Al Pacino",
         "Sean Penn",
-        "Ben Chaplin",
-        "Elias Koteas"
+        "Penelope Ann Miller",
+        "John Leguizamo",
+        "Ingrid Rogers"
       ],
       "castDetail": [
         {
-          "name": "Jim Caviezel",
-          "character": "Pvt. Robert Witt",
-          "profile": "/3dwavYsGYA6zzzipfdLIHbudIZW.jpg"
-        },
-        {
-          "name": "Nick Nolte",
-          "character": "Lt. Col. Gordon Tall",
-          "profile": "/jpYzFBi6zfn8CHVaXmqgiOTas4V.jpg"
+          "name": "Al Pacino",
+          "character": "Carlito Brigante",
+          "profile": "/pPJy6akbU5WPns6rqsX7ZBi7qG8.jpg"
         },
         {
           "name": "Sean Penn",
-          "character": "1st Sgt. Edward Welsh",
+          "character": "David Kleinfeld",
           "profile": "/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
         },
         {
-          "name": "Ben Chaplin",
-          "character": "Pvt. Jack Bell",
-          "profile": "/oJc9gA7cRvRg1v4tgeAmpkaqFxO.jpg"
+          "name": "Penelope Ann Miller",
+          "character": "Gail",
+          "profile": "/oeeeKR5IPch6faXl33ySqTiH42e.jpg"
         },
         {
-          "name": "Elias Koteas",
-          "character": "Capt. James Staros",
-          "profile": "/luevjlGy0tYQbAbcz0mVxCYqegH.jpg"
+          "name": "John Leguizamo",
+          "character": "Benny Blanco",
+          "profile": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
         },
         {
-          "name": "John Cusack",
-          "character": "Capt. John Gaff",
-          "profile": "/aCwCx6JU7Jxbg6Q1ygcnLY750le.jpg"
+          "name": "Ingrid Rogers",
+          "character": "Steffie",
+          "profile": "/gIUbqQXbR0KfX4zOUHYBDRQxhrn.jpg"
         },
         {
-          "name": "Dash Mihok",
-          "character": "Pfc. Don Doll",
-          "profile": "/jnruNUJv57nNtO66SR3oJ5tQuM5.jpg"
+          "name": "Luis Guzmán",
+          "character": "Pachanga",
+          "profile": "/kSdxUckOJj9R5VKrLUnRy14YhNV.jpg"
         },
         {
-          "name": "John C. Reilly",
-          "character": "Sgt. Maynard Storm",
-          "profile": "/iDQ8w4qcxU3le5ZWoCKpHs1QNok.jpg"
+          "name": "James Rebhorn",
+          "character": "Norwalk",
+          "profile": "/jRdR3q28gTPQU6eWRgiIqzGuMKU.jpg"
+        },
+        {
+          "name": "Joseph Siravo",
+          "character": "Vincent Taglialucci",
+          "profile": "/ttygfcaWZRkhiphvi7scZUF3Kbx.jpg"
         }
       ],
-      "tmdbRating": 7.448,
-      "tmdbVotes": 3540,
-      "popularity": 9.1363,
-      "trailer": "https://www.youtube.com/watch?v=ejm0XvT3rB8",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.827,
+      "tmdbVotes": 3718,
+      "popularity": 7.1235,
+      "trailer": "https://www.youtube.com/watch?v=8k4kV3QQwz4",
+      "fonte": "crime: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "crime: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "proposto": "2026-12-28"
+      "proposto": "2026-12-29"
     },
     {
-      "tmdbId": 688,
-      "imdbId": "tt0112579",
-      "title": "I ponti di Madison County",
-      "originalTitle": "The Bridges of Madison County",
-      "release": "1995-10-27",
+      "tmdbId": 107,
+      "imdbId": "tt0208092",
+      "title": "Snatch - Lo strappo",
+      "originalTitle": "Snatch",
+      "release": "2001-03-16",
       "releaseFonte": "IT",
       "genres": [
-        "Dramma",
-        "Romance"
+        "Crime",
+        "Commedia"
       ],
       "countries": [
-        "USA"
+        "Regno Unito"
       ],
-      "runtime": 135,
-      "plot": "Francesca Johnson, moglie e madre irreprensibile, si trova sola a casa per quattro giorni, senza famiglia. L'imprevisto si materializza; Robert Kincaid, fotografo di passaggio, si ferma alla sua fattoria per chiedere un'indicazione. Due vite si incontrano e, nel breve spazio di quattro giorni, si stravolgono completamente. Nasce una passione sconfinata, dall'incredibile dolcezza, che il destino racchiuderà nel piccolo spazio di un fascio di lettere...",
-      "tagline": "I vecchi sogni erano bei sogni...",
-      "poster": "/m6DhRPNUCrUkDYQwU0AroM6bQ3m.jpg",
-      "backdrop": "/70N7NT8JPiOD2gr9BzRX8uXwcng.jpg",
-      "director": "Clint Eastwood",
+      "runtime": 104,
+      "plot": "Franky, Quattrodita, viene spedito da Anversa a New York per consegnare un diamante di ingente valore ad Avi, un boss mafioso. Fa una sosta a Londra per smerciare altre pietre di poco valore. Viene avvicinato da Boris, Lametta, e convinto a puntare su un incontro di boxe illegale. Si tratta di una trappola per poterlo rapinare. Intanto il Turco e Tommy stanno organizzando con Testarossa, il pericoloso boss locale, un incontro truccato. Quando Mickey O' Neil manda al tappeto un loro pugile lo convincono a prendere parte all'incontro. Deve andare giù alla quarta ripresa. Mickey accetta ma quando",
+      "tagline": "Rubano pietre e spaccano ossa",
+      "poster": "/qTWcQYqefbkv6uyDuT2btIDykch.jpg",
+      "backdrop": "/32V4uHVRU2fbDsQl1dsYsZm3uba.jpg",
+      "director": "Guy Ritchie",
       "cast": [
-        "Meryl Streep",
-        "Clint Eastwood",
-        "Annie Corley",
-        "Victor Slezak",
-        "Jim Haynie"
+        "Jason Statham",
+        "Alan Ford",
+        "Stephen Graham",
+        "Brad Pitt",
+        "Dennis Farina"
       ],
       "castDetail": [
         {
-          "name": "Meryl Streep",
-          "character": "Francesca Johnson",
-          "profile": "/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+          "name": "Jason Statham",
+          "character": "Turkish",
+          "profile": "/8l6lmrmKFDvhDjMJPj6tBpJdhaA.jpg"
         },
         {
-          "name": "Clint Eastwood",
-          "character": "Robert Kincaid",
-          "profile": "/tphaDw3WOWetygIxMl5VtBtp5Xh.jpg"
+          "name": "Alan Ford",
+          "character": "Brick Top",
+          "profile": "/nSlngfcFsCPENxiqCwZnB1twKuC.jpg"
         },
         {
-          "name": "Annie Corley",
-          "character": "Caroline Johnson",
-          "profile": "/rz72CxdBciMiyqY38Ik6C6dMB3I.jpg"
+          "name": "Stephen Graham",
+          "character": "Tommy",
+          "profile": "/yguEO9zFvuccq87kOJpFLsmUgvs.jpg"
         },
         {
-          "name": "Victor Slezak",
-          "character": "Michael Johnson",
-          "profile": "/ePiUGZJP5sVpk0I7oEEy9OuLgMD.jpg"
+          "name": "Brad Pitt",
+          "character": "Mickey O'Neil",
+          "profile": "/aaqbRmiOMSs392Tpkfs3mSW4eKg.jpg"
         },
         {
-          "name": "Jim Haynie",
-          "character": "Richard Johnson",
-          "profile": "/xOOfHlwhjY9OKeLeUCJ2oiSz8gn.jpg"
+          "name": "Dennis Farina",
+          "character": "Avi",
+          "profile": "/4hEWe0ZcDpGlB3nRizLkVMcG13B.jpg"
         },
         {
-          "name": "Sarah Zahn",
-          "character": "Young Carolyn",
-          "profile": "/jd7M8l7EnohLYAdEQrBMwBaFvXg.jpg"
+          "name": "Robbie Gee",
+          "character": "Vinny",
+          "profile": "/mzzfbA0e4DWgxvIYjaryMolkiqm.jpg"
         },
         {
-          "name": "Christopher Kroon",
-          "character": "Young Michael",
-          "profile": null
+          "name": "Lennie James",
+          "character": "Sol",
+          "profile": "/lUcouck90jXNzyJr5uBJJiYMHAN.jpg"
         },
         {
-          "name": "Phyllis Lyons",
-          "character": "Betty",
-          "profile": "/kwTghQ6UTz5FAm1CEb6QOYi4RBC.jpg"
+          "name": "Benicio Del Toro",
+          "character": "Franky Four Fingers",
+          "profile": "/aYomJWx0B2B8ra6Rmgt8lr0XCrw.jpg"
         }
       ],
-      "tmdbRating": 7.719,
-      "tmdbVotes": 2519,
-      "popularity": 18.4367,
-      "trailer": "https://www.youtube.com/watch?v=ZoJJkAQV0Bg",
-      "fonte": "romance: tra i più votati",
+      "tmdbRating": 7.83,
+      "tmdbVotes": 10645,
+      "popularity": 17.3772,
+      "trailer": "https://www.youtube.com/watch?v=W206IbOhd0w",
+      "fonte": "crime: tra i più votati",
       "categoria": "per genere",
-      "perche": "romance: tra i più votati",
+      "perche": "crime: tra i più votati",
       "motivi": [
-        "romance: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "proposto": "2026-12-28"
-    },
-    {
-      "tmdbId": 772,
-      "imdbId": "tt0104431",
-      "title": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York",
-      "originalTitle": "Home Alone 2: Lost in New York",
-      "release": "1992-12-18",
-      "releaseFonte": "IT",
-      "genres": [
-        "Commedia",
-        "Famiglia",
-        "Avventura"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 120,
-      "plot": "Per le feste di Natale il piccolo Kevin dovrebbe partire per la Florida insieme alla sua famiglia. Purtroppo il bambino sbaglia aereo e finisce a New York. Inizialmente si diverte a fare shopping con la carta di credito di suo padre, ma poi incontra i due ladruncoli che lo avevano assediato a casa sua nel precedente episodio.",
-      "tagline": "Lui è ancora sveglio in una città che non dorme mai.",
-      "poster": "/eYKQJmrEyANdUcE7nJ7PQ6XARaO.jpg",
-      "backdrop": "/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "director": "Chris Columbus",
-      "cast": [
-        "Macaulay Culkin",
-        "Joe Pesci",
-        "Daniel Stern",
-        "Catherine O'Hara",
-        "John Heard"
-      ],
-      "castDetail": [
-        {
-          "name": "Macaulay Culkin",
-          "character": "Kevin",
-          "profile": "/5We9Y4zUJ5TUnRgfmkzWQx0mLIF.jpg"
-        },
-        {
-          "name": "Joe Pesci",
-          "character": "Harry",
-          "profile": "/1WHLXwT0TDZDWFVRcFve1B0EjNK.jpg"
-        },
-        {
-          "name": "Daniel Stern",
-          "character": "Marv",
-          "profile": "/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
-        },
-        {
-          "name": "Catherine O'Hara",
-          "character": "Kate",
-          "profile": "/gI2RyymLJ9ZrhEyJSD5EqSvFpCX.jpg"
-        },
-        {
-          "name": "John Heard",
-          "character": "Peter",
-          "profile": "/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
-        },
-        {
-          "name": "Brenda Fricker",
-          "character": "Pigeon Lady",
-          "profile": "/qE1d7gjcH0dvrS5RViNmagCjb85.jpg"
-        },
-        {
-          "name": "Tim Curry",
-          "character": "Concierge",
-          "profile": "/8ZsGg3N3OZgxshqLOtA2kl5ckOP.jpg"
-        },
-        {
-          "name": "Devin Ratray",
-          "character": "Buzz",
-          "profile": "/uQAINK3xU0SdJXupMtdxzwGc4CS.jpg"
-        }
-      ],
-      "tmdbRating": 6.816,
-      "tmdbVotes": 11320,
-      "popularity": 86.7414,
-      "trailer": "https://www.youtube.com/watch?v=k0kJieJ1k6k",
-      "fonte": "se ne parla adesso",
-      "categoria": "di tendenza",
-      "perche": "se ne parla adesso",
-      "motivi": [
-        "se ne parla adesso"
-      ],
-      "proposto": "2026-12-28"
-    },
-    {
-      "tmdbId": 11031,
-      "imdbId": "tt0088258",
-      "title": "This Is Spinal Tap",
-      "originalTitle": "This Is Spinal Tap",
-      "release": "1984-03-02",
-      "releaseFonte": "globale",
-      "genres": [
-        "Commedia",
-        "Musica"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 82,
-      "plot": "Gli Spinal Tap, band inglese di hard rock sulle scene ormai da molti anni, partono per una tournée negli USA. Con loro è un documentarista intenzionato a catturare ogni momento delle loro giornata per cogliere \"l'odore del rock'n'roll\". Ma la tournée deve affrontare diverse difficoltà: il tempo del successo è passato, molte date vengono cancellate, il nuovo disco ha una copertina ignobile che viene censurata. Come non bastasse tra i due leader del gruppo, il cantante e il chitarrista solista, insieme sin da quando erano bambini, iniziano i dissapori anche a causa delle frequenti intromissioni ",
-      "tagline": null,
-      "poster": "/b3lllDltoBws5uKZzBYVSjpjjJx.jpg",
-      "backdrop": "/a3FaHEGActk76BeCBingyOvEqnm.jpg",
-      "director": "Rob Reiner",
-      "cast": [
-        "Christopher Guest",
-        "Michael McKean",
-        "Harry Shearer",
-        "Rob Reiner",
-        "June Chadwick"
-      ],
-      "castDetail": [
-        {
-          "name": "Christopher Guest",
-          "character": "Nigel Tufnel",
-          "profile": "/mYLWc2YebHI9uzru4Fkc3OgBPfG.jpg"
-        },
-        {
-          "name": "Michael McKean",
-          "character": "David St. Hubbins",
-          "profile": "/xuEZeuylzznJcf0nDs1RlvuzaPr.jpg"
-        },
-        {
-          "name": "Harry Shearer",
-          "character": "Derek Smalls",
-          "profile": "/7PnGZGVKJNDTUv3DkbaMEnCseT0.jpg"
-        },
-        {
-          "name": "Rob Reiner",
-          "character": "Marty DiBergi",
-          "profile": "/2nxxxj3aIU35eCOUEFBD0ireEhZ.jpg"
-        },
-        {
-          "name": "June Chadwick",
-          "character": "Jeanine Pettibone",
-          "profile": "/oxAQeQrgj5c231CLWioA4TIjDVy.jpg"
-        },
-        {
-          "name": "Tony Hendra",
-          "character": "Ian Faith",
-          "profile": "/clFWUwXg6cyvZndvJwJVptUTusJ.jpg"
-        },
-        {
-          "name": "Bruno Kirby",
-          "character": "Tommy Pischedda",
-          "profile": "/rCYOMk34rqf28KusLKi002RNbFg.jpg"
-        },
-        {
-          "name": "Ed Begley Jr.",
-          "character": "John 'Stumpy' Pepys",
-          "profile": "/cdS6hZVabhpQ3UdIK0HNvYXj5IM.jpg"
-        }
-      ],
-      "tmdbRating": 7.393,
-      "tmdbVotes": 1776,
-      "popularity": 9.6739,
-      "trailer": "https://www.youtube.com/watch?v=_9leMez8sQ8",
-      "fonte": "musica: tra i più votati",
-      "categoria": "per genere",
-      "perche": "musica: tra i più votati",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "proposto": "2026-12-28"
+      "proposto": "2026-12-29"
     }
   ],
   "storico": {
     "11": "2026-10-03",
     "13": "2026-09-30",
+    "16": "2026-12-29",
     "18": "2026-10-08",
     "19": "2026-09-13",
     "22": "2026-09-15",
@@ -850,6 +853,7 @@
     "103": "2026-10-16",
     "105": "2026-09-24",
     "106": "2026-10-08",
+    "107": "2026-12-29",
     "111": "2026-10-08",
     "117": "2026-10-01",
     "120": "2026-09-21",
@@ -875,6 +879,7 @@
     "238": "2026-09-20",
     "239": "2026-12-23",
     "240": "2026-10-10",
+    "244": "2026-12-29",
     "272": "2026-09-25",
     "274": "2026-09-18",
     "278": "2026-10-10",
@@ -989,12 +994,15 @@
     "3683": "2026-12-24",
     "4232": "2026-12-17",
     "4476": "2026-12-28",
+    "4922": "2026-12-29",
     "4935": "2026-10-11",
     "4977": "2026-09-23",
     "5156": "2026-09-14",
     "5723": "2026-12-28",
     "5915": "2026-12-09",
+    "5924": "2026-12-29",
     "5925": "2026-10-04",
+    "6075": "2026-12-29",
     "6114": "2026-12-22",
     "6537": "2026-12-19",
     "6977": "2026-09-26",
@@ -1084,6 +1092,7 @@
     "76341": "2026-09-26",
     "77338": "2026-09-15",
     "82696": "2026-09-13",
+    "83533": "2026-12-29",
     "84332": "2026-09-18",
     "86837": "2026-12-16",
     "100402": "2026-10-01",
@@ -1151,6 +1160,7 @@
     "372058": "2026-09-16",
     "374720": "2026-09-23",
     "378064": "2026-10-02",
+    "379170": "2026-12-29",
     "381283": "2026-09-25",
     "382614": "2026-09-14",
     "391713": "2026-09-23",
@@ -1185,6 +1195,7 @@
     "503314": "2026-10-23",
     "504253": "2026-10-16",
     "504949": "2026-12-27",
+    "508439": "2026-12-29",
     "508442": "2026-10-14",
     "508943": "2026-12-16",
     "508965": "2026-10-21",
@@ -1192,6 +1203,7 @@
     "517814": "2026-10-23",
     "520763": "2026-09-16",
     "522162": "2026-12-27",
+    "522212": "2026-12-29",
     "522402": "2026-10-02",
     "522518": "2026-11-08",
     "522627": "2026-12-18",
