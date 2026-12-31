@@ -1,671 +1,416 @@
 {
-  "aggiornato": "2026-12-30T19:41:54.849Z",
-  "giorno": "2026-12-30",
+  "aggiornato": "2026-12-31T01:55:07.476Z",
+  "giorno": "2026-12-31",
   "film": [
     {
-      "tmdbId": 110416,
-      "imdbId": "tt1865505",
-      "title": "La canzone del mare",
-      "originalTitle": "Song of the Sea",
-      "release": "2014-06-23",
+      "tmdbId": 424694,
+      "imdbId": "tt1727824",
+      "title": "Bohemian Rhapsody",
+      "originalTitle": "Bohemian Rhapsody",
+      "release": "2018-11-29",
       "releaseFonte": "IT",
       "genres": [
-        "Famiglia",
-        "Animazione",
-        "Fantasy"
-      ],
-      "countries": [
-        "Irlanda",
-        "Luxembourg",
-        "Belgio"
-      ],
-      "runtime": 93,
-      "plot": "Saoirse è una bambina particolare, a 6 anni ancora non riesce a parlare e prova una strana e fortissima attrazione per il mare. Vive nella casa sul faro con il papà e il fratello maggiore Ben, spesso imbronciato e antipatico con la sorellina che ritiene responsabile della scomparsa dell'amata madre. La casa sul faro nasconde tanti segreti e oggetti magici, e quando Saoirse scopre due di questi, una conchiglia regalata dalla mamma a Ben per sentire il suono del mare e un vecchio mantello della madre, innesca un magnifico viaggio negli abissi marini tra foche e personaggi fantastici. Scopriamo c",
-      "tagline": null,
-      "poster": "/viGWdEHxVbA98XZ238Ix5ptn9Ql.jpg",
-      "backdrop": "/mVLZvSe1Aa8CFKx0cInTamVZJrW.jpg",
-      "director": "Tomm Moore",
-      "cast": [
-        "David Rawle",
-        "Brendan Gleeson",
-        "Lisa Hannigan",
-        "Fionnula Flanagan",
-        "Lucy O'Connell"
-      ],
-      "castDetail": [
-        {
-          "name": "David Rawle",
-          "character": "Ben (voice)",
-          "profile": "/fRTWSfCj1z4Qy2G6ZxjE58q3zo.jpg"
-        },
-        {
-          "name": "Brendan Gleeson",
-          "character": "Conor / Mac Lir (voice)",
-          "profile": "/ctPPJu5ZYDZr1IPmzoNpezczrm0.jpg"
-        },
-        {
-          "name": "Lisa Hannigan",
-          "character": "Bronach (voice)",
-          "profile": "/pUKJGMISGp1IdlDCzuoDxuPWtoi.jpg"
-        },
-        {
-          "name": "Fionnula Flanagan",
-          "character": "Granny / Macha (voice)",
-          "profile": "/ee3vqFhrmKMRsqqHFLm1rcwGE93.jpg"
-        },
-        {
-          "name": "Lucy O'Connell",
-          "character": "Saoirse (voice)",
-          "profile": "/Oj9AZwT1Cq1MXsGtBUjVjpPqrl.jpg"
-        },
-        {
-          "name": "Jon Kenny",
-          "character": "Ferry Dan / The Great Seanachaí (voice)",
-          "profile": "/4wlz0fYI7oWvSjGcZE67vcuDONa.jpg"
-        },
-        {
-          "name": "Pat Shortt",
-          "character": "Lug (voice)",
-          "profile": "/AjN7LR3EdLgY6xotcR4nbRXt7Oz.jpg"
-        },
-        {
-          "name": "Colm Ó'Snodaigh",
-          "character": "Mossy (voice)",
-          "profile": null
-        }
-      ],
-      "tmdbRating": 7.982,
-      "tmdbVotes": 1689,
-      "popularity": 5.144,
-      "trailer": "https://www.youtube.com/watch?v=62YhRqXlayA",
-      "fonte": "fantasy: tra i più votati",
-      "categoria": "per genere",
-      "perche": "fantasy: tra i più votati",
-      "motivi": [
-        "fantasy: tra i più votati"
-      ],
-      "proposto": "2026-12-30"
-    },
-    {
-      "tmdbId": 2024,
-      "imdbId": "tt0187393",
-      "title": "Il patriota",
-      "originalTitle": "The Patriot",
-      "release": "2000-08-25",
-      "releaseFonte": "IT",
-      "genres": [
-        "Guerra",
-        "Storia",
+        "Musica",
         "Dramma"
       ],
       "countries": [
-        "Germania",
         "USA"
       ],
-      "runtime": 165,
-      "plot": "Carolina del sud, 1776. Benjamin Martin, un eroe del conflitto franco indiano, si è ritirato ad una vita tranquilla con la propria famiglia e ha giurato di non tornare mai più in guerra. Ora però la serenità della sua esistenza è minacciata dall'impellente conflitto contro gli inglesi e Benjamin, seppur contrario, scopre che l'unico modo per salvare la sua famiglia è combattere per la libertà del suo paese.",
-      "tagline": "Per alcune cose vale la pena combattere.",
-      "poster": "/tAS04P7tuhnKA28QskKprmtuLwI.jpg",
-      "backdrop": "/8J10PcjUuJlk3BG3BMHlUOiIUpM.jpg",
-      "director": "Roland Emmerich",
+      "runtime": 134,
+      "plot": "Bohemian Rhapsody, il film diretto da Bryan Singer e Dexter Fletcher, è una coinvolgente celebrazione dei Queen, della loro musica e del loro leggendario frontman Freddie Mercury, che sfidò gli stereotipi e infranse le convenzioni, diventando uno degli artisti più amati al mondo. Il film ricostruisce la meteorica ascesa della band attraverso le sue iconiche canzoni e il suo sound rivoluzionario, la sua crisi quasi fatale, man mano che lo stile di vita vita di Mercury andava fuori controllo, e la sua trionfante reunion alla vigilia del Live Aid, quando Mercury, afflitto da una gravissima malatt",
+      "tagline": "L'unica cosa più straordinaria della loro musica è la sua storia.",
+      "poster": "/guQaXtD3hyCqAkX9AdjPALlaR1A.jpg",
+      "backdrop": "/dcvbs8z0GEXslC1kCT77x19XDeR.jpg",
+      "director": "Bryan Singer",
       "cast": [
-        "Mel Gibson",
-        "Heath Ledger",
-        "Joely Richardson",
-        "Jason Isaacs",
-        "Chris Cooper"
+        "Rami Malek",
+        "Gwilym Lee",
+        "Ben Hardy",
+        "Joseph Mazzello",
+        "Lucy Boynton"
       ],
       "castDetail": [
         {
-          "name": "Mel Gibson",
-          "character": "Benjamin Martin",
-          "profile": "/jnqHMaOslt8cef2atSmOpGRvNla.jpg"
+          "name": "Rami Malek",
+          "character": "Freddie Mercury",
+          "profile": "/8ykTeTRSYd2MKF5uLBvD93X5KMJ.jpg"
         },
         {
-          "name": "Heath Ledger",
-          "character": "Gabriel Martin",
-          "profile": "/p2z2bURSg7nuMsN9P2s61e2RvNz.jpg"
+          "name": "Gwilym Lee",
+          "character": "Brian May",
+          "profile": "/k6geayRL4wHLboFZpQYdkouQpvJ.jpg"
         },
         {
-          "name": "Joely Richardson",
-          "character": "Charlotte Selton",
-          "profile": "/yv6aLd1TY06HUJqZshEfs8j5twD.jpg"
+          "name": "Ben Hardy",
+          "character": "Roger Taylor",
+          "profile": "/qCV3G1OHTJgPHX9kbWEBbS9RwVJ.jpg"
         },
         {
-          "name": "Jason Isaacs",
-          "character": "Col. William Tavington",
-          "profile": "/s6XRFjqUsrDJfDQuXPOoExAYPmb.jpg"
+          "name": "Joseph Mazzello",
+          "character": "John Deacon",
+          "profile": "/44gsv7TlXOOKDGg5aRtqxZjM9ae.jpg"
         },
         {
-          "name": "Chris Cooper",
-          "character": "Col. Harry Burwell",
-          "profile": "/sJKghcu9wRDIvKM0cI7kqNXYRfS.jpg"
+          "name": "Lucy Boynton",
+          "character": "Mary Austin",
+          "profile": "/wKNUTqAfi3QW2t2MwMotwOXKkZx.jpg"
         },
         {
-          "name": "Tchéky Karyo",
-          "character": "Jean Villeneuve",
-          "profile": "/EcpFzLMmfz6fm4FrpamfFQ51pz.jpg"
+          "name": "Aidan Gillen",
+          "character": "John Reid",
+          "profile": "/fWWRgyJEGjOPcx43CaFiUCWMBLo.jpg"
         },
         {
-          "name": "René Auberjonois",
-          "character": "Reverend Oliver",
-          "profile": "/1EZ6FnJGzwRl7XndkX8fBo8Tej3.jpg"
+          "name": "Allen Leech",
+          "character": "Paul Prenter",
+          "profile": "/cJZSyKNUKwdNPEgkt2ocXohtUBH.jpg"
         },
         {
-          "name": "Lisa Brenner",
-          "character": "Anne Howard",
-          "profile": "/2tc86AD6LOemR6UP2B0LsRWJB8u.jpg"
+          "name": "Tom Hollander",
+          "character": "Jim Beach",
+          "profile": "/cqZiJsImFZ6TaeShRRg49AZ9TyT.jpg"
         }
       ],
-      "tmdbRating": 7.215,
-      "tmdbVotes": 4614,
-      "popularity": 8.2311,
-      "trailer": "https://www.youtube.com/watch?v=pcjpFeuT88k",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.941,
+      "tmdbVotes": 18385,
+      "popularity": 12.7204,
+      "trailer": "https://www.youtube.com/watch?v=OUMLPmXwaVQ",
+      "fonte": "musica: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "musica: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "proposto": "2026-12-30"
+      "proposto": "2026-12-31"
     },
     {
-      "tmdbId": 8392,
-      "imdbId": "tt0096283",
-      "title": "Il mio vicino Totoro",
-      "originalTitle": "となりのトトロ",
-      "release": "2009-09-18",
-      "releaseFonte": "IT",
-      "genres": [
-        "Fantasy",
-        "Animazione",
-        "Famiglia"
-      ],
-      "countries": [
-        "Giappone"
-      ],
-      "runtime": 86,
-      "plot": "Le sorelline Satsuki e Mei si trasferiscono insieme al padre in una nuova casa in campagna. Per le due bambine inizia un viaggio alla scoperta di un nuovo mondo, abitato da creature fantastiche: dai nerini del buio, spiritelli della fuliggine, a buffi esseri di pelo di varie dimensioni, tra cui Totoro, lo spirito buono della foresta! Insieme a lui, Satsuki e la piccola Mei vivranno una magica e straordinaria avventura all’insegna dell’amicizia!",
-      "tagline": "È il tuo amichevole spirito della foresta di quartiere!",
-      "poster": "/86jZDyajHufXUuSFSASuXWOb5gJ.jpg",
-      "backdrop": "/zkThiZAaAie8Lw7RAc5yPTOewBV.jpg",
-      "director": "Hayao Miyazaki",
-      "cast": [
-        "Noriko Hidaka",
-        "坂本千夏",
-        "高木均",
-        "糸井重里",
-        "Sumi Shimamoto"
-      ],
-      "castDetail": [
-        {
-          "name": "Noriko Hidaka",
-          "character": "Satsuki Kusakabe (voice)",
-          "profile": "/43OuwsjqGf7JxpFpUvB75OdDDXQ.jpg"
-        },
-        {
-          "name": "坂本千夏",
-          "character": "Mei Kusakabe (voice)",
-          "profile": "/lIIwnLmcgGpifpRflBq0kLW9EpK.jpg"
-        },
-        {
-          "name": "高木均",
-          "character": "Totoro (voice)",
-          "profile": "/lQWkgAGIdJ3Q93xI95ke6LZfzHW.jpg"
-        },
-        {
-          "name": "糸井重里",
-          "character": "Tatsuo Kusakabe (voice)",
-          "profile": "/2V17CMIcxb6JEHT5Qp3FKdlHUoE.jpg"
-        },
-        {
-          "name": "Sumi Shimamoto",
-          "character": "Yasuko Kusakabe (voice)",
-          "profile": "/iKIDv2VFpAgzJ0uMQi7pzcMHB9i.jpg"
-        },
-        {
-          "name": "Tanie Kitabayashi",
-          "character": "Granny (voice)",
-          "profile": "/vGG6ErgXfrZuRsVfDP3Po3XReST.jpg"
-        },
-        {
-          "name": "雨笠利幸",
-          "character": "Kanta Ogaki (voice)",
-          "profile": "/7DK21dlVcsltO92rcTq5BpZ2J7j.jpg"
-        },
-        {
-          "name": "Yuko Maruyama",
-          "character": "Kanta's Mother (voice)",
-          "profile": "/fmzNKKcuVpdT2xfdlpk8PAI5kSX.jpg"
-        }
-      ],
-      "tmdbRating": 8.071,
-      "tmdbVotes": 9414,
-      "popularity": 21.4879,
-      "trailer": "https://www.youtube.com/watch?v=kgaqt9iBHGc",
-      "fonte": "fantasy: tra i più votati",
-      "categoria": "per genere",
-      "perche": "fantasy: tra i più votati",
-      "motivi": [
-        "fantasy: tra i più votati"
-      ],
-      "proposto": "2026-12-30"
-    },
-    {
-      "tmdbId": 467244,
-      "imdbId": "tt7160372",
-      "title": "La zona d'interesse",
-      "originalTitle": "The Zone of Interest",
-      "release": "2024-02-22",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Storia",
-        "Guerra"
-      ],
-      "countries": [
-        "USA",
-        "Polonia",
-        "Regno Unito"
-      ],
-      "runtime": 105,
-      "plot": "Liberamente ispirato all’omonimo romanzo di Martin Amis, \"La Zona d’interesse\" è la storia di una famiglia tedesca apparentemente normale che vive - in una bucolica casetta con piscina - una quotidianità fatta di gite in barca, il lavoro d’ufficio del padre, i tè della moglie con le amiche, le domeniche passate a pescare al fiume. Peccato che l’uomo in questione sia Rudolf Höss, comandante di Auschwitz, e la deliziosa villetta con giardino in cui vive con la sua famiglia in una surreale serenità è situata proprio al confine con il campo di concentramento, a due passi dall’orrore, così vicino e",
-      "tagline": null,
-      "poster": "/qIcSYnugkFfyO8M6S8ge5sZsMb6.jpg",
-      "backdrop": "/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
-      "director": "Jonathan Glazer",
-      "cast": [
-        "Christian Friedel",
-        "Sandra Hüller",
-        "Johann Karthaus",
-        "Luis Noah Witte",
-        "Nele Ahrensmeier"
-      ],
-      "castDetail": [
-        {
-          "name": "Christian Friedel",
-          "character": "Rudolf Höss",
-          "profile": "/e991OjrO8tjAxoPzhg5vjNDHaou.jpg"
-        },
-        {
-          "name": "Sandra Hüller",
-          "character": "Hedwig Höss",
-          "profile": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
-        },
-        {
-          "name": "Johann Karthaus",
-          "character": "Claus Höss",
-          "profile": "/6cPLuDzd0S6cFJZMg28DYiIWNuq.jpg"
-        },
-        {
-          "name": "Luis Noah Witte",
-          "character": "Hans Höss",
-          "profile": "/tlDRCi6I4MGAB09UQH9AC9FD1Cn.jpg"
-        },
-        {
-          "name": "Nele Ahrensmeier",
-          "character": "Inge-Brigit Höss",
-          "profile": "/8THcOlwcMUCIWiaWiwufKgjU5fD.jpg"
-        },
-        {
-          "name": "Lilli Falk",
-          "character": "Heideraud Höss",
-          "profile": "/rdvtuPzvSkfYu3R14keUNS3rg1w.jpg"
-        },
-        {
-          "name": "Anastazja Drobniak",
-          "character": "Annagret Höss",
-          "profile": null
-        },
-        {
-          "name": "Cecylia Pekala",
-          "character": "Annagret Höss",
-          "profile": null
-        }
-      ],
-      "tmdbRating": 7.015,
-      "tmdbVotes": 2928,
-      "popularity": 12.5455,
-      "trailer": "https://www.youtube.com/watch?v=YgSDrBHOia0",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2026-12-30"
-    },
-    {
-      "tmdbId": 664767,
-      "imdbId": "tt9580138",
-      "title": "Mortal Kombat Legends: Scorpion's Revenge",
-      "originalTitle": "Mortal Kombat Legends: Scorpion's Revenge",
-      "release": "2020-04-12",
+      "tmdbId": 803796,
+      "imdbId": "tt14205554",
+      "title": "KPop Demon Hunters",
+      "originalTitle": "KPop Demon Hunters",
+      "release": "2025-06-20",
       "releaseFonte": "globale",
       "genres": [
-        "Animazione",
-        "Azione",
-        "Fantasy"
+        "Fantasy",
+        "Musica",
+        "Commedia",
+        "Animazione"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 80,
-      "plot": "Hanzo Hasashi, dopo il terribile massacro della sua famiglia per mano del freddo mercenario Sub-Zero, viene esiliato nel Netherrealm. Qui, accetta di servire il sinistro Quan Chi, in cambio della possibilità di poter vendicare la sua famiglia, tornando in vita come Scorpion, un’anima perduta dedicata alla vendetta. Nel Regno della Terra, Lord Raiden raduna una squadra di guerrieri d’élite – il monaco Shaolin Liu Kang, l’ufficiale delle forze speciali Sonya Blade e la stella del cinema Johnny Cage, un’improbabile compagnia di eroi con il compito di salvare l’umanità. Per riuscire in questa miss",
+      "runtime": 96,
+      "plot": "Quando non fanno il tutto esaurito negli stadi, le superstar del K-pop Rumi, Mira e Zoey usano i loro poteri segreti per proteggere i fan da minacce soprannaturali.",
+      "tagline": "Cantano. Ballano. Combattono i demoni.",
+      "poster": "/uPkg9Wz1WEWQZoHkNNe3Dc49z0t.jpg",
+      "backdrop": "/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+      "director": "Chris Appelhans",
+      "cast": [
+        "Arden Cho",
+        "May Hong",
+        "Ji-young Yoo",
+        "안효섭",
+        "김윤진"
+      ],
+      "castDetail": [
+        {
+          "name": "Arden Cho",
+          "character": "Rumi (voice)",
+          "profile": "/9YYeDthohs1Iv7IFG0hs8U3p50Z.jpg"
+        },
+        {
+          "name": "May Hong",
+          "character": "Mira (voice)",
+          "profile": "/md6XxnB2yU4K7qgfpeRPVEnOGyG.jpg"
+        },
+        {
+          "name": "Ji-young Yoo",
+          "character": "Zoey (voice)",
+          "profile": "/hXBs0hDCHYYsYnW97FHtMRS7UEV.jpg"
+        },
+        {
+          "name": "안효섭",
+          "character": "Jinu (voice)",
+          "profile": "/ynu1x6RQnpKvsOLTvB2WhDo26D9.jpg"
+        },
+        {
+          "name": "김윤진",
+          "character": "Celine (voice)",
+          "profile": "/xS7eco56mUiZGJGWDZ0pwzrUAei.jpg"
+        },
+        {
+          "name": "Ken Jeong",
+          "character": "Bobby (voice)",
+          "profile": "/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg"
+        },
+        {
+          "name": "Lee Byung-hun",
+          "character": "Gwi-Ma (voice)",
+          "profile": "/5p5LDbZtnKhXDZL5227ExukbnRo.jpg"
+        },
+        {
+          "name": "Daniel Dae Kim",
+          "character": "Healer Han / Additional Voices (voice)",
+          "profile": "/AtKRWsC4UhEjzorWlL2eguzZ9XM.jpg"
+        }
+      ],
+      "tmdbRating": 7.935,
+      "tmdbVotes": 3486,
+      "popularity": 23.0016,
+      "trailer": "https://www.youtube.com/watch?v=k2Wh6icAht4",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2026-12-31"
+    },
+    {
+      "tmdbId": 12104,
+      "imdbId": "tt0084503",
+      "title": "Pink Floyd: The Wall",
+      "originalTitle": "Pink Floyd: The Wall",
+      "release": "1982-11-19",
+      "releaseFonte": "IT",
+      "genres": [
+        "Musica",
+        "Dramma"
+      ],
+      "countries": [
+        "Regno Unito"
+      ],
+      "runtime": 95,
+      "plot": "In attesa di esibirsi all'ennesimo concerto, Pink, cantante rock tossicodipendente, ripensa agli episodi salienti della sua vita. Un film di guerra trasmesso in tv è l'occasione per questo percorso nella memoria a cavallo fra ricordi e allucinazioni.  Diretto da Alan Parker su sceneggiatura dello stesso Waters, Pink Floyd The Wall non ebbe una genesi facile, e del resto accostare due personalità forti come Parker e Waters non poteva non far nascere qualche contrasto. Menzione speciale agli splendidi disegni di Gerald Scarfe, fumettista britannico, responsabile della scenografia e delle animazi",
       "tagline": null,
-      "poster": "/iBvo3qOPcmhlqAaJcXcQHtx2qLk.jpg",
-      "backdrop": "/vw3zNfzvnVNF7nIjpiEgcdznfeC.jpg",
-      "director": "Ethan Spaulding",
+      "poster": "/oL3VhMexgIPY1Q0peNRNWKDw41N.jpg",
+      "backdrop": "/Ag4eANWzHEwC7rQVyvcGsL34ieP.jpg",
+      "director": "Alan Parker",
       "cast": [
-        "Jennifer Carpenter",
-        "Joel McHale",
-        "Jordan Rodrigues",
-        "Patrick Seitz",
-        "Ike Amadi"
+        "Bob Geldof",
+        "Christine Hargreaves",
+        "James Laurenson",
+        "Eleanor David",
+        "Kevin McKeon"
       ],
       "castDetail": [
         {
-          "name": "Jennifer Carpenter",
-          "character": "Sonya Blade (voice)",
-          "profile": "/sQeNgRFfCjt3EHMuaJBm8jRCLgw.jpg"
+          "name": "Bob Geldof",
+          "character": "Pink",
+          "profile": "/ka0HVoMZ01XfRRaF6A27f028TlQ.jpg"
         },
         {
-          "name": "Joel McHale",
-          "character": "Johnny Cage (voice)",
-          "profile": "/jFtqHLCrmGSIJtwdxloO3KM98iC.jpg"
+          "name": "Christine Hargreaves",
+          "character": "Pink's Mother",
+          "profile": "/7zLjJbWFRiSGq4LPxbhX2NF8mvb.jpg"
         },
         {
-          "name": "Jordan Rodrigues",
-          "character": "Liu Kang (voice)",
-          "profile": "/tBnYesvg7JFIiqZJUwgEyZxNIt0.jpg"
+          "name": "James Laurenson",
+          "character": "Pink's Father",
+          "profile": "/fW9gq3GzJGjICmTIgmzzGQ4fQyz.jpg"
         },
         {
-          "name": "Patrick Seitz",
-          "character": "Hanzo Hasashi / Scorpion (voice)",
-          "profile": "/dIAUmfTbC4duex4lRV5ET7JEQhs.jpg"
+          "name": "Eleanor David",
+          "character": "Pink's Wife",
+          "profile": "/1ACEZdAESYn8sAopQTHwvzCPiku.jpg"
         },
         {
-          "name": "Ike Amadi",
-          "character": "Jax Briggs (voice)",
-          "profile": "/xsv09XrYPk5bdY3cAUwKqJnraxC.jpg"
+          "name": "Kevin McKeon",
+          "character": "Young Pink",
+          "profile": null
         },
         {
-          "name": "Steve Blum",
-          "character": "Sub-Zero (voice)",
-          "profile": "/qgI8Lvzjpo4d7eMEdnahtDkPmiv.jpg"
+          "name": "Bob Hoskins",
+          "character": "Rock and Roll Manager",
+          "profile": "/qOeE7bVHAsNTbP77Qk6TwrrWHZc.jpg"
         },
         {
-          "name": "Artt Butler",
-          "character": "Shang Tsung / Lin Kuei Assasin (voice)",
-          "profile": "/t2uZ5Nno4TcWdBCjM2AIfN3W7tu.jpg"
+          "name": "David Bingham",
+          "character": "Little Pink",
+          "profile": null
         },
         {
-          "name": "Darin De Paul",
-          "character": "Quan Chi (voice)",
-          "profile": "/vGzewVsLWtXyEU7X3iNdjWEd6y9.jpg"
+          "name": "Jenny Wright",
+          "character": "American Groupie",
+          "profile": "/uBY9QkFSjP8dhIqC7FoMif7X25u.jpg"
         }
       ],
-      "tmdbRating": 8.081,
-      "tmdbVotes": 1558,
-      "popularity": 4.6936,
-      "trailer": "https://www.youtube.com/watch?v=Op031OnKQds",
-      "fonte": "fantasy: tra i più votati",
+      "tmdbRating": 7.953,
+      "tmdbVotes": 1763,
+      "popularity": 3.9029,
+      "trailer": "https://www.youtube.com/watch?v=gCeQVb3rdAI",
+      "fonte": "musica: tra i più votati",
       "categoria": "per genere",
-      "perche": "fantasy: tra i più votati",
+      "perche": "musica: tra i più votati",
       "motivi": [
-        "fantasy: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "proposto": "2026-12-30"
+      "proposto": "2026-12-31"
     },
     {
-      "tmdbId": 1271,
-      "imdbId": "tt0416449",
-      "title": "300",
-      "originalTitle": "300",
-      "release": "2007-03-23",
-      "releaseFonte": "IT",
-      "genres": [
-        "Azione",
-        "Avventura",
-        "Guerra"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 117,
-      "plot": "300 è il numero di spartani che si opposero al re persiano Serse nel 480 A.C. Questa pellicola narra infatti di una storia realmente accaduta, di una battaglia epica combattuta al passo delle Termopili che vedeva contrapporsi 300 spartani contro un milione di persiani. Re Serse, spinto dalla sua insaziabile sete di conquista, invia un messaggero in Grecia, a Sparta, che viene accolto dal re Leonida (G. Butler) e dalla regina Gorgo (L. Headey). Ma quando l’emissario pronuncia la parola 'sottomissione' decreta l’inizio della semi-disfatta per i persiani. Leonida, dopo aver ucciso il messaggero, ",
-      "tagline": "Preparatevi alla gloria!",
-      "poster": "/p5mkzoF4xSaDhAB4oCNBHHojjqn.jpg",
-      "backdrop": "/lgBZlJ1LHQel5nneNQMoesmvc7l.jpg",
-      "director": "Zack Snyder",
-      "cast": [
-        "Gerard Butler",
-        "Lena Headey",
-        "Dominic West",
-        "David Wenham",
-        "Vincent Regan"
-      ],
-      "castDetail": [
-        {
-          "name": "Gerard Butler",
-          "character": "King Leonidas",
-          "profile": "/i54XoxYieuff2w6MwyfwVUBvmR0.jpg"
-        },
-        {
-          "name": "Lena Headey",
-          "character": "Gorgo",
-          "profile": "/cDyZLf8ddz0EgoUjpv4jjzy7qxA.jpg"
-        },
-        {
-          "name": "Dominic West",
-          "character": "Theron",
-          "profile": "/6y2M3EWslBPwPlugEFg8XDHfSJ0.jpg"
-        },
-        {
-          "name": "David Wenham",
-          "character": "Dilios/Narrator",
-          "profile": "/F7CWSqUE75HtrcdqIQ7UMZ9aTX.jpg"
-        },
-        {
-          "name": "Vincent Regan",
-          "character": "Captain",
-          "profile": "/7VHu79GciN5QlQTmWdBS86eE2mu.jpg"
-        },
-        {
-          "name": "Michael Fassbender",
-          "character": "Stelios",
-          "profile": "/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg"
-        },
-        {
-          "name": "Tom Wisdom",
-          "character": "Astinos",
-          "profile": "/84jgVW6GGeha5T3FsFwN6BQ4qOu.jpg"
-        },
-        {
-          "name": "Andrew Pleavin",
-          "character": "Daxos",
-          "profile": "/hp20HveWeBveVYtE87DPwmXEpD2.jpg"
-        }
-      ],
-      "tmdbRating": 7.215,
-      "tmdbVotes": 15480,
-      "popularity": 14.6172,
-      "trailer": "https://www.youtube.com/watch?v=DDT7SgX-olU",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2026-12-30"
-    },
-    {
-      "tmdbId": 673,
-      "imdbId": "tt0304141",
-      "title": "Harry Potter e il prigioniero di Azkaban",
-      "originalTitle": "Harry Potter and the Prisoner of Azkaban",
-      "release": "2004-06-04",
-      "releaseFonte": "IT",
-      "genres": [
-        "Avventura",
-        "Fantasy"
-      ],
-      "countries": [
-        "Regno Unito",
-        "USA"
-      ],
-      "runtime": 142,
-      "plot": "Harry Potter ha tredici anni e deve trascorrere ancora una volta le vacanze estive con i terribili zii Dursley, i suoi unici parenti, che hanno un atteggiamento davvero medioevale nei confronti della magia e vivono nel terrore che qualcuno scopra che il nipote frequenta la Scuola di Magia e Stregoneria di Hogwarts. Tutto fila liscio fino all'arrivo di zia Marge, la prepotente sorella di zio Vernon, che maltratta talmente tanto Harry da spingerlo \"involontariamente\" a farla gonfiare come un mostruoso pallone che si libra nell'aria. Temendo di essere punito dagli zii (e da Hogwarts, perchè il Mi",
-      "tagline": "Tutto cambierà",
-      "poster": "/awKY7JPZpNvWWLCPViqmC5j8brj.jpg",
-      "backdrop": "/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg",
-      "director": "Alfonso Cuarón",
-      "cast": [
-        "Daniel Radcliffe",
-        "Rupert Grint",
-        "Emma Watson",
-        "Robbie Coltrane",
-        "Michael Gambon"
-      ],
-      "castDetail": [
-        {
-          "name": "Daniel Radcliffe",
-          "character": "Harry Potter",
-          "profile": "/uUFfo8RANo7tuckB6AZAnESne55.jpg"
-        },
-        {
-          "name": "Rupert Grint",
-          "character": "Ron Weasley",
-          "profile": "/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
-        },
-        {
-          "name": "Emma Watson",
-          "character": "Hermione Granger",
-          "profile": "/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
-        },
-        {
-          "name": "Robbie Coltrane",
-          "character": "Rubeus Hagrid",
-          "profile": "/kK4YIz7SUdhbPndApdi12CsZ43K.jpg"
-        },
-        {
-          "name": "Michael Gambon",
-          "character": "Albus Dumbledore",
-          "profile": "/3jdWkDKf4IODbG4JKTeaC7AzxZH.jpg"
-        },
-        {
-          "name": "Gary Oldman",
-          "character": "Sirius Black",
-          "profile": "/yhaSM5habNNI1Tf4ALRwRk3VvSZ.jpg"
-        },
-        {
-          "name": "David Thewlis",
-          "character": "Remus Lupin",
-          "profile": "/gJqz8h5AKaVvOLS0hm5Vdvel6JB.jpg"
-        },
-        {
-          "name": "Timothy Spall",
-          "character": "Peter Pettigrew",
-          "profile": "/pcR6t8kpAgGwIUo4UjlP5gyKkNA.jpg"
-        }
-      ],
-      "tmdbRating": 8.013,
-      "tmdbVotes": 24251,
-      "popularity": 41.2451,
-      "trailer": "https://www.youtube.com/watch?v=IhtRswxOn9Q",
-      "fonte": "fantasy: tra i più votati",
-      "categoria": "per genere",
-      "perche": "fantasy: tra i più votati",
-      "motivi": [
-        "fantasy: tra i più votati"
-      ],
-      "proposto": "2026-12-30"
-    },
-    {
-      "tmdbId": 1495,
-      "imdbId": "tt0320661",
-      "title": "Le crociate - Kingdom of Heaven",
-      "originalTitle": "Kingdom of Heaven",
-      "release": "2005-05-06",
+      "tmdbId": 776503,
+      "imdbId": "tt10366460",
+      "title": "CODA - I segni del cuore",
+      "originalTitle": "CODA",
+      "release": "2022-03-31",
       "releaseFonte": "IT",
       "genres": [
         "Dramma",
-        "Azione",
-        "Avventura",
-        "Storia",
-        "Guerra"
+        "Musica",
+        "Romance"
       ],
       "countries": [
-        "USA",
-        "Regno Unito",
-        "Germania"
+        "Francia",
+        "USA"
       ],
-      "runtime": 144,
-      "plot": "Balian è un maniscalco che ha perso la famiglia e che ha rischiato di perdere anche la fede. Le guerre di religione che sconvolgono la remota Terra Santa gli sembrano lontane anni luce. Ma il destino bussa alla porta di Balian sotto le spoglie di un grande cavaliere, Godfrey di Ibelin...",
-      "tagline": "Non avere timore innanzi ai tuoi nemici, salvaguarda gli indifesi e non fare torti.",
-      "poster": "/eBANLMsnquFkKzf28l93SunsksU.jpg",
-      "backdrop": "/kP8rK9dGS1pr0HrnmXfIi2heWjo.jpg",
-      "director": "Ridley Scott",
+      "runtime": 111,
+      "plot": "Ruby è l'unica persona udente nella sua famiglia e quando l'attività di pesca famigliare è minacciata, si ritrova combattuta tra perseguire il suo amore per la musica e la sua paura di abbandonare i suoi genitori non udenti.",
+      "tagline": "Ogni famiglia ha il suo linguaggio.",
+      "poster": "/t1E8EQPNVMUYenp3mn7vs2nBvnh.jpg",
+      "backdrop": "/v85FlkbMYKa5du1glm0YfYNsL2n.jpg",
+      "director": "Sian Heder",
       "cast": [
-        "Orlando Bloom",
-        "Eva Green",
-        "Jeremy Irons",
-        "David Thewlis",
-        "غسان مسعود"
+        "Emilia Jones",
+        "Marlee Matlin",
+        "Troy Kotsur",
+        "Eugenio Derbez",
+        "Ferdia Walsh-Peelo"
       ],
       "castDetail": [
         {
-          "name": "Orlando Bloom",
-          "character": "Balian de Ibelin",
-          "profile": "/lwQoA0qJTCZ6l2FH6PjmhRQjiaB.jpg"
+          "name": "Emilia Jones",
+          "character": "Ruby Rossi",
+          "profile": "/bYFLZCDsBHxAKePk1tsgQSea3m.jpg"
         },
         {
-          "name": "Eva Green",
-          "character": "Sibylla",
-          "profile": "/vwjOWfUeDk5fQr8jraKlR1Yfxxq.jpg"
+          "name": "Marlee Matlin",
+          "character": "Jackie Rossi",
+          "profile": "/1iV3yA07kdj7RFj2yyzwO2T6M8o.jpg"
         },
         {
-          "name": "Jeremy Irons",
-          "character": "Tiberias",
-          "profile": "/w8Ct1q02Ht3sWdOSqfp3B85TzT.jpg"
+          "name": "Troy Kotsur",
+          "character": "Frank Rossi",
+          "profile": "/24K3og12jGBGL9dqH5OYFdjF9wu.jpg"
         },
         {
-          "name": "David Thewlis",
-          "character": "Hospitaler",
-          "profile": "/gJqz8h5AKaVvOLS0hm5Vdvel6JB.jpg"
+          "name": "Eugenio Derbez",
+          "character": "Bernardo Villalobos",
+          "profile": "/6o1w3mYF947N6TTakQXcs3NNy4w.jpg"
         },
         {
-          "name": "غسان مسعود",
-          "character": "Saladin",
-          "profile": "/cJuAOuB6M8XortdpdZbz64VIImB.jpg"
+          "name": "Ferdia Walsh-Peelo",
+          "character": "Miles",
+          "profile": "/zkBUotUEE6WNlKzd0QPwqf8PE3T.jpg"
         },
         {
-          "name": "Liam Neeson",
-          "character": "Godfrey de Ibelin",
-          "profile": "/sRLev3wJioBgun3ZoeAUFpkLy0D.jpg"
+          "name": "Daniel Durant",
+          "character": "Leo Rossi",
+          "profile": "/iG1GRiYy3JGlnoBKSnuNF6umtp6.jpg"
         },
         {
-          "name": "Brendan Gleeson",
-          "character": "Reynald de Chatillon",
-          "profile": "/ctPPJu5ZYDZr1IPmzoNpezczrm0.jpg"
+          "name": "Amy Forsyth",
+          "character": "Gertie",
+          "profile": "/q9ZSgZZrNDavLsbrRQPTJLFGG53.jpg"
         },
         {
-          "name": "Marton Csokas",
-          "character": "Guy de Lusignan",
-          "profile": "/gmeUY7FR0bFLdu7Ma5kvpH3Gt6B.jpg"
+          "name": "Kevin Chapman",
+          "character": "Brady",
+          "profile": "/sCUwtlhaT2MspHCUx2veRAA9ZXx.jpg"
         }
       ],
-      "tmdbRating": 7.114,
-      "tmdbVotes": 5478,
-      "popularity": 17.8421,
-      "trailer": "https://www.youtube.com/watch?v=ME-yw-ZoctM",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 7.871,
+      "tmdbVotes": 2870,
+      "popularity": 14.2736,
+      "trailer": "https://www.youtube.com/watch?v=AoFr49mQC3k",
+      "fonte": "musica: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "musica: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "proposto": "2026-12-30"
+      "proposto": "2026-12-31"
+    },
+    {
+      "tmdbId": 279,
+      "imdbId": "tt0086879",
+      "title": "Amadeus",
+      "originalTitle": "Amadeus",
+      "release": "1984-12-12",
+      "releaseFonte": "IT",
+      "genres": [
+        "Dramma",
+        "Storia",
+        "Musica"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 160,
+      "plot": "Nel 1823 al manicomio di Vienna Antonio Salieri, acclamato musicista di Corte, confessa un tremendo segreto: ha consumato la vita nel tentativo di distruggere Mozart, volgare e libertino, indegno, secondo lui, dei doni divini. Sotto il segno del più scatenato gusto del gioco, è una riflessione sul contrasto tra genio e mediocrità e sull'invidia. Scritto dall'inglese Peter Shaffer, da una sua pièce (1979). Omaggio a Praga. Splendide immagini, due grandi interpreti. 8 Oscar: film, regia, sceneggiatura, attore, costumi, suono, trucco, scenografia. Non tenendo conto che, in fondo, è un Mozart vist",
+      "tagline": "Tutto quello di cui avete sentito parlare è vero.",
+      "poster": "/lgo3lVZ76j4JTVzXdq99459pPkk.jpg",
+      "backdrop": "/rnQyWw68dPHPRtvSWMtLSueXf05.jpg",
+      "director": "Miloš Forman",
+      "cast": [
+        "F. Murray Abraham",
+        "Tom Hulce",
+        "Elizabeth Berridge",
+        "Simon Callow",
+        "Roy Dotrice"
+      ],
+      "castDetail": [
+        {
+          "name": "F. Murray Abraham",
+          "character": "Antonio Salieri",
+          "profile": "/p2RYVGdrcP0m70BkkiKcwyrDeim.jpg"
+        },
+        {
+          "name": "Tom Hulce",
+          "character": "Wolfgang Amadeus Mozart",
+          "profile": "/sQslzbyYZr4Qjv55VseLbbjpuMY.jpg"
+        },
+        {
+          "name": "Elizabeth Berridge",
+          "character": "Constanze Mozart",
+          "profile": "/7iYdqLriTB5mthYdiew19yfGPGt.jpg"
+        },
+        {
+          "name": "Simon Callow",
+          "character": "Emanuel Schikaneder",
+          "profile": "/no6qlnMrWeUzSt1FjD2Vf9x992e.jpg"
+        },
+        {
+          "name": "Roy Dotrice",
+          "character": "Leopold Mozart",
+          "profile": "/etXS22XFmYmHiQ7RDYf72pPO4fp.jpg"
+        },
+        {
+          "name": "Christine Ebersole",
+          "character": "Katerina Cavalieri",
+          "profile": "/bSFrS3JtDwnzbw877Iqwf8tEmF.jpg"
+        },
+        {
+          "name": "Jeffrey Jones",
+          "character": "Emperor Joseph II",
+          "profile": "/zLodpqWUb9OzQLpK1ZY9im1Lh0p.jpg"
+        },
+        {
+          "name": "Charles Kay",
+          "character": "Count Orsini-Rosenberg",
+          "profile": "/itrjpPBP313mCdyk86YPLmBMPqZ.jpg"
+        }
+      ],
+      "tmdbRating": 8.03,
+      "tmdbVotes": 5118,
+      "popularity": 11.3715,
+      "trailer": "https://www.youtube.com/watch?v=Es-VeN1zor4",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2026-12-31"
     }
   ],
   "storico": {
@@ -724,6 +469,7 @@
     "272": "2026-09-25",
     "274": "2026-09-18",
     "278": "2026-10-10",
+    "279": "2026-12-31",
     "280": "2026-09-17",
     "284": "2026-09-30",
     "289": "2026-09-14",
@@ -887,6 +633,7 @@
     "11621": "2026-11-27",
     "11878": "2026-09-21",
     "11906": "2026-12-22",
+    "12104": "2026-12-31",
     "12155": "2026-09-15",
     "12405": "2026-12-16",
     "12429": "2026-12-16",
@@ -1022,6 +769,7 @@
     "414906": "2026-12-24",
     "419430": "2026-12-26",
     "423108": "2026-12-23",
+    "424694": "2026-12-31",
     "438631": "2026-12-16",
     "441130": "2026-12-24",
     "446893": "2026-10-26",
@@ -1101,9 +849,11 @@
     "755898": "2026-09-13",
     "760245": "2026-09-22",
     "766507": "2026-10-01",
+    "776503": "2026-12-31",
     "791373": "2026-09-30",
     "791523": "2026-12-21",
     "792307": "2026-09-15",
+    "803796": "2026-12-31",
     "810693": "2026-12-20",
     "823219": "2026-10-03",
     "843847": "2026-09-13",
