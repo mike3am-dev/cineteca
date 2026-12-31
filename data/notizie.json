@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-31T01:55:06.373Z",
+  "aggiornato": "2026-12-31T12:55:10.005Z",
   "curatela": true,
   "fonti": [
     "BadTaste",
@@ -18,16 +18,16 @@
     "The Guardian"
   ],
   "segnalazioniPrevendita": [],
-  "apertura": "https://www.screenweek.it/lords-of-war-trailer-ufficiale-del-film-di-andrew-niccol/",
+  "apertura": "https://movieplayer.it/news/avengers-doomsday-marvel-vedova-nera-ritorno-scarlett-johansson_172694/",
   "ultime": [
+    "https://www.everyeye.it/notizie/5-giochi-bellissimi-2026-pochi-giocato-sottovalutati-919281.html",
+    "https://www.screenweek.it/the-debut-ci-ricorda-che-il-potere-dellarte-e-tanto-costruttivo-quanto-distruttivo/",
+    "https://www.everyeye.it/notizie/3-migliori-giochi-tartarughe-ninja-cowabunga-assicurato-perle-918672.html",
+    "https://www.badtaste.it/articoli/clint-eastwood-il-certificato-svela-la-causa-della-morte-e-la-destinazione-inaspettata-delle-sue-ceneri",
+    "https://www.badtaste.it/articoli/pirati-dei-caraibi-6-johnny-depp-potrebbe-tornare-con-margot-robbie-ma-disney-prepara-un-cambio-di-rotta",
+    "https://www.cineblog.it/post/made-in-abyss-awakening-mystery-cinema",
     "https://www.badtaste.it/articoli/poveri-noi-dove-e-stato-girato-il-film-con-paolo-ruffini-dal-lusso-di-potenza-al-sottoscala-di-abriola",
-    "https://www.cineblog.it/post/angry-birds-3-cinema-gennaio-2027",
-    "https://movieplayer.it/news/mamma-ho-perso-aereo-macaulay-culkin-lavorare-ancora-catherine-o-hara_172682/",
-    "https://www.badtaste.it/articoli/su-prime-video-la-ricerca-della-felicita-in-versione-italiana-resilienza-e-unamicizia-che-resiste-a-tutto",
-    "https://www.badtaste.it/articoli/su-prime-video-arriva-lerede-di-die-hard-jason-statham-una-cospirazione-e-un-bagno-di-sangue",
-    "https://www.badtaste.it/articoli/altro-che-van-gogh-su-netflix-il-nuovo-film-su-una-storia-vera-tra-immagini-rare-e-testimonianze-inedite",
-    "https://www.badtaste.it/articoli/sonic-4-jim-carrey-vende-la-sua-mega-villa-alle-hawaii-per-soli-30-milioni",
-    "https://www.badtaste.it/articoli/tom-cruise-vola-in-top-10-su-netflix-tra-adrenalina-e-nostalgia-torna-una-leggenda-del-cinema"
+    "https://www.cineblog.it/post/angry-birds-3-cinema-gennaio-2027"
   ],
   "temi": [
     {
@@ -39,12 +39,12 @@
       "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
       "anno": "2026",
       "quante": 4,
-      "testate": 2,
+      "testate": 1,
       "link": [
+        "https://movieplayer.it/news/avengers-doomsday-marvel-vedova-nera-ritorno-scarlett-johansson_172694/",
         "https://movieplayer.it/news/avengers-doomsday-tony-stark-potrebbe-essere-originale-indizio-endgame_172686/",
         "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-scena-post-credit-secret-wars_172667/",
-        "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
-        "https://www.badtaste.it/articoli/avengers-doomsday-doom-ha-sconfitto-kang-lelmo-distrutto-del-villain-svela-un-possibile-retroscena-marvel"
+        "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/"
       ]
     },
     {
@@ -65,22 +65,6 @@
       ]
     },
     {
-      "soggetto": "Clint Eastwood",
-      "tipo": "attore",
-      "filmId": null,
-      "tmdbId": null,
-      "backdrop": null,
-      "poster": null,
-      "anno": null,
-      "quante": 3,
-      "testate": 3,
-      "link": [
-        "https://www.cineblog.it/post/clint-eastwood-ultimo-cowboy-dubitare",
-        "https://www.badtaste.it/articoli/clint-eastwood-la-causa-della-morte-e-le-parole-della-figlia-che-oggi-assumono-un-altro-significato",
-        "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/"
-      ]
-    },
-    {
       "soggetto": "Rocky sono io",
       "tipo": "film",
       "filmId": null,
@@ -88,12 +72,56 @@
       "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
       "poster": "/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
       "anno": "2026",
-      "quante": 3,
-      "testate": 2,
+      "quante": 4,
+      "testate": 3,
       "link": [
+        "https://www.badtaste.it/recensioni/rocky-sono-io-la-recensione-come-la-vita-di-sylvester-stallone-e-diventata-un-grande-film",
         "https://www.screenweek.it/rocky-sono-io-e-un-bellomaggio-allartigianato-del-cinema/",
         "https://www.screenweek.it/cinquantanni-fa-non-ci-credeva-nessuno-la-storia-vera-dietro-i-play-rocky/",
         "https://www.cineblog.it/post/i-play-rocky-film-stallone-farrelly"
+      ]
+    },
+    {
+      "soggetto": "Clint Eastwood",
+      "tipo": "attore",
+      "filmId": null,
+      "tmdbId": null,
+      "backdrop": null,
+      "poster": null,
+      "anno": null,
+      "quante": 1,
+      "testate": 1,
+      "link": [
+        "https://www.cineblog.it/post/clint-eastwood-ultimo-cowboy-dubitare"
+      ]
+    },
+    {
+      "soggetto": "Le nuove disavventure di Cliff Booth",
+      "tipo": "film",
+      "filmId": null,
+      "tmdbId": 1457866,
+      "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "poster": "/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
+      "anno": "2026",
+      "quante": 2,
+      "testate": 2,
+      "link": [
+        "https://www.badtaste.it/articoli/le-nuove-disavventure-di-cliff-booth-che-fine-fa-cliff-tarantino-lascia-un-indizio-ma-solo-ai-veri-fan",
+        "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/"
+      ]
+    },
+    {
+      "soggetto": "Johnny Depp",
+      "tipo": "attore",
+      "filmId": null,
+      "tmdbId": null,
+      "backdrop": null,
+      "poster": null,
+      "anno": null,
+      "quante": 1,
+      "testate": 1,
+      "link": [
+        "https://deadline.com/2026/12/robert-eggers-willem-dafoe-christmas-carol-shelved-ti-west-johnny-depp-1237258945/"
       ]
     },
     {
@@ -104,54 +132,25 @@
       "backdrop": null,
       "poster": null,
       "anno": null,
-      "quante": 1,
-      "testate": 1,
+      "quante": 2,
+      "testate": 2,
       "link": [
+        "https://movieplayer.it/news/mamma-ho-perso-aereo-macaulay-culkin-lavorare-ancora-catherine-o-hara_172682/",
         "https://www.badtaste.it/articoli/trump-rivendica-il-suo-cameo-in-mamma-ho-riperso-laereo-macaulay-culkin-svela-la-verita-dal-set"
       ]
     },
     {
-      "soggetto": "Jim Carrey",
-      "tipo": "attore",
+      "soggetto": "The Debut - La grande occasione",
+      "tipo": "film",
       "filmId": null,
-      "tmdbId": null,
-      "backdrop": null,
-      "poster": null,
-      "anno": null,
+      "tmdbId": 1391239,
+      "backdrop": "/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+      "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+      "anno": "2026",
       "quante": 1,
       "testate": 1,
       "link": [
-        "https://movieplayer.it/news/jim-carrey-vende-lussuosa-villa-hawaii-dopo-nozze_172680/"
-      ]
-    },
-    {
-      "soggetto": "Spider-Man: Brand New Day",
-      "tipo": "film",
-      "filmId": "tmdb-969681",
-      "tmdbId": 969681,
-      "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-      "anno": "2026",
-      "quante": 2,
-      "testate": 2,
-      "link": [
-        "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/",
-        "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/"
-      ]
-    },
-    {
-      "soggetto": "Dune - Parte due",
-      "tipo": "film",
-      "filmId": "tmdb-693134",
-      "tmdbId": 693134,
-      "backdrop": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
-      "poster": "/nhdQxDCI64rMgypYZpsF7UvbdJA.jpg",
-      "anno": "2024",
-      "quante": 2,
-      "testate": 1,
-      "link": [
-        "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani",
-        "https://www.badtaste.it/articoli/dune-parte-due-le-differenze-tra-film-e-libro-cosa-cambia-rispetto-al-romanzo-di-frank-herbert"
+        "https://www.screenweek.it/the-debut-la-grande-occasione-paul-giamatti-il-regista-non-puo-mai-mostrare-se-stesso/"
       ]
     }
   ],
@@ -159,34 +158,32 @@
   "libreria": [],
   "approfondimenti": [
     "https://www.badtaste.it/articoli/alice-in-wonderland-le-differenze-tra-film-e-libro-come-tim-burton-ha-reinventato-la-storia-di-lewis-carroll",
+    "https://www.badtaste.it/articoli/avengers-doomsday-doom-ha-sconfitto-kang-lelmo-distrutto-del-villain-svela-un-possibile-retroscena-marvel",
     "https://www.screenweek.it/peter-farrelly-e-un-protagonista-sconosciuto-perche-serviva-esattamente-questo-per-raccontare-quella-storia/",
-    "https://movieplayer.it/news/avengers-doomsday-destino-bisogno-scarlet-witch-nonostante-cuore-mondo_172657/",
     "https://www.badtaste.it/articoli/il-lupo-e-il-leone-cosa-significa-davvero-il-finale-del-film-la-scelta-di-alma-e-il-destino-dei-due-fratelli",
     "https://www.badtaste.it/focus/lettere-da-iwo-jima-il-testamento-morale-di-eastwood-compie-20-anni",
-    "https://www.badtaste.it/articoli/vicky-e-il-suo-cucciolo-come-finisce-il-film-la-scelta-di-victoria-e-il-destino-del-lupo-mystere"
+    "https://www.badtaste.it/articoli/dune-parte-due-come-finisce-il-film-la-scelta-di-paul-e-il-significato-dellultima-scena-con-chani"
   ],
   "curiosita": [
     "https://www.badtaste.it/articoli/un-professore-4-alessandro-gassmann-annuncia-quando-tornera-sul-set-e-lascia-un-indizio-sul-futuro-di-dante",
     "https://www.everyeye.it/notizie/horror-2026-titoli-terrorizzato-davvero-anno-919038.html",
-    "https://www.everyeye.it/articoli/speciale-com-e-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-67978.html",
     "https://www.screenweek.it/i-film-piu-attesi-del-2027/",
+    "https://www.everyeye.it/articoli/speciale-com-e-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-67978.html",
     "https://www.badtaste.it/articoli/avengers-doomsday-joe-russo-rompe-il-silenzio-sulla-scena-finale-le-cose-diventeranno-pazzesche",
     "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/"
   ],
-  "passato": [
-    "https://www.badtaste.it/articoli/addio-a-gerardo-scala-morto-lattore-di-cosi-parlo-bellavista-aveva-77-anni"
-  ],
+  "passato": [],
   "altre": [
+    "https://www.screenweek.it/lords-of-war-trailer-ufficiale-del-film-di-andrew-niccol/",
     "https://movieplayer.it/news/harry-potter-jason-isaacs-commenta-lucius-malfoy-johnny-flynn_172681/",
-    "https://movieplayer.it/news/alan-ritchson-chris-hemsworth-thor-star-reacher-indiscrezioni_172668/",
-    "https://www.screenweek.it/the-debut-la-grande-occasione-paul-giamatti-il-regista-non-puo-mai-mostrare-se-stesso/",
-    "https://movieplayer.it/news/rai-3-cancella-nino-18-giorni-docufilm-nino-dangelo_172663/",
     "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
-    "https://www.cineblog.it/post/bentornati-sud-box-office-natale",
+    "https://www.badtaste.it/articoli/su-prime-video-arriva-lerede-di-die-hard-jason-statham-una-cospirazione-e-un-bagno-di-sangue",
+    "https://www.badtaste.it/articoli/sonic-4-jim-carrey-vende-la-sua-mega-villa-alle-hawaii-per-soli-30-milioni",
     "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
     "https://www.screenweek.it/il-profilo-dellaltra-il-trailer-ufficiale-del-nuovo-film/",
-    "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita",
-    "https://www.everyeye.it/notizie/resident-evil-leon-chris-invecchiano-capcom-punta-personaggi-918965.html"
+    "https://movieplayer.it/news/alan-ritchson-chris-hemsworth-thor-star-reacher-indiscrezioni_172668/",
+    "https://www.cineblog.it/post/bentornati-sud-box-office-natale",
+    "https://www.cineblog.it/post/love-me-love-me-2-ufficiale-uscita"
   ],
   "accaddeOggi": [
     {
@@ -199,7 +196,7 @@
       "poster": "/SGZBtZymergeH8xCZ8FK9JTMLE.jpg",
       "backdrop": "/i8x7qxJvtROen1yny3270RtKgEa.jpg",
       "voto": 6.8,
-      "votanti": 1039,
+      "votanti": 1040,
       "generi": [
         "Dramma"
       ],
@@ -209,6 +206,87 @@
     }
   ],
   "trailer": [
+    {
+      "tmdbId": 1170608,
+      "imdbId": "tt31378509",
+      "title": "Dune - Parte tre",
+      "originalTitle": "Dune: Part Three",
+      "release": "2026-12-16",
+      "releaseFonte": "IT",
+      "genres": [
+        "Fantascienza",
+        "Dramma",
+        "Azione"
+      ],
+      "countries": [
+        "USA",
+        "United Arab Emirates"
+      ],
+      "runtime": 150,
+      "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
+      "tagline": "L'epica conclusione.",
+      "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
+      "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "director": "Denis Villeneuve",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Jason Momoa",
+        "Florence Pugh",
+        "Anya Taylor-Joy"
+      ],
+      "castDetail": [
+        {
+          "name": "Timothée Chalamet",
+          "character": "Paul Atreides",
+          "profile": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+        },
+        {
+          "name": "Zendaya",
+          "character": "Chani",
+          "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+        },
+        {
+          "name": "Jason Momoa",
+          "character": "Hayt / Duncan Idaho",
+          "profile": "/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg"
+        },
+        {
+          "name": "Florence Pugh",
+          "character": "Empress Irulan",
+          "profile": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+        },
+        {
+          "name": "Anya Taylor-Joy",
+          "character": "Alia Atreides",
+          "profile": "/78goCTnwhvEKfYFQ17Pex4Qw2bM.jpg"
+        },
+        {
+          "name": "Robert Pattinson",
+          "character": "Scytale",
+          "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        },
+        {
+          "name": "Dave Whitehead",
+          "character": "Guild Navigator (voice)",
+          "profile": "/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
+        },
+        {
+          "name": "Ida Brooke",
+          "character": "Ghanima",
+          "profile": "/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
+        }
+      ],
+      "tmdbRating": 7.407,
+      "tmdbVotes": 1083,
+      "popularity": 314.2879,
+      "trailer": "https://www.youtube.com/watch?v=Ptdc4HMh_FI",
+      "youtube": "Ptdc4HMh_FI",
+      "trailerTipo": "Teaser",
+      "trailerLingua": "en",
+      "trailerPubblicato": "2026-12-29T18:00:34.000Z",
+      "origine": "trending"
+    },
     {
       "tmdbId": 621304,
       "imdbId": "tt6779038",
@@ -281,7 +359,7 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 12.1138,
+      "popularity": 13.0847,
       "trailer": "https://www.youtube.com/watch?v=2l2d37NiYaQ",
       "youtube": "2l2d37NiYaQ",
       "trailerTipo": "Teaser",
@@ -360,12 +438,90 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 1.9138,
+      "popularity": 1.8671,
       "trailer": "https://www.youtube.com/watch?v=nv_vwujQvRM",
       "youtube": "nv_vwujQvRM",
       "trailerTipo": "Trailer",
       "trailerLingua": "it",
       "trailerPubblicato": "2026-12-29T11:00:39.000Z",
+      "origine": "in arrivo"
+    },
+    {
+      "tmdbId": 1718816,
+      "imdbId": null,
+      "title": "I soliti idioti - L'involuzione della specie",
+      "originalTitle": "I soliti idioti - L'involuzione della specie",
+      "release": "2027-01-21",
+      "releaseFonte": "IT",
+      "genres": [
+        "Commedia"
+      ],
+      "countries": [
+        "Italia"
+      ],
+      "runtime": null,
+      "plot": "Dalla Preistoria alle grandi civiltà del passato, i personaggi de I Soliti Idioti cambiano abiti, ruoli e secoli, ma conservano intatti vizi, ossessioni e idiosincrasie: volti familiari immersi ogni volta in mondi completamente nuovi. A tenere insieme questo viaggio c’è il ritorno di Ruggero De Ceglie e Gianluca, padre e figlio nuovamente protagonisti e questa volta alle prese con qualcosa di decisamente più grande di loro: un viaggio nel tempo. È da qui che prende forma un percorso imprevedibile attraverso i secoli, nel quale la storia cambia continuamente scenario mentre una cosa sembra rima",
+      "tagline": "300.000 anni di evoluzione hanno portato a questo.",
+      "poster": "/aOEQGpKbpSBz5cx6dHK7pfdR4t4.jpg",
+      "backdrop": "/jPu9yr1b1pq83Q5i18RGR0Zxje1.jpg",
+      "director": "Enrico Lando",
+      "cast": [
+        "Fabrizio Biggio",
+        "Francesco Mandelli",
+        "Nicola Nocella",
+        "Rocco Tanica",
+        "Giordano De Plano"
+      ],
+      "castDetail": [
+        {
+          "name": "Fabrizio Biggio",
+          "character": "Vari personaggi",
+          "profile": "/wEdoFROuTloqR0ZtZW4QVX2ulGZ.jpg"
+        },
+        {
+          "name": "Francesco Mandelli",
+          "character": "Vari personaggi",
+          "profile": "/ise00EyAqdGxJxMj1FUQj8BTsJC.jpg"
+        },
+        {
+          "name": "Nicola Nocella",
+          "character": "Sironi",
+          "profile": "/keiPzb9evGi73vAFx3MzLr29diJ.jpg"
+        },
+        {
+          "name": "Rocco Tanica",
+          "character": "Guardia egizia",
+          "profile": "/ks0gQKP0Dtx1Q0z72xRowPoaD0z.jpg"
+        },
+        {
+          "name": "Giordano De Plano",
+          "character": "Sergio er Ganascia / Consigliere",
+          "profile": "/AiEXOH47KxTKG5ukjVe3UuGN7sn.jpg"
+        },
+        {
+          "name": "Daniela Virgilio",
+          "character": "Logopedista",
+          "profile": "/brDirvgrYeT0JGjxDaoWSvxaMBi.jpg"
+        },
+        {
+          "name": "Luisa Bigiarini",
+          "character": "Moglier Proto Fabrizio",
+          "profile": null
+        },
+        {
+          "name": "Gabriele Vagnato",
+          "character": "Giovane pastore",
+          "profile": "/mQxCHmVid5LKndIyeE0eJnIvSd9.jpg"
+        }
+      ],
+      "tmdbRating": null,
+      "tmdbVotes": 0,
+      "popularity": 1.3041,
+      "trailer": "https://www.youtube.com/watch?v=NWtCRnRo4J4",
+      "youtube": "NWtCRnRo4J4",
+      "trailerTipo": "Trailer",
+      "trailerLingua": "it",
+      "trailerPubblicato": "2026-12-29T10:24:36.000Z",
       "origine": "in arrivo"
     },
     {
@@ -442,7 +598,7 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 6.5868,
+      "popularity": 7.8666,
       "trailer": "https://www.youtube.com/watch?v=ErVGtKgiLts",
       "youtube": "ErVGtKgiLts",
       "trailerTipo": "Trailer",
@@ -519,9 +675,9 @@
           "profile": "/v4PXpYOKUQtcUCp85KAW2bIiS51.jpg"
         }
       ],
-      "tmdbRating": 7.667,
-      "tmdbVotes": 57,
-      "popularity": 130.1895,
+      "tmdbRating": 7.6,
+      "tmdbVotes": 56,
+      "popularity": 133.6299,
       "trailer": "https://www.youtube.com/watch?v=gkV-6UHbTxU",
       "youtube": "gkV-6UHbTxU",
       "trailerTipo": "Teaser",
@@ -537,8 +693,8 @@
       "release": "2027-01-01",
       "releaseFonte": "IT",
       "genres": [
-        "Avventura",
         "Animazione",
+        "Avventura",
         "Commedia",
         "Famiglia",
         "Fantascienza"
@@ -603,9 +759,9 @@
           "profile": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
         }
       ],
-      "tmdbRating": 6.853,
+      "tmdbRating": 6.9,
       "tmdbVotes": 17,
-      "popularity": 50.2493,
+      "popularity": 49.799,
       "trailer": "https://www.youtube.com/watch?v=Nfn0PShhWzU",
       "youtube": "Nfn0PShhWzU",
       "trailerTipo": "Teaser",
@@ -686,7 +842,7 @@
       ],
       "tmdbRating": null,
       "tmdbVotes": 0,
-      "popularity": 23.2794,
+      "popularity": 23.8026,
       "trailer": "https://www.youtube.com/watch?v=cmV98zKIe7k",
       "youtube": "cmV98zKIe7k",
       "trailerTipo": "Teaser",
@@ -764,7 +920,7 @@
           "profile": "/2ojZrkt5rdkUi857WSeCatxXdGS.jpg"
         }
       ],
-      "tmdbRating": 7.321,
+      "tmdbRating": 7.3,
       "tmdbVotes": 39,
       "popularity": 37.78,
       "trailer": "https://www.youtube.com/watch?v=WQmAWpDTuGQ",
@@ -844,107 +1000,73 @@
           "profile": "/a8a9U00KL2JJkkekzhNnueIGKKF.jpg"
         }
       ],
-      "tmdbRating": 6.51,
-      "tmdbVotes": 1702,
-      "popularity": 922.7018,
+      "tmdbRating": 6.506,
+      "tmdbVotes": 1715,
+      "popularity": 919.2383,
       "trailer": "https://www.youtube.com/watch?v=MZGapaVVriE",
       "youtube": "MZGapaVVriE",
       "trailerTipo": "Teaser",
       "trailerLingua": "en",
       "trailerPubblicato": "2026-12-26T18:56:02.000Z",
       "origine": "trending"
-    },
-    {
-      "tmdbId": 1260649,
-      "imdbId": "tt26735127",
-      "title": "Jumanji: Open World",
-      "originalTitle": "Jumanji: Open World",
-      "release": "2026-12-25",
-      "releaseFonte": "IT",
-      "genres": [
-        "Avventura",
-        "Commedia",
-        "Fantasy",
-        "Azione"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 121,
-      "plot": "",
-      "tagline": null,
-      "poster": "/bYf5PYiiN9qjuhHpj9aCU6YAv9F.jpg",
-      "backdrop": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-      "director": "Jake Kasdan",
-      "cast": [
-        "Dwayne Johnson",
-        "Kevin Hart",
-        "Jack Black",
-        "Karen Gillan",
-        "Alex Wolff"
-      ],
-      "castDetail": [
-        {
-          "name": "Dwayne Johnson",
-          "character": "Dr. Smolder Bravestone",
-          "profile": "/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
-        },
-        {
-          "name": "Kevin Hart",
-          "character": "Franklin 'Mouse' Finbar",
-          "profile": "/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-        },
-        {
-          "name": "Jack Black",
-          "character": "Professor Sheldon 'Shelly' Oberon",
-          "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
-        },
-        {
-          "name": "Karen Gillan",
-          "character": "Ruby Roundhouse",
-          "profile": "/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg"
-        },
-        {
-          "name": "Alex Wolff",
-          "character": "Spencer Gilpin",
-          "profile": "/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg"
-        },
-        {
-          "name": "Morgan Turner",
-          "character": "Martha Kaply",
-          "profile": "/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg"
-        },
-        {
-          "name": "Madison Iseman",
-          "character": "Bethany",
-          "profile": "/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg"
-        },
-        {
-          "name": "Ser'Darius Blain",
-          "character": "Anthony 'Fridge' Johnson",
-          "profile": "/4INvD4RYdjGCznboNgdyfWA6dpG.jpg"
-        }
-      ],
-      "tmdbRating": 6.927,
-      "tmdbVotes": 137,
-      "popularity": 221.831,
-      "trailer": "https://www.youtube.com/watch?v=5wFPepAUR3c",
-      "youtube": "5wFPepAUR3c",
-      "trailerTipo": "Teaser",
-      "trailerLingua": "en",
-      "trailerPubblicato": "2026-12-25T09:00:32.000Z",
-      "origine": "trending"
     }
   ],
   "notizie": [
     {
-      "link": "https://movieplayer.it/news/avengers-doomsday-tony-stark-potrebbe-essere-originale-indizio-endgame_172686/",
-      "titolo": "Avengers: Doomsday, il Tony Stark del finale potrebbe essere quello originale e l'indizio arriva da Endgame",
-      "sommario": "Una nuova teoria Marvel ricollega il sorprendente finale di Avengers: Doomsday agli eventi di Endgame, offrendo una spiegazione alternativa al ritorno di Robert Downey Jr. nei panni di Tony Stark. E se il ritorno di Tony Stark nel Marvel Cinematic Universe fosse stato indirettamente orchestrato dagli stessi Avengers di",
+      "link": "https://www.badtaste.it/recensioni/rocky-sono-io-la-recensione-come-la-vita-di-sylvester-stallone-e-diventata-un-grande-film",
+      "titolo": "Rocky sono io, la recensione: come la vita di Sylvester Stallone è diventata un grande film",
+      "sommario": "Dal regista Peter Farrelly arriva la storia vera di un attore sconosciuto convinto di non essere nato solo per scrivere e interpretare, ma per essere Rocky Balboa.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-31T10:38:18.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NTlcL0lQUl9TdGlsbF8yLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=338470fffed1f2c11d1e564d60cd27ab3bbbcd2b3df15c5846759ca40bca326d",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Rocky sono io",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1286656,
+          "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+          "poster": "/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Sylvester Stallone",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Rocky sono io",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 9.8,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T12:55:05.038Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-marvel-vedova-nera-ritorno-scarlett-johansson_172694/",
+      "titolo": "Avengers: Doomsday, Marvel omaggia Vedova nera e i fan chiedono il ritorno di Scarlett Johansson",
+      "sommario": "Un video dedicato al legame tra Natasha Romanoff e Steve Rogers ha riacceso le speranze degli appassionati del MCU, che vorrebbero rivedere Scarlett Johansson nei panni della Vedova Nera. Il ritorno di Robert Downey Jr. e Chris Evans nell'universo cinematografico Marvel ha inevitabilmente alimentato le speranze di quan",
       "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-30T11:53:44.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/30/avengers_doomsday_jpg_1280x720_q85.jpg",
+      "data": "2026-12-31T09:00:23.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2021/06/23/black-widow_9_jpg_1280x720_q85.jpg",
       "categorie": [],
       "soggetti": [
         {
@@ -970,15 +1092,86 @@
           "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
           "trend": false,
           "anno": null
+        },
+        {
+          "nome": "Scarlett Johansson",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
+          "trend": false,
+          "anno": null
+        },
+        {
+          "nome": "Chris Evans",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+          "trend": false,
+          "anno": null
         }
       ],
       "soggetto": "Avengers: Doomsday",
       "soggettoTipo": "film",
-      "sezione": "approfondimento",
+      "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 7.8,
+      "rilievo": 9.7,
       "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.718Z",
+      "vistoIl": "2026-12-31T12:55:05.018Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": "https://movieplayer.net-cdn.it/t/images/2021/06/23/black-widow_9_jpg_1280x720_q85.jpg",
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/le-nuove-disavventure-di-cliff-booth-che-fine-fa-cliff-tarantino-lascia-un-indizio-ma-solo-ai-veri-fan",
+      "titolo": "Le nuove disavventure di Cliff Booth, che fine fa Cliff? Tarantino lascia un indizio (ma solo ai veri fan)",
+      "sommario": "Tra le fiamme e una citazione inquietante, il finale lascia aperto il destino dello stuntman interpretato da Brad Pitt.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-31T08:00:26.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MDcxMjJcL1RoZS1GdXJ0aGVyLU1pcy1BZHZlbnR1cmVzLW9mLUNsaWZmLUJvb3RoLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=d8608a19cf531c8411ed8363a313a71ffb3406bf62818dc4c3805843fd628f7d",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Le nuove disavventure di Cliff Booth",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1457866,
+          "backdrop": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+          "poster": "/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Brad Pitt",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Le nuove disavventure di Cliff Booth",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 8.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T12:55:05.047Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1005,6 +1198,18 @@
           "profilo": null,
           "trend": true,
           "anno": "2027"
+        },
+        {
+          "nome": "Robert Eggers",
+          "tipo": "regista",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg",
+          "trend": false,
+          "anno": null
         }
       ],
       "soggetto": "Werwulf",
@@ -1053,8 +1258,200 @@
       "vistoIl": "2026-12-29T17:31:08.168Z",
       "it": null,
       "curato": false,
-      "immagineGrande": "https://static.screenweek.it/wp-content/uploads/2026/12/ErVGtKgiLts.jpg",
+      "immagineGrande": null,
       "fotoCercata": true
+    },
+    {
+      "link": "https://www.screenweek.it/the-debut-ci-ricorda-che-il-potere-dellarte-e-tanto-costruttivo-quanto-distruttivo/",
+      "titolo": "The Debut ci ricorda che il potere dell'arte è tanto costruttivo quanto distruttivo",
+      "sommario": "Con le grandi prove di Julianne Moore e Paul Giamatti, Jesse Eisenberg centra una commedia amarissima sul potere trasformativo del teatro.",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-31T11:23:10.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/GwJbE8_the-debut-copertina.jpg",
+      "categorie": [
+        "Cinema",
+        "Recensioni"
+      ],
+      "soggetti": [
+        {
+          "nome": "The Debut - La grande occasione",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1391239,
+          "backdrop": "/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+          "poster": "/cLCM5GuwOigbMdLrapDriCht2Ye.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "The Debut - La grande occasione",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 7.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T12:55:04.954Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/5-giochi-bellissimi-2026-pochi-giocato-sottovalutati-919281.html",
+      "titolo": "5 giochi bellissimi del 2026 che in pochi hanno giocato: troppo sottovalutati?",
+      "sommario": "Ci sono alcuni titoli che, nonostante indubbie qualità, hanno raccolto decisamente men di quanto avrebbero meritato. Poco ma sicuro, il 2026 è stato pieno di grandi giochi che difficilmente dimenticheremo. Di fronte a kolossal come GTA VI , The Legend of Zelda Ocarina of Time Remake e Resident Evil Requiem , però, ci s",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-31T11:34:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/5-giochi-bellissimi-2026-pochi-giocato-sottovalutati-v4-919281-800x600.webp",
+      "categorie": [
+        "Videogiochi 2026"
+      ],
+      "soggetti": [
+        {
+          "nome": "Resident Evil",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": "cs-68600",
+          "tmdbId": 1423191,
+          "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+          "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Resident Evil",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 7.3,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T12:55:04.970Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-tony-stark-potrebbe-essere-originale-indizio-endgame_172686/",
+      "titolo": "Avengers: Doomsday, il Tony Stark del finale potrebbe essere quello originale e l'indizio arriva da Endgame",
+      "sommario": "Una nuova teoria Marvel ricollega il sorprendente finale di Avengers: Doomsday agli eventi di Endgame, offrendo una spiegazione alternativa al ritorno di Robert Downey Jr. nei panni di Tony Stark. E se il ritorno di Tony Stark nel Marvel Cinematic Universe fosse stato indirettamente orchestrato dagli stessi Avengers di",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-30T11:53:44.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/30/avengers_doomsday_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        },
+        {
+          "nome": "Robert Downey Jr.",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 6.9,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T12:37:53.718Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/clint-eastwood-il-certificato-svela-la-causa-della-morte-e-la-destinazione-inaspettata-delle-sue-ceneri",
+      "titolo": "Clint Eastwood, il certificato svela la causa della morte e la destinazione inaspettata delle sue ceneri",
+      "sommario": "A poco più di una settimana dalla scomparsa di Clint Eastwood, il certificato di morte conferma le cause del decesso e rivela a chi sono state affidate le sue ceneri.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-31T08:30:20.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NzFcL0NsaW50LUVhc3R3b29kLWluLUNyeS1NYWNoby5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=83f61e6b9ca41238a3f3d8f74240b021aa204a353ae8e167477331fed7c05e2d",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Clint Eastwood",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Clint Eastwood",
+      "soggettoTipo": "attore",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 6.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T12:55:05.046Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/pirati-dei-caraibi-6-johnny-depp-potrebbe-tornare-con-margot-robbie-ma-disney-prepara-un-cambio-di-rotta",
+      "titolo": "Pirati dei Caraibi 6, Johnny Depp potrebbe tornare con Margot Robbie, ma Disney prepara un cambio di rotta",
+      "sommario": "Johnny Depp potrebbe tornare nei panni di Jack Sparrow in Pirati dei Caraibi 6 con Margot Robbie, ma nel 2027 la Disney potrebbe riservare un’altra sorpresa ai fan.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-31T07:45:16.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NjdcL0pvaG5ueS1EZXBwLWUtTWFyZ290LVJvYmJpZS5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=e89eccea122013b53e2149079a9bf9520697c4c55beaab69652b4d94a9954ca2",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Johnny Depp",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Johnny Depp",
+      "soggettoTipo": "attore",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 6.6,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T12:55:05.048Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
     },
     {
       "link": "https://www.screenweek.it/rocky-sono-io-e-un-bellomaggio-allartigianato-del-cinema/",
@@ -1098,7 +1495,7 @@
       "soggettoTipo": "film",
       "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 6.5,
+      "rilievo": 5.6,
       "riprese": 0,
       "vistoIl": "2026-12-30T12:37:53.651Z",
       "it": null,
@@ -1135,83 +1532,13 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 6.4,
+      "rilievo": 5.5,
       "riprese": 0,
       "vistoIl": "2026-12-30T19:41:50.948Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-scena-post-credit-secret-wars_172667/",
-      "titolo": "Avengers: Doomsday, i fratelli Russo spiegano la scena post-credit: \"Secret Wars sarà del tutto inaspettato\"",
-      "sommario": "Joe Russo ha svelato le ragioni dietro la singolare apparizione di alcune creature nella scena dopo i titoli di coda di Avengers: Doomsday, anticipando la svolta fantasy del prossimo capitolo del MCU. Difficilmente gli spettatori di Avengers: Doomsday avrebbero potuto immaginare una sequenza dopo i titoli di coda del k",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-29T10:00:35.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/08/xft2760_comp_ilm_v00081027_jpeg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 6,
-      "riprese": 0,
-      "vistoIl": "2026-12-29T13:26:19.674Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/su-prime-video-arriva-lerede-di-die-hard-jason-statham-una-cospirazione-e-un-bagno-di-sangue",
-      "titolo": "Su Prime Video arriva l'erede di Die Hard: Jason Statham, una cospirazione e un bagno di sangue",
-      "sommario": "Jason Statham affronta una cospirazione mortale a bordo di un mercantile: un thriller d'azione tra inseguimenti e tradimenti.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-30T10:55:10.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NTBcL1VuYS1zY2VuYS1kaS1NdXRpbnktLS1JbnZlcnRpLWxhLXJvdHRhLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=d76df72f9ae5a03e1fc07254ea33a94c4093cf57d02e2b684ca827f3dcbd8935",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Jason Statham",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/8l6lmrmKFDvhDjMJPj6tBpJdhaA.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Jason Statham",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.8,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.699Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
     },
     {
       "link": "https://movieplayer.it/news/mamma-ho-perso-aereo-macaulay-culkin-lavorare-ancora-catherine-o-hara_172682/",
@@ -1240,44 +1567,9 @@
       "soggettoTipo": "attore",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 5.8,
+      "rilievo": 4.9,
       "riprese": 0,
       "vistoIl": "2026-12-30T12:37:53.716Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/sonic-4-jim-carrey-vende-la-sua-mega-villa-alle-hawaii-per-soli-30-milioni",
-      "titolo": "Sonic 4, Jim Carrey vende la sua mega villa alle Hawaii per soli 30 milioni",
-      "sommario": "Jim Carrey ha venduto per 30 milioni di dollari la villa di Maui dove dipingeva e scriveva, comprata nel 2016 per 16,5 milioni. Pochi mesi dopo le nozze con Min Ah.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-30T10:35:07.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIxXC8wNVwvamltLWNhcnJleS1zb25pYy5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=4e09dc64003d04cbd856f1b4c99f2afecc7f996fda2919f781fac8cb8bf7d228",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Jim Carrey",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/y3U9QfPN6sJaGl6l68xjwWj28ig.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Jim Carrey",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.7,
-      "riprese": 0,
-      "vistoIl": "2026-12-31T01:55:01.902Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1310,196 +1602,9 @@
       "soggettoTipo": "attore",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 5.7,
+      "rilievo": 4.8,
       "riprese": 0,
       "vistoIl": "2026-12-30T12:37:53.722Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/jim-carrey-vende-lussuosa-villa-hawaii-dopo-nozze_172680/",
-      "titolo": "Jim Carrey vende la sua lussuosa villa alle Hawaii per 30 milioni di dollari, tre mesi dopo le nozze",
-      "sommario": "L'attore avrebbe ceduto la prestigiosa proprietà affacciata sull'oceano, acquistata nel 2016 sull'isola di Maui, pochi mesi dopo il matrimonio con la compagna Min Ah. Dieci anni dopo aver acquistato una sontuosa residenza sull'isola hawaiana di Maui, Jim Carrey avrebbe deciso di separarsene. Secondo quanto riportato da",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-30T09:00:05.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2024/04/11/the_truman_show_5_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Jim Carrey",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/y3U9QfPN6sJaGl6l68xjwWj28ig.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Jim Carrey",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5.6,
-      "riprese": 0,
-      "vistoIl": "2026-12-31T01:55:01.915Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/alice-in-wonderland-le-differenze-tra-film-e-libro-come-tim-burton-ha-reinventato-la-storia-di-lewis-carroll",
-      "titolo": "Alice in Wonderland, le differenze tra film e libro: come Tim Burton ha reinventato la storia di Lewis Carroll",
-      "sommario": "Alice in Wonderland, tutte le differenze tra il film di Tim Burton e il libro di Lewis Carroll: dal ruolo di Johnny Depp al finale inedito.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-30T19:00:00.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDE0XC8wOFwvYWxpY2UtaW4td29uZGVybGFuZC1iYW5uZXIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=68ee2848c44883588c3d22716de2a3f466de43e28f8f836f7f6fdd84b49cb552",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Johnny Depp",
-          "tipo": "attore",
-          "inTitolo": false,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Johnny Depp",
-      "soggettoTipo": "attore",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 5.4,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T19:41:50.999Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/alan-ritchson-chris-hemsworth-thor-star-reacher-indiscrezioni_172668/",
-      "titolo": "Alan Ritchson sostituirà Chris Hemsworth nei panni di Thor? La star di Reacher alimenta le indiscrezioni",
-      "sommario": "Alan Ritchson ha condiviso sui social un'immagine che lo ritrae nelle vesti del Dio del Tuono, suscitando l'entusiasmo dei fan Marvel e alimentando le speculazioni sul futuro del personaggio nel MCU. Il futuro di Thor rappresenta uno degli interrogativi più interessanti legati alla riorganizzazione del Marvel Cinematic",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-29T11:00:26.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/29/alan-ritchson_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Alan Ritchson",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/92YNEEpCyugkTzPprJwZpvVtvuK.jpg",
-          "trend": false,
-          "anno": null
-        },
-        {
-          "nome": "Chris Hemsworth",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Alan Ritchson",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5,
-      "riprese": 0,
-      "vistoIl": "2026-12-29T13:26:19.673Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
-      "titolo": "Avengers: Doomsday frena al box office con incassi in calo del 68% nella seconda settimana",
-      "sommario": "Dopo un esordio da record, il nuovo kolossal dei Marvel Studios rallenta la sua corsa al botteghino, mettendo in discussione le ambiziose previsioni della vigilia. L'ottimo debutto di Avengers: Doomsday aveva fatto sognare in grande i Marvel Studios, che speravano ardentemente in un nuovo record al botteghino mondiale.",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T15:10:00.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/avengers_doomsday_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 5,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T20:18:09.038Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": "https://movieplayer.net-cdn.it/t/images/2026/12/28/avengers_doomsday_jpg_1280x720_q85.jpg",
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-doom-ha-sconfitto-kang-lelmo-distrutto-del-villain-svela-un-possibile-retroscena-marvel",
-      "titolo": "Avengers Doomsday, Doom ha sconfitto Kang? L'elmo distrutto del villain svela un possibile retroscena Marvel",
-      "sommario": "Un elmo distrutto fa pensare alla fine di Kang, ma Jonathan Majors lascia aperti nuovi interrogativi sul futuro del villain Marvel.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-30T10:02:56.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzNjJcL0F2ZW5nZXJzLURvb21zZGF5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=4c496c120450a083b8febe52c43179a128e6ab8f4c5469286e7241cfb119d3a1",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 4.800000000000001,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.705Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1529,6 +1634,18 @@
           "profilo": null,
           "trend": true,
           "anno": "2027"
+        },
+        {
+          "nome": "Robert Eggers",
+          "tipo": "regista",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg",
+          "trend": false,
+          "anno": null
         }
       ],
       "soggetto": "Werwulf",
@@ -1636,28 +1753,6 @@
       "fotoCercata": true
     },
     {
-      "link": "https://movieplayer.it/news/rai-3-cancella-nino-18-giorni-docufilm-nino-dangelo_172663/",
-      "titolo": "Rai 3 cancella Nino. 18 giorni, il docufilm su Nino D'Angelo dopo l'attacco a Cuba",
-      "sommario": "Nino D'Angelo annuncia lo stop alla messa in onda del documentario firmato da suo figlio Tony, inizialmente previsto per il 28 dicembre. Cambia il palinsesto di Rai 3: ecco cosa vedremo al suo posto. Salta la messa in onda di Nino. 18 giorni, il documentario che Toni D'Angelo ha dedicato al padre Nino. Il film, atteso ",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-28T17:18:33.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/nino-dangelo_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 4.5,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T20:18:09.036Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.cineblog.it/post/you-can-see-everything-cinema-gennaio-2027",
       "titolo": "You Can See Everything torna al cinema a gennaio",
       "sommario": "You Can See Everything torna al cinema dal 21 gennaio al 2 febbraio 2027. Il documentario di Fielder e Oppenheim riprogrammato dopo il successo di 21.400 spettatori.",
@@ -1752,140 +1847,164 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.badtaste.it/articoli/tom-cruise-vola-in-top-10-su-netflix-tra-adrenalina-e-nostalgia-torna-una-leggenda-del-cinema",
-      "titolo": "Tom Cruise vola in Top 10 su Netflix: tra adrenalina e nostalgia, torna una leggenda del cinema",
-      "sommario": "Tom Cruise torna nei panni di Maverick tra giovani piloti, una missione estrema e vecchi legami destinati a riemergere.",
-      "fonte": "BadTaste",
+      "link": "https://movieplayer.it/news/avengers-doomsday-fratelli-russo-scena-post-credit-secret-wars_172667/",
+      "titolo": "Avengers: Doomsday, i fratelli Russo spiegano la scena post-credit: \"Secret Wars sarà del tutto inaspettato\"",
+      "sommario": "Joe Russo ha svelato le ragioni dietro la singolare apparizione di alcune creature nella scena dopo i titoli di coda di Avengers: Doomsday, anticipando la svolta fantasy del prossimo capitolo del MCU. Difficilmente gli spettatori di Avengers: Doomsday avrebbero potuto immaginare una sequenza dopo i titoli di coda del k",
+      "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-30T10:12:34.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NDZcL1VuYS1zY2VuYS1kaS1Ub3AtR3VuLU1hdmVyaWNrLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=c1fe6bcb534d675db6aba66f63995dc4e2ce634837d5823573f8df154e6b1f21",
+      "data": "2026-12-29T10:00:35.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/08/xft2760_comp_ilm_v00081027_jpeg_1280x720_q85.jpg",
       "categorie": [],
       "soggetti": [
         {
-          "nome": "Tom Cruise",
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 4,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T13:26:19.674Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/su-prime-video-arriva-lerede-di-die-hard-jason-statham-una-cospirazione-e-un-bagno-di-sangue",
+      "titolo": "Su Prime Video arriva l'erede di Die Hard: Jason Statham, una cospirazione e un bagno di sangue",
+      "sommario": "Jason Statham affronta una cospirazione mortale a bordo di un mercantile: un thriller d'azione tra inseguimenti e tradimenti.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T10:55:10.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NTBcL1VuYS1zY2VuYS1kaS1NdXRpbnktLS1JbnZlcnRpLWxhLXJvdHRhLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=d76df72f9ae5a03e1fc07254ea33a94c4093cf57d02e2b684ca827f3dcbd8935",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Jason Statham",
           "tipo": "attore",
           "inTitolo": true,
           "filmId": null,
           "tmdbId": null,
           "backdrop": null,
           "poster": null,
-          "profilo": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
+          "profilo": "/8l6lmrmKFDvhDjMJPj6tBpJdhaA.jpg",
           "trend": false,
           "anno": null
         }
       ],
-      "soggetto": "Tom Cruise",
+      "soggetto": "Jason Statham",
       "soggettoTipo": "attore",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 4.2,
+      "rilievo": 3.8,
       "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.703Z",
+      "vistoIl": "2026-12-30T12:37:53.699Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
     {
-      "link": "https://www.badtaste.it/articoli/poveri-noi-dove-e-stato-girato-il-film-con-paolo-ruffini-dal-lusso-di-potenza-al-sottoscala-di-abriola",
-      "titolo": "Poveri noi, dove è stato girato il film con Paolo Ruffini: dal lusso di Potenza al sottoscala di Abriola",
-      "sommario": "Poveri noi, dove è stato girato il film con Paolo Ruffini? Da Potenza ad Abriola, tutte le location della commedia in Basilicata.",
+      "link": "https://www.badtaste.it/articoli/sonic-4-jim-carrey-vende-la-sua-mega-villa-alle-hawaii-per-soli-30-milioni",
+      "titolo": "Sonic 4, Jim Carrey vende la sua mega villa alle Hawaii per soli 30 milioni",
+      "sommario": "Jim Carrey ha venduto per 30 milioni di dollari la villa di Maui dove dipingeva e scriveva, comprata nel 2016 per 16,5 milioni. Pochi mesi dopo le nozze con Min Ah.",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-30T18:00:56.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NDFcL1BvdmVyaS1ub2ktLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=e3ee84c697f6289d0bc2c501a1c9da023ca1838a99c16bb26fd0394a46c6d47d",
+      "data": "2026-12-30T10:35:07.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDIxXC8wNVwvamltLWNhcnJleS1zb25pYy5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=4e09dc64003d04cbd856f1b4c99f2afecc7f996fda2919f781fac8cb8bf7d228",
       "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Jim Carrey",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/y3U9QfPN6sJaGl6l68xjwWj28ig.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Jim Carrey",
+      "soggettoTipo": "attore",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 3.7,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T01:55:01.902Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/3-migliori-giochi-tartarughe-ninja-cowabunga-assicurato-perle-918672.html",
+      "titolo": "I 3 migliori giochi sulle Tartarughe Ninja: cowabunga assicurato con queste perle",
+      "sommario": "I mitici eroi mutanti sono stato protagonisti di tanti titoli memorabili nel corso degli anni: questi in particolare meritano le vostre attenzioni. Figure iconiche della cultura pop tra fumetti, film e serie animate, le mitiche Tartarughe Ninja hanno avuto un ruolo di primo piano anche in ambito videoludico grazie a un",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-31T08:54:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/i-3-migliori-giochi-tartarughe-ninja-cowabunga-assicurato-perle-v4-918672-800x600.webp",
+      "categorie": [
+        "Teenage Mutant Ninja Turtles Shredder's Revenge"
+      ],
       "soggetti": [],
       "soggetto": null,
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 3.8,
+      "rilievo": 3.6,
       "riprese": 0,
-      "vistoIl": "2026-12-30T19:41:51.002Z",
+      "vistoIl": "2026-12-31T12:55:04.970Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
     },
     {
-      "link": "https://www.screenweek.it/peter-farrelly-e-un-protagonista-sconosciuto-perche-serviva-esattamente-questo-per-raccontare-quella-storia/",
-      "titolo": "Peter Farrelly e un protagonista sconosciuto: perché serviva esattamente questo per raccontare quella storia",
-      "sommario": "Il cinema di Peter Farrelly, l'insolito provino di Anthony Ippolito e la sfida di raccontare Sylvester Stallone prima che diventasse un'icona del cinema mondiale.",
-      "fonte": "ScreenWeek",
+      "link": "https://www.badtaste.it/articoli/alice-in-wonderland-le-differenze-tra-film-e-libro-come-tim-burton-ha-reinventato-la-storia-di-lewis-carroll",
+      "titolo": "Alice in Wonderland, le differenze tra film e libro: come Tim Burton ha reinventato la storia di Lewis Carroll",
+      "sommario": "Alice in Wonderland, tutte le differenze tra il film di Tim Burton e il libro di Lewis Carroll: dal ruolo di Johnny Depp al finale inedito.",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-30T08:50:12.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/FwoUtv_I-PLAY-ROCKY-COVER-02.jpg",
-      "categorie": [
-        "Cinema"
-      ],
+      "data": "2026-12-30T19:00:00.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC9sZWdhY3lcL3NpdGVzXC8xXC8yMDE0XC8wOFwvYWxpY2UtaW4td29uZGVybGFuZC1iYW5uZXIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=68ee2848c44883588c3d22716de2a3f466de43e28f8f836f7f6fdd84b49cb552",
+      "categorie": [],
       "soggetti": [
         {
-          "nome": "Sylvester Stallone",
+          "nome": "Johnny Depp",
           "tipo": "attore",
           "inTitolo": false,
           "filmId": null,
           "tmdbId": null,
           "backdrop": null,
           "poster": null,
-          "profilo": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
+          "profilo": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg",
           "trend": false,
           "anno": null
         }
       ],
-      "soggetto": "Sylvester Stallone",
+      "soggetto": "Johnny Depp",
       "soggettoTipo": "attore",
       "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 3.3,
+      "rilievo": 3.4000000000000004,
       "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.652Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.cineblog.it/post/bentornati-sud-box-office-natale",
-      "titolo": "Bentornati al Sud batte gli Avengers: la commedia italiana domina il box office di Natale",
-      "sommario": "Bentornati al Sud batte Avengers e Jumanji al box office natalizio 2026, incassando oltre 2 milioni di euro il 25 dicembre con la commedia italiana.",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-29T18:07:49.000Z",
-      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/a05673d1cbf947de98f9ffc80ed4e1ca.webp",
-      "categorie": [
-        "Box Office"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.3,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T02:11:36.823Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/su-prime-video-la-ricerca-della-felicita-in-versione-italiana-resilienza-e-unamicizia-che-resiste-a-tutto",
-      "titolo": "Su Prime Video, La ricerca della felicità in versione italiana: resilienza e un'amicizia che resiste a tutto",
-      "sommario": "Due amici, le Alpi e un legame che resiste al tempo: Luca Marinelli e Alessandro Borghi nel film premiato a Cannes e ai David di Donatello.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-30T11:07:20.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NTFcL1VuYS1zY2VuYS1kaS1MZS1vdHRvLW1vbnRhZ25lLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=e21c9da7eb622410bb7a8dd56741297b830efc422329cbd02f5c0f4833bf88fa",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.3,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.698Z",
+      "vistoIl": "2026-12-30T19:41:50.999Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -1940,144 +2059,104 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.screenweek.it/follemente-capitolo-ii-il-teaser-trailer-del-film-di-paolo-genovese/",
-      "titolo": "FolleMente: Capitolo II, il teaser trailer del film di Paolo Genovese",
-      "sommario": "",
-      "fonte": "ScreenWeek",
+      "link": "https://movieplayer.it/news/alan-ritchson-chris-hemsworth-thor-star-reacher-indiscrezioni_172668/",
+      "titolo": "Alan Ritchson sostituirà Chris Hemsworth nei panni di Thor? La star di Reacher alimenta le indiscrezioni",
+      "sommario": "Alan Ritchson ha condiviso sui social un'immagine che lo ritrae nelle vesti del Dio del Tuono, suscitando l'entusiasmo dei fan Marvel e alimentando le speculazioni sul futuro del personaggio nel MCU. Il futuro di Thor rappresenta uno degli interrogativi più interessanti legati alla riorganizzazione del Marvel Cinematic",
+      "fonte": "MoviePlayer",
       "lingua": "it",
-      "data": "2026-12-24T10:32:23.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/YsKwV2YvinY.jpg",
-      "categorie": [
-        "Trailer & Video"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T12:12:13.310Z",
-      "it": {
-        "titolo": "‘FolleMente: Capitolo II’, il teaser trailer del film di Paolo Genovese",
-        "sommario": "Online il teaser trailer del sequel diretto da Paolo Genovese.",
-        "perche": "Un primo sguardo al sequel diretto da Genovese."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/altro-che-van-gogh-su-netflix-il-nuovo-film-su-una-storia-vera-tra-immagini-rare-e-testimonianze-inedite",
-      "titolo": "Altro che Van Gogh: su Netflix, il nuovo film su una storia vera, tra immagini rare e testimonianze inedite",
-      "sommario": "Un documentario su Netflix ripercorre la vita di Basquiat attraverso i ricordi delle sorelle, immagini rare e testimonianze inedite.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-30T10:45:09.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NDhcL1VuYS1zY2VuYS1kaS1KZWFuLU1pY2hhZWwtQmFzcXVpYXQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=bf3deae16a43537a45cccf4e3d7e7132007c32af7332568c447fdc09ded3e5f9",
+      "data": "2026-12-29T11:00:26.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/29/alan-ritchson_jpg_1280x720_q85.jpg",
       "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 3.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.701Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/horror-2026-titoli-terrorizzato-davvero-anno-919038.html",
-      "titolo": "Horror 2026: quali sono i titoli che hanno terrorizzato davvero quest'anno?",
-      "sommario": "Dal ritorno delle saghe celebri alle idee indipendenti, il 2026 offre un panorama horror ricco di generi, atmosfere e sperimentazioni. Il 2026 è stato generoso con gli appassionati di horror . Accanto ai ritorni più attesi sono arrivate produzioni indipendenti piene di idee, capaci di spaziare dall’ orrore psicologico ",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-29T17:22:00.000Z",
-      "immagine": "https://images.everyeye.it/img-notizie/horror-2026-titoli-terrorizzato-davvero-quest-anno-v4-919038-800x600.webp",
-      "categorie": [
-        "Resident Evil Requiem"
-      ],
       "soggetti": [
         {
-          "nome": "Resident Evil",
-          "tipo": "film",
-          "inTitolo": false,
-          "filmId": "cs-68600",
-          "tmdbId": 1423191,
-          "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
-          "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Resident Evil",
-      "soggettoTipo": "film",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 3.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-29T17:31:08.174Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/un-professore-4-alessandro-gassmann-annuncia-quando-tornera-sul-set-e-lascia-un-indizio-sul-futuro-di-dante",
-      "titolo": "Un Professore 4, Alessandro Gassmann annuncia quando tornerà sul set e lascia un indizio sul futuro di Dante",
-      "sommario": "Alessandro Gassmann conferma quando inizieranno le riprese di Un Professore 4 e mostra un dettaglio del copione. Cosa sappiamo sul cast e sulle nuove puntate.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-30T08:30:45.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0MzlcL0FsZXNzYW5kcm8tR3Jhc3NtYW4taW4tVW4tUHJvZmVzc29yZS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=04dabf28564fffb994f50cc8b2001142d11228f4334c12edf50ce5838d32864d",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 3.2,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T12:37:53.706Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.cineblog.it/post/clint-eastwood-ultimo-cowboy-dubitare",
-      "titolo": "Clint Eastwood, l’ultimo cowboy che ha imparato a dubitare di sé",
-      "sommario": "È scomparso il 22 dicembre 2026. Profilo critico dell'attore e regista che ha smontato il mito del western americano attraverso capolavori come…",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-29T22:32:57.000Z",
-      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/7d5c2c51555f4936a60b471faf2b8ca8.webp",
-      "categorie": [
-        "Notizie"
-      ],
-      "soggetti": [
-        {
-          "nome": "Clint Eastwood",
+          "nome": "Alan Ritchson",
           "tipo": "attore",
           "inTitolo": true,
           "filmId": null,
           "tmdbId": null,
           "backdrop": null,
           "poster": null,
-          "profilo": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
+          "profilo": "/92YNEEpCyugkTzPprJwZpvVtvuK.jpg",
+          "trend": false,
+          "anno": null
+        },
+        {
+          "nome": "Chris Hemsworth",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
           "trend": false,
           "anno": null
         }
       ],
-      "soggetto": "Clint Eastwood",
+      "soggetto": "Alan Ritchson",
       "soggettoTipo": "attore",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 3.1,
+      "rilievo": 3,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T13:26:19.673Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/avengers-doomsday-frena-box-office-incassi-in-calo-seconda-settimana_172659/",
+      "titolo": "Avengers: Doomsday frena al box office con incassi in calo del 68% nella seconda settimana",
+      "sommario": "Dopo un esordio da record, il nuovo kolossal dei Marvel Studios rallenta la sua corsa al botteghino, mettendo in discussione le ambiziose previsioni della vigilia. L'ottimo debutto di Avengers: Doomsday aveva fatto sognare in grande i Marvel Studios, che speravano ardentemente in un nuovo record al botteghino mondiale.",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T15:10:00.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/avengers_doomsday_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 3,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T20:18:09.038Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": "https://movieplayer.net-cdn.it/t/images/2026/12/28/avengers_doomsday_jpg_1280x720_q85.jpg",
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.cineblog.it/post/bentornati-sud-box-office-natale",
+      "titolo": "Bentornati al Sud batte gli Avengers: la commedia italiana domina il box office di Natale",
+      "sommario": "Bentornati al Sud batte Avengers e Jumanji al box office natalizio 2026, incassando oltre 2 milioni di euro il 25 dicembre con la commedia italiana.",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-29T18:07:49.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/a05673d1cbf947de98f9ffc80ed4e1ca.webp",
+      "categorie": [
+        "Box Office"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2.9,
       "riprese": 0,
       "vistoIl": "2026-12-30T02:11:36.823Z",
       "it": null,
@@ -2114,42 +2193,319 @@
       "fotoCercata": true
     },
     {
-      "link": "https://www.screenweek.it/iron-man-4-cose-questa-storia-di-un-nuovo-film-con-robert-downey-jr/",
-      "titolo": "Iron Man 4, cos'è questa storia di un nuovo film con Robert Downey Jr.",
-      "sommario": "Negli USA c'è chi dà la cosa per certa...",
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-doom-ha-sconfitto-kang-lelmo-distrutto-del-villain-svela-un-possibile-retroscena-marvel",
+      "titolo": "Avengers Doomsday, Doom ha sconfitto Kang? L'elmo distrutto del villain svela un possibile retroscena Marvel",
+      "sommario": "Un elmo distrutto fa pensare alla fine di Kang, ma Jonathan Majors lascia aperti nuovi interrogativi sul futuro del villain Marvel.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T10:02:56.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzNjJcL0F2ZW5nZXJzLURvb21zZGF5LmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=4c496c120450a083b8febe52c43179a128e6ab8f4c5469286e7241cfb119d3a1",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Avengers: Doomsday",
+          "tipo": "film",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": 1003596,
+          "backdrop": "/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Avengers: Doomsday",
+      "soggettoTipo": "film",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 2.8000000000000007,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T12:37:53.705Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://movieplayer.it/news/rai-3-cancella-nino-18-giorni-docufilm-nino-dangelo_172663/",
+      "titolo": "Rai 3 cancella Nino. 18 giorni, il docufilm su Nino D'Angelo dopo l'attacco a Cuba",
+      "sommario": "Nino D'Angelo annuncia lo stop alla messa in onda del documentario firmato da suo figlio Tony, inizialmente previsto per il 28 dicembre. Cambia il palinsesto di Rai 3: ecco cosa vedremo al suo posto. Salta la messa in onda di Nino. 18 giorni, il documentario che Toni D'Angelo ha dedicato al padre Nino. Il film, atteso ",
+      "fonte": "MoviePlayer",
+      "lingua": "it",
+      "data": "2026-12-28T17:18:33.000Z",
+      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/28/nino-dangelo_jpg_1280x720_q85.jpg",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2.5,
+      "riprese": 0,
+      "vistoIl": "2026-12-28T20:18:09.036Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.screenweek.it/peter-farrelly-e-un-protagonista-sconosciuto-perche-serviva-esattamente-questo-per-raccontare-quella-storia/",
+      "titolo": "Peter Farrelly e un protagonista sconosciuto: perché serviva esattamente questo per raccontare quella storia",
+      "sommario": "Il cinema di Peter Farrelly, l'insolito provino di Anthony Ippolito e la sfida di raccontare Sylvester Stallone prima che diventasse un'icona del cinema mondiale.",
       "fonte": "ScreenWeek",
       "lingua": "it",
-      "data": "2026-12-24T08:46:46.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/6tqArK_ironman3_tonystark-copia.jpg",
+      "data": "2026-12-30T08:50:12.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/FwoUtv_I-PLAY-ROCKY-COVER-02.jpg",
       "categorie": [
-        "Cinema",
-        "Ultime News"
+        "Cinema"
       ],
       "soggetti": [
         {
-          "nome": "Robert Downey Jr.",
+          "nome": "Sylvester Stallone",
+          "tipo": "attore",
+          "inTitolo": false,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/Aprx4oBGwdTPHqlfcYbjWlCK3aI.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Sylvester Stallone",
+      "soggettoTipo": "attore",
+      "sezione": "approfondimento",
+      "prevendite": false,
+      "rilievo": 2.4,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T12:37:53.652Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/clint-eastwood-ultimo-cowboy-dubitare",
+      "titolo": "Clint Eastwood, l’ultimo cowboy che ha imparato a dubitare di sé",
+      "sommario": "È scomparso il 22 dicembre 2026. Profilo critico dell'attore e regista che ha smontato il mito del western americano attraverso capolavori come…",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-29T22:32:57.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/7d5c2c51555f4936a60b471faf2b8ca8.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [
+        {
+          "nome": "Clint Eastwood",
           "tipo": "attore",
           "inTitolo": true,
           "filmId": null,
           "tmdbId": null,
           "backdrop": null,
           "poster": null,
-          "profilo": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+          "profilo": "/8TwdCfeOZH7ucRlfLZ6wObxa7cO.jpg",
           "trend": false,
           "anno": null
         }
       ],
-      "soggetto": "Robert Downey Jr.",
+      "soggetto": "Clint Eastwood",
       "soggettoTipo": "attore",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.7,
+      "rilievo": 2.4,
       "riprese": 0,
-      "vistoIl": "2026-12-29T17:31:08.170Z",
+      "vistoIl": "2026-12-30T02:11:36.823Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": true
+    },
+    {
+      "link": "https://www.cineblog.it/post/made-in-abyss-awakening-mystery-cinema",
+      "titolo": "Made in Abyss: Awakening Mystery arriva nei cinema italiani l’11 febbraio 2027",
+      "sommario": "L'attesa per i fan italiani di Made in Abyss sta per finire: Made in Abyss: Awakening Mystery arriverà nei cinema italiani dall' 11 al 17 febbraio…",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-31T04:35:24.000Z",
+      "immagine": "https://tvblog.fsn1.your-objectstorage.com/2026/12/98a72b3d5b464485bb404e5c161fb25a.webp",
+      "categorie": [
+        "Notizie"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-31T12:55:04.993Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/tom-cruise-vola-in-top-10-su-netflix-tra-adrenalina-e-nostalgia-torna-una-leggenda-del-cinema",
+      "titolo": "Tom Cruise vola in Top 10 su Netflix: tra adrenalina e nostalgia, torna una leggenda del cinema",
+      "sommario": "Tom Cruise torna nei panni di Maverick tra giovani piloti, una missione estrema e vecchi legami destinati a riemergere.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T10:12:34.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NDZcL1VuYS1zY2VuYS1kaS1Ub3AtR3VuLU1hdmVyaWNrLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=c1fe6bcb534d675db6aba66f63995dc4e2ce634837d5823573f8df154e6b1f21",
+      "categorie": [],
+      "soggetti": [
+        {
+          "nome": "Tom Cruise",
+          "tipo": "attore",
+          "inTitolo": true,
+          "filmId": null,
+          "tmdbId": null,
+          "backdrop": null,
+          "poster": null,
+          "profilo": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg",
+          "trend": false,
+          "anno": null
+        }
+      ],
+      "soggetto": "Tom Cruise",
+      "soggettoTipo": "attore",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 2.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T12:37:53.703Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/poveri-noi-dove-e-stato-girato-il-film-con-paolo-ruffini-dal-lusso-di-potenza-al-sottoscala-di-abriola",
+      "titolo": "Poveri noi, dove è stato girato il film con Paolo Ruffini: dal lusso di Potenza al sottoscala di Abriola",
+      "sommario": "Poveri noi, dove è stato girato il film con Paolo Ruffini? Da Potenza ad Abriola, tutte le location della commedia in Basilicata.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T18:00:56.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NDFcL1BvdmVyaS1ub2ktLmpwZWciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=e3ee84c697f6289d0bc2c501a1c9da023ca1838a99c16bb26fd0394a46c6d47d",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.7999999999999998,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T19:41:51.002Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/su-prime-video-la-ricerca-della-felicita-in-versione-italiana-resilienza-e-unamicizia-che-resiste-a-tutto",
+      "titolo": "Su Prime Video, La ricerca della felicità in versione italiana: resilienza e un'amicizia che resiste a tutto",
+      "sommario": "Due amici, le Alpi e un legame che resiste al tempo: Luca Marinelli e Alessandro Borghi nel film premiato a Cannes e ai David di Donatello.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T11:07:20.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NTFcL1VuYS1zY2VuYS1kaS1MZS1vdHRvLW1vbnRhZ25lLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMH19fQ==?signature=e21c9da7eb622410bb7a8dd56741297b830efc422329cbd02f5c0f4833bf88fa",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.2999999999999998,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T12:37:53.698Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/altro-che-van-gogh-su-netflix-il-nuovo-film-su-una-storia-vera-tra-immagini-rare-e-testimonianze-inedite",
+      "titolo": "Altro che Van Gogh: su Netflix, il nuovo film su una storia vera, tra immagini rare e testimonianze inedite",
+      "sommario": "Un documentario su Netflix ripercorre la vita di Basquiat attraverso i ricordi delle sorelle, immagini rare e testimonianze inedite.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T10:45:09.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0NDhcL1VuYS1zY2VuYS1kaS1KZWFuLU1pY2hhZWwtQmFzcXVpYXQuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=bf3deae16a43537a45cccf4e3d7e7132007c32af7332568c447fdc09ded3e5f9",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "notizia",
+      "prevendite": false,
+      "rilievo": 1.2000000000000002,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T12:37:53.701Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/horror-2026-titoli-terrorizzato-davvero-anno-919038.html",
+      "titolo": "Horror 2026: quali sono i titoli che hanno terrorizzato davvero quest'anno?",
+      "sommario": "Dal ritorno delle saghe celebri alle idee indipendenti, il 2026 offre un panorama horror ricco di generi, atmosfere e sperimentazioni. Il 2026 è stato generoso con gli appassionati di horror . Accanto ai ritorni più attesi sono arrivate produzioni indipendenti piene di idee, capaci di spaziare dall’ orrore psicologico ",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2026-12-29T17:22:00.000Z",
+      "immagine": "https://images.everyeye.it/img-notizie/horror-2026-titoli-terrorizzato-davvero-quest-anno-v4-919038-800x600.webp",
+      "categorie": [
+        "Resident Evil Requiem"
+      ],
+      "soggetti": [
+        {
+          "nome": "Resident Evil",
+          "tipo": "film",
+          "inTitolo": false,
+          "filmId": "cs-68600",
+          "tmdbId": 1423191,
+          "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+          "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
+          "profilo": null,
+          "trend": true,
+          "anno": "2026"
+        }
+      ],
+      "soggetto": "Resident Evil",
+      "soggettoTipo": "film",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 1.2000000000000002,
+      "riprese": 0,
+      "vistoIl": "2026-12-29T17:31:08.174Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/un-professore-4-alessandro-gassmann-annuncia-quando-tornera-sul-set-e-lascia-un-indizio-sul-futuro-di-dante",
+      "titolo": "Un Professore 4, Alessandro Gassmann annuncia quando tornerà sul set e lascia un indizio sul futuro di Dante",
+      "sommario": "Alessandro Gassmann conferma quando inizieranno le riprese di Un Professore 4 e mostra un dettaglio del copione. Cosa sappiamo sul cast e sulle nuove puntate.",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-30T08:30:45.000Z",
+      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTA0MzlcL0FsZXNzYW5kcm8tR3Jhc3NtYW4taW4tVW4tUHJvZmVzc29yZS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjEyMDB9fX0=?signature=04dabf28564fffb994f50cc8b2001142d11228f4334c12edf50ce5838d32864d",
+      "categorie": [],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 1.2000000000000002,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T12:37:53.706Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": false
     },
     {
       "link": "https://www.everyeye.it/notizie/resident-evil-leon-chris-invecchiano-capcom-punta-personaggi-918965.html",
@@ -2180,13 +2536,37 @@
       "soggettoTipo": "film",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 2.4000000000000004,
+      "rilievo": 0.40000000000000036,
       "riprese": 0,
       "vistoIl": "2026-12-29T13:26:19.628Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
+    },
+    {
+      "link": "https://www.screenweek.it/i-film-piu-attesi-del-2027/",
+      "titolo": "I film più attesi del 2027",
+      "sommario": "Da Il nipote del mago ad Avengers: Secret Wars e Il Signore degli Anelli, passando per Shrek 5, il nuovo Superman e molto altro, ecco le uscite cinematografiche più attese dell'anno.",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-29T18:32:35.000Z",
+      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/Lft9xz_film-attesi-2027-copertina.jpg",
+      "categorie": [
+        "Cinema"
+      ],
+      "soggetti": [],
+      "soggetto": null,
+      "soggettoTipo": "nessuno",
+      "sezione": "curiosita",
+      "prevendite": false,
+      "rilievo": 0.2,
+      "riprese": 0,
+      "vistoIl": "2026-12-30T02:11:36.784Z",
+      "it": null,
+      "curato": false,
+      "immagineGrande": null,
+      "fotoCercata": true
     },
     {
       "link": "https://movieplayer.it/news/avengers-doomsday-destino-bisogno-scarlet-witch-nonostante-cuore-mondo_172657/",
@@ -2227,7 +2607,7 @@
       "soggettoTipo": "film",
       "sezione": "approfondimento",
       "prevendite": false,
-      "rilievo": 2,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-28T13:58:45.747Z",
       "it": null,
@@ -2249,7 +2629,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 1.5,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-29T13:26:19.675Z",
       "it": null,
@@ -2273,7 +2653,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "curiosita",
       "prevendite": false,
-      "rilievo": 1.2000000000000002,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-29T17:31:08.176Z",
       "it": null,
@@ -2297,37 +2677,13 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 1,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-29T17:31:08.181Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
       "fotoCercata": false
-    },
-    {
-      "link": "https://www.screenweek.it/i-film-piu-attesi-del-2027/",
-      "titolo": "I film più attesi del 2027",
-      "sommario": "Da Il nipote del mago ad Avengers: Secret Wars e Il Signore degli Anelli, passando per Shrek 5, il nuovo Superman e molto altro, ecco le uscite cinematografiche più attese dell'anno.",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-29T18:32:35.000Z",
-      "immagine": "https://static.screenweek.it/wp-content/uploads/2026/12/Lft9xz_film-attesi-2027-copertina.jpg",
-      "categorie": [
-        "Cinema"
-      ],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "curiosita",
-      "prevendite": false,
-      "rilievo": 0.6,
-      "riprese": 0,
-      "vistoIl": "2026-12-30T02:11:36.784Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": true
     },
     {
       "link": "https://www.badtaste.it/articoli/il-club-dell1-francesco-vince-98mila-euro-con-una-lettera-e-spiazza-michelle-hunziker",
@@ -2343,7 +2699,7 @@
       "soggettoTipo": "nessuno",
       "sezione": "notizia",
       "prevendite": false,
-      "rilievo": 0.5999999999999996,
+      "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-29T17:31:08.196Z",
       "it": null,
@@ -3745,45 +4101,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://movieplayer.it/news/avengers-spider-man-cinema-anno-raggiunge-importante-traguardo_172621/",
-      "titolo": "Il box office nel 2026 raggiunge un importante traguardo, tra Avengers e Spider-Man",
-      "sommario": "Per la prima volta dal 2019, il botteghino nordamericano ha superato la soglia dei 10 miliardi di dollari. A trainare la ripresa non sono stati soltanto i grandi franchise, ma anche il cinema indipendente e gli spettatori della Generazione Z. Due Avengers, due Spider-Man e sette anni di distanza. Il 2026 ha riportato l",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-24T11:00:55.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2024/07/28/robert-downey-jr-dr-doom_HmsvAAF_jpeg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Spider-Man: Brand New Day",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-969681",
-          "tmdbId": 969681,
-          "backdrop": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-          "poster": "/1GI1iyqqsaykl7LNKVwHLiorDhE.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Spider-Man: Brand New Day",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T12:12:13.365Z",
-      "it": {
-        "titolo": "Il box office nordamericano 2026 supera i 10 miliardi per la prima volta dal 2019",
-        "sommario": "A trainare la ripresa sono grandi franchise, cinema indipendente e giovani spettatori della Generazione Z.",
-        "perche": "Il dato dice che il cinema in sala sta tornando a pesare."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.slashfilm.com/2352491/box-office-flops-streaming-hits/",
       "titolo": "15 Box Office Flops That Became Streaming Hits",
       "sommario": "Studios want movies released in theaters to bring home the bank, but all of these movies flopped at the box office before becoming hits on streaming platforms.",
@@ -4187,50 +4504,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
-      "titolo": "Clint Eastwood Remembered by Leonardo DiCaprio, Morgan Freeman, Hilary Swank and More: “A Legend and an Absolute Original”",
-      "sommario": "The prolific actor and four-time Oscar-winning director died Tuesday.",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2026-12-24T04:08:21.000Z",
-      "immagine": "https://www.hollywoodreporter.com/wp-content/uploads/2019/09/gettyimages-459823298-h_2019.jpg?w=1296&h=730&crop=1",
-      "categorie": [
-        "Movie News",
-        "Movies",
-        "Clint Eastwood",
-        "Obituaries"
-      ],
-      "soggetti": [
-        {
-          "nome": "Clint Eastwood",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/tphaDw3WOWetygIxMl5VtBtp5Xh.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Clint Eastwood",
-      "soggettoTipo": "attore",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-28T06:07:26.426Z",
-      "it": {
-        "titolo": "Clint Eastwood è morto: i ricordi di DiCaprio, Morgan Freeman, Hilary Swank",
-        "sommario": "L’attore e regista, quattro volte premio Oscar, è scomparso martedì 22 dicembre. Colleghi e amici ne ricordano l’eredità.",
-        "perche": "Con Eastwood se ne va un autore centrale del cinema americano."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": true
-    },
-    {
       "link": "https://www.badtaste.it/articoli/avengers-doomsday-i-russo-spiegano-la-scena-di-steve-rogers-con-il-martello-di-thor-e-insinuano-un-dubbio",
       "titolo": "Avengers: Doomsday, i Russo spiegano la scena di Steve Rogers con il martello di Thor e insinuano un dubbio",
       "sommario": "I fratelli Russo fanno chiarezza su uno dei momenti più discussi del finale di Avengers: Doomsday, spiegando perché Steve Rogers non riesca più a richiamare Mjolnir.",
@@ -4264,57 +4537,6 @@
         "titolo": "‘Avengers: Doomsday’, i Russo spiegano la scena di Steve Rogers e il martello di Thor",
         "sommario": "I registi chiariscono perché Steve Rogers non riesca a richiamare Mjolnir in uno dei momenti più discussi del finale.",
         "perche": "Chiarimenti d’autore su un passaggio molto dibattuto."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/werwulf-conquista-rotten-tomatoes-robert-eggers-firma-horror-brutale_172622/",
-      "titolo": "Werwulf conquista Rotten Tomatoes: Robert Eggers firma il suo horror più brutale",
-      "sommario": "Le prime recensioni di Werwulf premiano ancora una volta il talento registico di Robert Eggers: il nuovo horror medievale ottiene il 77% di giudizi positivi su Rotten Tomatoes, distinguendosi per una violenza e una cupezza senza precedenti nella filmografia dell'autore. Robert Eggers sembra intenzionato a ritagliarsi u",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-24T12:00:14.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/24/werwulf_jpg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Werwulf",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": "tmdb-1421903",
-          "tmdbId": 1421903,
-          "backdrop": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-          "poster": "/u7qY5rIgQ3tsrD2MLksgbiqs4Ym.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2027"
-        },
-        {
-          "nome": "Robert Eggers",
-          "tipo": "regista",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Werwulf",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T12:12:13.364Z",
-      "it": {
-        "titolo": "Werwulf debutta al 77% su Rotten Tomatoes: il film più brutale di Eggers",
-        "sommario": "Le prime recensioni premiano il nuovo horror medievale, segnato da una violenza e una cupezza maggiori rispetto ai film precedenti.",
-        "perche": "Utile per capire cosa aspettarsi prima di andare in sala."
       },
       "curato": true,
       "immagineGrande": null,
@@ -4370,45 +4592,6 @@
         "titolo": "Werwulf, quattro ore di trucco per Aaron Taylor-Johnson",
         "sommario": "La truccatrice Christine Blundell racconta il lavoro sulla testa protesica e sul busto, pensati per un effetto fisico e viscerale.",
         "perche": "Cinema horror artigianale: effetti pratici al centro del film di Eggers."
-      },
-      "curato": true,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://movieplayer.it/news/avengers-doomsday-joe-russo-replica-recensioni-negative-film-bambini_172619/",
-      "titolo": "Avengers: Doomsday, Joe Russo replica alle recensioni negative: \"Dimenticate che sono film per bambini\"",
-      "sommario": "Di fronte alla fredda accoglienza della critica, Joe Russo ha difeso le scelte narrative di Avengers: Doomsday ricordando la natura dei cinecomic Marvel. Le sue dichiarazioni hanno però alimentato un'ulteriore polemica. Prima il film Marvel più adulto mai realizzato, ora un film destinato soprattutto a risvegliare il b",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-24T10:00:17.000Z",
-      "immagine": "https://movieplayer.net-cdn.it/t/images/2026/12/08/xft2760_comp_ilm_v00081027_jpeg_1280x720_q85.jpg",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T12:12:13.366Z",
-      "it": {
-        "titolo": "Joe Russo risponde alla critica su ‘Doomsday’ ma accende nuove polemiche",
-        "sommario": "Di fronte a recensioni fredde, il regista ricorda la natura dei cinecomic Marvel; le sue parole sono state però criticate a loro volta.",
-        "perche": "Un nuovo capitolo del dibattito sul film Marvel più discusso dell’anno."
       },
       "curato": true,
       "immagineGrande": null,
@@ -4795,41 +4978,6 @@
       "fotoCercata": false
     },
     {
-      "link": "https://www.badtaste.it/articoli/avengers-doomsday-ce-un-joe-russo-che-da-anni-riceve-le-critiche-dei-fan-marvel-per-colpe-non-sue",
-      "titolo": "Avengers: Doomsday, c’è un Joe Russo che da anni riceve le critiche dei fan Marvel per colpe non sue",
-      "sommario": "Le critiche rivolte ad Avengers: Doomsday hanno travolto sui social uno sceneggiatore che da anni deve fare i conti con la sua omonimia con Joe Russo.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-24T08:15:16.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMjhcL0FudGhvbnktUnVzc28tZS1Kb2UtUnVzc28uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=1e6c8e977a15c68fe699e25b24e6ef52631c34d1487f6d5c0c8d4ea8a26443fe",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Avengers: Doomsday",
-          "tipo": "film",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": 1003596,
-          "backdrop": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "poster": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
-          "profilo": null,
-          "trend": true,
-          "anno": "2026"
-        }
-      ],
-      "soggetto": "Avengers: Doomsday",
-      "soggettoTipo": "film",
-      "sezione": "notizia",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T12:12:13.352Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
       "link": "https://www.badtaste.it/articoli/una-lettera-un-gufo-e-un-sogno-mai-dimenticato-la-nuova-serie-che-riapre-finalmente-le-porte-alla-magia",
       "titolo": "Una lettera, un gufo e un sogno mai dimenticato: la nuova serie che riapre finalmente le porte alla magia",
       "sommario": "Harry Potter debutta su HBO Max il 25 dicembre 2026: il nuovo cast e la prima stagione dedicata alle origini della saga.",
@@ -4846,41 +4994,6 @@
       "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-25T11:59:05.830Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/clint-eastwood-la-causa-della-morte-e-le-parole-della-figlia-che-oggi-assumono-un-altro-significato",
-      "titolo": "Clint Eastwood, la causa della morte e le parole della figlia che oggi assumono un altro significato",
-      "sommario": "Le autorità della contea di Monterey confermano la causa della morte di Clint Eastwood, mentre emergono nuovi dettagli sugli ultimi mesi di vita del regista.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-24T07:45:12.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMjdcL0NsaW50LUVhc3R3b29kLWluLUNyeS1NYWNoby5qcGVnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=2fdd5e0696b29bba016c90ced195899f6f6fec1802fc59ac996e26673cbc35aa",
-      "categorie": [],
-      "soggetti": [
-        {
-          "nome": "Clint Eastwood",
-          "tipo": "attore",
-          "inTitolo": true,
-          "filmId": null,
-          "tmdbId": null,
-          "backdrop": null,
-          "poster": null,
-          "profilo": "/tphaDw3WOWetygIxMl5VtBtp5Xh.jpg",
-          "trend": false,
-          "anno": null
-        }
-      ],
-      "soggetto": "Clint Eastwood",
-      "soggettoTipo": "attore",
-      "sezione": "approfondimento",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T12:12:13.352Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
@@ -5013,28 +5126,6 @@
       "rilievo": 0,
       "riprese": 0,
       "vistoIl": "2026-12-25T01:44:55.481Z",
-      "it": null,
-      "curato": false,
-      "immagineGrande": null,
-      "fotoCercata": false
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/addio-a-gerardo-scala-morto-lattore-di-cosi-parlo-bellavista-aveva-77-anni",
-      "titolo": "Addio a Gerardo Scala, morto l'attore di Così parlò Bellavista: aveva 77 anni",
-      "sommario": "È morto a 77 anni Gerardo Scala, attore, regista e poeta: il Gigino di “Così parlò Bellavista” che mise Maradona accanto a San Gennaro. Oggi i funerali a Gragnano.",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-24T12:50:27.000Z",
-      "immagine": "https://media.badtaste.it/eyJidWNrZXQiOiJyZWFsbHliYWQiLCJrZXkiOiJtZWRpYS1saWJyYXJ5XC80MTAzMzlcL0dlcmFyZG8tU2NhbGEuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjoxMjAwfX19?signature=9d9f3ed1c04a0135b9c15695c5c37d223f769c66abfaaef938e85235b276cb98",
-      "categorie": [],
-      "soggetti": [],
-      "soggetto": null,
-      "soggettoTipo": "nessuno",
-      "sezione": "passato",
-      "prevendite": false,
-      "rilievo": 0,
-      "riprese": 0,
-      "vistoIl": "2026-12-24T16:49:55.718Z",
       "it": null,
       "curato": false,
       "immagineGrande": null,
