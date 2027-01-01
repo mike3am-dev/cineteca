@@ -1,103 +1,6 @@
 {
-  "preparato": "2026-12-31T17:29:57.430Z",
+  "preparato": "2027-01-01T02:06:13.661Z",
   "film": [
-    {
-      "id": "tmdb-621304",
-      "tmdbId": 621304,
-      "imdbId": "tt6779038",
-      "origine": "trailer",
-      "titolo": "Il regno di Orïsha",
-      "titoloOriginale": "Children of Blood and Bone",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-14",
-      "regia": "Gina Prince-Bythewood",
-      "generi": [
-        "Fantasy",
-        "Azione",
-        "Avventura"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 146,
-      "tagline": null,
-      "cast": [
-        "Thuso Mbedu (Zelie)",
-        "Damson Idris (Prince Inan)",
-        "Amandla Stenberg (Princess Amari)",
-        "Tosin Cole (Tzain)",
-        "Viola Davis (Mama Agba)",
-        "Cynthia Erivo (Admiral Kaea)"
-      ],
-      "tramaTmdb": "Nel leggendario regno di Orïsha, dove la magia un tempo scorreva potente, una giovane eroina intraprende un viaggio destinato a cambiare il destino del suo popolo. Determinata a riportare in vita l'antico potere che è stato brutalmente strappato alla sua gente, unirà le forze con il fratello e con il principe e la principessa del regno, sfidando il tirannico sovrano che ha imposto il suo dominio con il ferro e il sangue.",
-      "motivi": [],
-      "impronta": "Il regno di Orïsha|424|Gina Prince-Bythewood"
-    },
-    {
-      "id": "tmdb-1506476",
-      "tmdbId": 1506476,
-      "imdbId": "tt35422726",
-      "origine": "trailer",
-      "titolo": "La terza notte",
-      "titoloOriginale": "La Troisième nuit",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-25",
-      "regia": "Daniel Auteuil",
-      "generi": [
-        "Dramma",
-        "Storia"
-      ],
-      "paesi": [
-        "Francia"
-      ],
-      "durata": 100,
-      "tagline": "Lione 1942. Aveva solo tre notti per salvare i bambini ebrei.",
-      "cast": [
-        "Daniel Auteuil (Alexandre Glasberg)",
-        "Antoine Reinartz (Gilbert Lesage)",
-        "Grégory Gadebois (Lucien Marchais)",
-        "Alicia Dadoun (Eva Fixler)",
-        "Victor Bonnel (Georges Garel)",
-        "Eliott Margueron"
-      ],
-      "tramaTmdb": "Nella Francia occupata dell’agosto 1942, il governo di Vichy ordina una retata di massa di ebrei stranieri. Il giovane funzionario Gilbert Lesage riceve l’incarico di organizzare una commissione di selezione chiamata a decidere il destino degli arrestati, mentre l’abate Alexandre Glasberg, impegnato in attività umanitarie, cerca in ogni modo di salvarli. Intrappolati tra la burocrazia di Vichy e le reti clandestine di solidarietà, i due uomini saranno costretti ad allearsi per sfidare la macchina dello Stato e salvare la vita di centinaia di innocenti.",
-      "motivi": [],
-      "impronta": "La terza notte|558|Daniel Auteuil"
-    },
-    {
-      "id": "tmdb-1124006",
-      "tmdbId": 1124006,
-      "imdbId": "tt27706987",
-      "origine": "trailer",
-      "titolo": "Lords of War",
-      "titoloOriginale": "Lords of War",
-      "anno": "2027",
-      "uscitaItalia": "2027-01-21",
-      "regia": "Andrew Niccol",
-      "generi": [
-        "Crime",
-        "Thriller",
-        "Dramma"
-      ],
-      "paesi": [
-        "Francia",
-        "USA",
-        "Morocco"
-      ],
-      "durata": 106,
-      "tagline": "C'è posto per un solo signore della guerra",
-      "cast": [
-        "Nicolas Cage (Yuri Orlov)",
-        "Bill Skarsgård (Anton)",
-        "Laura Harrier",
-        "Sylvia Hoeks",
-        "Greg Tarzan Davis",
-        "Max Kraus (Mohawk)"
-      ],
-      "tramaTmdb": "Yuri Orlov, il più famoso trafficante d'armi al mondo, scopre di avere un figlio, Anton, che cerca di superare il padre mettendo in piedi un esercito di mercenari per combattere nei conflitti mediorientali che vedono coinvolta l'America, dando così il via a una rivalità tra padre e figlio.",
-      "motivi": [],
-      "impronta": "Lords of War|290|Andrew Niccol"
-    },
     {
       "id": "tmdb-1421903",
       "tmdbId": 1421903,
@@ -163,174 +66,507 @@
       "impronta": "The Beekeeper 2|213|Timo Tjahjanto"
     },
     {
-      "id": "tmdb-424694",
-      "tmdbId": 424694,
-      "imdbId": "tt1727824",
-      "origine": "scoperta",
-      "titolo": "Bohemian Rhapsody",
-      "titoloOriginale": "Bohemian Rhapsody",
-      "anno": "2018",
-      "uscitaItalia": "2018-11-29",
-      "regia": "Bryan Singer",
-      "generi": [
-        "Musica",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 134,
-      "tagline": "L'unica cosa più straordinaria della loro musica è la sua storia.",
-      "cast": [
-        "Rami Malek (Freddie Mercury)",
-        "Gwilym Lee (Brian May)",
-        "Ben Hardy (Roger Taylor)",
-        "Joseph Mazzello (John Deacon)",
-        "Lucy Boynton (Mary Austin)",
-        "Aidan Gillen (John Reid)"
-      ],
-      "tramaTmdb": "Bohemian Rhapsody, il film diretto da Bryan Singer e Dexter Fletcher, è una coinvolgente celebrazione dei Queen, della loro musica e del loro leggendario frontman Freddie Mercury, che sfidò gli stereotipi e infranse le convenzioni, diventando uno degli artisti più amati al mondo. Il film ricostruisce la meteorica ascesa della band attraverso le sue iconiche canzoni e il suo sound rivoluzionario, la sua crisi quasi fatale, man mano che lo stile di vita vita di Mercury andava fuori controllo, e la sua trionfante reunion alla vigilia del Live Aid, quando Mercury, afflitto da una gravissima malatt",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "impronta": "Bohemian Rhapsody|600|Bryan Singer"
-    },
-    {
-      "id": "tmdb-803796",
-      "tmdbId": 803796,
-      "imdbId": "tt14205554",
-      "origine": "scoperta",
-      "titolo": "KPop Demon Hunters",
-      "titoloOriginale": "KPop Demon Hunters",
-      "anno": "2025",
-      "uscitaItalia": "2025-06-20",
-      "regia": "Chris Appelhans",
+      "id": "tmdb-621304",
+      "tmdbId": 621304,
+      "imdbId": "tt6779038",
+      "origine": "trailer",
+      "titolo": "Il regno di Orïsha",
+      "titoloOriginale": "Children of Blood and Bone",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Gina Prince-Bythewood",
       "generi": [
         "Fantasy",
-        "Musica",
-        "Commedia",
-        "Animazione"
+        "Azione",
+        "Avventura"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 96,
-      "tagline": "Cantano. Ballano. Combattono i demoni.",
-      "cast": [
-        "Arden Cho (Rumi (voice))",
-        "May Hong (Mira (voice))",
-        "Ji-young Yoo (Zoey (voice))",
-        "안효섭 (Jinu (voice))",
-        "김윤진 (Celine (voice))",
-        "Ken Jeong (Bobby (voice))"
-      ],
-      "tramaTmdb": "Quando non fanno il tutto esaurito negli stadi, le superstar del K-pop Rumi, Mira e Zoey usano i loro poteri segreti per proteggere i fan da minacce soprannaturali.",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "impronta": "KPop Demon Hunters|164|Chris Appelhans"
-    },
-    {
-      "id": "tmdb-12104",
-      "tmdbId": 12104,
-      "imdbId": "tt0084503",
-      "origine": "scoperta",
-      "titolo": "Pink Floyd: The Wall",
-      "titoloOriginale": "Pink Floyd: The Wall",
-      "anno": "1982",
-      "uscitaItalia": "1982-11-19",
-      "regia": "Alan Parker",
-      "generi": [
-        "Musica",
-        "Dramma"
-      ],
-      "paesi": [
-        "Regno Unito"
-      ],
-      "durata": 95,
+      "durata": 146,
       "tagline": null,
       "cast": [
-        "Bob Geldof (Pink)",
-        "Christine Hargreaves (Pink's Mother)",
-        "James Laurenson (Pink's Father)",
-        "Eleanor David (Pink's Wife)",
-        "Kevin McKeon (Young Pink)",
-        "Bob Hoskins (Rock and Roll Manager)"
+        "Thuso Mbedu (Zelie)",
+        "Damson Idris (Prince Inan)",
+        "Amandla Stenberg (Princess Amari)",
+        "Tosin Cole (Tzain)",
+        "Viola Davis (Mama Agba)",
+        "Cynthia Erivo (Admiral Kaea)"
       ],
-      "tramaTmdb": "In attesa di esibirsi all'ennesimo concerto, Pink, cantante rock tossicodipendente, ripensa agli episodi salienti della sua vita. Un film di guerra trasmesso in tv è l'occasione per questo percorso nella memoria a cavallo fra ricordi e allucinazioni.  Diretto da Alan Parker su sceneggiatura dello stesso Waters, Pink Floyd The Wall non ebbe una genesi facile, e del resto accostare due personalità forti come Parker e Waters non poteva non far nascere qualche contrasto. Menzione speciale agli splendidi disegni di Gerald Scarfe, fumettista britannico, responsabile della scenografia e delle animazi",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "impronta": "Pink Floyd: The Wall|600|Alan Parker"
+      "tramaTmdb": "Nel leggendario regno di Orïsha, dove la magia un tempo scorreva potente, una giovane eroina intraprende un viaggio destinato a cambiare il destino del suo popolo. Determinata a riportare in vita l'antico potere che è stato brutalmente strappato alla sua gente, unirà le forze con il fratello e con il principe e la principessa del regno, sfidando il tirannico sovrano che ha imposto il suo dominio con il ferro e il sangue.",
+      "motivi": [],
+      "impronta": "Il regno di Orïsha|424|Gina Prince-Bythewood"
     },
     {
-      "id": "tmdb-776503",
-      "tmdbId": 776503,
-      "imdbId": "tt10366460",
-      "origine": "scoperta",
-      "titolo": "CODA - I segni del cuore",
-      "titoloOriginale": "CODA",
-      "anno": "2022",
-      "uscitaItalia": "2022-03-31",
-      "regia": "Sian Heder",
+      "id": "tmdb-1422041",
+      "tmdbId": 1422041,
+      "imdbId": "tt35511966",
+      "origine": "trailer",
+      "titolo": "La bola negra",
+      "titoloOriginale": "La bola negra",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-14",
+      "regia": "Javier Ambrossi",
       "generi": [
         "Dramma",
-        "Musica",
-        "Romance"
+        "Guerra"
+      ],
+      "paesi": [
+        "Spagna",
+        "Francia"
+      ],
+      "durata": 159,
+      "tagline": null,
+      "cast": [
+        "Guitarricadelafuente (Sebastián)",
+        "Miguel Bernardeau (Rafael)",
+        "Carlos González (Alberto)",
+        "Milo Quifes (Carlos)",
+        "Lola Dueñas (Teresa)",
+        "Penélope Cruz (Nené Romero)"
+      ],
+      "tramaTmdb": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
+      "motivi": [],
+      "impronta": "La bola negra|173|Javier Ambrossi"
+    },
+    {
+      "id": "tmdb-1506476",
+      "tmdbId": 1506476,
+      "imdbId": "tt35422726",
+      "origine": "trailer",
+      "titolo": "La terza notte",
+      "titoloOriginale": "La Troisième nuit",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-25",
+      "regia": "Daniel Auteuil",
+      "generi": [
+        "Dramma",
+        "Storia"
+      ],
+      "paesi": [
+        "Francia"
+      ],
+      "durata": 100,
+      "tagline": "Lione 1942. Aveva solo tre notti per salvare i bambini ebrei.",
+      "cast": [
+        "Daniel Auteuil (Alexandre Glasberg)",
+        "Antoine Reinartz (Gilbert Lesage)",
+        "Grégory Gadebois (Lucien Marchais)",
+        "Alicia Dadoun (Eva Fixler)",
+        "Victor Bonnel (Georges Garel)",
+        "Eliott Margueron"
+      ],
+      "tramaTmdb": "Nella Francia occupata dell’agosto 1942, il governo di Vichy ordina una retata di massa di ebrei stranieri. Il giovane funzionario Gilbert Lesage riceve l’incarico di organizzare una commissione di selezione chiamata a decidere il destino degli arrestati, mentre l’abate Alexandre Glasberg, impegnato in attività umanitarie, cerca in ogni modo di salvarli. Intrappolati tra la burocrazia di Vichy e le reti clandestine di solidarietà, i due uomini saranno costretti ad allearsi per sfidare la macchina dello Stato e salvare la vita di centinaia di innocenti.",
+      "motivi": [],
+      "impronta": "La terza notte|558|Daniel Auteuil"
+    },
+    {
+      "id": "tmdb-1718816",
+      "tmdbId": 1718816,
+      "imdbId": null,
+      "origine": "trailer",
+      "titolo": "I soliti idioti - L'involuzione della specie",
+      "titoloOriginale": "I soliti idioti - L'involuzione della specie",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-21",
+      "regia": "Enrico Lando",
+      "generi": [
+        "Commedia"
+      ],
+      "paesi": [
+        "Italia"
+      ],
+      "durata": null,
+      "tagline": "300.000 anni di evoluzione hanno portato a questo.",
+      "cast": [
+        "Fabrizio Biggio (Vari personaggi)",
+        "Francesco Mandelli (Vari personaggi)",
+        "Nicola Nocella (Sironi)",
+        "Rocco Tanica (Guardia egizia)",
+        "Giordano De Plano (Sergio er Ganascia / Consigliere)",
+        "Daniela Virgilio (Logopedista)"
+      ],
+      "tramaTmdb": "Dalla Preistoria alle grandi civiltà del passato, i personaggi de I Soliti Idioti cambiano abiti, ruoli e secoli, ma conservano intatti vizi, ossessioni e idiosincrasie: volti familiari immersi ogni volta in mondi completamente nuovi. A tenere insieme questo viaggio c’è il ritorno di Ruggero De Ceglie e Gianluca, padre e figlio nuovamente protagonisti e questa volta alle prese con qualcosa di decisamente più grande di loro: un viaggio nel tempo. È da qui che prende forma un percorso imprevedibile attraverso i secoli, nel quale la storia cambia continuamente scenario mentre una cosa sembra rima",
+      "motivi": [],
+      "impronta": "I soliti idioti - L'involuzione della specie|600|Enrico Lando"
+    },
+    {
+      "id": "tmdb-1124006",
+      "tmdbId": 1124006,
+      "imdbId": "tt27706987",
+      "origine": "trailer",
+      "titolo": "Lords of War",
+      "titoloOriginale": "Lords of War",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-21",
+      "regia": "Andrew Niccol",
+      "generi": [
+        "Crime",
+        "Thriller",
+        "Dramma"
       ],
       "paesi": [
         "Francia",
-        "USA"
+        "USA",
+        "Morocco"
       ],
-      "durata": 111,
-      "tagline": "Ogni famiglia ha il suo linguaggio.",
+      "durata": 106,
+      "tagline": "C'è posto per un solo signore della guerra",
       "cast": [
-        "Emilia Jones (Ruby Rossi)",
-        "Marlee Matlin (Jackie Rossi)",
-        "Troy Kotsur (Frank Rossi)",
-        "Eugenio Derbez (Bernardo Villalobos)",
-        "Ferdia Walsh-Peelo (Miles)",
-        "Daniel Durant (Leo Rossi)"
+        "Nicolas Cage (Yuri Orlov)",
+        "Bill Skarsgård (Anton)",
+        "Laura Harrier",
+        "Sylvia Hoeks",
+        "Greg Tarzan Davis",
+        "Max Kraus (Mohawk)"
       ],
-      "tramaTmdb": "Ruby è l'unica persona udente nella sua famiglia e quando l'attività di pesca famigliare è minacciata, si ritrova combattuta tra perseguire il suo amore per la musica e la sua paura di abbandonare i suoi genitori non udenti.",
-      "motivi": [
-        "musica: tra i più votati"
-      ],
-      "impronta": "CODA - I segni del cuore|224|Sian Heder"
+      "tramaTmdb": "Yuri Orlov, il più famoso trafficante d'armi al mondo, scopre di avere un figlio, Anton, che cerca di superare il padre mettendo in piedi un esercito di mercenari per combattere nei conflitti mediorientali che vedono coinvolta l'America, dando così il via a una rivalità tra padre e figlio.",
+      "motivi": [],
+      "impronta": "Lords of War|290|Andrew Niccol"
     },
     {
-      "id": "tmdb-279",
-      "tmdbId": 279,
-      "imdbId": "tt0086879",
+      "id": "tmdb-1955",
+      "tmdbId": 1955,
+      "imdbId": "tt0080678",
       "origine": "scoperta",
-      "titolo": "Amadeus",
-      "titoloOriginale": "Amadeus",
-      "anno": "1984",
-      "uscitaItalia": "1984-12-12",
-      "regia": "Miloš Forman",
+      "titolo": "The Elephant Man",
+      "titoloOriginale": "The Elephant Man",
+      "anno": "1981",
+      "uscitaItalia": "1981-03-06",
+      "regia": "David Lynch",
       "generi": [
         "Dramma",
-        "Storia",
-        "Musica"
+        "Storia"
+      ],
+      "paesi": [
+        "USA",
+        "Regno Unito"
+      ],
+      "durata": 124,
+      "tagline": "Io non sono un elefante... Io non sono un animale! Sono un essere umano! Un uomo... Un uomo.",
+      "cast": [
+        "Anthony Hopkins (Frederick Treves)",
+        "John Hurt (John Merrick)",
+        "Anne Bancroft (Mrs Kendal)",
+        "John Gielgud (Carr Gomm)",
+        "Wendy Hiller (Mothershead)",
+        "Freddie Jones (Bytes)"
+      ],
+      "tramaTmdb": "Londra, seconda metà dell'Ottocento. A causa di una malattia molto rara, la neurofibromatosi, che gli ha dato sembianze mostruose, il giovane John Merrick viene esposto come \"uomo elefante\" nel baraccone di Bytes, un alcolizzato che campa sfruttando la sua mostruosità e lo tratta come una bestia. E' qui che Merrick viene scoperto dal dottor Frederick Treves, un chirurgo del London Hospital che convince Bytes a cederglielo per qualche tempo in modo da poterlo studiare e curare. Portato in ospedale e presentato a un congresso di scienziati, John si rivela ben presto agli occhi di Treves come un ",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "The Elephant Man|600|David Lynch"
+    },
+    {
+      "id": "tmdb-335578",
+      "tmdbId": 335578,
+      "imdbId": "tt3841424",
+      "origine": "scoperta",
+      "titolo": "Land of Mine - Sotto la sabbia",
+      "titoloOriginale": "Under sandet",
+      "anno": "2016",
+      "uscitaItalia": "2016-03-24",
+      "regia": "Martin Zandvliet",
+      "generi": [
+        "Guerra",
+        "Dramma",
+        "Storia"
+      ],
+      "paesi": [
+        "Germania",
+        "Danimarca"
+      ],
+      "durata": 100,
+      "tagline": null,
+      "cast": [
+        "Roland Møller (Sgt. Carl Rasmussen)",
+        "Louis Hofmann (Sebastian Schumann)",
+        "Mikkel Boe Følsgaard (Lt. Ebbe Jensen)",
+        "Joel Basman (Helmut Morbach)",
+        "Laura Bro (Karin)",
+        "Oskar Bökelmann (Ludwig Haffke)"
+      ],
+      "tramaTmdb": "Nei giorni che seguirono la resa della Germania nazista nel maggio del 1945, i soldati tedeschi in Danimarca furono deportati e vennero messi a lavorare per quelli che erano stati i loro prigionieri. Incredibilmente attento e delicato, il film racconta il desiderio di vendetta ma anche il ritrovamento del senso di umanità di un popolo dilaniato dalla guerra.",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Land of Mine - Sotto la sabbia|360|Martin Zandvliet"
+    },
+    {
+      "id": "tmdb-1417",
+      "tmdbId": 1417,
+      "imdbId": "tt0457430",
+      "origine": "scoperta",
+      "titolo": "Il labirinto del fauno",
+      "titoloOriginale": "El laberinto del fauno",
+      "anno": "2006",
+      "uscitaItalia": "2006-11-24",
+      "regia": "Guillermo del Toro",
+      "generi": [
+        "Fantasy",
+        "Dramma",
+        "Guerra"
+      ],
+      "paesi": [
+        "Messico",
+        "Spagna",
+        "USA"
+      ],
+      "durata": 112,
+      "tagline": "Esiste un potere malvagio nell'innocenza",
+      "cast": [
+        "Ivana Baquero (Ofelia)",
+        "Sergi López (Capitán Vidal)",
+        "Maribel Verdú (Mercedes)",
+        "Doug Jones (Fauno / Pale Man)",
+        "Ariadna Gil (Carmen)",
+        "Álex Angulo (Dr. Ferreiro)"
+      ],
+      "tramaTmdb": "Spagna 1944. Durante l'avanzata di Franco la giovane vedova Carmen raggiunge il nuovo compagno Vidal, capitano dell'esercito, con la figlia dodicenne Ofelia. La bambina, che non ama il nuovo patrigno, per sfuggire alla difficile situazione si rifugia in un mondo di fiabe che si materializza con la presenza di un fauno inviato a rivelarle la sua vera identità, quella di principessa di un regno sotterraneo.",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Il labirinto del fauno|408|Guillermo del Toro"
+    },
+    {
+      "id": "tmdb-14574",
+      "tmdbId": 14574,
+      "imdbId": "tt0914798",
+      "origine": "scoperta",
+      "titolo": "Il bambino con il pigiama a righe",
+      "titoloOriginale": "The Boy in the Striped Pyjamas",
+      "anno": "2008",
+      "uscitaItalia": "2008-12-19",
+      "regia": "Mark Herman",
+      "generi": [
+        "Dramma",
+        "Guerra",
+        "Storia"
+      ],
+      "paesi": [
+        "Regno Unito",
+        "USA"
+      ],
+      "durata": 94,
+      "tagline": "L'amicizia può unire quello che le barriere dividono.",
+      "cast": [
+        "Asa Butterfield (Bruno)",
+        "Vera Farmiga (Mother)",
+        "David Thewlis (Father)",
+        "Rupert Friend (Lieutenant Kotler)",
+        "David Hayman (Pavel)",
+        "Jack Scanlon (Shmuel)"
+      ],
+      "tramaTmdb": "Berlino, anni Quaranta. Bruno è un bambino di otto anni con larghi occhi chiari e una passione sconfinata per l'avventura, che divora nei suoi romanzi e condivide coi compagni di scuola. Il padre di Bruno, ufficiale nazista, viene promosso e trasferito con la famiglia in campagna. La nuova residenza è ubicata a poca distanza da un campo di concentramento in cui si pratica l'eliminazione sistematica degli ebrei. Bruno, costretto ad una noiosa e solitaria cattività dentro il giardino della villa, trova una via di fuga per esplorare il territorio. Oltre il bosco e al di là di una barriera di filo",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Il bambino con il pigiama a righe|600|Mark Herman"
+    },
+    {
+      "id": "tmdb-381284",
+      "tmdbId": 381284,
+      "imdbId": "tt4846340",
+      "origine": "scoperta",
+      "titolo": "Il diritto di contare",
+      "titoloOriginale": "Hidden Figures",
+      "anno": "2017",
+      "uscitaItalia": "2017-03-08",
+      "regia": "Theodore Melfi",
+      "generi": [
+        "Dramma",
+        "Storia"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 160,
-      "tagline": "Tutto quello di cui avete sentito parlare è vero.",
+      "durata": 127,
+      "tagline": "Il genio non ha razza. La forza non ha sesso. Il coraggio non ha limiti.",
       "cast": [
-        "F. Murray Abraham (Antonio Salieri)",
-        "Tom Hulce (Wolfgang Amadeus Mozart)",
-        "Elizabeth Berridge (Constanze Mozart)",
-        "Simon Callow (Emanuel Schikaneder)",
-        "Roy Dotrice (Leopold Mozart)",
-        "Christine Ebersole (Katerina Cavalieri)"
+        "Taraji P. Henson (Katherine G. Johnson)",
+        "Octavia Spencer (Dorothy Vaughan)",
+        "Janelle Monáe (Mary Jackson)",
+        "Kevin Costner (Al Harrison)",
+        "Kirsten Dunst (Vivian Mitchell)",
+        "Jim Parsons (Paul Stafford)"
       ],
-      "tramaTmdb": "Nel 1823 al manicomio di Vienna Antonio Salieri, acclamato musicista di Corte, confessa un tremendo segreto: ha consumato la vita nel tentativo di distruggere Mozart, volgare e libertino, indegno, secondo lui, dei doni divini. Sotto il segno del più scatenato gusto del gioco, è una riflessione sul contrasto tra genio e mediocrità e sull'invidia. Scritto dall'inglese Peter Shaffer, da una sua pièce (1979). Omaggio a Praga. Splendide immagini, due grandi interpreti. 8 Oscar: film, regia, sceneggiatura, attore, costumi, suono, trucco, scenografia. Non tenendo conto che, in fondo, è un Mozart vist",
+      "tramaTmdb": "Katherine Johnson, Dorothy Vaughn e Mary Jackson sono tre donne afro-americane. Lavorano alla Nasa e sono le menti brillanti che hanno messo a punto il primo programma di missioni spaziali che ha portato uomini come l'astronauta John Glenn in orbita. Il loro operato, basato sull'elaborazione di importanti dati matematici, ha contribuito a ridare nuova fiducia alla nazione, ridefinire la corsa nello spazio e stupire il mondo. Da visionarie quali sono, hanno avuto la meglio sugli stereotipi di genere e razza, divenendo fonte di ispirazione per le giovani generazioni.",
       "motivi": [
-        "musica: tra i più votati"
+        "storia: tra i più votati"
       ],
-      "impronta": "Amadeus|600|Miloš Forman"
+      "impronta": "Il diritto di contare|571|Theodore Melfi"
+    },
+    {
+      "id": "tmdb-562",
+      "tmdbId": 562,
+      "imdbId": "tt0095016",
+      "origine": "scoperta",
+      "titolo": "Trappola di cristallo",
+      "titoloOriginale": "Die Hard",
+      "anno": "1988",
+      "uscitaItalia": "1988-09-29",
+      "regia": "John McTiernan",
+      "generi": [
+        "Azione",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 132,
+      "tagline": "40 piani di pura avventura!",
+      "cast": [
+        "Bruce Willis (John McClane)",
+        "Alan Rickman (Hans Gruber)",
+        "Александр Годунов (Karl)",
+        "Bonnie Bedelia (Holly Gennaro McClane)",
+        "Reginald VelJohnson (Al Powell)",
+        "Paul Gleason (Dwayne Robinson)"
+      ],
+      "tramaTmdb": "Durante la tradizionale festa di natale, un gruppo di terroristi prende in ostaggio i dipendenti di una multinazionale giapponese all'interno di un modernissimo grattacielo. John McClane, poliziotto, però sfugge ai terroristi e grazie all'aiuto dei nascondigli naturali del grattacielo conduce una battaglia solitaria per portare in salvo gli ostaggi, tra i quali si trova anche la moglie.",
+      "motivi": [
+        "thriller: tra i più votati"
+      ],
+      "impronta": "Trappola di cristallo|389|John McTiernan"
+    },
+    {
+      "id": "tmdb-770",
+      "tmdbId": 770,
+      "imdbId": "tt0031381",
+      "origine": "scoperta",
+      "titolo": "Via col vento",
+      "titoloOriginale": "Gone with the Wind",
+      "anno": "1949",
+      "uscitaItalia": "1949-03-12",
+      "regia": "Victor Fleming",
+      "generi": [
+        "Dramma",
+        "Guerra",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 222,
+      "tagline": "La più grande storia d'amore di tutti i tempi!",
+      "cast": [
+        "Vivien Leigh (Scarlett O'Hara)",
+        "Clark Gable (Rhett Butler)",
+        "Olivia de Havilland (Melanie Hamilton)",
+        "Leslie Howard (Ashley Wilkes)",
+        "Hattie McDaniel (Mammy)",
+        "Thomas Mitchell (Gerald O'Hara)"
+      ],
+      "tramaTmdb": "La storia di Rossella O'Hara, bellezza del sud che si ritrova a fare i conti con la guerra civile, il crollo del mondo in cui è cresciuta e varie disavventure amorose - il tutto con tenacia proverbiale.",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Via col vento|202|Victor Fleming"
+    },
+    {
+      "id": "tmdb-961",
+      "tmdbId": 961,
+      "imdbId": "tt0017925",
+      "origine": "scoperta",
+      "titolo": "Come vinsi la guerra",
+      "titoloOriginale": "The General",
+      "anno": "1926",
+      "uscitaItalia": "1926-12-25",
+      "regia": "Clyde Bruckman",
+      "generi": [
+        "Commedia",
+        "Guerra",
+        "Romance",
+        "Azione",
+        "Avventura"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 75,
+      "tagline": "Buster guida \"Il Generale\" in un treno carico di risate.",
+      "cast": [
+        "Buster Keaton (Johnnie Gray)",
+        "Marion Mack (Annabelle Lee)",
+        "Glen Cavender (Captain Anderson)",
+        "Jim Farley (General Thatcher)",
+        "Frederick Vroom (A Southern General)",
+        "Frank Barnes (Annabelle's Brother)"
+      ],
+      "tramaTmdb": "Durante la guerra civile americana, un gruppo di soldati nordisti cattura un treno ad Atlanta e tenta di portarlo a Chattanooga. Il macchinista Johnnie Gray (Keaton) li insegue per salvare i suoi due amori: la locomotiva \"The General\" e la fidanzata Annabelle. Uno dei capoloavori del cinema muto.",
+      "motivi": [
+        "guerra: tra i più votati"
+      ],
+      "impronta": "Come vinsi la guerra|297|Clyde Bruckman"
+    },
+    {
+      "id": "tmdb-1248832",
+      "tmdbId": 1248832,
+      "imdbId": "tt31450459",
+      "origine": "scoperta",
+      "titolo": "Digger",
+      "titoloOriginale": "Digger",
+      "anno": "2026",
+      "uscitaItalia": "2026-10-01",
+      "regia": "Alejandro G. Iñárritu",
+      "generi": [
+        "Commedia",
+        "Dramma"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 129,
+      "tagline": "Evita la catastrofe. O ti scavi la fossa.",
+      "cast": [
+        "Tom Cruise (Digger Rockwell / Curtis Markson)",
+        "Riz Ahmed (Ganesh)",
+        "John Goodman (President Compson)",
+        "Sandra Hüller (Emma)",
+        "Michael Stuhlbarg (Vice President)",
+        "Jesse Plemons (Kenny)"
+      ],
+      "tramaTmdb": "Su richiesta del presidente degli Stati Uniti, il magnate del petrolio Digger Rockwell deve salvare la Terra da un disastro ambientale causato dalla sua stessa azienda.",
+      "motivi": [
+        "se ne parla adesso"
+      ],
+      "impronta": "Digger|168|Alejandro G. Iñárritu"
+    },
+    {
+      "id": "tmdb-11645",
+      "tmdbId": 11645,
+      "imdbId": "tt0089881",
+      "origine": "scoperta",
+      "titolo": "Ran",
+      "titoloOriginale": "乱",
+      "anno": "1985",
+      "uscitaItalia": "1985-09-24",
+      "regia": "Akira Kurosawa",
+      "generi": [
+        "Azione",
+        "Dramma",
+        "Storia"
+      ],
+      "paesi": [
+        "Giappone",
+        "Francia"
+      ],
+      "durata": 163,
+      "tagline": "In un mondo pazzo, solo i pazzi sono sani di mente.",
+      "cast": [
+        "Tatsuya Nakadai (Lord Hidetora Ichimonji)",
+        "寺尾聰 (Taro Takatora Ichimonji)",
+        "Jinpachi Nezu (Jiro Masatora Ichimonji)",
+        "隆大介 (Saburo Naotora Ichimonji)",
+        "原田美枝子 (Lady Kaede)",
+        "宮崎美子 (Lady Sue)"
+      ],
+      "tramaTmdb": "Dopo aver spartito l'impero fra i suoi tre figli, il vecchio feudatario Hidetora Ichimonji assiste allo scatenarsi di una guerra fratricida che porterà a conseguenze imprevedibili per tutta la prestigiosa casata.",
+      "motivi": [
+        "storia: tra i più votati"
+      ],
+      "impronta": "Ran|212|Akira Kurosawa"
     }
   ]
 }
