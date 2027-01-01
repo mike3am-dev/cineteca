@@ -110,7 +110,7 @@
       {
         "name": "Zendaya",
         "character": "Chani",
-        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
       },
       {
         "name": "Rebecca Ferguson",
@@ -426,7 +426,7 @@
       {
         "name": "Zendaya",
         "character": "MJ",
-        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
       },
       {
         "name": "Jacob Batalon",
@@ -436,7 +436,7 @@
       {
         "name": "Jon Bernthal",
         "character": "Frank Castle / Punisher",
-        "profile": "/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg"
+        "profile": "/zvFCCVhUYPXZm3od5scDjcNXNGV.jpg"
       },
       {
         "name": "Mark Ruffalo",
@@ -534,6 +534,68 @@
     "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
   },
   {
+    "tmdbId": 1583853,
+    "title": "Se domani non torno",
+    "originalTitle": "Se domani non torno",
+    "release": "2026-11-05",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Paola Randi",
+    "genres": [
+      "Dramma"
+    ],
+    "cast": [
+      "Sabrina Martina",
+      "Filippo Timi",
+      "Tecla Bossi",
+      "Tommaso Allione",
+      "Paolo Braghetto",
+      "Sarah Biacchi"
+    ],
+    "castDetail": [
+      {
+        "name": "Sabrina Martina",
+        "character": "Giulia Cecchettin",
+        "profile": "/wipWyW6DknMRg07xvRPlGbTnmsy.jpg"
+      },
+      {
+        "name": "Filippo Timi",
+        "character": "Gino Cecchettin",
+        "profile": "/jfb21HPkVokFmzOE2kT1vnlOgAa.jpg"
+      },
+      {
+        "name": "Tecla Bossi",
+        "character": "Elena Cecchettin",
+        "profile": null
+      },
+      {
+        "name": "Tommaso Allione",
+        "character": "Davide Cecchettin",
+        "profile": null
+      },
+      {
+        "name": "Paolo Braghetto",
+        "character": "Fotografo",
+        "profile": null
+      },
+      {
+        "name": "Sarah Biacchi",
+        "character": "Inviata Mediaset",
+        "profile": null
+      }
+    ],
+    "runtime": 106,
+    "plot": "Giulia è la figlia ideale. Studia, disegna, sogna di vivere in una brughiera, colleziona scatole e regala sorrisi dolcissimi. Poi una sera scompare, inghiottita da una morte assurda: un femminicidio. Travolto dal dolore più atroce che un padre possa sopportare, Gino Cecchettin sceglie di non stare in silenzio, si interroga sugli esiti più efferati di una cultura patriarcale che ancora ci riguarda e trova le parole per ricordare chi era Giulia e cosa ha imparato da lei. In questa lunga lettera scritta insieme a Marco Franzoso, Gino ripercorre la sua storia di padre, i giorni della gioia e quelli del dolore. Commuove e invita a “costruire un’alleanza tra i sessi, anziché consolidare la prevaricazione di uno sull’altro”. Ci esorta ad ascoltare le giovani e i giovani del nostro Paese e a lavorare insieme per costruire relazioni fondate sull’empatia e sul rispetto reciproco.",
+    "poster": "/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
+    "backdrop": "/uIztlFaiWBy0tOLPPmJtFeINliV.jpg",
+    "trailer": "https://www.youtube.com/watch?v=M4T73uO9VxQ"
+  },
+  {
     "tmdbId": 1591675,
     "title": "Look Back",
     "originalTitle": "ルックバック",
@@ -606,159 +668,6 @@
     "poster": "/7Ou8VlAhPvYmtzRu7UhFdSjJs4j.jpg",
     "backdrop": "/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
     "trailer": "https://www.youtube.com/watch?v=i7sRLxcbakE"
-  },
-  {
-    "tmdbId": 1567605,
-    "title": "Scrooge e gli spiriti del Natale",
-    "originalTitle": "Ebenezer",
-    "release": "2026-11-12",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA",
-      "Regno Unito"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Ti West",
-    "genres": [
-      "Fantasy",
-      "Commedia"
-    ],
-    "cast": [
-      "Johnny Depp",
-      "Rupert Grint",
-      "Daisy Ridley",
-      "Ian McKellen",
-      "Andrea Riseborough",
-      "Sam Claflin",
-      "Tramell Tillman",
-      "Arthur Conti"
-    ],
-    "castDetail": [
-      {
-        "name": "Johnny Depp",
-        "character": "Ebenezer Scrooge",
-        "profile": "/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg"
-      },
-      {
-        "name": "Rupert Grint",
-        "character": "Bob Cratchit",
-        "profile": "/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
-      },
-      {
-        "name": "Daisy Ridley",
-        "character": "Clara",
-        "profile": "/A8QZBHZjlbWDiUXBvCTk4Zv5oBs.jpg"
-      },
-      {
-        "name": "Ian McKellen",
-        "character": "Jacob Marley",
-        "profile": "/5cnnnpnJG6TiYUSS7qgJheUZgnv.jpg"
-      },
-      {
-        "name": "Andrea Riseborough",
-        "character": "Ghost of Christmas Past",
-        "profile": "/9f975GWIWksWQrSgKaaBQlxBKoh.jpg"
-      },
-      {
-        "name": "Sam Claflin",
-        "character": "Fred",
-        "profile": "/e5CU4tjCNZFfm7ITmZfzjZse2Bb.jpg"
-      },
-      {
-        "name": "Tramell Tillman",
-        "character": "Ghost of Christmas Present",
-        "profile": "/bEA15zMnkcXlRroYjKrFUWiiK7y.jpg"
-      },
-      {
-        "name": "Arthur Conti",
-        "character": "Young Ebenezer",
-        "profile": "/pnO8qBwvLJfN54UaKsy0QQlAc8u.jpg"
-      }
-    ],
-    "runtime": 118,
-    "plot": "Un anziano avaro intraprende un viaggio soprannaturale dopo che le visite del fantasma del suo ex socio in affari e degli Spiriti del Natale passato, presente e ancora da venire lo costringono a confrontarsi con il suo passato e a lottare per una seconda possibilità di felicità.",
-    "poster": "/drg45KOBksTrv9qQA0EmNuFgHG9.jpg",
-    "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-    "trailer": "https://www.youtube.com/watch?v=FATCofGu-6k"
-  },
-  {
-    "tmdbId": 1300968,
-    "title": "Hunger Games - L'alba sulla mietitura",
-    "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-    "release": "2026-11-19",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "USA",
-      "Germania"
-    ],
-    "fonteIt": null,
-    "saga": "Hunger Games (Nuova trilogia) - Collezione",
-    "director": "Francis Lawrence",
-    "genres": [
-      "Fantascienza",
-      "Azione",
-      "Avventura"
-    ],
-    "cast": [
-      "Joseph Zada",
-      "Jesse Plemons",
-      "Mckenna Grace",
-      "Ralph Fiennes",
-      "Glenn Close",
-      "Whitney Peak",
-      "Elle Fanning",
-      "Kieran Culkin"
-    ],
-    "castDetail": [
-      {
-        "name": "Joseph Zada",
-        "character": "Haymitch Abernathy",
-        "profile": "/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
-      },
-      {
-        "name": "Jesse Plemons",
-        "character": "Plutarch Heavensbee",
-        "profile": "/tieweg1VUZujs1du24GT9CMyAMw.jpg"
-      },
-      {
-        "name": "Mckenna Grace",
-        "character": "Maysilee Donner / Merrilee Donner",
-        "profile": "/liUIubLxm7uaClq1ASwDOx0mwnq.jpg"
-      },
-      {
-        "name": "Ralph Fiennes",
-        "character": "President Snow",
-        "profile": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
-      },
-      {
-        "name": "Glenn Close",
-        "character": "Drusilla Sickle",
-        "profile": "/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
-      },
-      {
-        "name": "Whitney Peak",
-        "character": "Lenore Dove",
-        "profile": "/AmfuOBQkvTmSvYNdtWDjfflkgmj.jpg"
-      },
-      {
-        "name": "Elle Fanning",
-        "character": "Effie Trinket",
-        "profile": "/hGL46Q5bkVkQbKAT0SrXcV6ZvRg.jpg"
-      },
-      {
-        "name": "Kieran Culkin",
-        "character": "Caesar Flickerman",
-        "profile": "/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg"
-      }
-    ],
-    "runtime": 159,
-    "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
-    "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
-    "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-    "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo"
   },
   {
     "tmdbId": 1538497,
@@ -840,160 +749,78 @@
     "trailer": "https://www.youtube.com/watch?v=3yTZi6aXTDo"
   },
   {
-    "tmdbId": 1181107,
-    "title": "Il re dei re - La più grande storia mai raccontata",
-    "originalTitle": "The King of Kings",
-    "release": "2026-12-03",
+    "tmdbId": 1708090,
+    "title": "La notte delle fragole",
+    "originalTitle": "La notte delle fragole",
+    "release": "2026-11-26",
     "releaseFonte": "IT",
     "suggeribile": false,
     "countries": [
-      "Corea del Sud",
-      "USA"
+      "Italia"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2025/il-re-dei-re-la-piu-grande-storia-mai-raccontata/",
+    "fonteIt": null,
     "saga": null,
-    "director": "장성호",
+    "director": "Alessandro Genovesi",
     "genres": [
-      "Avventura",
-      "Animazione",
-      "Famiglia",
-      "Fantasy"
-    ],
-    "cast": [
-      "Oscar Isaac",
-      "Kenneth Branagh",
-      "Uma Thurman",
-      "Pierce Brosnan",
-      "Roman Griffin Davis",
-      "Forest Whitaker",
-      "Ben Kingsley",
-      "Mark Hamill"
-    ],
-    "castDetail": [
-      {
-        "name": "Oscar Isaac",
-        "character": "Jesus Christ / Satan (voice)",
-        "profile": "/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
-      },
-      {
-        "name": "Kenneth Branagh",
-        "character": "Charles Dickens (voice)",
-        "profile": "/AbCqqFxNi5w3nDUFdQt0DGMFh5H.jpg"
-      },
-      {
-        "name": "Uma Thurman",
-        "character": "Catherine Dickens (voice)",
-        "profile": "/sBgAZWi3o4FsnaTvnTNtK6jpQcF.jpg"
-      },
-      {
-        "name": "Pierce Brosnan",
-        "character": "Pontius Pilate (voice)",
-        "profile": "/dzXVwwJLPwiZeXOnf7YxorqVEEM.jpg"
-      },
-      {
-        "name": "Roman Griffin Davis",
-        "character": "Walter Dickens (voice)",
-        "profile": "/jEox6Bq4TlINrnp5EUjqSlDK3eP.jpg"
-      },
-      {
-        "name": "Forest Whitaker",
-        "character": "Peter (voice)",
-        "profile": "/4w7l5JUwnwFNBy7J93ZwYN1nihm.jpg"
-      },
-      {
-        "name": "Ben Kingsley",
-        "character": "Caiaphas (voice)",
-        "profile": "/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg"
-      },
-      {
-        "name": "Mark Hamill",
-        "character": "King Herod (voice)",
-        "profile": "/zMQ93JTLW8KxusKhOlHFZhih3YQ.jpg"
-      }
-    ],
-    "runtime": 102,
-    "plot": "Charles Dickens racconta al piccolo Walter la più grande storia mai narrata: quella che sembra una semplice favola della buonanotte si trasforma in un viaggio destinato a cambiargli la vita. Grazie alla sua vivida immaginazione, Walter si ritrova a camminare accanto a Gesù, assistendo ai suoi miracoli e condividendone le prove. Accompagnato dalla curiosa Willa, il giovane protagonista vive un’esperienza unica che gli permetterà di guardare quella incredibile storia con occhi nuovi ed entusiasti.",
-    "poster": "/7DHrQ1Ad8ozibrc8kdboruclHey.jpg",
-    "backdrop": "/mr2LvZydvor6CDZhrpJLRYMCcBc.jpg",
-    "trailer": "https://www.youtube.com/watch?v=XevRk94SJss"
-  },
-  {
-    "tmdbId": 1499546,
-    "title": "Succederà questa notte",
-    "originalTitle": "Succederà questa notte",
-    "release": "2026-12-03",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Italia",
-      "Spagna",
-      "Francia"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/succedera-questa-notte/",
-    "saga": null,
-    "director": "Nanni Moretti",
-    "genres": [
-      "Dramma",
-      "Romance",
       "Commedia"
     ],
     "cast": [
-      "Louis Garrel",
-      "Jasmine Trinca",
-      "Angela Finocchiaro",
-      "Elena Lietti",
-      "Antonio De Matteo",
-      "Andrea Lattanzi",
-      "Hippolyte Girardot",
-      "Elisabetta Traversa"
+      "Salvatore Ficarra",
+      "Valentino Picone",
+      "Vittoria Puccini",
+      "Anna Foglietta",
+      "Giulia Fiume",
+      "Enzo Casertano",
+      "Pif",
+      "Rocco Loschiavo"
     ],
     "castDetail": [
       {
-        "name": "Louis Garrel",
-        "character": "Matteo",
-        "profile": "/iKJ1SL0im6tJVnE777HNLX2kUeG.jpg"
+        "name": "Salvatore Ficarra",
+        "character": "Salvo",
+        "profile": "/h3q5f3pg5d6JeSxxz5hxaLTJcR.jpg"
       },
       {
-        "name": "Jasmine Trinca",
-        "character": "Greta",
-        "profile": "/zpwHVGrExns5NA83m72lawDu3n4.jpg"
+        "name": "Valentino Picone",
+        "character": "Valentino",
+        "profile": "/f9EL4qR5WlYmme8dDzCAenQgD5.jpg"
       },
       {
-        "name": "Angela Finocchiaro",
-        "character": "Agnese",
-        "profile": "/4ZgMeXRcZOBDwDLmucIB9gUkslP.jpg"
+        "name": "Vittoria Puccini",
+        "character": "Francesca",
+        "profile": "/hLqob2uBRLwA615Jx3QStD1dqzz.jpg"
       },
       {
-        "name": "Elena Lietti",
-        "character": "Cristina",
-        "profile": "/bkf83iCwg7YL3uMGbFRT4QHxYNq.jpg"
+        "name": "Anna Foglietta",
+        "character": "Elena",
+        "profile": "/nGhTLZx7CfjYojeCn1qPrrTWXF3.jpg"
       },
       {
-        "name": "Antonio De Matteo",
-        "character": "Federico",
-        "profile": "/eu2tqbYcnJBFj3G3TALetKns2f1.jpg"
+        "name": "Giulia Fiume",
+        "character": "Tania",
+        "profile": "/yCtRuSyiHAVoRING5CaiDtj4OYM.jpg"
       },
       {
-        "name": "Andrea Lattanzi",
-        "character": "Antonio",
-        "profile": "/pYsXaeYgRWqeA3yJLvdiNYJfhDn.jpg"
+        "name": "Enzo Casertano",
+        "character": "Fruttivendolo",
+        "profile": "/32fQ23s2M9xjEr8KcSx5tX0Gs2w.jpg"
       },
       {
-        "name": "Hippolyte Girardot",
-        "character": "Olivier",
-        "profile": "/2n4CBW1GEUTkUnNv2HxPpFMnRNm.jpg"
+        "name": "Pif",
+        "character": "Diego",
+        "profile": "/70VGX7qY2mMiYHdwfwxPUq9u3gj.jpg"
       },
       {
-        "name": "Elisabetta Traversa",
-        "character": "Anna ragazza",
-        "profile": null
+        "name": "Rocco Loschiavo",
+        "character": "Psicanalista",
+        "profile": "/iGTowHEkbBD0AEridtY11pGxYpL.jpg"
       }
     ],
-    "runtime": 103,
-    "plot": "A Oslo, Thea e Matteo attendono la nascita del loro bambino. Nel frattempo, a Mumbai, Carlo chiede a Greta di sposarlo in pubblico. Sette anni dopo, a Roma, Matteo sta giocando a tennis quando Greta si presenta per una partita, vestita da sposa. Per lui è amore a prima vista, ma lei si è appena sposata. La vita continua e Matteo non riesce a dimenticare Greta. Sette anni dopo, si incontrano di nuovo per caso. Entrambi sono sposati e hanno figli con altre persone. L'amore li fa sempre incontrare nel momento sbagliato. Liberamente ispirato alla raccolta di racconti \"Legami\" di Eshkol Nevo.",
-    "poster": "/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-    "backdrop": "/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-    "trailer": "https://www.youtube.com/watch?v=sUXfbwSm43s"
+    "runtime": 91,
+    "plot": "Valentino (Valentino Picone) ha una vita perfettamente organizzata, accanto alla moglie Elena (Anna Foglietta) e a Carolina (Giovanna Rosace), la figlia adolescente di lei. Il suo equilibrio viene però stravolto dall’arrivo di Salvo (Salvo Ficarra), ex marito di Elena e padre di Carolina, un uomo impulsivo, disordinato e imprevedibile. Dopo una lite con la compagna Tania (Giulia Fiume), Salvo chiede ospitalità per una sola notte, ma finisce per stabilirsi in casa, scatenando una serie di equivoci, bugie e situazioni esilaranti. L’arrivo di Francesca (Vittoria Puccini), la sua nuova fiamma, complica ulteriormente la situazione, mettendo a dura prova i già fragili equilibri familiari. Tra convivenze impossibili, amori inattesi e seconde possibilità, i protagonisti scopriranno che la vita, soprattutto in amore, raramente segue i piani prestabiliti.",
+    "poster": "/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+    "backdrop": "/yVBsmVBD5DKJRX1U5PVXlVL6L35.jpg",
+    "trailer": "https://www.youtube.com/watch?v=BaevOlsiAjI"
   },
   {
     "tmdbId": 1003596,
@@ -1005,7 +832,7 @@
     "countries": [
       "USA"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2026/avengers-doomsday/",
+    "fonteIt": null,
     "saga": "Avengers - Collezione",
     "director": "Joe Russo",
     "genres": [
@@ -1082,7 +909,7 @@
       "USA",
       "United Arab Emirates"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2026/dune-parte-tre/",
+    "fonteIt": null,
     "saga": "Dune - Collezione",
     "director": "Denis Villeneuve",
     "genres": [
@@ -1109,7 +936,7 @@
       {
         "name": "Zendaya",
         "character": "Chani",
-        "profile": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+        "profile": "/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
       },
       {
         "name": "Jason Momoa",
@@ -1129,7 +956,7 @@
       {
         "name": "Robert Pattinson",
         "character": "Scytale",
-        "profile": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        "profile": "/5lPXPfLQScbxCUIlUvFOJ6QWgeI.jpg"
       },
       {
         "name": "Dave Whitehead",
@@ -1145,7 +972,7 @@
     "runtime": 150,
     "plot": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità. Sposato con la principessa Irulan ma innamorato di Chani, Paul non riesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto queste, insieme alla Gilda Spaziale e ai Tleilaxu, tramano per eliminarlo.",
     "poster": "/7TuK5ltI7fdjHz5XsbkbnzFcU7Z.jpg",
-    "backdrop": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "backdrop": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
     "trailer": "https://www.youtube.com/watch?v=hqO8w77vMpE"
   },
   {
@@ -1158,7 +985,7 @@
     "countries": [
       "Italia"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2026/nella-gioia-e-nel-dolore/",
+    "fonteIt": null,
     "saga": null,
     "director": "Ferzan Özpetek",
     "genres": [
@@ -1223,87 +1050,6 @@
     "trailer": "https://www.youtube.com/watch?v=McvUAvR4bbg"
   },
   {
-    "tmdbId": 1084409,
-    "title": "Un talento per il crimine",
-    "originalTitle": "A Talent for Murder",
-    "release": "2026-12-17",
-    "releaseFonte": "IT",
-    "suggeribile": false,
-    "countries": [
-      "Australia",
-      "Ireland",
-      "Regno Unito",
-      "Italia",
-      "Switzerland",
-      "USA"
-    ],
-    "fonteIt": "https://www.mymovies.it/film/2026/un-talento-per-il-crimine/",
-    "saga": null,
-    "director": "Anton Corbijn",
-    "genres": [
-      "Thriller",
-      "Dramma",
-      "Crime"
-    ],
-    "cast": [
-      "Helen Mirren",
-      "Alden Ehrenreich",
-      "Olivia Cooke",
-      "Juliet Stevenson",
-      "James Faulkner",
-      "Brid Brennan",
-      "Maddalena Vallecchi Williams",
-      "Николай Селиковский"
-    ],
-    "castDetail": [
-      {
-        "name": "Helen Mirren",
-        "character": "Patricia Highsmith",
-        "profile": "/y56z4xzud2UEO4uWsiUgUPfXx7t.jpg"
-      },
-      {
-        "name": "Alden Ehrenreich",
-        "character": "Edward Ridgeway",
-        "profile": "/hPbiRySz3k5XEZ3DwJtExnNTKiG.jpg"
-      },
-      {
-        "name": "Olivia Cooke",
-        "character": "Clementine Balfour",
-        "profile": "/wf71ctooNlVmiT8dxx0QmRAzyiX.jpg"
-      },
-      {
-        "name": "Juliet Stevenson",
-        "character": "Peggy",
-        "profile": "/qiS6E7t5EbqRpWToggQwC3xIdDF.jpg"
-      },
-      {
-        "name": "James Faulkner",
-        "character": "Douglas Balfour",
-        "profile": "/969qmhcUDkb0Ms8sduDXIymsqRe.jpg"
-      },
-      {
-        "name": "Brid Brennan",
-        "character": "Kathryn Grierson",
-        "profile": "/8Dgw95jGHm0mwQEBc9KO3BkTGpV.jpg"
-      },
-      {
-        "name": "Maddalena Vallecchi Williams",
-        "character": "Eleanor",
-        "profile": "/qPQSAlBd5zGUGEN2raNtYVZrY6h.jpg"
-      },
-      {
-        "name": "Николай Селиковский",
-        "character": "Doctor",
-        "profile": "/leU4nMagtH84vDGps4qm1Kr4Pi9.jpg"
-      }
-    ],
-    "runtime": 106,
-    "plot": "Un ambizioso giovane agente letterario di New York viene inviato in Svizzera per convincere la famosa scrittrice Patricia Highsmith a scrivere un ultimo capitolo dell'antologia di Ripley",
-    "poster": "/e2dtIRSnCn192o6NwiJuEvs3EwP.jpg",
-    "backdrop": "/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-    "trailer": "https://www.youtube.com/watch?v=6ESrTTwDrHM"
-  },
-  {
     "tmdbId": 1493004,
     "title": "Bentornati al Sud",
     "originalTitle": "Bentornati al Sud",
@@ -1313,7 +1059,7 @@
     "countries": [
       "Italia"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2026/bentornati-al-sud/",
+    "fonteIt": null,
     "saga": "Benvenuti al... - Collezione",
     "director": "Luca Miniero",
     "genres": [
@@ -1387,7 +1133,7 @@
     "countries": [
       "USA"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2026/jumanji-open-world/",
+    "fonteIt": null,
     "saga": "Jumanji - Collezione",
     "director": "Jake Kasdan",
     "genres": [
@@ -1460,12 +1206,12 @@
     "originalTitle": "I Play Rocky",
     "release": "2026-12-31",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "USA",
       "Australia"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2026/rocky-sono-io/",
+    "fonteIt": null,
     "saga": null,
     "director": "Peter Farrelly",
     "genres": [
@@ -1529,57 +1275,6 @@
     "poster": "/vNWV3Oanv7m44d6WDwGxC0JvY7v.jpg",
     "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
     "trailer": "https://www.youtube.com/watch?v=Z9LyVOPt9iM"
-  },
-  {
-    "tmdbId": 1739299,
-    "title": "Tra le righe",
-    "originalTitle": "Tra le righe",
-    "release": "2026-12-31",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [
-      "Italia"
-    ],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Matteo Tonelli",
-    "genres": [
-      "Commedia",
-      "Dramma"
-    ],
-    "cast": [
-      "Corrado Cervino",
-      "Stefano Poeta",
-      "Lucia Pipchak",
-      "Danilo De Bellis"
-    ],
-    "castDetail": [
-      {
-        "name": "Corrado Cervino",
-        "character": "Andrea",
-        "profile": "/uDpm7cLDcnvYfguZNMPoZ1PQSDa.jpg"
-      },
-      {
-        "name": "Stefano Poeta",
-        "character": "Giulio",
-        "profile": null
-      },
-      {
-        "name": "Lucia Pipchak",
-        "character": "Figura in bianco",
-        "profile": null
-      },
-      {
-        "name": "Danilo De Bellis",
-        "character": "Barbiere",
-        "profile": null
-      }
-    ],
-    "runtime": 11,
-    "plot": "In un appartamento studentesco, Andrea copre di scotch gli specchi per cancellare il suo riflesso. Giulio si distrae leggendo fumetti e canticchiando Sinatra. Quando la crisi di Andrea diventa ingestibile una distrazione darà la soluzione.",
-    "poster": "/k4ue4KZb2oIBg1jLllUzn4RfkuZ.jpg",
-    "backdrop": "/mIzZFVQ5J8s9wEMZvNp6e0kXeRb.jpg",
-    "trailer": null
   },
   {
     "tmdbId": 1300926,
@@ -1701,12 +1396,12 @@
       {
         "name": "Paul Giamatti",
         "character": "Jerry Blankenbuehler",
-        "profile": "/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg"
+        "profile": "/zjEoPF9hVW3NAdoMtryxPBPGtj4.jpg"
       },
       {
         "name": "Halle Bailey",
         "character": "Stef Mercer",
-        "profile": "/1Gjdlx81P7xTeVwHNIDgjgmzZq5.jpg"
+        "profile": "/epyCeULu4sFBMSXYGUskiSTpDKL.jpg"
       },
       {
         "name": "Colton Ryan",
@@ -2002,8 +1697,8 @@
   },
   {
     "tmdbId": 1437981,
-    "title": "Les Braves",
-    "originalTitle": "Les Braves",
+    "title": "Coward",
+    "originalTitle": "Coward",
     "release": "2027-01-05",
     "releaseFonte": "IT",
     "suggeribile": true,
@@ -2013,7 +1708,7 @@
       "Netherlands",
       "Regno Unito"
     ],
-    "fonteIt": null,
+    "fonteIt": "https://www.mymovies.it/film/2026/coward/",
     "saga": null,
     "director": "Lukas Dhont",
     "genres": [
@@ -2777,7 +2472,7 @@
     "plot": "Il film esplora cosa significa essere gay in diverse epoche, concentrandosi su “tre esistenze” collegate dai temi della sessualità, del desiderio, del dolore e dell’eredità.",
     "poster": "/bn8iuRIRUjt2JacUroWQzbEqf0U.jpg",
     "backdrop": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
-    "trailer": "https://www.youtube.com/watch?v=g_IR1tMOU_w"
+    "trailer": "https://www.youtube.com/watch?v=9b9WSl7_GmA"
   },
   {
     "tmdbId": 1440769,
@@ -3183,7 +2878,7 @@
     ],
     "runtime": 118,
     "plot": "Quando un architetto accetta un progetto moralmente ambiguo – costruire un bunker per la sopravvivenza destinato a un magnate della tecnologia – sua moglie comincia a mettere in discussione il loro matrimonio, dopo diciassette anni insieme.",
-    "poster": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg",
+    "poster": "/jsNJOwdR0JtMUxRqvewl3m3OtLm.jpg",
     "backdrop": "/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
     "trailer": "https://www.youtube.com/watch?v=6Z-78xNh2KI"
   },
@@ -3260,7 +2955,7 @@
     ],
     "runtime": 83,
     "plot": "Tokyo, 2029. Le reti telematiche controllano tutti i meccanismi economici e di produzione, i creatori di software sono una delle risorse indispensabili delle grandi potenze mondiali, e gli Hackers informatici rappresentano una risorsa fondamentale per le grandi organizzazioni criminali, adattatesi alla rivoluzione digitale che ha invaso il mondo. In questo mondo, i cyborgs sono stati in grado di infrangere i limiti degli esseri umani e si sono imposti, grazie ai loro impianti bionici, in ogni settore della vita quotidiana, superiori a semplici androidi, perchè mantengono ancora l'essenza (lo spirito) della razza umana.",
-    "poster": "/z9S9V4vtVJqyHxFfI8HFWCobdrH.jpg",
+    "poster": "/eclooMbve39N0imW9MO0FKmtmsk.jpg",
     "backdrop": "/gTRXgigmgKpeJjW07iq686HZyBD.jpg",
     "trailer": "https://www.youtube.com/watch?v=juwBckiYNFE"
   },
@@ -4244,7 +3939,7 @@
       "John Leguizamo",
       "Denis Leary",
       "Simon Pegg",
-      "Dana Owens",
+      "Queen Latifah",
       "Ashley Park",
       "Josh Peck",
       "Vincent Tong"
@@ -4271,7 +3966,7 @@
         "profile": "/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
       },
       {
-        "name": "Dana Owens",
+        "name": "Queen Latifah",
         "character": "Ellie (voice)",
         "profile": "/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
       },
