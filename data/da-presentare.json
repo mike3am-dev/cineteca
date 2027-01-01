@@ -1,6 +1,37 @@
 {
-  "preparato": "2027-01-01T02:06:13.661Z",
+  "preparato": "2027-01-01T13:28:48.973Z",
   "film": [
+    {
+      "id": "tmdb-1520592",
+      "tmdbId": 1520592,
+      "imdbId": "tt33085567",
+      "origine": "trailer",
+      "titolo": "River",
+      "titoloOriginale": "River",
+      "anno": "2027",
+      "uscitaItalia": "2027-01-15",
+      "regia": "Joshua Giuliano",
+      "generi": [
+        "Horror",
+        "Thriller"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 93,
+      "tagline": null,
+      "cast": [
+        "Jane Levy (Lucy)",
+        "Jessica Rothe (Carla)",
+        "Max Mattern (Drew)",
+        "Dane DiLiegro (The Man)",
+        "Mickey Dolan (Charlie)",
+        "Addison Smith (Young Carla)"
+      ],
+      "tramaTmdb": null,
+      "motivi": [],
+      "impronta": "River|0|Joshua Giuliano"
+    },
     {
       "id": "tmdb-1421903",
       "tmdbId": 1421903,
