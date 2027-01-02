@@ -416,7 +416,7 @@
       {
         "name": "Sadie Sink",
         "character": "Jean Grey",
-        "profile": "/k7rP0YqnZfOy2UUDHfAsretHBnk.jpg"
+        "profile": "/92FddzBfK50XOUbtwjqHPraoGHy.jpg"
       },
       {
         "name": "Tramell Tillman",
@@ -532,6 +532,82 @@
     "poster": "/D8rnntI88rgzWKDK2yuxm25HTQ.jpg",
     "backdrop": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
     "trailer": "https://www.youtube.com/watch?v=w_k72lFKSkc"
+  },
+  {
+    "tmdbId": 1153576,
+    "title": "Street Fighter",
+    "originalTitle": "Street Fighter",
+    "release": "2026-10-15",
+    "releaseFonte": "IT",
+    "suggeribile": false,
+    "countries": [
+      "Giappone",
+      "USA"
+    ],
+    "fonteIt": null,
+    "saga": null,
+    "director": "Kitao Sakurai",
+    "genres": [
+      "Azione",
+      "Fantasy"
+    ],
+    "cast": [
+      "Andrew Koji",
+      "Noah Centineo",
+      "Callina Liang",
+      "David Dastmalchian",
+      "Andrew Schulz",
+      "Cody Rhodes",
+      "Mel Jarnson",
+      "Joe Anoa'i"
+    ],
+    "castDetail": [
+      {
+        "name": "Andrew Koji",
+        "character": "Ryu",
+        "profile": "/oU53nWLQ6wFHzERwSi1fD53LxZB.jpg"
+      },
+      {
+        "name": "Noah Centineo",
+        "character": "Ken Masters",
+        "profile": "/p1bcst401RyxfDGykx2iQLI7CV5.jpg"
+      },
+      {
+        "name": "Callina Liang",
+        "character": "Chun-Li",
+        "profile": "/kEJw8CSNyH3PTGVPOEhDJ1BIMB6.jpg"
+      },
+      {
+        "name": "David Dastmalchian",
+        "character": "M. Bison",
+        "profile": "/eLafwcpL64CqzwjjSgKpO7Rv4ae.jpg"
+      },
+      {
+        "name": "Andrew Schulz",
+        "character": "Dan Hibiki",
+        "profile": "/ioK3vQ8JkL9lqzXKUCua64ixuEm.jpg"
+      },
+      {
+        "name": "Cody Rhodes",
+        "character": "Guile",
+        "profile": "/m9hfLcsQuESprcb7dJUj5lQLWCv.jpg"
+      },
+      {
+        "name": "Mel Jarnson",
+        "character": "Cammy",
+        "profile": "/8m0gnlADmLXkMkvSzDR2OhBfsCB.jpg"
+      },
+      {
+        "name": "Joe Anoa'i",
+        "character": "Akuma",
+        "profile": "/6BKc77eAUBQdL9MmgBorBc4SMdE.jpg"
+      }
+    ],
+    "runtime": 120,
+    "plot": "1993. Un’epoca di sale giochi, monete consumate e leggende nate a colpi di joystick. Ryu (Andrew Koji) e Ken Masters (Noah Centineo), Street Fighters un tempo inseparabili, oggi sono lontani, divisi da scelte e ferite mai rimarginate. Il destino li richiama sul ring quando la misteriosa Chun-Li (Callina Liang) li arruola per il nuovo World Warrior Tournament: un torneo spietato dove i pugni decidono il futuro e la furia riscrive il destino. Ma dietro lo spettacolo della battle royale si muove un’ombra. Una cospirazione letale che costringerà Ryu e Ken non solo a combattere tra loro, ma a guardare in faccia i demoni del passato. Perché qui non esistono seconde possibilità: se perdi, è GAME OVER.",
+    "poster": "/uKMRx1OQfzwTKtn8Wm4uIizxBzG.jpg",
+    "backdrop": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+    "trailer": "https://www.youtube.com/watch?v=yO7xhQ6VKak"
   },
   {
     "tmdbId": 1583853,
@@ -729,7 +805,7 @@
       {
         "name": "Dan Stevens",
         "character": "Hieronymous / Crystal Ball Greeter (voice)",
-        "profile": "/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+        "profile": "/lgMFOsHtRsUeN3Bx8EdVMrUb82A.jpg"
       },
       {
         "name": "Brett Gelman",
@@ -1282,7 +1358,7 @@
     "originalTitle": "The Angry Birds Movie 3",
     "release": "2027-01-01",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "Finland",
       "Giappone",
@@ -1365,7 +1441,7 @@
     "originalTitle": "The Debut",
     "release": "2027-01-01",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "USA"
     ],
@@ -1426,7 +1502,7 @@
       {
         "name": "Jesse Eisenberg",
         "character": "Todd Brennan",
-        "profile": "/2ojZrkt5rdkUi857WSeCatxXdGS.jpg"
+        "profile": "/yYhwWRcxDHTn63gSEF1vnDAD7cD.jpg"
       }
     ],
     "runtime": 105,
@@ -1436,61 +1512,12 @@
     "trailer": "https://www.youtube.com/watch?v=UpLX64oyWqU"
   },
   {
-    "tmdbId": 1889065,
-    "title": "Via Dolorosa",
-    "originalTitle": "Via Dolorosa",
-    "release": "2027-01-01",
-    "releaseFonte": "IT",
-    "suggeribile": true,
-    "countries": [],
-    "fonteIt": null,
-    "saga": null,
-    "director": "Marc-Antoine Kelertas",
-    "genres": [
-      "Dramma",
-      "Thriller"
-    ],
-    "cast": [
-      "Marcella Faraci",
-      "Chiara Mercurio",
-      "Chiara Tomei",
-      "Edoardo Coen"
-    ],
-    "castDetail": [
-      {
-        "name": "Marcella Faraci",
-        "character": "Sofia",
-        "profile": "/njtcjbNOu9IBfRqVxSMoftCooxB.jpg"
-      },
-      {
-        "name": "Chiara Mercurio",
-        "character": "Clara",
-        "profile": "/fIMaHUUzVjOXvDci9hM7k3UrgLt.jpg"
-      },
-      {
-        "name": "Chiara Tomei",
-        "character": "Flavia",
-        "profile": null
-      },
-      {
-        "name": "Edoardo Coen",
-        "character": "Luca",
-        "profile": null
-      }
-    ],
-    "runtime": 18,
-    "plot": "",
-    "poster": "/lUhaDTDBVxkbQvAeVL37uEHU4NE.jpg",
-    "backdrop": "/b382J6lSGXrai328rWhk8HpFazN.jpg",
-    "trailer": "https://www.youtube.com/watch?v=QnNwEO0c0mA"
-  },
-  {
     "tmdbId": 1421903,
     "title": "Werwulf",
     "originalTitle": "Werwulf",
     "release": "2027-01-01",
     "releaseFonte": "IT",
-    "suggeribile": true,
+    "suggeribile": false,
     "countries": [
       "Regno Unito",
       "USA"
@@ -1697,8 +1724,8 @@
   },
   {
     "tmdbId": 1437981,
-    "title": "Coward",
-    "originalTitle": "Coward",
+    "title": "Les braves",
+    "originalTitle": "Les braves",
     "release": "2027-01-05",
     "releaseFonte": "IT",
     "suggeribile": true,
@@ -1708,7 +1735,7 @@
       "Netherlands",
       "Regno Unito"
     ],
-    "fonteIt": "https://www.mymovies.it/film/2026/coward/",
+    "fonteIt": null,
     "saga": null,
     "director": "Lukas Dhont",
     "genres": [
@@ -1994,6 +2021,68 @@
     "trailer": null
   },
   {
+    "tmdbId": 1735985,
+    "title": "Uno Si Distrae Al Bivio",
+    "originalTitle": "Uno Si Distrae Al Bivio",
+    "release": "2027-01-08",
+    "releaseFonte": "IT",
+    "suggeribile": true,
+    "countries": [
+      "Italia"
+    ],
+    "fonteIt": "https://www.mymovies.it/film/2026/uno-si-distrae-al-bivio/",
+    "saga": null,
+    "director": "Alessandra Lancellotti",
+    "genres": [
+      "Documentario"
+    ],
+    "cast": [
+      "Antonio Guastamacchia",
+      "Angelica Brienza",
+      "Daniele Ingrati",
+      "Giorgia Palmucci",
+      "Giuseppe Antonio Colangelo",
+      "Pino Basile"
+    ],
+    "castDetail": [
+      {
+        "name": "Antonio Guastamacchia",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Angelica Brienza",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Daniele Ingrati",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Giorgia Palmucci",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Giuseppe Antonio Colangelo",
+        "character": "",
+        "profile": null
+      },
+      {
+        "name": "Pino Basile",
+        "character": "",
+        "profile": null
+      }
+    ],
+    "runtime": 83,
+    "plot": "Un western contadino cantato, nel paesaggio rurale dove ebbe luogo la vita e la lotta di Rocco Scotellaro, poeta e militante meridionalista.",
+    "poster": "/z5il7ROBMkCHnHQqyVTbVAQ7ljx.jpg",
+    "backdrop": "/3T5keRY0xeRyUdM3TL1NiserzMN.jpg",
+    "trailer": null
+  },
+  {
     "tmdbId": 1084728,
     "title": "Asterix e il Regno di Nubia",
     "originalTitle": "Astérix - Le Royaume de Nubie",
@@ -2141,7 +2230,7 @@
     ],
     "runtime": 91,
     "plot": "Teo, un nemico delle convenzioni, solitario ma pieno di creatività, è un rider con la passione per il design. Durante una consegna, incontra Emma, che però nasconde una profonda insicurezza. I due si notano subito per le loro peculiarità, e l’attrazione tra loro diventa inevitabile. Una serata molto intima incoraggia Emma ad aprirsi, confessando le paure che le impediscono di essere libera. Ciò che ha dovuto vedere con i propri occhi da bambina è stato così doloroso da rendere il suo cuore inaccessibile a chiunque. A questo punto, Teo ha un’idea e propone a Emma un patto: la loro relazione durerà sette anni. In questo modo, fin dall’inizio, entrambi sapranno quando sarà il momento di dirsi addio, e la paura di Emma di soffrire non avrà più motivo di esistere. Riusciranno a restare insieme fino al settimo anniversario?",
-    "poster": "/x7zfAVW6SrREaFe2OBXMvIOvspu.jpg",
+    "poster": "/87jG4Qb197PBhhavRuW4EUey6qh.jpg",
     "backdrop": null,
     "trailer": null
   },
@@ -3396,7 +3485,7 @@
     ],
     "runtime": 0,
     "plot": "Aldo, Giovanni e Giacomo sono stati inseparabili per oltre trent’anni, uniti anche da un sogno: una rete di televendite negli anni ’90, “Il fantastico mondo”. Successo e amicizia sembravano destinati a durare per sempre, finché delusioni, bugie e affari non li hanno allontanati. Oggi Aldo e Giacomo si incontrano per caso e decidono di rivedere anche Giovanni, quello che ha sofferto di più la rottura e che tenta ancora di sfondare nelle televendite, tra debiti e solitudine. Proprio allora scoprono che Rudy, il loro assistente di un tempo, ha pubblicato un video in cui minaccia di togliersi la vita. I tre partono per salvarlo e, lungo il viaggio, riscoprono ciò che credevano perduto: la gioia di stare insieme, i ricordi, le risate, le ferite del passato e il valore della loro amicizia.",
-    "poster": null,
+    "poster": "/rEWs2WB1xFO83ek4tAXR2z3ROzI.jpg",
     "backdrop": "/FafuEFcQzPvJcH76cWL7Zjk69i.jpg",
     "trailer": "https://www.youtube.com/watch?v=1OxR_5le5rs"
   },
@@ -3632,8 +3721,8 @@
       "Commedia"
     ],
     "cast": [
-      "Andrew Garfield",
       "Jura Borisov",
+      "Andrew Garfield",
       "Jason Schwartzman",
       "Cooper Koch",
       "Cooper Hoffman",
@@ -3643,14 +3732,14 @@
     ],
     "castDetail": [
       {
-        "name": "Andrew Garfield",
-        "character": "Sam Altman",
-        "profile": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
-      },
-      {
         "name": "Jura Borisov",
         "character": "Ilya Sutskever",
         "profile": "/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
+      },
+      {
+        "name": "Andrew Garfield",
+        "character": "Sam Altman",
+        "profile": "/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg"
       },
       {
         "name": "Jason Schwartzman",
@@ -4040,7 +4129,7 @@
       {
         "name": "Scarlett Johansson",
         "character": "Hester Pearl",
-        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+        "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
       },
       {
         "name": "Gavin Goudey",
@@ -4919,7 +5008,7 @@
       {
         "name": "Scarlett Johansson",
         "character": "Det. Julie Miller",
-        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+        "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
       },
       {
         "name": "Sasha Calle",
@@ -5077,7 +5166,7 @@
       {
         "name": "Scarlett Johansson",
         "character": "Venus Nova (voice)",
-        "profile": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+        "profile": "/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg"
       },
       {
         "name": "Tom Waits",
