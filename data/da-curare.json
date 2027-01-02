@@ -1,6 +1,19 @@
 {
-  "preparato": "2027-01-02T02:11:22.059Z",
+  "preparato": "2027-01-02T11:59:55.615Z",
   "articoli": [
+    {
+      "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2027-01-02T08:08:08.000Z",
+      "titolo": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "sommario": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the territory has recorded in sterling terms, according to Rentrak. The result is the market’s best since ",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Spider-Man: Brand New Day",
+        "Avengers: Doomsday"
+      ]
+    },
     {
       "link": "https://www.slashfilm.com/2361405/jean-grey-mcu-age-spider-man-brand-new-day-screenplay/",
       "fonte": "/Film",
@@ -11,19 +24,6 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Spider-Man: Brand New Day"
-      ]
-    },
-    {
-      "link": "https://variety.com/lists/best-movies-streaming-january-2027/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2027-01-01T22:10:00.000Z",
-      "titolo": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
-      "sommario": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Predator” host Chris Hansen. The movie was a box office hit in the fall with $65 million grossed at the […]",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Primetime",
-        "Robert Pattinson"
       ]
     },
     {
@@ -51,18 +51,6 @@
       "sezioneProvvisoria": "approfondimento",
       "soggetti": [
         "Avengers: Doomsday"
-      ]
-    },
-    {
-      "link": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
-      "fonte": "Hollywood Reporter",
-      "lingua": "en",
-      "data": "2027-01-01T23:00:16.000Z",
-      "titolo": "The Most Anticipated Horror Movies of 2027",
-      "sommario": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Curry Barker"
       ]
     },
     {
@@ -94,6 +82,18 @@
       ]
     },
     {
+      "link": "https://deadline.com/video/obsession-hair-makeup-costume-design-team-interview/",
+      "fonte": "Deadline",
+      "lingua": "en",
+      "data": "2026-12-30T23:00:00.000Z",
+      "titolo": "‘Obsession’ Hair, Makeup & Costume Design Team On Creating Nikki’s Twisted, Evolving Style – The Process",
+      "sommario": "Nikki (Inde Navarrette) has put a lot of thought into how she should look for Ian’s (Cooper Tomlinson) party. First there’s the straightened hair, the touch and glitter on her eyelids, and then slipping into a bright red top. Surrounded by other party guests in blue and other neutral colors, Nikki undoubtedly stands ou",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Obsession"
+      ]
+    },
+    {
       "link": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/",
       "fonte": "Hollywood Reporter",
       "lingua": "en",
@@ -103,8 +103,7 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Anya Taylor-Joy",
-        "Denzel Washington",
-        "Curry Barker"
+        "Denzel Washington"
       ]
     },
     {
@@ -116,6 +115,32 @@
       "sommario": "After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please just about everyone. For many fans, the biggest movie to watch is “Avengers: Secret Wars,” arriving a year after […]",
       "sezioneProvvisoria": "curiosita",
       "soggetti": []
+    },
+    {
+      "link": "https://variety.com/lists/best-movies-streaming-january-2027/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2027-01-01T22:10:00.000Z",
+      "titolo": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+      "sommario": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Predator” host Chris Hansen. The movie was a box office hit in the fall with $65 million grossed at the […]",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Primetime",
+        "Robert Pattinson"
+      ]
+    },
+    {
+      "link": "https://www.slashfilm.com/2360122/avengers-doomsday-photo-robert-downey-jr-doctor-doom-before-accident/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2026-12-31T13:00:00.000Z",
+      "titolo": "Avengers: Doomsday Photo Shows Robert Downey Jr. As Doctor Doom Before His Accident",
+      "sommario": "A pre-accident Doctor Doom looks a lot like Robert Downey Jr. in a behind-the-scenes Avengers: Doomsday photo posted by Jax James (who plays Doom's son).",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
     },
     {
       "link": "https://www.slashfilm.com/2354066/uncle-ben-best-spider-man-line-greatest-superhero-quote/",
@@ -145,19 +170,6 @@
       ]
     },
     {
-      "link": "https://deadline.com/video/obsession-hair-makeup-costume-design-team-interview/",
-      "fonte": "Deadline",
-      "lingua": "en",
-      "data": "2026-12-30T23:00:00.000Z",
-      "titolo": "‘Obsession’ Hair, Makeup & Costume Design Team On Creating Nikki’s Twisted, Evolving Style – The Process",
-      "sommario": "Nikki (Inde Navarrette) has put a lot of thought into how she should look for Ian’s (Cooper Tomlinson) party. First there’s the straightened hair, the touch and glitter on her eyelids, and then slipping into a bright red top. Surrounded by other party guests in blue and other neutral colors, Nikki undoubtedly stands ou",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Obsession",
-        "Curry Barker"
-      ]
-    },
-    {
       "link": "https://www.slashfilm.com/2360843/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-january-1-3-weekend/",
       "fonte": "/Film",
       "lingua": "en",
@@ -170,17 +182,14 @@
       ]
     },
     {
-      "link": "https://www.slashfilm.com/2360122/avengers-doomsday-photo-robert-downey-jr-doctor-doom-before-accident/",
-      "fonte": "/Film",
+      "link": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
+      "fonte": "Hollywood Reporter",
       "lingua": "en",
-      "data": "2026-12-31T13:00:00.000Z",
-      "titolo": "Avengers: Doomsday Photo Shows Robert Downey Jr. As Doctor Doom Before His Accident",
-      "sommario": "A pre-accident Doctor Doom looks a lot like Robert Downey Jr. in a behind-the-scenes Avengers: Doomsday photo posted by Jax James (who plays Doom's son).",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Avengers: Doomsday",
-        "Robert Downey Jr."
-      ]
+      "data": "2027-01-01T23:00:16.000Z",
+      "titolo": "The Most Anticipated Horror Movies of 2027",
+      "sommario": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
     },
     {
       "link": "https://deadline.com/gallery/2026-hollywood-media-deaths-photo-gallery-obituaries/",
@@ -307,16 +316,6 @@
       ]
     },
     {
-      "link": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2027-01-01T13:00:00.000Z",
-      "titolo": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
-      "sommario": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it. At T",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://www.slashfilm.com/2360975/alien-romulus-sequel-update-rain-actress-cailee-spaeny/",
       "fonte": "/Film",
       "lingua": "en",
@@ -327,22 +326,44 @@
       "soggetti": []
     },
     {
+      "link": "https://www.slashfilm.com/2357195/gusteau-best-ratatouille-line-greatest-pixar-quote/",
+      "fonte": "/Film",
+      "lingua": "en",
+      "data": "2027-01-02T09:10:00.000Z",
+      "titolo": "20 Years Later, Gusteau's Best Ratatouille Line Is Still The Greatest Pixar Quote Ever",
+      "sommario": "Ratatouille is one of Pixar's greatest triumphs, and its timeless message about creativity is perfectly summarized by Chef Gusteau's famous quote in the film.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/",
+      "fonte": "Variety",
+      "lingua": "en",
+      "data": "2027-01-01T13:00:00.000Z",
+      "titolo": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
+      "sommario": "Fugees co-founder Wyclef Jean and music executive Madeline Nelson have joined “The Tropic Sun and His Eyes,” a Haiti-shot film that premiered at the 2026 Tribeca Festival, as executive producers. The film is the directorial debut of Haitian American filmmaker Elisee Junior St Preux, who also wrote and produced it. At T",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/",
+      "fonte": "Hollywood Reporter",
+      "lingua": "en",
+      "data": "2027-01-01T06:04:14.000Z",
+      "titolo": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
+      "sommario": "Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mark Heyman, which follows a grieving couple caught in a creepy spiritual retreat.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Jena Malone"
+      ]
+    },
+    {
       "link": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
       "fonte": "Variety",
       "lingua": "en",
       "data": "2027-01-01T02:30:00.000Z",
       "titolo": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
       "sommario": "The life of Sri Ramakrishna Paramahamsa, the 19th-century Bengali mystic whose followers carried his teachings well beyond India, is headed to the big screen in a two-part feature from Subhrajit Mitra, director of the Indian National Film Award-winning “Avijatrik.” Titled “Yugavatar Sri Ramakrishna,” the project will r",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/",
-      "fonte": "Variety",
-      "lingua": "en",
-      "data": "2026-12-31T20:00:00.000Z",
-      "titolo": "Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
-      "sommario": "Jon Bernthal, Lupita Nyong’o, Elliot Page and Himesh Patel will attend the Palm Springs International Film Awards on Jan. 7 to receive the Ensemble Performance Award for Christopher Nolan’s “The Odyssey.” They will join previously announced cast members Matt Damon, John Leguizamo, Samantha Morton and casting director J",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -367,16 +388,28 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/werwulf-dove-stato-girato-tra-brughiere-e-boschi-nessun-villaggio-e-davvero-medievale",
+      "link": "https://www.badtaste.it/articoli/avengers-doomsday-robert-downey-jr-ringrazia-la-marvel-sono-uscito-da-una-sorta-di-depressione-di-7-anni",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2027-01-01T17:00:34.000Z",
-      "titolo": "Werwulf, dov'è stato girato? Tra brughiere e boschi, nessun villaggio è davvero medievale",
-      "sommario": "Dalle brughiere di Dartmoor ai boschi del Surrey, ecco i luoghi britannici trasformati da Robert Eggers per ricreare l'Inghilterra medievale.",
+      "data": "2027-01-02T09:00:33.000Z",
+      "titolo": "Avengers: Doomsday, Robert Downey Jr. ringrazia la Marvel: “Sono uscito da una sorta di depressione di 7 anni”",
+      "sommario": "Robert Downey Jr. racconta come il ritorno nel Marvel Cinematic Universe nei panni del Dottor Destino lo abbia aiutato a superare sette anni difficili.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
+        "Avengers: Doomsday",
+        "Robert Downey Jr."
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/8-ore-in-condizioni-estreme-william-dafoe-svela-un-retroscena-brutale-dal-set-di-werwulf",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2027-01-02T07:00:10.000Z",
+      "titolo": "8 ore in condizioni estreme: Willem Dafoe svela un retroscena brutale dal set di Werwulf",
+      "sommario": "Willem Dafoe racconta le condizioni estreme delle riprese di Werwulf e svela un episodio che mette alla prova anche gli attori più esperti.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Werwulf"
       ]
     },
     {
@@ -389,19 +422,6 @@
       "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Lords of War"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/recensioni/werwulf-la-recensione-robert-eggers-filma-la-sua-pellicola-piu-razionale-e-spietata",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2027-01-01T10:56:47.000Z",
-      "titolo": "Werwulf, la recensione: Robert Eggers filma la sua pellicola più razionale e spietata",
-      "sommario": "Il ritorno del maestro dell'elevated horror è probabilmente il più eccitante della sua carriera. Werwulf ha tutto per assicurarsi il successo agli occhi del pubblico e della critica, ma anche per conquistare il podio nella filmografia di Robert Eggers.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Werwulf",
-        "Robert Eggers"
       ]
     },
     {
@@ -433,64 +453,16 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/uova-crude-e-una-corsa-folle-i-retroscena-degli-allenamenti-per-rocky-sono-io-svelati-dal-protagonista",
+      "link": "https://www.badtaste.it/articoli/werwulf-dove-stato-girato-tra-brughiere-e-boschi-nessun-villaggio-e-davvero-medievale",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2027-01-01T11:00:11.000Z",
-      "titolo": "Uova crude e una corsa folle: i retroscena degli allenamenti per Rocky sono io svelati dal protagonista",
-      "sommario": "Anthony Ippolito racconta gli allenamenti estremi, le uova crude e le corse a Filadelfia per interpretare il giovane Stallone.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Rocky sono io"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/rocky-sono-io-chi-e-anthony-ippolito-dallombra-di-al-pacino-alla-sfida-con-stallone",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2027-01-01T09:00:52.000Z",
-      "titolo": "Rocky sono io, chi è Anthony Ippolito? Dall'ombra di Al Pacino alla sfida con Stallone",
-      "sommario": "Dopo aver interpretato il giovane Al Pacino in The Offer, Anthony Ippolito affronta una nuova sfida: raccontare gli inizi di Sylvester Stallone e la nascita di Rocky.",
+      "data": "2027-01-01T17:00:34.000Z",
+      "titolo": "Werwulf, dov'è stato girato? Tra brughiere e boschi, nessun villaggio è davvero medievale",
+      "sommario": "Dalle brughiere di Dartmoor ai boschi del Surrey, ecco i luoghi britannici trasformati da Robert Eggers per ricreare l'Inghilterra medievale.",
       "sezioneProvvisoria": "notizia",
       "soggetti": [
-        "Rocky sono io",
-        "Sylvester Stallone"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/forrest-gump-e-tratto-da-una-storia-vera-la-verita-sugli-uomini-che-hanno-ispirato-il-film-con-tom-hanks",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2027-01-01T18:00:35.000Z",
-      "titolo": "Forrest Gump è tratto da una storia vera? La verità sugli uomini che hanno ispirato il film con Tom Hanks",
-      "sommario": "Forrest Gump non è mai esistito, ma alcuni personaggi e le sue imprese si ispirano a storie vere: ecco gli uomini reali dietro il film con Tom Hanks.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Tom Hanks"
-      ]
-    },
-    {
-      "link": "https://www.badtaste.it/articoli/500000-dollari-per-una-panchina-e-un-campo-da-golf-al-posto-del-vietnam-i-retroscena-su-forrest-gump-con-tom-hanks",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2027-01-01T17:00:29.000Z",
-      "titolo": "500.000 dollari per una panchina e un campo da golf al posto del Vietnam: i retroscena su Forrest Gump con Tom Hanks",
-      "sommario": "Scopri i retroscena di Forrest Gump: dal Vietnam ricreato in un campo da golf alla panchina da 500.000 dollari, tutte le curiosità sul film cult.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": [
-        "Tom Hanks"
-      ]
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/hadouken-play-watch-porta-street-fighter-2-direttamente-polso-918173.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2027-01-01T22:42:00.000Z",
-      "titolo": "Hadouken! Play Watch porta Street Fighter 2 direttamente sul tuo polso",
-      "sommario": "Un gadget da polso che unisce stile rétro e funzioni essenziali: la nuova proposta a tema Street Fighter II punta sulla nostalgia dei fan. Se My Play Watch ATARI vi è piaciuto, questa versione dell'orologio a tema Street Fighter II vi farà impazzire. My Play Watch ha infatti da poco lanciato sul mercato un nuovo orolog",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": [
-        "Street Fighter"
+        "Werwulf",
+        "Robert Eggers"
       ]
     },
     {
@@ -507,26 +479,41 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/forrest-gump-le-differenze-tra-il-film-e-il-libro-il-wrestler-e-i-cannibali-che-hollywood-ha-escluso",
+      "link": "https://www.badtaste.it/articoli/forrest-gump-e-tratto-da-una-storia-vera-la-verita-sugli-uomini-che-hanno-ispirato-il-film-con-tom-hanks",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2027-01-01T18:30:32.000Z",
-      "titolo": "Forrest Gump, le differenze tra il film e il libro: il wrestler e i cannibali che Hollywood ha escluso",
-      "sommario": "Forrest Gump, ecco le differenze tra il film con Tom Hanks e il romanzo di Winston Groom: dal wrestler ai cannibali, tutte le curiosità.",
-      "sezioneProvvisoria": "curiosita",
+      "data": "2027-01-01T18:00:35.000Z",
+      "titolo": "Forrest Gump è tratto da una storia vera? La verità sugli uomini che hanno ispirato il film con Tom Hanks",
+      "sommario": "Forrest Gump non è mai esistito, ma alcuni personaggi e le sue imprese si ispirano a storie vere: ecco gli uomini reali dietro il film con Tom Hanks.",
+      "sezioneProvvisoria": "notizia",
       "soggetti": [
         "Tom Hanks"
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/lorenzo-pierdominici-chi-e-il-dj-nel-cast-di-too-hot-to-handle-italia-2-eta-lavoro-e-debutto-netflix",
+      "link": "https://www.badtaste.it/recensioni/werwulf-la-recensione-robert-eggers-filma-la-sua-pellicola-piu-razionale-e-spietata",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2027-01-01T11:00:08.000Z",
-      "titolo": "Lorenzo Pierdominici, chi è il dj nel cast di Too Hot To Handle Italia 2: età, lavoro e debutto Netflix",
-      "sommario": "Chi è Lorenzo Pierdominici, tra i volti di Too Hot To Handle Italia 2 su Netflix: attività da dj, Pierdominici Production e aspettative sul debutto.",
+      "data": "2027-01-01T10:56:47.000Z",
+      "titolo": "Werwulf, la recensione: Robert Eggers filma la sua pellicola più razionale e spietata",
+      "sommario": "Il ritorno del maestro dell'elevated horror è probabilmente il più eccitante della sua carriera. Werwulf ha tutto per assicurarsi il successo agli occhi del pubblico e della critica, ma anche per conquistare il podio nella filmografia di Robert Eggers.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Werwulf",
+        "Robert Eggers"
+      ]
+    },
+    {
+      "link": "https://www.everyeye.it/notizie/hadouken-play-watch-porta-street-fighter-2-direttamente-polso-918173.html",
+      "fonte": "Everyeye",
+      "lingua": "it",
+      "data": "2027-01-01T22:42:00.000Z",
+      "titolo": "Hadouken! Play Watch porta Street Fighter 2 direttamente sul tuo polso",
+      "sommario": "Un gadget da polso che unisce stile rétro e funzioni essenziali: la nuova proposta a tema Street Fighter II punta sulla nostalgia dei fan. Se My Play Watch ATARI vi è piaciuto, questa versione dell'orologio a tema Street Fighter II vi farà impazzire. My Play Watch ha infatti da poco lanciato sul mercato un nuovo orolog",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
+      "soggetti": [
+        "Street Fighter"
+      ]
     },
     {
       "link": "https://www.screenweek.it/rocky-sono-io-anthony-ippolito-non-possiamo-fare-tutto-da-soli/",
@@ -592,15 +579,15 @@
       ]
     },
     {
-      "link": "https://www.cineblog.it/post/angry-birds-3-cinema-gennaio-2027",
-      "fonte": "Cineblog",
+      "link": "https://www.badtaste.it/articoli/forrest-gump-le-differenze-tra-il-film-e-il-libro-il-wrestler-e-i-cannibali-che-hollywood-ha-escluso",
+      "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2026-12-30T13:39:27.000Z",
-      "titolo": "Angry Birds 3 torna al cinema: la saga animata sfida il mercato delle festività",
-      "sommario": "Angry Birds 3 arriva al cinema il 1° gennaio 2027 con il terzo capitolo della saga animata.",
-      "sezioneProvvisoria": "notizia",
+      "data": "2027-01-01T18:30:32.000Z",
+      "titolo": "Forrest Gump, le differenze tra il film e il libro: il wrestler e i cannibali che Hollywood ha escluso",
+      "sommario": "Forrest Gump, ecco le differenze tra il film con Tom Hanks e il romanzo di Winston Groom: dal wrestler ai cannibali, tutte le curiosità.",
+      "sezioneProvvisoria": "curiosita",
       "soggetti": [
-        "Angry Birds 3 - Terremoto in famiglia"
+        "Tom Hanks"
       ]
     },
     {
@@ -616,14 +603,53 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/forrest-gump-cosa-significa-il-finale-la-domanda-sullintelligenza-del-figlio-e-il-messaggio-del-film",
+      "link": "https://www.cineblog.it/post/angry-birds-3-cinema-gennaio-2027",
+      "fonte": "Cineblog",
+      "lingua": "it",
+      "data": "2026-12-30T13:39:27.000Z",
+      "titolo": "Angry Birds 3 torna al cinema: la saga animata sfida il mercato delle festività",
+      "sommario": "Angry Birds 3 arriva al cinema il 1° gennaio 2027 con il terzo capitolo della saga animata.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Angry Birds 3 - Terremoto in famiglia"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/uova-crude-e-una-corsa-folle-i-retroscena-degli-allenamenti-per-rocky-sono-io-svelati-dal-protagonista",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2027-01-01T20:00:01.000Z",
-      "titolo": "Forrest Gump, cosa significa il finale: la domanda sull'intelligenza del figlio e il messaggio del film",
-      "sommario": "Scopri il significato del finale di Forrest Gump: la domanda di Forrest sul figlio nasconde una contraddizione che cambia la lettura del film.",
+      "data": "2027-01-01T11:00:11.000Z",
+      "titolo": "Uova crude e una corsa folle: i retroscena degli allenamenti per Rocky sono io svelati dal protagonista",
+      "sommario": "Anthony Ippolito racconta gli allenamenti estremi, le uova crude e le corse a Filadelfia per interpretare il giovane Stallone.",
       "sezioneProvvisoria": "approfondimento",
-      "soggetti": []
+      "soggetti": [
+        "Rocky sono io"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/rocky-sono-io-chi-e-anthony-ippolito-dallombra-di-al-pacino-alla-sfida-con-stallone",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2027-01-01T09:00:52.000Z",
+      "titolo": "Rocky sono io, chi è Anthony Ippolito? Dall'ombra di Al Pacino alla sfida con Stallone",
+      "sommario": "Dopo aver interpretato il giovane Al Pacino in The Offer, Anthony Ippolito affronta una nuova sfida: raccontare gli inizi di Sylvester Stallone e la nascita di Rocky.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": [
+        "Rocky sono io",
+        "Sylvester Stallone"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/500000-dollari-per-una-panchina-e-un-campo-da-golf-al-posto-del-vietnam-i-retroscena-su-forrest-gump-con-tom-hanks",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2027-01-01T17:00:29.000Z",
+      "titolo": "500.000 dollari per una panchina e un campo da golf al posto del Vietnam: i retroscena su Forrest Gump con Tom Hanks",
+      "sommario": "Scopri i retroscena di Forrest Gump: dal Vietnam ricreato in un campo da golf alla panchina da 500.000 dollari, tutte le curiosità sul film cult.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": [
+        "Tom Hanks"
+      ]
     },
     {
       "link": "https://movieplayer.it/news/mamma-ho-perso-aereo-macaulay-culkin-lavorare-ancora-catherine-o-hara_172682/",
@@ -650,16 +676,6 @@
       ]
     },
     {
-      "link": "https://www.badtaste.it/articoli/santocielo-dove-e-stato-girato-il-film-con-ficarra-e-picone-dal-luna-park-che-non-esiste-al-pub-irlandese-di-catania",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2027-01-01T19:00:21.000Z",
-      "titolo": "Santocielo, dove è stato girato il film con Ficarra e Picone: dal luna park che non esiste al pub irlandese di Catania",
-      "sommario": "Scopri dove è stato girato Santocielo con Ficarra e Picone: dal luna park ricreato a Catania al Joyce Irish Pub fino al borgo di Montalbano Elicona.",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
       "link": "https://www.screenweek.it/lunicorno-il-trailer-del-film-di-michele-alhaique/",
       "fonte": "ScreenWeek",
       "lingua": "it",
@@ -680,12 +696,32 @@
       "soggetti": []
     },
     {
-      "link": "https://www.badtaste.it/articoli/tgla7-giovanni-floris-prende-il-posto-di-enrico-mentana-ma-il-debutto-in-video-potrebbe-slittare",
+      "link": "https://www.badtaste.it/articoli/forrest-gump-cosa-significa-il-finale-la-domanda-sullintelligenza-del-figlio-e-il-messaggio-del-film",
       "fonte": "BadTaste",
       "lingua": "it",
-      "data": "2027-01-01T08:30:43.000Z",
-      "titolo": "TgLa7, Giovanni Floris prende il posto di Enrico Mentana, ma il debutto in video potrebbe slittare",
-      "sommario": "Giovanni Floris assume la direzione del TgLa7 dal 1° gennaio 2027: quando potrebbe debuttare, cosa cambia per diMartedì e il futuro di Enrico Mentana.",
+      "data": "2027-01-01T20:00:01.000Z",
+      "titolo": "Forrest Gump, cosa significa il finale: la domanda sull'intelligenza del figlio e il messaggio del film",
+      "sommario": "Scopri il significato del finale di Forrest Gump: la domanda di Forrest sul figlio nasconde una contraddizione che cambia la lettura del film.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/santocielo-dove-e-stato-girato-il-film-con-ficarra-e-picone-dal-luna-park-che-non-esiste-al-pub-irlandese-di-catania",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2027-01-01T19:00:21.000Z",
+      "titolo": "Santocielo, dove è stato girato il film con Ficarra e Picone: dal luna park che non esiste al pub irlandese di Catania",
+      "sommario": "Scopri dove è stato girato Santocielo con Ficarra e Picone: dal luna park ricreato a Catania al Joyce Irish Pub fino al borgo di Montalbano Elicona.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/lorenzo-pierdominici-chi-e-il-dj-nel-cast-di-too-hot-to-handle-italia-2-eta-lavoro-e-debutto-netflix",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2027-01-01T11:00:08.000Z",
+      "titolo": "Lorenzo Pierdominici, chi è il dj nel cast di Too Hot To Handle Italia 2: età, lavoro e debutto Netflix",
+      "sommario": "Chi è Lorenzo Pierdominici, tra i volti di Too Hot To Handle Italia 2 su Netflix: attività da dj, Pierdominici Production e aspettative sul debutto.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
     },
@@ -698,19 +734,6 @@
       "sommario": "Bentornati al Sud batte Avengers e Jumanji al box office natalizio 2026, incassando oltre 2 milioni di euro il 25 dicembre con la commedia italiana.",
       "sezioneProvvisoria": "notizia",
       "soggetti": []
-    },
-    {
-      "link": "https://www.badtaste.it/recensioni/rocky-sono-io-la-recensione-come-la-vita-di-sylvester-stallone-e-diventata-un-grande-film",
-      "fonte": "BadTaste",
-      "lingua": "it",
-      "data": "2026-12-31T10:38:18.000Z",
-      "titolo": "Rocky sono io, la recensione: come la vita di Sylvester Stallone è diventata un grande film",
-      "sommario": "Dal regista Peter Farrelly arriva la storia vera di un attore sconosciuto convinto di non essere nato solo per scrivere e interpretare, ma per essere Rocky Balboa.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Rocky sono io",
-        "Sylvester Stallone"
-      ]
     },
     {
       "link": "https://www.cineblog.it/post/se-domani-non-torno-film-successo",
@@ -737,6 +760,51 @@
       ]
     },
     {
+      "link": "https://www.screenweek.it/peter-farrelly-e-un-protagonista-sconosciuto-perche-serviva-esattamente-questo-per-raccontare-quella-storia/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-30T08:50:12.000Z",
+      "titolo": "Peter Farrelly e un protagonista sconosciuto: perché serviva esattamente questo per raccontare quella storia",
+      "sommario": "Il cinema di Peter Farrelly, l'insolito provino di Anthony Ippolito e la sfida di raccontare Sylvester Stallone prima che diventasse un'icona del cinema mondiale.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Sylvester Stallone"
+      ]
+    },
+    {
+      "link": "https://www.badtaste.it/articoli/tgla7-giovanni-floris-prende-il-posto-di-enrico-mentana-ma-il-debutto-in-video-potrebbe-slittare",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2027-01-01T08:30:43.000Z",
+      "titolo": "TgLa7, Giovanni Floris prende il posto di Enrico Mentana, ma il debutto in video potrebbe slittare",
+      "sommario": "Giovanni Floris assume la direzione del TgLa7 dal 1° gennaio 2027: quando potrebbe debuttare, cosa cambia per diMartedì e il futuro di Enrico Mentana.",
+      "sezioneProvvisoria": "notizia",
+      "soggetti": []
+    },
+    {
+      "link": "https://www.badtaste.it/recensioni/rocky-sono-io-la-recensione-come-la-vita-di-sylvester-stallone-e-diventata-un-grande-film",
+      "fonte": "BadTaste",
+      "lingua": "it",
+      "data": "2026-12-31T10:38:18.000Z",
+      "titolo": "Rocky sono io, la recensione: come la vita di Sylvester Stallone è diventata un grande film",
+      "sommario": "Dal regista Peter Farrelly arriva la storia vera di un attore sconosciuto convinto di non essere nato solo per scrivere e interpretare, ma per essere Rocky Balboa.",
+      "sezioneProvvisoria": "approfondimento",
+      "soggetti": [
+        "Rocky sono io",
+        "Sylvester Stallone"
+      ]
+    },
+    {
+      "link": "https://www.screenweek.it/i-film-piu-attesi-del-2027/",
+      "fonte": "ScreenWeek",
+      "lingua": "it",
+      "data": "2026-12-29T18:32:35.000Z",
+      "titolo": "I film più attesi del 2027",
+      "sommario": "Da Il nipote del mago ad Avengers: Secret Wars e Il Signore degli Anelli, passando per Shrek 5, il nuovo Superman e molto altro, ecco le uscite cinematografiche più attese dell'anno.",
+      "sezioneProvvisoria": "curiosita",
+      "soggetti": []
+    },
+    {
       "link": "https://www.badtaste.it/articoli/amici-addio-a-andrea-messuti-il-messaggio-dei-colleghi-sei-stato-un-amico-un-collega-uno-della-nostra-famiglia",
       "fonte": "BadTaste",
       "lingua": "it",
@@ -757,18 +825,6 @@
       "soggetti": []
     },
     {
-      "link": "https://www.screenweek.it/peter-farrelly-e-un-protagonista-sconosciuto-perche-serviva-esattamente-questo-per-raccontare-quella-storia/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-30T08:50:12.000Z",
-      "titolo": "Peter Farrelly e un protagonista sconosciuto: perché serviva esattamente questo per raccontare quella storia",
-      "sommario": "Il cinema di Peter Farrelly, l'insolito provino di Anthony Ippolito e la sfida di raccontare Sylvester Stallone prima che diventasse un'icona del cinema mondiale.",
-      "sezioneProvvisoria": "approfondimento",
-      "soggetti": [
-        "Sylvester Stallone"
-      ]
-    },
-    {
       "link": "https://www.badtaste.it/articoli/beetlejuice-3-si-fara-dopo-451-milioni-di-incassi-il-futuro-del-film-di-tim-burton-ha-un-nuovo-ostacolo",
       "fonte": "BadTaste",
       "lingua": "it",
@@ -786,26 +842,6 @@
       "titolo": "I 3 migliori giochi sulle Tartarughe Ninja: cowabunga assicurato con queste perle",
       "sommario": "I mitici eroi mutanti sono stato protagonisti di tanti titoli memorabili nel corso degli anni: questi in particolare meritano le vostre attenzioni. Figure iconiche della cultura pop tra fumetti, film e serie animate, le mitiche Tartarughe Ninja hanno avuto un ruolo di primo piano anche in ambito videoludico grazie a un",
       "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.cineblog.it/post/cinema-italiano-2026-dieci-film-bilancio",
-      "fonte": "Cineblog",
-      "lingua": "it",
-      "data": "2026-12-31T22:44:39.000Z",
-      "titolo": "Il cinema italiano 2026 in dieci film: il bilancio dell’anno",
-      "sommario": "Il cinema italiano 2026 ha registrato 85,5 milioni di presenze. Scopri i dieci film più significativi che hanno definito la stagione cinematografica…",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.screenweek.it/i-film-piu-attesi-del-2027/",
-      "fonte": "ScreenWeek",
-      "lingua": "it",
-      "data": "2026-12-29T18:32:35.000Z",
-      "titolo": "I film più attesi del 2027",
-      "sommario": "Da Il nipote del mago ad Avengers: Secret Wars e Il Signore degli Anelli, passando per Shrek 5, il nuovo Superman e molto altro, ecco le uscite cinematografiche più attese dell'anno.",
-      "sezioneProvvisoria": "curiosita",
       "soggetti": []
     },
     {
@@ -1028,36 +1064,6 @@
         "Avengers: Doomsday",
         "Robert Downey Jr."
       ]
-    },
-    {
-      "link": "https://movieplayer.it/news/ascolti-tv-28-dicembre-rai-1-canale-5-chi-ha-vinto_172671/",
-      "fonte": "MoviePlayer",
-      "lingua": "it",
-      "data": "2026-12-29T09:57:12.000Z",
-      "titolo": "Ascolti TV 28 dicembre: testa a testa tra Rai 1 e Canale 5, ecco chi ha vinto la serata",
-      "sommario": "La sfida della prima serata del 28 dicembre si chiude con un verdetto spaccato: il film di Rai 1 trionfa per numero di spettatori, mentre lo show di Canale 5 con Michelle Hunziker domina nello share. La serata televisiva di lunedì 28 dicembre ha visto una sfida serrata tra le ammiraglie Rai e Mediaset, con risultati di",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/articoli/speciale-com-e-possibile-creare-grafica-3d-nes-c64-segreti-raycasting-ia-67978.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-29T16:06:00.000Z",
-      "titolo": "Com'è possibile creare grafica 3D su NES e C64? I segreti tra raycasting e IA",
-      "sommario": "L'IA affianca gli sviluppatori nella creazione di demo e motori 3D per NES, Commodore 64 e altre console storiche, spingendo al limite hardware d'epoca.",
-      "sezioneProvvisoria": "curiosita",
-      "soggetti": []
-    },
-    {
-      "link": "https://www.everyeye.it/notizie/castlevania-silksong-otto-metroidvania-segnato-2026-918995.html",
-      "fonte": "Everyeye",
-      "lingua": "it",
-      "data": "2026-12-29T14:01:00.000Z",
-      "titolo": "Da Castlevania a Silksong: gli otto metroidvania che hanno segnato il 2026",
-      "sommario": "Tra ritorni attesi e idee indipendenti, il Metroidvania si conferma un genere versatile, capace di rinnovarsi tra esplorazione, azione ed enigmi. Per gli appassionati di Metroidvania , il 2026 ha offerto sia il ritorno di serie molto amate sia produzioni indipendenti piuttosto originali. Mappe interconnesse, esplorazio",
-      "sezioneProvvisoria": "notizia",
-      "soggetti": []
     }
   ]
 }
