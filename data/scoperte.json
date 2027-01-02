@@ -1,830 +1,831 @@
 {
-  "aggiornato": "2027-01-01T17:42:11.512Z",
-  "giorno": "2027-01-01",
+  "aggiornato": "2027-01-02T02:11:24.599Z",
+  "giorno": "2027-01-02",
   "film": [
     {
-      "tmdbId": 1955,
-      "imdbId": "tt0080678",
-      "title": "The Elephant Man",
-      "originalTitle": "The Elephant Man",
-      "release": "1981-03-06",
+      "tmdbId": 1226863,
+      "imdbId": "tt28650488",
+      "title": "Super Mario Galaxy - Il film",
+      "originalTitle": "The Super Mario Galaxy Movie",
+      "release": "2026-04-01",
       "releaseFonte": "IT",
       "genres": [
-        "Dramma",
-        "Storia"
-      ],
-      "countries": [
-        "USA",
-        "Regno Unito"
-      ],
-      "runtime": 124,
-      "plot": "Londra, seconda metà dell'Ottocento. A causa di una malattia molto rara, la neurofibromatosi, che gli ha dato sembianze mostruose, il giovane John Merrick viene esposto come \"uomo elefante\" nel baraccone di Bytes, un alcolizzato che campa sfruttando la sua mostruosità e lo tratta come una bestia. E' qui che Merrick viene scoperto dal dottor Frederick Treves, un chirurgo del London Hospital che convince Bytes a cederglielo per qualche tempo in modo da poterlo studiare e curare. Portato in ospedale e presentato a un congresso di scienziati, John si rivela ben presto agli occhi di Treves come un ",
-      "tagline": "Io non sono un elefante... Io non sono un animale! Sono un essere umano! Un uomo... Un uomo.",
-      "poster": "/pPZYjdZ59fhxzNJgXZ3eZ0O3Vni.jpg",
-      "backdrop": "/yiwSVKLj1iJlzY11g8mlFcMe7gY.jpg",
-      "director": "David Lynch",
-      "cast": [
-        "Anthony Hopkins",
-        "John Hurt",
-        "Anne Bancroft",
-        "John Gielgud",
-        "Wendy Hiller"
-      ],
-      "castDetail": [
-        {
-          "name": "Anthony Hopkins",
-          "character": "Frederick Treves",
-          "profile": "/cbFWUHhk6pZKTEm48OKVM5awNNn.jpg"
-        },
-        {
-          "name": "John Hurt",
-          "character": "John Merrick",
-          "profile": "/bjNSzt1d7uK3q5PbtFXUJrRt4qg.jpg"
-        },
-        {
-          "name": "Anne Bancroft",
-          "character": "Mrs Kendal",
-          "profile": "/ydabiabIsMBe2HsNmx43gBpqzxx.jpg"
-        },
-        {
-          "name": "John Gielgud",
-          "character": "Carr Gomm",
-          "profile": "/rSyG2ypOnMVOuGtDJMYt5VV1bMr.jpg"
-        },
-        {
-          "name": "Wendy Hiller",
-          "character": "Mothershead",
-          "profile": "/psF8n2DRp0UCsmUBnRKwu6YmMoA.jpg"
-        },
-        {
-          "name": "Freddie Jones",
-          "character": "Bytes",
-          "profile": "/mWozC9kZFNhxoRSCBvmykROmMGB.jpg"
-        },
-        {
-          "name": "Michael Elphick",
-          "character": "Night Porter",
-          "profile": "/otQhbUmgPUKc5u2HYPjtVALuy89.jpg"
-        },
-        {
-          "name": "Hannah Gordon",
-          "character": "Mrs Treves",
-          "profile": "/sGVO0uSINiYb0RkYHazF1nJIzgf.jpg"
-        }
-      ],
-      "tmdbRating": 8.056,
-      "tmdbVotes": 4217,
-      "popularity": 8.2741,
-      "trailer": "https://www.youtube.com/watch?v=lsF1L_ULZ2c",
-      "fonte": "storia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "storia: tra i più votati",
-      "motivi": [
-        "storia: tra i più votati"
-      ],
-      "proposto": "2027-01-01"
-    },
-    {
-      "tmdbId": 335578,
-      "imdbId": "tt3841424",
-      "title": "Land of Mine - Sotto la sabbia",
-      "originalTitle": "Under sandet",
-      "release": "2016-03-24",
-      "releaseFonte": "IT",
-      "genres": [
-        "Guerra",
-        "Dramma",
-        "Storia"
-      ],
-      "countries": [
-        "Germania",
-        "Danimarca"
-      ],
-      "runtime": 100,
-      "plot": "Nei giorni che seguirono la resa della Germania nazista nel maggio del 1945, i soldati tedeschi in Danimarca furono deportati e vennero messi a lavorare per quelli che erano stati i loro prigionieri. Incredibilmente attento e delicato, il film racconta il desiderio di vendetta ma anche il ritrovamento del senso di umanità di un popolo dilaniato dalla guerra.",
-      "tagline": null,
-      "poster": "/gNV19FeXWw8EHqRLSjinVRAYVg9.jpg",
-      "backdrop": "/vkzeh2G7Gwapo4J1eqGWRph2hCs.jpg",
-      "director": "Martin Zandvliet",
-      "cast": [
-        "Roland Møller",
-        "Louis Hofmann",
-        "Mikkel Boe Følsgaard",
-        "Joel Basman",
-        "Laura Bro"
-      ],
-      "castDetail": [
-        {
-          "name": "Roland Møller",
-          "character": "Sgt. Carl Rasmussen",
-          "profile": "/bF7wrJ5mrIhSwyi6ylhyQWj9BoN.jpg"
-        },
-        {
-          "name": "Louis Hofmann",
-          "character": "Sebastian Schumann",
-          "profile": "/m3Mo38afbKmy9EOsfmUagvTFM9q.jpg"
-        },
-        {
-          "name": "Mikkel Boe Følsgaard",
-          "character": "Lt. Ebbe Jensen",
-          "profile": "/oKC5KLsbj0npfRJA3j9nEIMglmg.jpg"
-        },
-        {
-          "name": "Joel Basman",
-          "character": "Helmut Morbach",
-          "profile": "/uaBcyvAe8t5x5OuRiX50rPkTda6.jpg"
-        },
-        {
-          "name": "Laura Bro",
-          "character": "Karin",
-          "profile": "/kf9uyfZPNVRvaeixXbhVbqku1LV.jpg"
-        },
-        {
-          "name": "Oskar Bökelmann",
-          "character": "Ludwig Haffke",
-          "profile": "/nyTjObh1yD7Tx5fHcqHV8heDimO.jpg"
-        },
-        {
-          "name": "Emil Belton",
-          "character": "Ernst Lessner",
-          "profile": "/hiYgnRFVhztKORTMlJe5bHmSTSu.jpg"
-        },
-        {
-          "name": "Oskar Belton",
-          "character": "Werner Lessner",
-          "profile": "/jYhKCyhXnVyufGNGLYsxjyOwCaR.jpg"
-        }
-      ],
-      "tmdbRating": 7.789,
-      "tmdbVotes": 1551,
-      "popularity": 3.9476,
-      "trailer": "https://www.youtube.com/watch?v=uZ7oJJpNX0c",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2027-01-01"
-    },
-    {
-      "tmdbId": 1417,
-      "imdbId": "tt0457430",
-      "title": "Il labirinto del fauno",
-      "originalTitle": "El laberinto del fauno",
-      "release": "2006-11-24",
-      "releaseFonte": "IT",
-      "genres": [
+        "Famiglia",
+        "Commedia",
+        "Avventura",
         "Fantasy",
-        "Dramma",
-        "Guerra"
+        "Animazione"
       ],
       "countries": [
-        "Messico",
-        "Spagna",
+        "Giappone",
         "USA"
       ],
-      "runtime": 112,
-      "plot": "Spagna 1944. Durante l'avanzata di Franco la giovane vedova Carmen raggiunge il nuovo compagno Vidal, capitano dell'esercito, con la figlia dodicenne Ofelia. La bambina, che non ama il nuovo patrigno, per sfuggire alla difficile situazione si rifugia in un mondo di fiabe che si materializza con la presenza di un fauno inviato a rivelarle la sua vera identità, quella di principessa di un regno sotterraneo.",
-      "tagline": "Esiste un potere malvagio nell'innocenza",
-      "poster": "/tGIOusj1HOQ2SRt4zDrPhu0mR0q.jpg",
-      "backdrop": "/6G6nqSW9S7EHA9HrYl0Z8uo2H7f.jpg",
-      "director": "Guillermo del Toro",
+      "runtime": 105,
+      "plot": "Mario e Luigi, i gemelli idraulici, applicano il loro motto \"Let's-a-go\" per risolvere i problemi di ogni giorno nella loro nuova casa del Regno dei Funghi. Mentre sono impegnati ad aiutare la Principessa Peach e a riportare sulla retta via Bowser, rimpicciolito e imprigionato, incontrano un nuovo compagno: Yoshi. La festa di compleanno della Principessa Peach dà luogo a un'avventura galattica, che vede i due fratelli lanciarsi nello spazio per fermare i loschi piani di Bowser Jr. e salvare la principessa Rosalinda.",
+      "tagline": "La galassia ti attende.",
+      "poster": "/pxH7Hqg8dSROSunEQyUPLtTeEQy.jpg",
+      "backdrop": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+      "director": "Michael Jelenic",
       "cast": [
-        "Ivana Baquero",
-        "Sergi López",
-        "Maribel Verdú",
-        "Doug Jones",
-        "Ariadna Gil"
+        "Chris Pratt",
+        "Charlie Day",
+        "Anya Taylor-Joy",
+        "Jack Black",
+        "Keegan-Michael Key"
       ],
       "castDetail": [
         {
-          "name": "Ivana Baquero",
-          "character": "Ofelia",
-          "profile": "/v8D5mPXQ0gSfKr6wQCgifiHnpKO.jpg"
+          "name": "Chris Pratt",
+          "character": "Mario (voice)",
+          "profile": "/cRH6HPAQ98PlOwwEvhYO4CM9lwu.jpg"
         },
         {
-          "name": "Sergi López",
-          "character": "Capitán Vidal",
-          "profile": "/n3HcmUflYYaHUiQmzaayi0yqcRf.jpg"
+          "name": "Charlie Day",
+          "character": "Luigi (voice)",
+          "profile": "/c0HNhjChGybnHa4eoLyqO4dDu1j.jpg"
         },
         {
-          "name": "Maribel Verdú",
-          "character": "Mercedes",
-          "profile": "/7hxTsW5CKi2lkz5yGMWShki7DOo.jpg"
+          "name": "Anya Taylor-Joy",
+          "character": "Princess Peach (voice)",
+          "profile": "/78goCTnwhvEKfYFQ17Pex4Qw2bM.jpg"
         },
         {
-          "name": "Doug Jones",
-          "character": "Fauno / Pale Man",
-          "profile": "/rpvvWATYWHGjedJea0G97XufOwU.jpg"
+          "name": "Jack Black",
+          "character": "Bowser (voice)",
+          "profile": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
         },
         {
-          "name": "Ariadna Gil",
-          "character": "Carmen",
-          "profile": "/4g5IyK6br9UCRqLLlW8z5ZLFtYf.jpg"
+          "name": "Keegan-Michael Key",
+          "character": "Toad (voice)",
+          "profile": "/xmdzYXP9j87a43FSiL138nLesuS.jpg"
         },
         {
-          "name": "Álex Angulo",
-          "character": "Dr. Ferreiro",
-          "profile": "/iwPpYLaH7qwzyFwWYSG8Yd33M89.jpg"
+          "name": "Benny Safdie",
+          "character": "Bowser Jr. (voice)",
+          "profile": "/u10A5DpUYRB1zMF7YoGYcyvhois.jpg"
         },
         {
-          "name": "Roger Casamajor",
-          "character": "Pedro",
-          "profile": "/1UQozr5Y4C9HlFAWvsjsLPvThLF.jpg"
-        },
-        {
-          "name": "Manolo Solo",
-          "character": "Garcés",
-          "profile": "/hp422wUkCWW2lsitzJrANv4N92u.jpg"
-        }
-      ],
-      "tmdbRating": 7.77,
-      "tmdbVotes": 12074,
-      "popularity": 14.2081,
-      "trailer": "https://www.youtube.com/watch?v=lKk1hWmeonk",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2027-01-01"
-    },
-    {
-      "tmdbId": 14574,
-      "imdbId": "tt0914798",
-      "title": "Il bambino con il pigiama a righe",
-      "originalTitle": "The Boy in the Striped Pyjamas",
-      "release": "2008-12-19",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Guerra",
-        "Storia"
-      ],
-      "countries": [
-        "Regno Unito",
-        "USA"
-      ],
-      "runtime": 94,
-      "plot": "Berlino, anni Quaranta. Bruno è un bambino di otto anni con larghi occhi chiari e una passione sconfinata per l'avventura, che divora nei suoi romanzi e condivide coi compagni di scuola. Il padre di Bruno, ufficiale nazista, viene promosso e trasferito con la famiglia in campagna. La nuova residenza è ubicata a poca distanza da un campo di concentramento in cui si pratica l'eliminazione sistematica degli ebrei. Bruno, costretto ad una noiosa e solitaria cattività dentro il giardino della villa, trova una via di fuga per esplorare il territorio. Oltre il bosco e al di là di una barriera di filo",
-      "tagline": "L'amicizia può unire quello che le barriere dividono.",
-      "poster": "/kLmD4vZNbvPoxPrZgSbPlQqrLrF.jpg",
-      "backdrop": "/6aRuABAdhuuDypLGscM7HoEWHx4.jpg",
-      "director": "Mark Herman",
-      "cast": [
-        "Asa Butterfield",
-        "Vera Farmiga",
-        "David Thewlis",
-        "Rupert Friend",
-        "David Hayman"
-      ],
-      "castDetail": [
-        {
-          "name": "Asa Butterfield",
-          "character": "Bruno",
-          "profile": "/1IoQIesuvI9o1IpYZqdjBWvKhRf.jpg"
-        },
-        {
-          "name": "Vera Farmiga",
-          "character": "Mother",
-          "profile": "/5Vs7huBmTKftwlsc2BPAntyaQYj.jpg"
-        },
-        {
-          "name": "David Thewlis",
-          "character": "Father",
-          "profile": "/gJqz8h5AKaVvOLS0hm5Vdvel6JB.jpg"
-        },
-        {
-          "name": "Rupert Friend",
-          "character": "Lieutenant Kotler",
-          "profile": "/a3HeMHmlXnoRlHLX9h31ZdZgCXM.jpg"
-        },
-        {
-          "name": "David Hayman",
-          "character": "Pavel",
-          "profile": "/gTwOhUXKzdHn4CEO4VEPyJHleb1.jpg"
-        },
-        {
-          "name": "Jack Scanlon",
-          "character": "Shmuel",
-          "profile": "/64GkCGopxESY1m6uFrrl0j03JOj.jpg"
-        },
-        {
-          "name": "Amber Beattie",
-          "character": "Gretel",
-          "profile": "/tcr5ODa40xIT6tUNY2GsWQA9feW.jpg"
-        },
-        {
-          "name": "Sheila Hancock",
-          "character": "Grandma",
-          "profile": "/13kx81sqZpe7ZNzMO9VMe2WJQft.jpg"
-        }
-      ],
-      "tmdbRating": 7.814,
-      "tmdbVotes": 8021,
-      "popularity": 12.2044,
-      "trailer": "https://www.youtube.com/watch?v=iXv7hgSrtY8",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2027-01-01"
-    },
-    {
-      "tmdbId": 381284,
-      "imdbId": "tt4846340",
-      "title": "Il diritto di contare",
-      "originalTitle": "Hidden Figures",
-      "release": "2017-03-08",
-      "releaseFonte": "IT",
-      "genres": [
-        "Dramma",
-        "Storia"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 127,
-      "plot": "Katherine Johnson, Dorothy Vaughn e Mary Jackson sono tre donne afro-americane. Lavorano alla Nasa e sono le menti brillanti che hanno messo a punto il primo programma di missioni spaziali che ha portato uomini come l'astronauta John Glenn in orbita. Il loro operato, basato sull'elaborazione di importanti dati matematici, ha contribuito a ridare nuova fiducia alla nazione, ridefinire la corsa nello spazio e stupire il mondo. Da visionarie quali sono, hanno avuto la meglio sugli stereotipi di genere e razza, divenendo fonte di ispirazione per le giovani generazioni.",
-      "tagline": "Il genio non ha razza. La forza non ha sesso. Il coraggio non ha limiti.",
-      "poster": "/d6JTN9J9cAwCLDS37FsXTXbl1OQ.jpg",
-      "backdrop": "/rfkIeCaIHhN3K5wjJJqKmfUjYp8.jpg",
-      "director": "Theodore Melfi",
-      "cast": [
-        "Taraji P. Henson",
-        "Octavia Spencer",
-        "Janelle Monáe",
-        "Kevin Costner",
-        "Kirsten Dunst"
-      ],
-      "castDetail": [
-        {
-          "name": "Taraji P. Henson",
-          "character": "Katherine G. Johnson",
-          "profile": "/xFvBSM9wHr50Q9injD32YQS75OT.jpg"
-        },
-        {
-          "name": "Octavia Spencer",
-          "character": "Dorothy Vaughan",
-          "profile": "/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg"
-        },
-        {
-          "name": "Janelle Monáe",
-          "character": "Mary Jackson",
-          "profile": "/eTYG6eBH1LzLWcdQJaH72Wzxemm.jpg"
-        },
-        {
-          "name": "Kevin Costner",
-          "character": "Al Harrison",
-          "profile": "/bykmxJHLfbFM3NT05RZXhx8YTzF.jpg"
-        },
-        {
-          "name": "Kirsten Dunst",
-          "character": "Vivian Mitchell",
-          "profile": "/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg"
-        },
-        {
-          "name": "Jim Parsons",
-          "character": "Paul Stafford",
-          "profile": "/4D5oAUeM2wlejSwJJ6TmKoM9Abn.jpg"
-        },
-        {
-          "name": "Mahershala Ali",
-          "character": "Jim Johnson",
-          "profile": "/j0c8X3ieYolm9UgOMDV4Ty5kf5M.jpg"
+          "name": "Donald Glover",
+          "character": "Yoshi (voice)",
+          "profile": "/jqVkQfeeEmdga1G0jpBwwXXwwSK.jpg"
         },
         {
           "name": "Glen Powell",
-          "character": "John Glenn",
+          "character": "Fox McCloud (voice)",
           "profile": "/7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg"
         }
       ],
-      "tmdbRating": 8.051,
-      "tmdbVotes": 10931,
-      "popularity": 13.7173,
-      "trailer": "https://www.youtube.com/watch?v=LrM27IHgrpI",
-      "fonte": "storia: tra i più votati",
-      "categoria": "per genere",
-      "perche": "storia: tra i più votati",
+      "tmdbRating": 8.122,
+      "tmdbVotes": 4131,
+      "popularity": 30.5393,
+      "trailer": "https://www.youtube.com/watch?v=9BqzYJ1rHbw",
+      "fonte": "un classico",
+      "categoria": "un classico",
+      "perche": "un classico",
       "motivi": [
-        "storia: tra i più votati"
+        "un classico"
       ],
-      "proposto": "2027-01-01"
+      "proposto": "2027-01-02"
     },
     {
-      "tmdbId": 562,
-      "imdbId": "tt0095016",
-      "title": "Trappola di cristallo",
-      "originalTitle": "Die Hard",
-      "release": "1988-09-29",
+      "tmdbId": 531454,
+      "imdbId": "tt8580274",
+      "title": "Eurovision Song Contest - La storia dei Fire Saga",
+      "originalTitle": "Eurovision Song Contest: The Story of Fire Saga",
+      "release": "2020-06-26",
+      "releaseFonte": "globale",
+      "genres": [
+        "Musica",
+        "Commedia"
+      ],
+      "countries": [
+        "USA",
+        "Svizzera"
+      ],
+      "runtime": 121,
+      "plot": "Due cantanti di provincia islandesi colgono al volo l'opportunità di realizzare il loro sogno partecipando al concorso più importante del mondo .",
+      "tagline": "Nessuno vince d'assolo",
+      "poster": "/zvBsyox2a6re0jMSWsKE95zzr9v.jpg",
+      "backdrop": "/jMO1icztaUUEUApdAQx0cZOt7b8.jpg",
+      "director": "David Dobkin",
+      "cast": [
+        "Rachel McAdams",
+        "Will Ferrell",
+        "Pierce Brosnan",
+        "Dan Stevens",
+        "Jamie Demetriou"
+      ],
+      "castDetail": [
+        {
+          "name": "Rachel McAdams",
+          "character": "Sigrit Ericksdottir",
+          "profile": "/2DPh6KoNg0p57vvGc6N468zr3ct.jpg"
+        },
+        {
+          "name": "Will Ferrell",
+          "character": "Lars Erickssong",
+          "profile": "/yjGbyQzVjpQl8xFkFGa7JxKZWQb.jpg"
+        },
+        {
+          "name": "Pierce Brosnan",
+          "character": "Erick Erickssong",
+          "profile": "/dzXVwwJLPwiZeXOnf7YxorqVEEM.jpg"
+        },
+        {
+          "name": "Dan Stevens",
+          "character": "Alexander Lemtov",
+          "profile": "/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+        },
+        {
+          "name": "Jamie Demetriou",
+          "character": "Kevin Swain",
+          "profile": "/txvWmokZ7KytXO1Ke1GEWoAQ9to.jpg"
+        },
+        {
+          "name": "Ólafur Darri Ólafsson",
+          "character": "Neils Brongus",
+          "profile": "/5ZlxkgsiKh9d4fWzR23sDf8d3HO.jpg"
+        },
+        {
+          "name": "Μελισσάνθη Μάχουτ",
+          "character": "Mita Xenakis",
+          "profile": "/c5Or2xsO8ni2F95RR5ImUmfLGmg.jpg"
+        },
+        {
+          "name": "Joi Johannsson",
+          "character": "Jorn",
+          "profile": "/mXkaCKZDlUXvLWxabCgsURnBzvy.jpg"
+        }
+      ],
+      "tmdbRating": 6.393,
+      "tmdbVotes": 1698,
+      "popularity": 3.0998,
+      "trailer": "https://www.youtube.com/watch?v=vUYHgGKbQWg",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2027-01-02"
+    },
+    {
+      "tmdbId": 6279,
+      "imdbId": "tt0108147",
+      "title": "Sister Act 2 - Più svitata che mai",
+      "originalTitle": "Sister Act 2: Back in the Habit",
+      "release": "1994-03-25",
       "releaseFonte": "IT",
       "genres": [
-        "Azione",
-        "Thriller"
+        "Musica",
+        "Commedia"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 132,
-      "plot": "Durante la tradizionale festa di natale, un gruppo di terroristi prende in ostaggio i dipendenti di una multinazionale giapponese all'interno di un modernissimo grattacielo. John McClane, poliziotto, però sfugge ai terroristi e grazie all'aiuto dei nascondigli naturali del grattacielo conduce una battaglia solitaria per portare in salvo gli ostaggi, tra i quali si trova anche la moglie.",
-      "tagline": "40 piani di pura avventura!",
-      "poster": "/xnl0dQUHLPvJl6ezNIs9S88E22H.jpg",
-      "backdrop": "/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
-      "director": "John McTiernan",
+      "runtime": 107,
+      "plot": "Quando le Sorelle del Convento di S. Caterina giungono in una scuola del centro di S. Francisco piena di adolescenti scalmanati, trovano un inferno nei corridoi e nelle aule devastate. Le suore si ritrovano nei guai. A questo punto solo una persona può ridar loro fiducia: una \"rilucente\" cantante di nome Deloris Van Cartier. Dopo tante preghiere le sorelle riescono a rintracciarla a Las Vegas, dove Deloris ha fatto carriera. Convinta dalle buone sorelle, Deloris accetta di rimettersi le vesti di suor Maria Claretta. Questa volta il suo travestimento deve riuscire ad ingannare quei furbacchioni",
+      "tagline": "Il sacro terrore è tornato!",
+      "poster": "/g5fVpXEHurVfVc8x2eMcTnT8cLr.jpg",
+      "backdrop": "/vgVzQyOVU5QDSbEPkilPVg8IS41.jpg",
+      "director": "Bill Duke",
       "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Александр Годунов",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson"
+        "Whoopi Goldberg",
+        "Kathy Najimy",
+        "Lauryn Hill",
+        "Sheryl Lee Ralph",
+        "Maggie Smith"
       ],
       "castDetail": [
         {
-          "name": "Bruce Willis",
-          "character": "John McClane",
-          "profile": "/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
+          "name": "Whoopi Goldberg",
+          "character": "Deloris Van Cartier",
+          "profile": "/78LZMMzNUJVfLI1MObxejScwZz5.jpg"
         },
         {
-          "name": "Alan Rickman",
-          "character": "Hans Gruber",
-          "profile": "/1EearzPgXkmYFKvECfWNrctIFT9.jpg"
+          "name": "Kathy Najimy",
+          "character": "Sister Mary Patrick",
+          "profile": "/nqbZF7Igr0SC8Xq8y0jwmx0mLDN.jpg"
         },
         {
-          "name": "Александр Годунов",
-          "character": "Karl",
-          "profile": "/ubA1t1Rj3dpDZkgli5D17Py0OPh.jpg"
+          "name": "Lauryn Hill",
+          "character": "Rita Louise Watson",
+          "profile": "/kEv303c1brGEUGGc0mGfDg40IVm.jpg"
         },
         {
-          "name": "Bonnie Bedelia",
-          "character": "Holly Gennaro McClane",
-          "profile": "/cIouTc75H6VRTXkt3IH1agMScWh.jpg"
+          "name": "Sheryl Lee Ralph",
+          "character": "Florence Watson",
+          "profile": "/eq7FeNDJFUVtdHAtvzNkOIapzX.jpg"
         },
         {
-          "name": "Reginald VelJohnson",
-          "character": "Al Powell",
-          "profile": "/dZtIIOI0PpD3dmTVfUOWiQzOY28.jpg"
+          "name": "Maggie Smith",
+          "character": "Mother Superior",
+          "profile": "/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg"
         },
         {
-          "name": "Paul Gleason",
-          "character": "Dwayne Robinson",
-          "profile": "/a7PJofFcVpDxw2wAak1d56J7L4k.jpg"
+          "name": "Barnard Hughes",
+          "character": "Father Maurice",
+          "profile": "/1QwqpJ37wE5cjrDxHoTWfZk4oVs.jpg"
         },
         {
-          "name": "De'voreaux White",
-          "character": "Argyle",
-          "profile": "/g6B4hHY69xN3mpAORwVi307vfR0.jpg"
+          "name": "Mary Wickes",
+          "character": "Sister Mary Lazarus",
+          "profile": "/qbvnoLQH1yunVR54nRNSDM8cdwa.jpg"
         },
         {
-          "name": "William Atherton",
-          "character": "Richard Thornburg",
-          "profile": "/d4ArFBoywyW3yZ3RuD1KAC0fXiA.jpg"
+          "name": "James Coburn",
+          "character": "Mr. Crisp",
+          "profile": "/9GApjInyrVvjnTAr652C1aViPqZ.jpg"
         }
       ],
-      "tmdbRating": 7.821,
-      "tmdbVotes": 13120,
-      "popularity": 40.8498,
-      "trailer": "https://www.youtube.com/watch?v=QEZSjt0wLn8",
-      "fonte": "thriller: tra i più votati",
+      "tmdbRating": 6.365,
+      "tmdbVotes": 2065,
+      "popularity": 5.2327,
+      "trailer": "https://www.youtube.com/watch?v=_QcgjGyRnuw",
+      "fonte": "musica: tra i più votati",
       "categoria": "per genere",
-      "perche": "thriller: tra i più votati",
+      "perche": "musica: tra i più votati",
       "motivi": [
-        "thriller: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "proposto": "2027-01-01"
+      "proposto": "2027-01-02"
     },
     {
-      "tmdbId": 770,
-      "imdbId": "tt0031381",
-      "title": "Via col vento",
-      "originalTitle": "Gone with the Wind",
-      "release": "1949-03-12",
+      "tmdbId": 32823,
+      "imdbId": "tt1226229",
+      "title": "In viaggio con una rock star",
+      "originalTitle": "Get Him to the Greek",
+      "release": "2011-07-08",
       "releaseFonte": "IT",
       "genres": [
+        "Avventura",
+        "Commedia",
+        "Musica"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 109,
+      "plot": "Aaron Green è un impiegato della M&A Records il cui Chief Executive Sergio Roma cerca un evento che faccia rumore nel mondo della musica. Aaron suggerisce che, trattandosi del decimo anniversario di un album che fece scandalo si potrebbe andare a cercarne l'autore e realizzare un concerto. Si tratta di Aldous Snow, rockstar trasgressiva di cui Roma si fida poco ma decide comunque di tentare. Chi dovrà andarlo a prendere a Londra e portarlo prima a New York per un'apparizione tv e poi al Greek Theatre a Los Angeles sarà Aaron. Con pochissimo tempo a disposizione e con un soggetto molto, molto d",
+      "tagline": "Aaron Green ha 72 ore per portare una Rock Star da Londra a Los Angeles. Prega per lui.",
+      "poster": "/tFziRZnqtKli5tsdlXTJcx6wlYf.jpg",
+      "backdrop": "/99XKAb7zFAKDogB0DYl87bA9Hi1.jpg",
+      "director": "Nicholas Stoller",
+      "cast": [
+        "Jonah Hill",
+        "Russell Brand",
+        "Rose Byrne",
+        "Elisabeth Moss",
+        "Tyler McKinney"
+      ],
+      "castDetail": [
+        {
+          "name": "Jonah Hill",
+          "character": "Aaron Green",
+          "profile": "/cymlWttB83MsAGR2EkTgANtjeRH.jpg"
+        },
+        {
+          "name": "Russell Brand",
+          "character": "Aldous Snow",
+          "profile": "/AzRt43rdeK5nH7w6uWyyVwYla0.jpg"
+        },
+        {
+          "name": "Rose Byrne",
+          "character": "Jackie Q",
+          "profile": "/wR8YZlrewVW2FixRBrJcxaXU3R1.jpg"
+        },
+        {
+          "name": "Elisabeth Moss",
+          "character": "Daphne Binks",
+          "profile": "/vZDe22EtLtcHvPr28l4ZM0b7qjG.jpg"
+        },
+        {
+          "name": "Tyler McKinney",
+          "character": "African Child in Video",
+          "profile": null
+        },
+        {
+          "name": "Zoe Salmon",
+          "character": "Zöe Salmon",
+          "profile": null
+        },
+        {
+          "name": "Lino Facioli",
+          "character": "Naples",
+          "profile": "/w8vKYmEiOua5stHlFrbbdBUd6fC.jpg"
+        },
+        {
+          "name": "Eric Marshall",
+          "character": "Concert goer",
+          "profile": null
+        }
+      ],
+      "tmdbRating": 5.959,
+      "tmdbVotes": 2074,
+      "popularity": 3.567,
+      "trailer": "https://www.youtube.com/watch?v=N6ixkr0-qvo",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2027-01-02"
+    },
+    {
+      "tmdbId": 68817,
+      "imdbId": "tt1068242",
+      "title": "Footloose",
+      "originalTitle": "Footloose",
+      "release": "2011-10-06",
+      "releaseFonte": "globale",
+      "genres": [
         "Dramma",
-        "Guerra",
+        "Musica",
         "Romance"
       ],
       "countries": [
         "USA"
       ],
-      "runtime": 222,
-      "plot": "La storia di Rossella O'Hara, bellezza del sud che si ritrova a fare i conti con la guerra civile, il crollo del mondo in cui è cresciuta e varie disavventure amorose - il tutto con tenacia proverbiale.",
-      "tagline": "La più grande storia d'amore di tutti i tempi!",
-      "poster": "/4CNBWPe7tngmrGLd8wtKoIMfnLS.jpg",
-      "backdrop": "/4FHcxMtVruMr7ltU2cItWssLjTP.jpg",
-      "director": "Victor Fleming",
+      "runtime": 113,
+      "plot": "Ren è appena giunto nella cittadina di Bomont. Per ragioni familiari ha lasciato Chicago, dove si scatenava con gli amici abbandonandosi alle acrobazie del rock. A Bomont invece quella \"sana\" terapia giovanile, il rock, è messa al bando da una legge comunale, difesa ad oltranza dal pastore della Chiesa locale, che ha perduto suo figlio in un incidente stradale, dopo una serata trascorsa a ballare.",
+      "tagline": "È tornato il momento di ballare",
+      "poster": "/j8C8ahkzPaka4g3tmpFu0w1w5ii.jpg",
+      "backdrop": "/fW1GatD12zbltefRvKR6b4iouQp.jpg",
+      "director": "Craig Brewer",
       "cast": [
-        "Vivien Leigh",
-        "Clark Gable",
-        "Olivia de Havilland",
-        "Leslie Howard",
-        "Hattie McDaniel"
+        "Kenny Wormald",
+        "Julianne Hough",
+        "Dennis Quaid",
+        "Andie MacDowell",
+        "Miles Teller"
       ],
       "castDetail": [
         {
-          "name": "Vivien Leigh",
-          "character": "Scarlett O'Hara",
-          "profile": "/h1hS5o0cKXF2g9Wjej0RtibMPT0.jpg"
+          "name": "Kenny Wormald",
+          "character": "Ren MacCormack",
+          "profile": "/d6rZAX2jea3HUjv1bBbXdLCipR.jpg"
         },
         {
-          "name": "Clark Gable",
-          "character": "Rhett Butler",
-          "profile": "/qD6WJzydym7n7fCeL9PGnHe1aEV.jpg"
+          "name": "Julianne Hough",
+          "character": "Ariel Moore",
+          "profile": "/gFVAIfRzOEVWs9PWJGA93Ttc6zw.jpg"
         },
         {
-          "name": "Olivia de Havilland",
-          "character": "Melanie Hamilton",
-          "profile": "/9pIjSCaOSIp9IbMVUaZhQ4dWc9F.jpg"
+          "name": "Dennis Quaid",
+          "character": "Rev. Shaw Moore",
+          "profile": "/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg"
         },
         {
-          "name": "Leslie Howard",
-          "character": "Ashley Wilkes",
-          "profile": "/mlD06Vq50FnNvEPI8GcWKZ8C1BG.jpg"
+          "name": "Andie MacDowell",
+          "character": "Vi Moore",
+          "profile": "/akeheO4i3cR1HpSU8yu9HrLcsKm.jpg"
         },
         {
-          "name": "Hattie McDaniel",
-          "character": "Mammy",
-          "profile": "/cw4t51HdjPUcry2MRv652t36985.jpg"
+          "name": "Miles Teller",
+          "character": "Willard Hewitt",
+          "profile": "/aNXCuzvek1uLhI7TzCFNQ4E1MYJ.jpg"
         },
         {
-          "name": "Thomas Mitchell",
-          "character": "Gerald O'Hara",
-          "profile": "/uOhcftGVj7tPrCKBYHYtYPlQKUP.jpg"
+          "name": "Ray McKinnon",
+          "character": "Wes Warnicker",
+          "profile": "/nZSmJVTSq2eEcE4FeEoKVNYUGM9.jpg"
         },
         {
-          "name": "Barbara O'Neil",
-          "character": "Ellen O'Hara",
-          "profile": "/jQpkaGd7GTcsT6tXtbPYozin0le.jpg"
+          "name": "Patrick John Flueger",
+          "character": "Chuck Cranston",
+          "profile": "/gfUmEGjAUwXJOJs0YekWx8aV2ZP.jpg"
         },
         {
-          "name": "Evelyn Keyes",
-          "character": "Suellen O'Hara",
-          "profile": "/efzYiYB72V8NoWTs8wItkyVjDQi.jpg"
+          "name": "Kim Dickens",
+          "character": "Lulu Warnicker",
+          "profile": "/yr6kstI1hdLP6LXz2xyBB4ovduj.jpg"
         }
       ],
-      "tmdbRating": 7.897,
-      "tmdbVotes": 4613,
-      "popularity": 13.164,
-      "trailer": "https://www.youtube.com/watch?v=il-lHVzRqkk",
-      "fonte": "guerra: tra i più votati",
+      "tmdbRating": 6.563,
+      "tmdbVotes": 1784,
+      "popularity": 4.5801,
+      "trailer": "https://www.youtube.com/watch?v=fVyU-Hvzpt4",
+      "fonte": "musica: tra i più votati",
       "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
+      "perche": "musica: tra i più votati",
       "motivi": [
-        "guerra: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "proposto": "2027-01-01"
+      "proposto": "2027-01-02"
     },
     {
-      "tmdbId": 961,
-      "imdbId": "tt0017925",
-      "title": "Come vinsi la guerra",
-      "originalTitle": "The General",
-      "release": "1926-12-25",
-      "releaseFonte": "globale",
+      "tmdbId": 1300968,
+      "imdbId": "tt32558705",
+      "title": "Hunger Games - L'alba sulla mietitura",
+      "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+      "release": "2026-11-19",
+      "releaseFonte": "IT",
       "genres": [
-        "Commedia",
-        "Guerra",
-        "Romance",
+        "Fantascienza",
         "Azione",
         "Avventura"
       ],
       "countries": [
-        "USA"
+        "USA",
+        "Germania"
       ],
-      "runtime": 75,
-      "plot": "Durante la guerra civile americana, un gruppo di soldati nordisti cattura un treno ad Atlanta e tenta di portarlo a Chattanooga. Il macchinista Johnnie Gray (Keaton) li insegue per salvare i suoi due amori: la locomotiva \"The General\" e la fidanzata Annabelle. Uno dei capoloavori del cinema muto.",
-      "tagline": "Buster guida \"Il Generale\" in un treno carico di risate.",
-      "poster": "/x5WrSJ6PWUOS2y24BAQl16t4bWu.jpg",
-      "backdrop": "/mzox4HbcV9W42MH2dB1QsdDVGo3.jpg",
-      "director": "Clyde Bruckman",
+      "runtime": 159,
+      "plot": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
+      "tagline": "Questi giochi saranno diversi.",
+      "poster": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
+      "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "director": "Francis Lawrence",
       "cast": [
-        "Buster Keaton",
-        "Marion Mack",
-        "Glen Cavender",
-        "Jim Farley",
-        "Frederick Vroom"
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Mckenna Grace",
+        "Ralph Fiennes",
+        "Glenn Close"
       ],
       "castDetail": [
         {
-          "name": "Buster Keaton",
-          "character": "Johnnie Gray",
-          "profile": "/ejJz8YWn1Dr1PFn6E70NZ0oZ6o6.jpg"
-        },
-        {
-          "name": "Marion Mack",
-          "character": "Annabelle Lee",
-          "profile": "/6J8gna8pbBwzseEEYAwvsmwOCLb.jpg"
-        },
-        {
-          "name": "Glen Cavender",
-          "character": "Captain Anderson",
-          "profile": "/mkCWTmyWtInbtNiSkBaUU20DgXz.jpg"
-        },
-        {
-          "name": "Jim Farley",
-          "character": "General Thatcher",
-          "profile": "/155ugk9VWe00T7wWSo3pqb9b80d.jpg"
-        },
-        {
-          "name": "Frederick Vroom",
-          "character": "A Southern General",
-          "profile": "/nGnxOg6NMKbyxs9V4cdXsRzPRqx.jpg"
-        },
-        {
-          "name": "Frank Barnes",
-          "character": "Annabelle's Brother",
-          "profile": null
-        },
-        {
-          "name": "Charles Henry Smith",
-          "character": "Annabelle's Father",
-          "profile": null
-        },
-        {
-          "name": "Joe Keaton",
-          "character": "Union General",
-          "profile": "/jCPa5FUv7izUmOekWPPd5bQJ8kh.jpg"
-        }
-      ],
-      "tmdbRating": 7.9,
-      "tmdbVotes": 1531,
-      "popularity": 6.217,
-      "trailer": "https://www.youtube.com/watch?v=eEVWb9NcSuY",
-      "fonte": "guerra: tra i più votati",
-      "categoria": "per genere",
-      "perche": "guerra: tra i più votati",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "proposto": "2027-01-01"
-    },
-    {
-      "tmdbId": 1248832,
-      "imdbId": "tt31450459",
-      "title": "Digger",
-      "originalTitle": "Digger",
-      "release": "2026-10-01",
-      "releaseFonte": "IT",
-      "genres": [
-        "Commedia",
-        "Dramma"
-      ],
-      "countries": [
-        "USA"
-      ],
-      "runtime": 129,
-      "plot": "Su richiesta del presidente degli Stati Uniti, il magnate del petrolio Digger Rockwell deve salvare la Terra da un disastro ambientale causato dalla sua stessa azienda.",
-      "tagline": "Evita la catastrofe. O ti scavi la fossa.",
-      "poster": "/wisikjQcsvw0XqyQQYBsxudb38Z.jpg",
-      "backdrop": "/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "director": "Alejandro G. Iñárritu",
-      "cast": [
-        "Tom Cruise",
-        "Riz Ahmed",
-        "John Goodman",
-        "Sandra Hüller",
-        "Michael Stuhlbarg"
-      ],
-      "castDetail": [
-        {
-          "name": "Tom Cruise",
-          "character": "Digger Rockwell / Curtis Markson",
-          "profile": "/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
-        },
-        {
-          "name": "Riz Ahmed",
-          "character": "Ganesh",
-          "profile": "/iA0Nstny5ZUeYQ5dkKS1bonDuyj.jpg"
-        },
-        {
-          "name": "John Goodman",
-          "character": "President Compson",
-          "profile": "/A0aIns31cQFf6SqKLLCTvRohMXV.jpg"
-        },
-        {
-          "name": "Sandra Hüller",
-          "character": "Emma",
-          "profile": "/eytKTAVD9fP8kklbW4dMilbceig.jpg"
-        },
-        {
-          "name": "Michael Stuhlbarg",
-          "character": "Vice President",
-          "profile": "/k19IHs9sJj66F882tWmwWR0Rj7t.jpg"
+          "name": "Joseph Zada",
+          "character": "Haymitch Abernathy",
+          "profile": "/9im3Kn4J41tK2j90E3YhKbjd8qg.jpg"
         },
         {
           "name": "Jesse Plemons",
-          "character": "Kenny",
+          "character": "Plutarch Heavensbee",
           "profile": "/tieweg1VUZujs1du24GT9CMyAMw.jpg"
         },
         {
-          "name": "Robert John Burke",
-          "character": "General Fitzgerald",
-          "profile": "/kQw8Ejl0Epl9zPFb2e48gCtANMI.jpg"
+          "name": "Mckenna Grace",
+          "character": "Maysilee Donner / Merrilee Donner",
+          "profile": "/liUIubLxm7uaClq1ASwDOx0mwnq.jpg"
         },
         {
-          "name": "Emma D'Arcy",
-          "character": "Lina",
-          "profile": "/dFpFUIE9Dgs6XSXjGAECHwYLYhs.jpg"
+          "name": "Ralph Fiennes",
+          "character": "President Snow",
+          "profile": "/tJr9GcmGNHhLVVEH3i7QYbj6hBi.jpg"
+        },
+        {
+          "name": "Glenn Close",
+          "character": "Drusilla Sickle",
+          "profile": "/4VHZ1GfLwN7MUgApy0LCBzdDF9L.jpg"
+        },
+        {
+          "name": "Whitney Peak",
+          "character": "Lenore Dove",
+          "profile": "/AmfuOBQkvTmSvYNdtWDjfflkgmj.jpg"
+        },
+        {
+          "name": "Elle Fanning",
+          "character": "Effie Trinket",
+          "profile": "/hGL46Q5bkVkQbKAT0SrXcV6ZvRg.jpg"
+        },
+        {
+          "name": "Kieran Culkin",
+          "character": "Caesar Flickerman",
+          "profile": "/4TiNEWVb5R0E62H9ljkY9RU4PoK.jpg"
         }
       ],
-      "tmdbRating": 7.367,
-      "tmdbVotes": 715,
-      "popularity": 155.1491,
-      "trailer": "https://www.youtube.com/watch?v=D6uG0z-rhkg",
+      "tmdbRating": 7.578,
+      "tmdbVotes": 1035,
+      "popularity": 273.0866,
+      "trailer": "https://www.youtube.com/watch?v=Nr5M3PhPrEo",
       "fonte": "se ne parla adesso",
       "categoria": "di tendenza",
       "perche": "se ne parla adesso",
       "motivi": [
         "se ne parla adesso"
       ],
-      "proposto": "2027-01-01"
+      "proposto": "2027-01-02"
     },
     {
-      "tmdbId": 11645,
-      "imdbId": "tt0089881",
-      "title": "Ran",
-      "originalTitle": "乱",
-      "release": "1985-09-24",
+      "tmdbId": 903,
+      "imdbId": "tt0061512",
+      "title": "Nick mano fredda",
+      "originalTitle": "Cool Hand Luke",
+      "release": "1967-12-21",
       "releaseFonte": "IT",
       "genres": [
-        "Azione",
         "Dramma",
-        "Storia"
+        "Crime"
       ],
       "countries": [
-        "Giappone",
-        "Francia"
+        "USA"
       ],
-      "runtime": 163,
-      "plot": "Dopo aver spartito l'impero fra i suoi tre figli, il vecchio feudatario Hidetora Ichimonji assiste allo scatenarsi di una guerra fratricida che porterà a conseguenze imprevedibili per tutta la prestigiosa casata.",
-      "tagline": "In un mondo pazzo, solo i pazzi sono sani di mente.",
-      "poster": "/ySAEf7ZjFPIORZQH0meOxiMANzs.jpg",
-      "backdrop": "/vxEfLEdPbUJW8ZD9ymGQ6ZJzuyf.jpg",
-      "director": "Akira Kurosawa",
+      "runtime": 110,
+      "plot": "Nick Jackson non è un vero criminale ma un ribelle che non si piega davanti a nessuno. Ha un carattere intrattabile ed è anche per questo che finisce in un campo di lavoro. Soprannominato dagli altri prigionieri \"mano fredda\" per la sua imperturbabilità, ha un talento per mettersi nei guai, perchè Nick è un detenuto che non può sottostare alle regole arbitrarie del penitenziario.",
+      "tagline": null,
+      "poster": "/bVTqm8lgqjJTf32o6kgCvhrxu2J.jpg",
+      "backdrop": "/9TDi0FPOSAePfVLZXAUgFZhiMLf.jpg",
+      "director": "Stuart Rosenberg",
       "cast": [
-        "Tatsuya Nakadai",
-        "寺尾聰",
-        "Jinpachi Nezu",
-        "隆大介",
-        "原田美枝子"
+        "Paul Newman",
+        "George Kennedy",
+        "Luke Askew",
+        "Morgan Woodward",
+        "Harry Dean Stanton"
       ],
       "castDetail": [
         {
-          "name": "Tatsuya Nakadai",
-          "character": "Lord Hidetora Ichimonji",
-          "profile": "/4LygOe0vFQplLIft5IUWI5OewPX.jpg"
+          "name": "Paul Newman",
+          "character": "Luke Jackson",
+          "profile": "/5K9gQEzuQ0DeNO6KKEb5xK8iOVD.jpg"
         },
         {
-          "name": "寺尾聰",
-          "character": "Taro Takatora Ichimonji",
-          "profile": "/6Q6AoPCEbGzC8cmLZC7yZRXgk1.jpg"
+          "name": "George Kennedy",
+          "character": "Dragline",
+          "profile": "/fIVmcPEcPmh0Rbx4mYf9aneCmDe.jpg"
         },
         {
-          "name": "Jinpachi Nezu",
-          "character": "Jiro Masatora Ichimonji",
-          "profile": "/wMGQ7RgZ1vf6siHhnnqbb63Yks0.jpg"
+          "name": "Luke Askew",
+          "character": "Boss Paul",
+          "profile": "/fZnBGTtY24YAaebGdlRA2gMeYS.jpg"
         },
         {
-          "name": "隆大介",
-          "character": "Saburo Naotora Ichimonji",
-          "profile": "/dRPberqnxaxmNKAehZT6xXhEsWY.jpg"
+          "name": "Morgan Woodward",
+          "character": "Boss Godfrey",
+          "profile": "/upoxqlTc8GrADyxQxXIrkcZlfWf.jpg"
         },
         {
-          "name": "原田美枝子",
-          "character": "Lady Kaede",
-          "profile": "/iONtBVZuIz8xh6IT3TmSqeDxt0q.jpg"
+          "name": "Harry Dean Stanton",
+          "character": "Tramp",
+          "profile": "/9zOTpVMwMHNjPFBNoPy9vOBT1NC.jpg"
         },
         {
-          "name": "宮崎美子",
-          "character": "Lady Sue",
-          "profile": "/uFdHiD3I9sKUHsfmQVGMMy6ueMm.jpg"
+          "name": "Dennis Hopper",
+          "character": "Babalugats",
+          "profile": "/hfrzsJhkX7Vphe3pVYk8lA9BNfg.jpg"
         },
         {
-          "name": "二世野村萬斎",
-          "character": "Tsurumaru",
-          "profile": "/2ckdbJKCF7hE1rE2J4364gdklOh.jpg"
+          "name": "Lou Antonio",
+          "character": "Koko",
+          "profile": "/haFl4RA0SBghwq7uf9qpF3jbqRj.jpg"
         },
         {
-          "name": "井川比佐志",
-          "character": "Shuri Kurogane",
-          "profile": "/a9gtqgpKeNoihZjLzVG9sSPsJTI.jpg"
+          "name": "Robert Drivas",
+          "character": "Loudmouth Steve",
+          "profile": "/bi1ivZ8DphZRk11MT614ovekmUE.jpg"
         }
       ],
-      "tmdbRating": 8.042,
-      "tmdbVotes": 2026,
-      "popularity": 9.1608,
-      "trailer": "https://www.youtube.com/watch?v=29ukiH4_GvQ",
-      "fonte": "storia: tra i più votati",
+      "tmdbRating": 7.7,
+      "tmdbVotes": 1745,
+      "popularity": 5.6568,
+      "trailer": "https://www.youtube.com/watch?v=cxKUupk0kbY",
+      "fonte": "crime: tra i più votati",
       "categoria": "per genere",
-      "perche": "storia: tra i più votati",
+      "perche": "crime: tra i più votati",
       "motivi": [
-        "storia: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "proposto": "2027-01-01"
+      "proposto": "2027-01-02"
+    },
+    {
+      "tmdbId": 76600,
+      "imdbId": "tt1630029",
+      "title": "Avatar: La via dell'acqua",
+      "originalTitle": "Avatar: The Way of Water",
+      "release": "2022-12-14",
+      "releaseFonte": "IT",
+      "genres": [
+        "Azione",
+        "Avventura",
+        "Fantascienza"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 190,
+      "plot": "Jake vive felicemente la sua vita insieme a Neytiri ma Pandora nasconde ancora numerosi misteri. Quando una vecchia, familiare minaccia torna ad affacciarsi per terminare quel che era stato iniziato un tempo, Jake dovrà nuovamente collaborare con l'esercito dei Na'vi per proteggere il loro incredibile pianeta. In veste di patriarca si ritroverà a dover combattere una dura guerra contro gli umani. Jake e Neytiri saranno pertanto costretti a lasciare la loro casa ed esplorare varie regioni di Pandora...",
+      "tagline": "Ritorno a Pandora.",
+      "poster": "/idul2fSUPkk0EHP92EzmES6KGW4.jpg",
+      "backdrop": "/8rpDcsfLJypbO6vREc0547VKqEv.jpg",
+      "director": "James Cameron",
+      "cast": [
+        "Sam Worthington",
+        "Zoe Saldaña",
+        "Sigourney Weaver",
+        "Stephen Lang",
+        "Kate Winslet"
+      ],
+      "castDetail": [
+        {
+          "name": "Sam Worthington",
+          "character": "Jake Sully",
+          "profile": "/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
+        },
+        {
+          "name": "Zoe Saldaña",
+          "character": "Neytiri",
+          "profile": "/vQBwmsSOAd0JDaEcZ5p43J9xzsY.jpg"
+        },
+        {
+          "name": "Sigourney Weaver",
+          "character": "Kiri",
+          "profile": "/wTSnfktNBLd6kwQxgvkqYw6vEon.jpg"
+        },
+        {
+          "name": "Stephen Lang",
+          "character": "Colonel Miles Quaritch",
+          "profile": "/gnO5VfkDgA2fsHweD0622LUY3Hu.jpg"
+        },
+        {
+          "name": "Kate Winslet",
+          "character": "Ronal",
+          "profile": "/v0C8nLgbzzLffzo9uAY1UYoh6fu.jpg"
+        },
+        {
+          "name": "Cliff Curtis",
+          "character": "Tonowari",
+          "profile": "/dfaElGoyJWseFWxXwEMLL9WTi7V.jpg"
+        },
+        {
+          "name": "Joel David Moore",
+          "character": "Norm Spellman",
+          "profile": "/mMVhVglj6BZFuvqAXnEibce08k7.jpg"
+        },
+        {
+          "name": "CCH Pounder",
+          "character": "Mo'at",
+          "profile": "/yLOU0qA5MwJyoKMc0e4HyZz4oFV.jpg"
+        }
+      ],
+      "tmdbRating": 7.6,
+      "tmdbVotes": 15123,
+      "popularity": 25.3421,
+      "trailer": "https://www.youtube.com/watch?v=MLp7-KB-xdk",
+      "fonte": "fantascienza: tra i più votati",
+      "categoria": "per genere",
+      "perche": "fantascienza: tra i più votati",
+      "motivi": [
+        "fantascienza: tra i più votati"
+      ],
+      "proposto": "2027-01-02"
+    },
+    {
+      "tmdbId": 6282,
+      "imdbId": "tt0200550",
+      "title": "Le ragazze del Coyote Ugly",
+      "originalTitle": "Coyote Ugly",
+      "release": "2000-10-20",
+      "releaseFonte": "IT",
+      "genres": [
+        "Commedia",
+        "Dramma",
+        "Musica",
+        "Romance"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 100,
+      "plot": "Violet compone canzoni, ha un certo talento ma non ha il coraggio di affrontare il pubblico. Dal New Jersey affronta New York per aver successo. L' approdo è il Coyote Ugly, un locale dove le ragazze oltre a servire ballano sul bancone in mezzo ai giovani clienti eccitati e \"fuori di testa\". Violet si adegua, tiene d'occhio il padre e il nuovo ragazzo. Alla fine supera anche il complesso del pubblico.",
+      "tagline": "Dove i sogni diventano realtà",
+      "poster": "/mfoZo5q4CK71M3stbTRlJR9aYH2.jpg",
+      "backdrop": "/f2MzXz3vjuNtSPn17ugFa6oTUmc.jpg",
+      "director": "David McNally",
+      "cast": [
+        "Piper Perabo",
+        "Maria Bello",
+        "Bridget Moynahan",
+        "Tyra Banks",
+        "Izabella Miko"
+      ],
+      "castDetail": [
+        {
+          "name": "Piper Perabo",
+          "character": "Violet Sanford (Jersey)",
+          "profile": "/5XrzISDEox0KubRDzJU668Oxmxy.jpg"
+        },
+        {
+          "name": "Maria Bello",
+          "character": "Lil",
+          "profile": "/it1f5mxiGIWO0DzTBfwtLTjphZb.jpg"
+        },
+        {
+          "name": "Bridget Moynahan",
+          "character": "Rachel",
+          "profile": "/7WuwRCcwtBmJZ64pNsLbwhQCEA4.jpg"
+        },
+        {
+          "name": "Tyra Banks",
+          "character": "Zoe",
+          "profile": "/dgfgodIfQxntlMdKFCS3GsMGRra.jpg"
+        },
+        {
+          "name": "Izabella Miko",
+          "character": "Cammie",
+          "profile": "/yTf0iElNuezeDf3EF1SqF91Un8e.jpg"
+        },
+        {
+          "name": "John Goodman",
+          "character": "Bill",
+          "profile": "/A0aIns31cQFf6SqKLLCTvRohMXV.jpg"
+        },
+        {
+          "name": "LeAnn Rimes",
+          "character": "LeAnn Rimes",
+          "profile": "/tSx61uEngQVoOphwjeXojcfee7p.jpg"
+        },
+        {
+          "name": "Adam Garcia",
+          "character": "Kevin O'Donnell",
+          "profile": "/ekxoKXqJL6wyKv9TQG884rFvnca.jpg"
+        }
+      ],
+      "tmdbRating": 6.26,
+      "tmdbVotes": 2406,
+      "popularity": 7.6925,
+      "trailer": "https://www.youtube.com/watch?v=eo8KPf4AoGc",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2027-01-02"
+    },
+    {
+      "tmdbId": 10947,
+      "imdbId": "tt0475293",
+      "title": "High School Musical",
+      "originalTitle": "High School Musical",
+      "release": "2006-01-20",
+      "releaseFonte": "globale",
+      "genres": [
+        "Commedia",
+        "Famiglia",
+        "televisione film",
+        "Musica",
+        "Romance"
+      ],
+      "countries": [
+        "USA"
+      ],
+      "runtime": 93,
+      "plot": "Troy e Gabriella sono due studenti di una high school di Albuquerque, nel New Mexico. I loro problemi e i loro interessi sono: lo sport, le canzoni, le materie scolastiche. A saldarli in un legame indissolubile interviene la comune passione per il canto...",
+      "tagline": "Lunga vita ai combattenti.",
+      "poster": "/spPEjwlWjXbrFElGitVTpbQq5AI.jpg",
+      "backdrop": "/2p1nyBVSEBiCTrrZeVSV9nIsqHr.jpg",
+      "director": "Kenny Ortega",
+      "cast": [
+        "Zac Efron",
+        "Vanessa Hudgens",
+        "Ashley French",
+        "Lucas Grabeel",
+        "Corbin Bleu"
+      ],
+      "castDetail": [
+        {
+          "name": "Zac Efron",
+          "character": "Troy Bolton",
+          "profile": "/6yL3AGhT3QBQBY6SSWIFWwdQySl.jpg"
+        },
+        {
+          "name": "Vanessa Hudgens",
+          "character": "Gabriella Montez",
+          "profile": "/lZQPTRoJLgfsARWdpxQid2dDzhr.jpg"
+        },
+        {
+          "name": "Ashley French",
+          "character": "Sharpay Evans",
+          "profile": "/ot6ib67jxvKVG1JCBl0ROPGtdeP.jpg"
+        },
+        {
+          "name": "Lucas Grabeel",
+          "character": "Ryan Evans",
+          "profile": "/tyhpSWU7YDKntONxqC83Ifat2w6.jpg"
+        },
+        {
+          "name": "Corbin Bleu",
+          "character": "Chad Danforth",
+          "profile": "/46szA5sJA9iuWFf4JfO4lECFqeH.jpg"
+        },
+        {
+          "name": "Monique Coleman",
+          "character": "Taylor McKessie",
+          "profile": "/ouXVNDzvu2Foy3HhSFeTX10bxAt.jpg"
+        },
+        {
+          "name": "Bart Johnson",
+          "character": "Coach Jack Bolton",
+          "profile": "/lDRq4ASwF2cehxPVmwZonRYRcBq.jpg"
+        },
+        {
+          "name": "Alyson Reed",
+          "character": "Ms. Darbus",
+          "profile": "/iSWg3DSnsc0FVWJsDR3eNjkAlqw.jpg"
+        }
+      ],
+      "tmdbRating": 6.54,
+      "tmdbVotes": 4922,
+      "popularity": 5.164,
+      "trailer": "https://www.youtube.com/watch?v=mpgel-TjMKk",
+      "fonte": "musica: tra i più votati",
+      "categoria": "per genere",
+      "perche": "musica: tra i più votati",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "proposto": "2027-01-02"
     }
   ],
   "storico": {
@@ -962,6 +963,7 @@
     "871": "2026-10-09",
     "872": "2026-10-16",
     "901": "2026-09-18",
+    "903": "2027-01-02",
     "914": "2026-10-01",
     "935": "2026-10-16",
     "938": "2026-12-26",
@@ -1014,6 +1016,8 @@
     "5925": "2026-10-04",
     "6075": "2026-12-29",
     "6114": "2026-12-22",
+    "6279": "2027-01-02",
+    "6282": "2027-01-02",
     "6537": "2026-12-19",
     "6977": "2026-09-26",
     "8290": "2026-12-20",
@@ -1043,6 +1047,7 @@
     "10681": "2026-09-12",
     "10775": "2026-09-27",
     "10925": "2026-12-19",
+    "10947": "2027-01-02",
     "11031": "2026-12-28",
     "11036": "2026-10-02",
     "11216": "2026-10-06",
@@ -1079,6 +1084,7 @@
     "25237": "2026-10-02",
     "27205": "2026-09-27",
     "28178": "2026-12-20",
+    "32823": "2027-01-02",
     "36685": "2026-12-22",
     "37165": "2026-09-17",
     "37724": "2026-09-27",
@@ -1099,11 +1105,13 @@
     "63311": "2026-12-22",
     "64690": "2026-09-13",
     "68718": "2026-10-01",
+    "68817": "2027-01-02",
     "70160": "2026-11-27",
     "73937": "2026-09-18",
     "75612": "2026-09-24",
     "76203": "2026-12-21",
     "76341": "2026-09-26",
+    "76600": "2027-01-02",
     "77338": "2026-09-15",
     "82696": "2026-09-13",
     "83533": "2026-12-29",
@@ -1232,6 +1240,7 @@
     "527774": "2026-10-02",
     "529216": "2026-12-18",
     "531428": "2026-11-07",
+    "531454": "2027-01-02",
     "533533": "2026-09-24",
     "533535": "2026-10-08",
     "545611": "2026-12-25",
@@ -1309,6 +1318,7 @@
     "1153576": "2026-12-17",
     "1184918": "2026-09-17",
     "1204680": "2026-10-01",
+    "1226863": "2027-01-02",
     "1228710": "2026-09-23",
     "1239193": "2026-09-23",
     "1241436": "2026-12-16",
@@ -1319,6 +1329,7 @@
     "1286656": "2026-12-27",
     "1288445": "2026-10-04",
     "1290821": "2026-10-03",
+    "1300968": "2027-01-02",
     "1302904": "2026-10-29",
     "1311031": "2026-09-20",
     "1315772": "2026-09-12",

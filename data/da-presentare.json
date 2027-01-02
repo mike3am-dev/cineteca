@@ -1,5 +1,5 @@
 {
-  "preparato": "2027-01-01T17:42:11.514Z",
+  "preparato": "2027-01-02T02:11:24.601Z",
   "film": [
     {
       "id": "tmdb-1520592",
@@ -256,348 +256,349 @@
       "impronta": "Lords of War|290|Andrew Niccol"
     },
     {
-      "id": "tmdb-1955",
-      "tmdbId": 1955,
-      "imdbId": "tt0080678",
+      "id": "tmdb-1226863",
+      "tmdbId": 1226863,
+      "imdbId": "tt28650488",
       "origine": "scoperta",
-      "titolo": "The Elephant Man",
-      "titoloOriginale": "The Elephant Man",
-      "anno": "1981",
-      "uscitaItalia": "1981-03-06",
-      "regia": "David Lynch",
+      "titolo": "Super Mario Galaxy - Il film",
+      "titoloOriginale": "The Super Mario Galaxy Movie",
+      "anno": "2026",
+      "uscitaItalia": "2026-04-01",
+      "regia": "Michael Jelenic",
       "generi": [
-        "Dramma",
-        "Storia"
+        "Famiglia",
+        "Commedia",
+        "Avventura",
+        "Fantasy",
+        "Animazione"
+      ],
+      "paesi": [
+        "Giappone",
+        "USA"
+      ],
+      "durata": 105,
+      "tagline": "La galassia ti attende.",
+      "cast": [
+        "Chris Pratt (Mario (voice))",
+        "Charlie Day (Luigi (voice))",
+        "Anya Taylor-Joy (Princess Peach (voice))",
+        "Jack Black (Bowser (voice))",
+        "Keegan-Michael Key (Toad (voice))",
+        "Benny Safdie (Bowser Jr. (voice))"
+      ],
+      "tramaTmdb": "Mario e Luigi, i gemelli idraulici, applicano il loro motto \"Let's-a-go\" per risolvere i problemi di ogni giorno nella loro nuova casa del Regno dei Funghi. Mentre sono impegnati ad aiutare la Principessa Peach e a riportare sulla retta via Bowser, rimpicciolito e imprigionato, incontrano un nuovo compagno: Yoshi. La festa di compleanno della Principessa Peach dà luogo a un'avventura galattica, che vede i due fratelli lanciarsi nello spazio per fermare i loschi piani di Bowser Jr. e salvare la principessa Rosalinda.",
+      "motivi": [
+        "un classico"
+      ],
+      "impronta": "Super Mario Galaxy - Il film|521|Michael Jelenic"
+    },
+    {
+      "id": "tmdb-531454",
+      "tmdbId": 531454,
+      "imdbId": "tt8580274",
+      "origine": "scoperta",
+      "titolo": "Eurovision Song Contest - La storia dei Fire Saga",
+      "titoloOriginale": "Eurovision Song Contest: The Story of Fire Saga",
+      "anno": "2020",
+      "uscitaItalia": "2020-06-26",
+      "regia": "David Dobkin",
+      "generi": [
+        "Musica",
+        "Commedia"
       ],
       "paesi": [
         "USA",
-        "Regno Unito"
+        "Svizzera"
       ],
-      "durata": 124,
-      "tagline": "Io non sono un elefante... Io non sono un animale! Sono un essere umano! Un uomo... Un uomo.",
+      "durata": 121,
+      "tagline": "Nessuno vince d'assolo",
       "cast": [
-        "Anthony Hopkins (Frederick Treves)",
-        "John Hurt (John Merrick)",
-        "Anne Bancroft (Mrs Kendal)",
-        "John Gielgud (Carr Gomm)",
-        "Wendy Hiller (Mothershead)",
-        "Freddie Jones (Bytes)"
+        "Rachel McAdams (Sigrit Ericksdottir)",
+        "Will Ferrell (Lars Erickssong)",
+        "Pierce Brosnan (Erick Erickssong)",
+        "Dan Stevens (Alexander Lemtov)",
+        "Jamie Demetriou (Kevin Swain)",
+        "Ólafur Darri Ólafsson (Neils Brongus)"
       ],
-      "tramaTmdb": "Londra, seconda metà dell'Ottocento. A causa di una malattia molto rara, la neurofibromatosi, che gli ha dato sembianze mostruose, il giovane John Merrick viene esposto come \"uomo elefante\" nel baraccone di Bytes, un alcolizzato che campa sfruttando la sua mostruosità e lo tratta come una bestia. E' qui che Merrick viene scoperto dal dottor Frederick Treves, un chirurgo del London Hospital che convince Bytes a cederglielo per qualche tempo in modo da poterlo studiare e curare. Portato in ospedale e presentato a un congresso di scienziati, John si rivela ben presto agli occhi di Treves come un ",
+      "tramaTmdb": "Due cantanti di provincia islandesi colgono al volo l'opportunità di realizzare il loro sogno partecipando al concorso più importante del mondo .",
       "motivi": [
-        "storia: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "impronta": "The Elephant Man|600|David Lynch"
+      "impronta": "Eurovision Song Contest - La storia dei Fire Saga|145|David Dobkin"
     },
     {
-      "id": "tmdb-335578",
-      "tmdbId": 335578,
-      "imdbId": "tt3841424",
+      "id": "tmdb-6279",
+      "tmdbId": 6279,
+      "imdbId": "tt0108147",
       "origine": "scoperta",
-      "titolo": "Land of Mine - Sotto la sabbia",
-      "titoloOriginale": "Under sandet",
-      "anno": "2016",
-      "uscitaItalia": "2016-03-24",
-      "regia": "Martin Zandvliet",
+      "titolo": "Sister Act 2 - Più svitata che mai",
+      "titoloOriginale": "Sister Act 2: Back in the Habit",
+      "anno": "1994",
+      "uscitaItalia": "1994-03-25",
+      "regia": "Bill Duke",
       "generi": [
-        "Guerra",
-        "Dramma",
-        "Storia"
-      ],
-      "paesi": [
-        "Germania",
-        "Danimarca"
-      ],
-      "durata": 100,
-      "tagline": null,
-      "cast": [
-        "Roland Møller (Sgt. Carl Rasmussen)",
-        "Louis Hofmann (Sebastian Schumann)",
-        "Mikkel Boe Følsgaard (Lt. Ebbe Jensen)",
-        "Joel Basman (Helmut Morbach)",
-        "Laura Bro (Karin)",
-        "Oskar Bökelmann (Ludwig Haffke)"
-      ],
-      "tramaTmdb": "Nei giorni che seguirono la resa della Germania nazista nel maggio del 1945, i soldati tedeschi in Danimarca furono deportati e vennero messi a lavorare per quelli che erano stati i loro prigionieri. Incredibilmente attento e delicato, il film racconta il desiderio di vendetta ma anche il ritrovamento del senso di umanità di un popolo dilaniato dalla guerra.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Land of Mine - Sotto la sabbia|360|Martin Zandvliet"
-    },
-    {
-      "id": "tmdb-1417",
-      "tmdbId": 1417,
-      "imdbId": "tt0457430",
-      "origine": "scoperta",
-      "titolo": "Il labirinto del fauno",
-      "titoloOriginale": "El laberinto del fauno",
-      "anno": "2006",
-      "uscitaItalia": "2006-11-24",
-      "regia": "Guillermo del Toro",
-      "generi": [
-        "Fantasy",
-        "Dramma",
-        "Guerra"
-      ],
-      "paesi": [
-        "Messico",
-        "Spagna",
-        "USA"
-      ],
-      "durata": 112,
-      "tagline": "Esiste un potere malvagio nell'innocenza",
-      "cast": [
-        "Ivana Baquero (Ofelia)",
-        "Sergi López (Capitán Vidal)",
-        "Maribel Verdú (Mercedes)",
-        "Doug Jones (Fauno / Pale Man)",
-        "Ariadna Gil (Carmen)",
-        "Álex Angulo (Dr. Ferreiro)"
-      ],
-      "tramaTmdb": "Spagna 1944. Durante l'avanzata di Franco la giovane vedova Carmen raggiunge il nuovo compagno Vidal, capitano dell'esercito, con la figlia dodicenne Ofelia. La bambina, che non ama il nuovo patrigno, per sfuggire alla difficile situazione si rifugia in un mondo di fiabe che si materializza con la presenza di un fauno inviato a rivelarle la sua vera identità, quella di principessa di un regno sotterraneo.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Il labirinto del fauno|408|Guillermo del Toro"
-    },
-    {
-      "id": "tmdb-14574",
-      "tmdbId": 14574,
-      "imdbId": "tt0914798",
-      "origine": "scoperta",
-      "titolo": "Il bambino con il pigiama a righe",
-      "titoloOriginale": "The Boy in the Striped Pyjamas",
-      "anno": "2008",
-      "uscitaItalia": "2008-12-19",
-      "regia": "Mark Herman",
-      "generi": [
-        "Dramma",
-        "Guerra",
-        "Storia"
-      ],
-      "paesi": [
-        "Regno Unito",
-        "USA"
-      ],
-      "durata": 94,
-      "tagline": "L'amicizia può unire quello che le barriere dividono.",
-      "cast": [
-        "Asa Butterfield (Bruno)",
-        "Vera Farmiga (Mother)",
-        "David Thewlis (Father)",
-        "Rupert Friend (Lieutenant Kotler)",
-        "David Hayman (Pavel)",
-        "Jack Scanlon (Shmuel)"
-      ],
-      "tramaTmdb": "Berlino, anni Quaranta. Bruno è un bambino di otto anni con larghi occhi chiari e una passione sconfinata per l'avventura, che divora nei suoi romanzi e condivide coi compagni di scuola. Il padre di Bruno, ufficiale nazista, viene promosso e trasferito con la famiglia in campagna. La nuova residenza è ubicata a poca distanza da un campo di concentramento in cui si pratica l'eliminazione sistematica degli ebrei. Bruno, costretto ad una noiosa e solitaria cattività dentro il giardino della villa, trova una via di fuga per esplorare il territorio. Oltre il bosco e al di là di una barriera di filo",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Il bambino con il pigiama a righe|600|Mark Herman"
-    },
-    {
-      "id": "tmdb-381284",
-      "tmdbId": 381284,
-      "imdbId": "tt4846340",
-      "origine": "scoperta",
-      "titolo": "Il diritto di contare",
-      "titoloOriginale": "Hidden Figures",
-      "anno": "2017",
-      "uscitaItalia": "2017-03-08",
-      "regia": "Theodore Melfi",
-      "generi": [
-        "Dramma",
-        "Storia"
+        "Musica",
+        "Commedia"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 127,
-      "tagline": "Il genio non ha razza. La forza non ha sesso. Il coraggio non ha limiti.",
+      "durata": 107,
+      "tagline": "Il sacro terrore è tornato!",
       "cast": [
-        "Taraji P. Henson (Katherine G. Johnson)",
-        "Octavia Spencer (Dorothy Vaughan)",
-        "Janelle Monáe (Mary Jackson)",
-        "Kevin Costner (Al Harrison)",
-        "Kirsten Dunst (Vivian Mitchell)",
-        "Jim Parsons (Paul Stafford)"
+        "Whoopi Goldberg (Deloris Van Cartier)",
+        "Kathy Najimy (Sister Mary Patrick)",
+        "Lauryn Hill (Rita Louise Watson)",
+        "Sheryl Lee Ralph (Florence Watson)",
+        "Maggie Smith (Mother Superior)",
+        "Barnard Hughes (Father Maurice)"
       ],
-      "tramaTmdb": "Katherine Johnson, Dorothy Vaughn e Mary Jackson sono tre donne afro-americane. Lavorano alla Nasa e sono le menti brillanti che hanno messo a punto il primo programma di missioni spaziali che ha portato uomini come l'astronauta John Glenn in orbita. Il loro operato, basato sull'elaborazione di importanti dati matematici, ha contribuito a ridare nuova fiducia alla nazione, ridefinire la corsa nello spazio e stupire il mondo. Da visionarie quali sono, hanno avuto la meglio sugli stereotipi di genere e razza, divenendo fonte di ispirazione per le giovani generazioni.",
+      "tramaTmdb": "Quando le Sorelle del Convento di S. Caterina giungono in una scuola del centro di S. Francisco piena di adolescenti scalmanati, trovano un inferno nei corridoi e nelle aule devastate. Le suore si ritrovano nei guai. A questo punto solo una persona può ridar loro fiducia: una \"rilucente\" cantante di nome Deloris Van Cartier. Dopo tante preghiere le sorelle riescono a rintracciarla a Las Vegas, dove Deloris ha fatto carriera. Convinta dalle buone sorelle, Deloris accetta di rimettersi le vesti di suor Maria Claretta. Questa volta il suo travestimento deve riuscire ad ingannare quei furbacchioni",
       "motivi": [
-        "storia: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "impronta": "Il diritto di contare|571|Theodore Melfi"
+      "impronta": "Sister Act 2 - Più svitata che mai|600|Bill Duke"
     },
     {
-      "id": "tmdb-562",
-      "tmdbId": 562,
-      "imdbId": "tt0095016",
+      "id": "tmdb-32823",
+      "tmdbId": 32823,
+      "imdbId": "tt1226229",
       "origine": "scoperta",
-      "titolo": "Trappola di cristallo",
-      "titoloOriginale": "Die Hard",
-      "anno": "1988",
-      "uscitaItalia": "1988-09-29",
-      "regia": "John McTiernan",
+      "titolo": "In viaggio con una rock star",
+      "titoloOriginale": "Get Him to the Greek",
+      "anno": "2011",
+      "uscitaItalia": "2011-07-08",
+      "regia": "Nicholas Stoller",
       "generi": [
-        "Azione",
-        "Thriller"
+        "Avventura",
+        "Commedia",
+        "Musica"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 132,
-      "tagline": "40 piani di pura avventura!",
+      "durata": 109,
+      "tagline": "Aaron Green ha 72 ore per portare una Rock Star da Londra a Los Angeles. Prega per lui.",
       "cast": [
-        "Bruce Willis (John McClane)",
-        "Alan Rickman (Hans Gruber)",
-        "Александр Годунов (Karl)",
-        "Bonnie Bedelia (Holly Gennaro McClane)",
-        "Reginald VelJohnson (Al Powell)",
-        "Paul Gleason (Dwayne Robinson)"
+        "Jonah Hill (Aaron Green)",
+        "Russell Brand (Aldous Snow)",
+        "Rose Byrne (Jackie Q)",
+        "Elisabeth Moss (Daphne Binks)",
+        "Tyler McKinney (African Child in Video)",
+        "Zoe Salmon (Zöe Salmon)"
       ],
-      "tramaTmdb": "Durante la tradizionale festa di natale, un gruppo di terroristi prende in ostaggio i dipendenti di una multinazionale giapponese all'interno di un modernissimo grattacielo. John McClane, poliziotto, però sfugge ai terroristi e grazie all'aiuto dei nascondigli naturali del grattacielo conduce una battaglia solitaria per portare in salvo gli ostaggi, tra i quali si trova anche la moglie.",
+      "tramaTmdb": "Aaron Green è un impiegato della M&A Records il cui Chief Executive Sergio Roma cerca un evento che faccia rumore nel mondo della musica. Aaron suggerisce che, trattandosi del decimo anniversario di un album che fece scandalo si potrebbe andare a cercarne l'autore e realizzare un concerto. Si tratta di Aldous Snow, rockstar trasgressiva di cui Roma si fida poco ma decide comunque di tentare. Chi dovrà andarlo a prendere a Londra e portarlo prima a New York per un'apparizione tv e poi al Greek Theatre a Los Angeles sarà Aaron. Con pochissimo tempo a disposizione e con un soggetto molto, molto d",
       "motivi": [
-        "thriller: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "impronta": "Trappola di cristallo|389|John McTiernan"
+      "impronta": "In viaggio con una rock star|600|Nicholas Stoller"
     },
     {
-      "id": "tmdb-770",
-      "tmdbId": 770,
-      "imdbId": "tt0031381",
+      "id": "tmdb-68817",
+      "tmdbId": 68817,
+      "imdbId": "tt1068242",
       "origine": "scoperta",
-      "titolo": "Via col vento",
-      "titoloOriginale": "Gone with the Wind",
-      "anno": "1949",
-      "uscitaItalia": "1949-03-12",
-      "regia": "Victor Fleming",
+      "titolo": "Footloose",
+      "titoloOriginale": "Footloose",
+      "anno": "2011",
+      "uscitaItalia": "2011-10-06",
+      "regia": "Craig Brewer",
       "generi": [
         "Dramma",
-        "Guerra",
+        "Musica",
         "Romance"
       ],
       "paesi": [
         "USA"
       ],
-      "durata": 222,
-      "tagline": "La più grande storia d'amore di tutti i tempi!",
+      "durata": 113,
+      "tagline": "È tornato il momento di ballare",
       "cast": [
-        "Vivien Leigh (Scarlett O'Hara)",
-        "Clark Gable (Rhett Butler)",
-        "Olivia de Havilland (Melanie Hamilton)",
-        "Leslie Howard (Ashley Wilkes)",
-        "Hattie McDaniel (Mammy)",
-        "Thomas Mitchell (Gerald O'Hara)"
+        "Kenny Wormald (Ren MacCormack)",
+        "Julianne Hough (Ariel Moore)",
+        "Dennis Quaid (Rev. Shaw Moore)",
+        "Andie MacDowell (Vi Moore)",
+        "Miles Teller (Willard Hewitt)",
+        "Ray McKinnon (Wes Warnicker)"
       ],
-      "tramaTmdb": "La storia di Rossella O'Hara, bellezza del sud che si ritrova a fare i conti con la guerra civile, il crollo del mondo in cui è cresciuta e varie disavventure amorose - il tutto con tenacia proverbiale.",
+      "tramaTmdb": "Ren è appena giunto nella cittadina di Bomont. Per ragioni familiari ha lasciato Chicago, dove si scatenava con gli amici abbandonandosi alle acrobazie del rock. A Bomont invece quella \"sana\" terapia giovanile, il rock, è messa al bando da una legge comunale, difesa ad oltranza dal pastore della Chiesa locale, che ha perduto suo figlio in un incidente stradale, dopo una serata trascorsa a ballare.",
       "motivi": [
-        "guerra: tra i più votati"
+        "musica: tra i più votati"
       ],
-      "impronta": "Via col vento|202|Victor Fleming"
+      "impronta": "Footloose|400|Craig Brewer"
     },
     {
-      "id": "tmdb-961",
-      "tmdbId": 961,
-      "imdbId": "tt0017925",
+      "id": "tmdb-1300968",
+      "tmdbId": 1300968,
+      "imdbId": "tt32558705",
       "origine": "scoperta",
-      "titolo": "Come vinsi la guerra",
-      "titoloOriginale": "The General",
-      "anno": "1926",
-      "uscitaItalia": "1926-12-25",
-      "regia": "Clyde Bruckman",
+      "titolo": "Hunger Games - L'alba sulla mietitura",
+      "titoloOriginale": "The Hunger Games: Sunrise on the Reaping",
+      "anno": "2026",
+      "uscitaItalia": "2026-11-19",
+      "regia": "Francis Lawrence",
       "generi": [
-        "Commedia",
-        "Guerra",
-        "Romance",
+        "Fantascienza",
         "Azione",
         "Avventura"
       ],
       "paesi": [
-        "USA"
+        "USA",
+        "Germania"
       ],
-      "durata": 75,
-      "tagline": "Buster guida \"Il Generale\" in un treno carico di risate.",
+      "durata": 159,
+      "tagline": "Questi giochi saranno diversi.",
       "cast": [
-        "Buster Keaton (Johnnie Gray)",
-        "Marion Mack (Annabelle Lee)",
-        "Glen Cavender (Captain Anderson)",
-        "Jim Farley (General Thatcher)",
-        "Frederick Vroom (A Southern General)",
-        "Frank Barnes (Annabelle's Brother)"
+        "Joseph Zada (Haymitch Abernathy)",
+        "Jesse Plemons (Plutarch Heavensbee)",
+        "Mckenna Grace (Maysilee Donner / Merrilee Donner)",
+        "Ralph Fiennes (President Snow)",
+        "Glenn Close (Drusilla Sickle)",
+        "Whitney Peak (Lenore Dove)"
       ],
-      "tramaTmdb": "Durante la guerra civile americana, un gruppo di soldati nordisti cattura un treno ad Atlanta e tenta di portarlo a Chattanooga. Il macchinista Johnnie Gray (Keaton) li insegue per salvare i suoi due amori: la locomotiva \"The General\" e la fidanzata Annabelle. Uno dei capoloavori del cinema muto.",
-      "motivi": [
-        "guerra: tra i più votati"
-      ],
-      "impronta": "Come vinsi la guerra|297|Clyde Bruckman"
-    },
-    {
-      "id": "tmdb-1248832",
-      "tmdbId": 1248832,
-      "imdbId": "tt31450459",
-      "origine": "scoperta",
-      "titolo": "Digger",
-      "titoloOriginale": "Digger",
-      "anno": "2026",
-      "uscitaItalia": "2026-10-01",
-      "regia": "Alejandro G. Iñárritu",
-      "generi": [
-        "Commedia",
-        "Dramma"
-      ],
-      "paesi": [
-        "USA"
-      ],
-      "durata": 129,
-      "tagline": "Evita la catastrofe. O ti scavi la fossa.",
-      "cast": [
-        "Tom Cruise (Digger Rockwell / Curtis Markson)",
-        "Riz Ahmed (Ganesh)",
-        "John Goodman (President Compson)",
-        "Sandra Hüller (Emma)",
-        "Michael Stuhlbarg (Vice President)",
-        "Jesse Plemons (Kenny)"
-      ],
-      "tramaTmdb": "Su richiesta del presidente degli Stati Uniti, il magnate del petrolio Digger Rockwell deve salvare la Terra da un disastro ambientale causato dalla sua stessa azienda.",
+      "tramaTmdb": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria. Nell’arena dovrà lottare per sopravvivere contro avversari e un sistema spietato.",
       "motivi": [
         "se ne parla adesso"
       ],
-      "impronta": "Digger|168|Alejandro G. Iñárritu"
+      "impronta": "Hunger Games - L'alba sulla mietitura|282|Francis Lawrence"
     },
     {
-      "id": "tmdb-11645",
-      "tmdbId": 11645,
-      "imdbId": "tt0089881",
+      "id": "tmdb-903",
+      "tmdbId": 903,
+      "imdbId": "tt0061512",
       "origine": "scoperta",
-      "titolo": "Ran",
-      "titoloOriginale": "乱",
-      "anno": "1985",
-      "uscitaItalia": "1985-09-24",
-      "regia": "Akira Kurosawa",
+      "titolo": "Nick mano fredda",
+      "titoloOriginale": "Cool Hand Luke",
+      "anno": "1967",
+      "uscitaItalia": "1967-12-21",
+      "regia": "Stuart Rosenberg",
       "generi": [
-        "Azione",
         "Dramma",
-        "Storia"
+        "Crime"
       ],
       "paesi": [
-        "Giappone",
-        "Francia"
+        "USA"
       ],
-      "durata": 163,
-      "tagline": "In un mondo pazzo, solo i pazzi sono sani di mente.",
+      "durata": 110,
+      "tagline": null,
       "cast": [
-        "Tatsuya Nakadai (Lord Hidetora Ichimonji)",
-        "寺尾聰 (Taro Takatora Ichimonji)",
-        "Jinpachi Nezu (Jiro Masatora Ichimonji)",
-        "隆大介 (Saburo Naotora Ichimonji)",
-        "原田美枝子 (Lady Kaede)",
-        "宮崎美子 (Lady Sue)"
+        "Paul Newman (Luke Jackson)",
+        "George Kennedy (Dragline)",
+        "Luke Askew (Boss Paul)",
+        "Morgan Woodward (Boss Godfrey)",
+        "Harry Dean Stanton (Tramp)",
+        "Dennis Hopper (Babalugats)"
       ],
-      "tramaTmdb": "Dopo aver spartito l'impero fra i suoi tre figli, il vecchio feudatario Hidetora Ichimonji assiste allo scatenarsi di una guerra fratricida che porterà a conseguenze imprevedibili per tutta la prestigiosa casata.",
+      "tramaTmdb": "Nick Jackson non è un vero criminale ma un ribelle che non si piega davanti a nessuno. Ha un carattere intrattabile ed è anche per questo che finisce in un campo di lavoro. Soprannominato dagli altri prigionieri \"mano fredda\" per la sua imperturbabilità, ha un talento per mettersi nei guai, perchè Nick è un detenuto che non può sottostare alle regole arbitrarie del penitenziario.",
       "motivi": [
-        "storia: tra i più votati"
+        "crime: tra i più votati"
       ],
-      "impronta": "Ran|212|Akira Kurosawa"
+      "impronta": "Nick mano fredda|382|Stuart Rosenberg"
+    },
+    {
+      "id": "tmdb-76600",
+      "tmdbId": 76600,
+      "imdbId": "tt1630029",
+      "origine": "scoperta",
+      "titolo": "Avatar: La via dell'acqua",
+      "titoloOriginale": "Avatar: The Way of Water",
+      "anno": "2022",
+      "uscitaItalia": "2022-12-14",
+      "regia": "James Cameron",
+      "generi": [
+        "Azione",
+        "Avventura",
+        "Fantascienza"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 190,
+      "tagline": "Ritorno a Pandora.",
+      "cast": [
+        "Sam Worthington (Jake Sully)",
+        "Zoe Saldaña (Neytiri)",
+        "Sigourney Weaver (Kiri)",
+        "Stephen Lang (Colonel Miles Quaritch)",
+        "Kate Winslet (Ronal)",
+        "Cliff Curtis (Tonowari)"
+      ],
+      "tramaTmdb": "Jake vive felicemente la sua vita insieme a Neytiri ma Pandora nasconde ancora numerosi misteri. Quando una vecchia, familiare minaccia torna ad affacciarsi per terminare quel che era stato iniziato un tempo, Jake dovrà nuovamente collaborare con l'esercito dei Na'vi per proteggere il loro incredibile pianeta. In veste di patriarca si ritroverà a dover combattere una dura guerra contro gli umani. Jake e Neytiri saranno pertanto costretti a lasciare la loro casa ed esplorare varie regioni di Pandora...",
+      "motivi": [
+        "fantascienza: tra i più votati"
+      ],
+      "impronta": "Avatar: La via dell'acqua|506|James Cameron"
+    },
+    {
+      "id": "tmdb-6282",
+      "tmdbId": 6282,
+      "imdbId": "tt0200550",
+      "origine": "scoperta",
+      "titolo": "Le ragazze del Coyote Ugly",
+      "titoloOriginale": "Coyote Ugly",
+      "anno": "2000",
+      "uscitaItalia": "2000-10-20",
+      "regia": "David McNally",
+      "generi": [
+        "Commedia",
+        "Dramma",
+        "Musica",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 100,
+      "tagline": "Dove i sogni diventano realtà",
+      "cast": [
+        "Piper Perabo (Violet Sanford (Jersey))",
+        "Maria Bello (Lil)",
+        "Bridget Moynahan (Rachel)",
+        "Tyra Banks (Zoe)",
+        "Izabella Miko (Cammie)",
+        "John Goodman (Bill)"
+      ],
+      "tramaTmdb": "Violet compone canzoni, ha un certo talento ma non ha il coraggio di affrontare il pubblico. Dal New Jersey affronta New York per aver successo. L' approdo è il Coyote Ugly, un locale dove le ragazze oltre a servire ballano sul bancone in mezzo ai giovani clienti eccitati e \"fuori di testa\". Violet si adegua, tiene d'occhio il padre e il nuovo ragazzo. Alla fine supera anche il complesso del pubblico.",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "impronta": "Le ragazze del Coyote Ugly|404|David McNally"
+    },
+    {
+      "id": "tmdb-10947",
+      "tmdbId": 10947,
+      "imdbId": "tt0475293",
+      "origine": "scoperta",
+      "titolo": "High School Musical",
+      "titoloOriginale": "High School Musical",
+      "anno": "2006",
+      "uscitaItalia": "2006-01-20",
+      "regia": "Kenny Ortega",
+      "generi": [
+        "Commedia",
+        "Famiglia",
+        "televisione film",
+        "Musica",
+        "Romance"
+      ],
+      "paesi": [
+        "USA"
+      ],
+      "durata": 93,
+      "tagline": "Lunga vita ai combattenti.",
+      "cast": [
+        "Zac Efron (Troy Bolton)",
+        "Vanessa Hudgens (Gabriella Montez)",
+        "Ashley French (Sharpay Evans)",
+        "Lucas Grabeel (Ryan Evans)",
+        "Corbin Bleu (Chad Danforth)",
+        "Monique Coleman (Taylor McKessie)"
+      ],
+      "tramaTmdb": "Troy e Gabriella sono due studenti di una high school di Albuquerque, nel New Mexico. I loro problemi e i loro interessi sono: lo sport, le canzoni, le materie scolastiche. A saldarli in un legame indissolubile interviene la comune passione per il canto...",
+      "motivi": [
+        "musica: tra i più votati"
+      ],
+      "impronta": "High School Musical|256|Kenny Ortega"
     }
   ]
 }
